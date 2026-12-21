@@ -1,58 +1,30 @@
 {
- "updated_et": "2026-12-21 17:30",
+ "updated_et": "2026-12-21 18:27",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 331 pts (27,989 to 28,320), net +88 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": false,
-   "open": 28194.0,
-   "high": 28319.75,
-   "low": 27989.0,
-   "close": 28282.25
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 156 pts (28,187 to 28,342), net -20 pts. Reached Call Wall, King.",
-   "live": false,
-   "open": 28282.0,
-   "high": 28342.5,
-   "low": 28186.75,
-   "close": 28262.5
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 362 pts (27,970 to 28,333), net -224 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": false,
-   "open": 28262.0,
-   "high": 28333.0,
-   "low": 27970.5,
-   "close": 28038.5
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 146 pts (28,002 to 28,148), net +66 pts. Reached Put Wall 2, G-Flip.",
-   "live": false,
-   "open": 28039.0,
-   "high": 28147.5,
-   "low": 28001.75,
-   "close": 28105.25
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 119 pts (28,088 to 28,207), net +65 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 120 pts (28,156 to 28,276), net +94 pts. Reached Call Wall, King.",
    "live": true,
-   "open": 28105.25,
-   "high": 28207.25,
-   "low": 28088.0,
-   "close": 28170.5
+   "open": 28168.0,
+   "high": 28275.5,
+   "low": 28155.75,
+   "close": 28262.0
   }
  ],
  "headlines": [
+  {
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "ts": 1797895501.0
+  },
+  {
+   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "ts": 1797895500.0
+  },
   {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "source": "CNBC",
@@ -100,18 +72,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
    "ts": 1797882732.0
-  },
-  {
-   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "ts": 1797878708.0
-  },
-  {
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "ts": 1797868428.0
   }
  ],
  "trump": [
@@ -151,5 +111,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 16:59"
+ "last_bar_et": "2026-12-21 18:17"
 }
