@@ -1,0 +1,161 @@
+"""
+Daily job: pulls QQQ options (free, delayed), works out the gamma levels,
+converts them to MNQ, and writes docs/data/levels.json for the website.
+Run by GitHub Actions on a schedule. Also runnable by hand:  python engine/update_levels.py
+Optional:  --mnq 28126   (use this MNQ price instead of fetching it)
+"""
+import json, math, os, sys
+from datetime import datetime, timedelta
+sys.path.insert(0, os.path.dirname(__file__))
+import gex
+
+OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "levels.json")
+
+
+def et_now():
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/New_York"))
+
+
+def get_mnq():
+    """MNQ price that matches the moment of the QQQ price: the 3:59 PM ET candle close if the
+    stock market is closed, the latest price if it is open. Returns (price, source) or (None, why)."""
+    try:
+        import yfinance as yf
+        df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
+        if df is None or len(df) == 0:
+            return None, "no MNQ data"
+        idx = df.index.tz_convert("America/New_York") if df.index.tz is not None else df.index
+        df = df.copy(); df.index = idx
+        is_open, day = gex.market_state()
+        if is_open:
+            return float(df["Close"].iloc[-1]), "MNQ live price"
+        want = df[(df.index.date == day) & (df.index.hour == 15) & (df.index.minute == 59)]
+        if len(want):
+            return float(want["Close"].iloc[-1]), f"MNQ 3:59 PM ET close on {day}"
+        before = df[(df.index.date == day) & ((df.index.hour < 16))]
+        if len(before):
+            return float(before["Close"].iloc[-1]), f"MNQ last candle before 4 PM on {day}"
+        return None, "no 3:59 candle found"
+    except Exception as e:
+        return None, f"MNQ fetch failed: {e}"
+
+
+def build(spot, opts, mnq, source):
+    L = gex.levels(spot, opts)
+    ratio = mnq / spot
+    cv = lambda q: round(q * ratio, 2)
+    bs = L["by_strike"]
+
+    levels = []
+    for i, q in enumerate(L["call_walls"]):
+        levels.append({"name": "Call Wall" if i == 0 else f"Call Wall {i+1}", "qqq": q, "mnq": cv(q)})
+    for i, q in enumerate(L["put_walls"]):
+        levels.append({"name": "Put Wall" if i == 0 else f"Put Wall {i+1}", "qqq": q, "mnq": cv(q)})
+    levels.append({"name": "King", "qqq": L["king"], "mnq": cv(L["king"])})
+    if L["flip"]:
+        levels.append({"name": "G-Flip", "qqq": round(L["flip"], 2), "mnq": cv(L["flip"])})
+    if L["charm"]:
+        levels.append({"name": "Charm", "qqq": L["charm"], "mnq": cv(L["charm"]), "experimental": True})
+    if L["vex"]:
+        levels.append({"name": "VEX", "qqq": L["vex"], "mnq": cv(L["vex"]), "experimental": True})
+    paste = ";".join(f"{l['name']}|{l['mnq']:.2f}|{l['qqq']:.2f}" for l in levels)
+
+    # gamma by strike (millions of dollars per 1% move), strikes within +/-6% of price
+    near = sorted(k for k in bs if abs(k - spot) <= 0.06 * spot)
+    by_strike = [{"strike": k, "mnq": cv(k), "call": round(bs[k]["call"] / 1e6, 1),
+                  "put": round(bs[k]["put"] / 1e6, 1)} for k in near]
+
+    # heat map: net GEX by strike bucket (step 5) x expiry bucket
+    buckets = [("1d", 0, 1), ("2d", 2, 2), ("3d", 3, 3), ("1w", 4, 7), ("2w", 8, 14), ("1m", 15, 45)]
+    centre = round(spot / 5) * 5
+    rows = [centre + 5 * s for s in range(8, -9, -1)]
+    heat = {"expiries": [b[0] for b in buckets], "rows": []}
+    for k in rows:
+        vals = []
+        for _, lo, hi in buckets:
+            v = sum(gex.gex_of(o, spot) for o in opts
+                    if lo <= max(o["days"], 0) <= hi and k - 2.5 <= o["strike"] < k + 2.5)
+            vals.append(round(v / 1e6, 1))
+        heat["rows"].append({"strike": k, "mnq": cv(k), "values": vals})
+
+    # volatility by expiry (ATM implied vol) and a small surface grid
+    by_days = {}
+    for o in opts:
+        by_days.setdefault(o["days"], []).append(o)
+    iv_exp, surface = [], {"strikes": [], "expiries": [], "iv": []}
+    days_list = sorted(d for d in by_days if d >= 0)
+    pick = days_list[:: max(1, len(days_list) // 8)][:9]
+    spots_grid = [round(spot * (0.92 + 0.01 * i), 2) for i in range(17)]
+    surface["strikes"] = spots_grid
+    for d in days_list:
+        grp = by_days[d]
+        ks = sorted({o["strike"] for o in grp})
+        k0 = min(ks, key=lambda x: abs(x - spot))
+        ivs = [o["iv"] for o in grp if o["strike"] == k0]
+        iv_exp.append({"days": d, "iv": round(100 * sum(ivs) / len(ivs), 1)})
+    for d in pick:
+        grp = by_days[d]
+        row = []
+        for s in spots_grid:
+            near_k = min({o["strike"] for o in grp}, key=lambda x: abs(x - s))
+            v = [o["iv"] for o in grp if o["strike"] == near_k]
+            row.append(round(100 * sum(v) / len(v), 1))
+        surface["expiries"].append(d)
+        surface["iv"].append(row)
+
+    em_q = L["em"]
+    now = et_now()
+    return {
+        "generated_et": now.strftime("%Y-%m-%d %H:%M"),
+        "qqq_price": round(spot, 2), "mnq_price": round(mnq, 2), "ratio": round(ratio, 4),
+        "mnq_source": source, "options_used": len(opts),
+        "net_gex_billion": round(L["net"] / 1e9, 2),
+        "regime": "positive" if L["net"] > 0 else "negative",
+        "expected_move_mnq": round(em_q * ratio), "atm_iv_pct": round(L["iv"] * 100, 1),
+        "levels": levels, "paste_line": paste,
+        "gamma_by_strike": by_strike, "heatmap": heat,
+        "iv_by_expiry": iv_exp, "iv_surface": surface,
+    }
+
+
+def main():
+    args = sys.argv[1:]
+    mnq, source = (None, "")
+    if "--mnq" in args:
+        mnq, source = float(args[args.index("--mnq") + 1]), "typed by hand"
+    spot, opts = gex.load_yahoo()
+    if not opts:
+        sys.exit("No usable options found.")
+    if mnq is None:
+        mnq, source = get_mnq()
+    if mnq is None:
+        # fall back to the last known ratio so the site never goes blank
+        try:
+            old = json.load(open(OUT))
+            mnq = spot * old["ratio"]
+            source = f"fallback: last known ratio ({source})"
+        except Exception:
+            sys.exit(f"Could not get an MNQ price ({source}). Run with --mnq 28126")
+    data = build(spot, opts, mnq, source)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w") as f:
+        json.dump(data, f, indent=1)
+    # keep a daily history for the Scorecard
+    hist_path = os.path.join(os.path.dirname(OUT), "history.json")
+    try:
+        hist = json.load(open(hist_path))
+    except Exception:
+        hist = []
+    day = data["generated_et"][:10]
+    hist = [h for h in hist if h["date"] != day]
+    hist.append({"date": day, "mnq": data["mnq_price"],
+                 "levels": [{"name": l["name"], "mnq": l["mnq"]} for l in data["levels"]]})
+    json.dump(hist[-120:], open(hist_path, "w"), indent=1)
+    print("Wrote", os.path.abspath(OUT))
+    print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
+    print(data["paste_line"])
+
+
+if __name__ == "__main__":
+    main()
