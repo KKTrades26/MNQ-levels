@@ -1,22 +1,22 @@
 {
- "updated_et": "2026-12-21 16:53",
+ "updated_et": "2026-12-21 17:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 331 pts (27,989 to 28,320), net +87 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 331 pts (27,989 to 28,320), net +88 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28195.75,
+   "open": 28194.0,
    "high": 28319.75,
    "low": 27989.0,
-   "close": 28283.0
+   "close": 28282.25
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 156 pts (28,187 to 28,342), net -20 pts. Reached Call Wall, King.",
    "live": false,
-   "open": 28282.5,
+   "open": 28282.0,
    "high": 28342.5,
    "low": 28186.75,
    "close": 28262.5
@@ -26,7 +26,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 362 pts (27,970 to 28,333), net -224 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28262.75,
+   "open": 28262.0,
    "high": 28333.0,
    "low": 27970.5,
    "close": 28038.5
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 119 pts (28,088 to 28,207), net +67 pts.",
+   "text": "Two-sided trade, no side in control. Range 119 pts (28,088 to 28,207), net +65 pts.",
    "live": true,
    "open": 28105.25,
    "high": 28207.25,
    "low": 28088.0,
-   "close": 28172.0
+   "close": 28170.5
   }
  ],
  "headlines": [
@@ -57,7 +57,13 @@
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "ts": 1797889041.0
+   "ts": 1797890891.0
+  },
+  {
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "ts": 1797890820.0
   },
   {
    "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
@@ -76,12 +82,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
    "ts": 1797887084.0
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "ts": 1797883754.0
   },
   {
    "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
@@ -108,37 +108,37 @@
    "ts": 1797878708.0
   },
   {
-   "title": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-   "ts": 1797876960.0
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "ts": 1797868428.0
   }
  ],
  "trump": [
   {
-   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
-   "link": "https://www.trumpstruth.org/statuses/44031",
-   "ts": 1797870619.0
+   "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMPView image",
+   "link": "https://www.trumpstruth.org/statuses/44036",
+   "ts": 1797892085.0
   },
   {
-   "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a \u201cHope Certificate\u201d by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN regardless of the Demo",
-   "link": "https://www.trumpstruth.org/statuses/44030",
-   "ts": 1797863445.0
+   "text": "View image",
+   "link": "https://www.trumpstruth.org/statuses/44032",
+   "ts": 1797892070.0
   },
   {
-   "text": "Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT",
-   "link": "https://www.trumpstruth.org/statuses/44029",
-   "ts": 1797829934.0
+   "text": "View image",
+   "link": "https://www.trumpstruth.org/statuses/44033",
+   "ts": 1797892063.0
   },
   {
-   "text": "Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https://justthenews.com/government/congress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records",
-   "link": "https://www.trumpstruth.org/statuses/44026",
-   "ts": 1797828075.0
+   "text": "View image",
+   "link": "https://www.trumpstruth.org/statuses/44034",
+   "ts": 1797892057.0
   },
   {
-   "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income data: https://justthenews.com/nation/economy/top-positive-us-economic-indicators-mainstream-media-not-reporting",
-   "link": "https://www.trumpstruth.org/statuses/44027",
-   "ts": 1797828048.0
+   "text": "View image",
+   "link": "https://www.trumpstruth.org/statuses/44035",
+   "ts": 1797892048.0
   }
  ],
  "big_move": {
@@ -151,5 +151,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 16:43"
+ "last_bar_et": "2026-12-21 16:59"
 }
