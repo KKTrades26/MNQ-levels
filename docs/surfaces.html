@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e14">
+<title>MNQ 3D views</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+canvas.s3{display:block;width:100%;height:480px;border-radius:12px;background:#0f131b;cursor:grab;touch-action:pan-y}
+canvas.s3:active{cursor:grabbing}
+.ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:10px}
+.ctl label{font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.ctl input[type=range]{width:140px}
+.leg{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft);margin-top:10px}
+.leg .bar{flex:1;max-width:260px;height:10px;border-radius:5px;background:linear-gradient(90deg,#3d5afe,#00e5ff,#00e676,#ffea00,#ff3d00)}
+@media (max-width:640px){canvas.s3{height:360px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Pages">
+    <a href="./">GEX levels</a>
+    <a href="bias.html">Daily bias</a>
+    <a class="on" href="surfaces.html">3D views</a>
+  </nav>
+
+  <div class="top">
+    <div><div class="eyebrow">MNQ · OPTIONS LANDSCAPES</div><h1>3D views</h1></div>
+    <div class="chips" id="chips"><span class="chip">Loading…</span></div>
+  </div>
+
+  <div class="row" style="align-items:stretch">
+    <div class="card" style="flex:999 1 500px">
+      <div class="head"><h2>Volatility surface</h2><span class="chip">Drag to rotate · scroll or pinch to zoom</span></div>
+      <canvas class="s3" id="c1" aria-label="3D volatility surface"></canvas>
+      <div class="ctl"><label>Tilt <input type="range" id="t1" min="15" max="80" value="45"></label><button class="btn" id="r1" type="button">Reset</button></div>
+      <div class="leg"><span id="l1a"></span><div class="bar"></div><span id="l1b"></span></div>
+    </div>
+    <div class="card" style="flex:1 1 340px;padding:24px">
+      <div class="stack">
+        <h2>Volatility surface</h2>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">Strike price on one side, time until expiry on the other, and height for how much movement options expect. Red peaks are where the biggest moves are priced in. Blue flats are calm.</div></div>
+        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">The low-price side usually rises. That is normal fear of a drop. A new peak at one price and date is where the action is expected.</div></div>
+        <div><div class="lbl">WHAT TO DO</div><div class="txt">Use it like a heat map. If a red peak sits near your levels, expect faster moves there. Flat blue: expect slower, tighter trading.</div></div>
+        <div class="note">Built from today's real options prices. Far-out strikes are clipped so they do not flatten the middle.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row" style="align-items:stretch">
+    <div class="card" style="flex:999 1 500px">
+      <div class="head"><h2>Gamma landscape</h2><span class="chip">Drag to rotate · scroll or pinch to zoom</span></div>
+      <canvas class="s3" id="c2" aria-label="3D gamma landscape"></canvas>
+      <div class="ctl"><label>Tilt <input type="range" id="t2" min="15" max="80" value="45"></label><button class="btn" id="r2" type="button">Reset</button></div>
+      <div class="leg"><span id="l2a"></span><div class="bar"></div><span id="l2b"></span></div>
+    </div>
+    <div class="card" style="flex:1 1 340px;padding:24px">
+      <div class="stack">
+        <h2>Gamma landscape</h2>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">The gamma map as hills. Red hills are big call bets. Blue valleys are big put bets. The further back, the longer until those options expire.</div></div>
+        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">Price tends to slow or turn near a red hill. It tends to move faster if it falls into a blue valley. Hills fade the further the expiry is.</div></div>
+        <div><div class="lbl">WHAT TO DO</div><div class="txt">Find the tallest red hill and the deepest blue valley closest to price. Those are your reaction zones. Let your orderflow confirm.</div></div>
+        <div class="note" id="gnote"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">Both pictures are drawn from the same daily options data as the levels page. They are a way to see it, not a signal on their own.</div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function label(s){var m=/(\d+)-(\d+)-(\d+) (\d+):(\d+)/.exec(s||'');if(!m)return s;var d=new Date(+m[1],m[2]-1,+m[3],+m[4],+m[5]),h=d.getHours(),ap=h>=12?'PM':'AM';h=h%12||12;return DAYS[d.getDay()]+' '+MON[d.getMonth()]+' '+d.getDate()+', '+h+':'+String(d.getMinutes()).padStart(2,'0')+' '+ap+' ET'}
+
+  /* rainbow colour map: blue -> cyan -> green -> yellow -> red */
+  var STOPS=[[61,90,254],[0,229,255],[0,230,118],[255,234,0],[255,61,0]];
+  function cmap(t){t=Math.max(0,Math.min(1,t));var x=t*4,i=Math.min(3,Math.floor(x)),f=x-i,a=STOPS[i],b=STOPS[i+1];return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]}
+
+  /* smooth a small grid with bilinear interpolation */
+  function upsample(z,fy,fx){
+    var ny=z.length,nx=z[0].length,H=(ny-1)*fy+1,W=(nx-1)*fx+1,out=[];
+    for(var j=0;j<H;j++){var row=[],y=j/fy,y0=Math.min(ny-2,Math.floor(y)),ty=y-y0;
+      for(var i=0;i<W;i++){var x=i/fx,x0=Math.min(nx-2,Math.floor(x)),tx=x-x0;
+        row.push(z[y0][x0]*(1-tx)*(1-ty)+z[y0][x0+1]*tx*(1-ty)+z[y0+1][x0]*(1-tx)*ty+z[y0+1][x0+1]*tx*ty)}
+      out.push(row)}
+    return out;
+  }
+
+  /* generic 3D surface on a canvas (painter's algorithm, no libraries) */
+  function Surface(cv,o){
+    var ctx=cv.getContext('2d'),st={yaw:-0.7,pitch:0.78,zoom:1};
+    var z=o.z,ny=z.length,nx=z[0].length,zmin=o.zmin,zmax=o.zmax,HGT=0.75;
+    var dpr=window.devicePixelRatio||1,W=0,Hh=0;
+    function size(){var r=cv.getBoundingClientRect();W=r.width;Hh=r.height;cv.width=Math.round(W*dpr);cv.height=Math.round(Hh*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);draw()}
+    function P(x,y,zz){ // x,y in [-1,1], zz in [0,HGT]
+      var c=Math.cos(st.yaw),s=Math.sin(st.yaw),x1=x*c-y*s,y1=x*s+y*c,cp=Math.cos(st.pitch),sp=Math.sin(st.pitch);
+      var sc=Math.min(W,Hh*1.5)*0.36*st.zoom;
+      return {x:W/2+x1*sc,y:Hh*0.58-(zz*cp+y1*sp)*sc,d:y1*cp-zz*sp}
+    }
+    function norm(v){return (Math.max(zmin,Math.min(zmax,v))-zmin)/((zmax-zmin)||1)}
+    function draw(){
+      ctx.clearRect(0,0,W,Hh);
+      var quads=[],j,i;
+      for(j=0;j<ny-1;j++)for(i=0;i<nx-1;i++){
+        var vs=[z[j][i],z[j][i+1],z[j+1][i+1],z[j+1][i]],avg=(vs[0]+vs[1]+vs[2]+vs[3])/4;
+        var xs=[i,i+1,i+1,i].map(function(a){return a/(nx-1)*2-1}),ys=[j,j,j+1,j+1].map(function(a){return a/(ny-1)*2-1});
+        var pts=[0,1,2,3].map(function(k){return P(xs[k],ys[k],norm(vs[k])*HGT)});
+        quads.push({p:pts,c:cmap(norm(avg)),d:(pts[0].d+pts[1].d+pts[2].d+pts[3].d)/4,n:norm(avg)});
+      }
+      quads.sort(function(a,b){return b.d-a.d});
+      // floor grid
+      ctx.strokeStyle='rgba(139,147,167,.25)';ctx.lineWidth=1;
+      var corners=[[-1,-1],[1,-1],[1,1],[-1,1]].map(function(c){return P(c[0],c[1],0)});
+      ctx.beginPath();corners.forEach(function(c,k){k?ctx.lineTo(c.x,c.y):ctx.moveTo(c.x,c.y)});ctx.closePath();ctx.stroke();
+      quads.forEach(function(q){
+        var sh=0.86+0.14*q.n;
+        ctx.fillStyle='rgb('+Math.round(q.c[0]*sh)+','+Math.round(q.c[1]*sh)+','+Math.round(q.c[2]*sh)+')';
+        ctx.strokeStyle='rgba(11,14,20,.35)';ctx.lineWidth=.6;
+        ctx.beginPath();q.p.forEach(function(p,k){k?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)});ctx.closePath();ctx.fill();ctx.stroke();
+      });
+      // axis labels on the nearest edges
+      ctx.fillStyle='#8b93a7';ctx.font='12px Inter,system-ui,sans-serif';ctx.textAlign='center';
+      var fy=P(0,-1,0).d<P(0,1,0).d?-1:1; // y edge nearest the viewer
+      o.xt.forEach(function(t){var p=P(t.at*2-1,fy*1.12,0);ctx.fillText(t.s,p.x,p.y+4)});
+      var fx=P(1,0,0).x>P(-1,0,0).x?1:-1; // x edge on the right side
+      o.yt.forEach(function(t){var p=P(fx*1.14,t.at*2-1,0);ctx.fillText(t.s,p.x,p.y+4)});
+      ctx.textAlign='left';ctx.fillStyle='#aab2c5';
+      ctx.fillText(o.xl,10,Hh-12);ctx.textAlign='right';ctx.fillText(o.yl,W-10,Hh-12);
+    }
+    // interaction
+    var drag=null,pts={},pinch=0;
+    cv.addEventListener('pointerdown',function(e){pts[e.pointerId]={x:e.clientX,y:e.clientY};drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId)});
+    cv.addEventListener('pointermove',function(e){
+      if(!pts[e.pointerId])return;pts[e.pointerId]={x:e.clientX,y:e.clientY};
+      var ids=Object.keys(pts);
+      if(ids.length===2){var a=pts[ids[0]],b=pts[ids[1]],d=Math.hypot(a.x-b.x,a.y-b.y);if(pinch){st.zoom=Math.max(.5,Math.min(3,st.zoom*d/pinch));draw()}pinch=d;return}
+      if(!drag)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag={x:e.clientX,y:e.clientY};
+      st.yaw+=dx*0.01;if(e.pointerType!=='touch'){st.pitch=Math.max(.25,Math.min(1.4,st.pitch+dy*0.008));if(o.onTilt)o.onTilt(st.pitch)}draw();
+    });
+    function up(e){delete pts[e.pointerId];drag=null;pinch=0}
+    cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+    cv.addEventListener('wheel',function(e){e.preventDefault();st.zoom=Math.max(.5,Math.min(3,st.zoom*(e.deltaY<0?1.08:.93)));draw()},{passive:false});
+    window.addEventListener('resize',size);
+    this.setTilt=function(deg){st.pitch=deg*Math.PI/180;draw()};
+    this.reset=function(){st.yaw=-0.7;st.pitch=0.78;st.zoom=1;draw()};
+    size();
+  }
+
+  fetch('data/levels.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+    $('chips').innerHTML='<span class="chip">QQQ options \u00b7 as of '+label(d.generated_et)+'</span>';
+
+    /* 1) volatility surface: strikes x expiries, height = implied volatility */
+    var S=d.iv_surface,flat=[];S.iv.forEach(function(r){r.forEach(function(v){if(v!=null)flat.push(v)})});
+    flat.sort(function(a,b){return a-b});
+    var lo=flat[0],hi=flat[Math.floor(flat.length*0.95)];
+    var z1=S.iv.map(function(r){return r.map(function(v){return Math.min(v==null?lo:v,hi)})});
+    var ex=S.expiries.map(function(e){return e===0?'today':e+'d'});
+    var xs=[0,Math.floor(S.strikes.length/4),Math.floor(S.strikes.length/2),Math.floor(3*S.strikes.length/4),S.strikes.length-1];
+    var ys=[0,Math.floor(ex.length/2),ex.length-1];
+    var s1=new Surface($('c1'),{z:upsample(z1,4,3),zmin:lo,zmax:hi,xl:'Strike price (QQQ)',yl:'Time to expiry',
+      xt:xs.map(function(i){return {at:i/(S.strikes.length-1),s:Math.round(S.strikes[i])}}),
+      yt:ys.map(function(i){return {at:i/(ex.length-1),s:ex[i]}}),onTilt:function(p){$('t1').value=Math.round(p*180/Math.PI)}});
+    $('l1a').textContent=lo.toFixed(0)+'%';$('l1b').textContent=hi.toFixed(0)+'%+ expected movement';
+    $('t1').addEventListener('input',function(){s1.setTilt(+this.value)});$('r1').addEventListener('click',function(){s1.reset();$('t1').value=45});
+
+    /* 2) gamma landscape: strike x expiry, height = net gamma (calls up, puts down) */
+    var H=d.heatmap,rows=H.rows.slice().reverse(); // low strike first
+    var z2=H.expiries.map(function(_,j){return rows.map(function(r){var v=r.values[j];return (v<0?-1:1)*Math.sqrt(Math.abs(v))})});
+    var mn=Infinity,mx=-Infinity;z2.forEach(function(r){r.forEach(function(v){mn=Math.min(mn,v);mx=Math.max(mx,v)})});
+    var m=Math.max(Math.abs(mn),Math.abs(mx));
+    var s2=new Surface($('c2'),{z:upsample(z2,5,3),zmin:-m,zmax:m,xl:'Strike price (QQQ)',yl:'Time to expiry',
+      xt:[0,Math.floor(rows.length/4),Math.floor(rows.length/2),Math.floor(3*rows.length/4),rows.length-1].map(function(i){return {at:i/(rows.length-1),s:rows[i].strike}}),
+      yt:H.expiries.map(function(e,j){return {at:j/(H.expiries.length-1),s:e}}),onTilt:function(p){$('t2').value=Math.round(p*180/Math.PI)}});
+    $('l2a').textContent='Puts (valleys)';$('l2b').textContent='Calls (hills)';
+    $('t2').addEventListener('input',function(){s2.setTilt(+this.value)});$('r2').addEventListener('click',function(){s2.reset();$('t2').value=45});
+    var cw=d.levels.filter(function(l){return l.name==='Call Wall'})[0],pw=d.levels.filter(function(l){return l.name==='Put Wall'})[0];
+    $('gnote').textContent='Right now the tallest hill is near MNQ '+(cw?Math.round(cw.mnq).toLocaleString():'\u2014')+' and the deepest valley near MNQ '+(pw?Math.round(pw.mnq).toLocaleString():'\u2014')+'.';
+  }).catch(function(e){$('chips').innerHTML='<span class="chip warn">Could not load data ('+e.message+')</span>'});
+})();
+</script>
+</body>
+</html>

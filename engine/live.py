@@ -1,0 +1,189 @@
+"""
+Light update that runs every 30 minutes (no options download).
+Writes docs/data/live.json:
+  - session notes (Asia, London, US open, midday, close) built from MNQ 1-minute prices
+  - market headlines (free news feeds, filtered for what moves NQ)
+  - Trump posts (UNOFFICIAL free copy of his feed, may break)
+  - the biggest recent 5-minute move and any headline that came out just before it
+Every step is wrapped so one broken feed never stops the others.
+"""
+import json, os, re, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
+
+DATA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
+LIVE = os.path.join(DATA, "live.json")
+
+FEEDS = [
+    ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
+    ("CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
+]
+TRUMP_FEED = "https://trumpstruth.org/feed"
+KEYWORDS = ["fed ", "federal reserve", "powell", "rate cut", "rate hike", "inflation", "cpi", "jobs report",
+            "payroll", "tariff", "trump", "nasdaq", "s&p", "nvidia", "apple", "microsoft", "tesla", "amazon",
+            "meta ", "alphabet", "google", "treasury", "yield", "stocks", "wall street", "ai ", "chip", "earnings",
+            "oil", "dollar", "recession", "shutdown", "china"]
+
+BLOCKS = [  # name, start hour offset from 18:00 ET, end offset (hours)
+    ("6:00 PM \u00b7 Asia open", 0, 9),
+    ("3:00 AM \u00b7 London", 9, 15.5),
+    ("9:30 AM \u00b7 US open", 15.5, 18),
+    ("12:00 PM \u00b7 Midday", 18, 21),
+    ("3:00 PM \u00b7 Close", 21, 23),
+]
+PRIORITY = ["Call Wall", "Put Wall", "G-Flip", "King"]
+
+
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (levels-bot)"})
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
+# ---------------------------------------------------------------- sessions
+def session_start(now):
+    s = now.replace(hour=18, minute=0, second=0, microsecond=0)
+    return s if now >= s else s - timedelta(days=1)
+
+
+def classify(o, h, l, c, em):
+    R, N = h - l, c - o
+    if R <= 0:
+        return "Balanced", "No movement."
+    if R < 0.15 * em:
+        return "Balanced", "Quiet, tight range."
+    if abs(N) >= 0.6 * R:
+        return ("Initiative buying", "Buyers pushed price up and kept it there.") if N > 0 else \
+               ("Initiative selling", "Sellers pushed price down and kept it there.")
+    if (h - c) / R >= 0.6 and (h - o) / R >= 0.5:
+        return "Responsive", "Price pushed up, then got rejected and gave it back."
+    if (c - l) / R >= 0.6 and (o - l) / R >= 0.5:
+        return "Responsive", "Price pushed down, then got rejected and bounced."
+    return "Balanced", "Two-sided trade, no side in control."
+
+
+def sessions(df, levels, em, now=None):
+    """df: DataFrame with ET index and Open/High/Low/Close (1-minute)."""
+    now = now or df.index[-1]
+    s0 = session_start(now)
+    names = [(l["name"], l["mnq"]) for l in levels]
+    out = []
+    for label, a, b in BLOCKS:
+        t0, t1 = s0 + timedelta(hours=a), s0 + timedelta(hours=b)
+        if t0 > now:
+            break
+        seg = df[(df.index >= t0) & (df.index < t1)]
+        if len(seg) < 3:
+            continue
+        o, h, l, c = float(seg["Open"].iloc[0]), float(seg["High"].max()), float(seg["Low"].min()), float(seg["Close"].iloc[-1])
+        state, why = classify(o, h, l, c, em)
+        touched = []
+        for p in PRIORITY:
+            for n, v in names:
+                if n.startswith(p) and l - 5 <= v <= h + 5 and n not in touched:
+                    touched.append(n)
+        live = t1 > now
+        txt = f"{why} Range {h - l:.0f} pts ({l:,.0f} to {h:,.0f}), net {c - o:+.0f} pts."
+        if touched:
+            txt += " Reached " + ", ".join(touched[:3]) + "."
+        out.append({"label": label, "state": state, "text": txt, "live": live,
+                    "open": round(o, 2), "high": round(h, 2), "low": round(l, 2), "close": round(c, 2)})
+    return out
+
+
+def big_move(df, headlines, hours=24):
+    try:
+        recent = df.iloc[-hours * 60:]
+        d = recent["Close"].diff(5)
+        i = d.abs().idxmax()
+        pts = float(d.loc[i])
+        t = i
+        cause = []
+        for h in headlines:
+            if h.get("ts") and t - timedelta(minutes=25) <= datetime.fromtimestamp(h["ts"], t.tzinfo) <= t:
+                cause.append(h["title"])
+        return {"time": t.strftime("%a %-I:%M %p"), "points": round(pts, 1), "possible": cause[:2]}
+    except Exception:
+        return None
+
+
+# ---------------------------------------------------------------- feeds
+def clean(s):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
+
+
+def fetch_headlines(now_ts):
+    items, ok = [], False
+    for src, url in FEEDS:
+        try:
+            root = ET.fromstring(get(url))
+            for it in root.iter("item"):
+                title = clean(it.findtext("title"))
+                low = " " + title.lower() + " "
+                if not any(k in low for k in KEYWORDS):
+                    continue
+                try:
+                    ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
+                except Exception:
+                    continue
+                if now_ts - ts > 36 * 3600:
+                    continue
+                items.append({"title": title, "source": src, "link": it.findtext("link") or "", "ts": ts})
+            ok = True
+        except Exception:
+            continue
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: -x["ts"]):
+        k = it["title"].lower()[:60]
+        if k not in seen:
+            seen.add(k)
+            out.append(it)
+    return ok, out[:10]
+
+
+def fetch_trump(now_ts):
+    try:
+        root = ET.fromstring(get(TRUMP_FEED))
+        out = []
+        for it in root.iter("item"):
+            text = clean(it.findtext("description")) or clean(it.findtext("title"))
+            try:
+                ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
+            except Exception:
+                continue
+            if not text or now_ts - ts > 48 * 3600:
+                continue
+            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts})
+        return True, sorted(out, key=lambda x: -x["ts"])[:5]
+    except Exception:
+        return False, []
+
+
+# ---------------------------------------------------------------- main
+def run(levels_data):
+    import yfinance as yf
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/New_York")
+    now = datetime.now(tz)
+    em = levels_data.get("expected_move_mnq", 240)
+    out = {"updated_et": now.strftime("%Y-%m-%d %H:%M"), "sessions": [], "headlines": [], "trump": [], "big_move": None,
+           "ok": {}}
+    df = None
+    try:
+        df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
+        df.index = df.index.tz_convert(tz)
+        out["sessions"] = sessions(df, levels_data["levels"], em, df.index[-1])
+        out["ok"]["prices"] = True
+        out["last_bar_et"] = df.index[-1].strftime("%Y-%m-%d %H:%M")
+    except Exception as e:
+        out["ok"]["prices"] = False
+    ok, heads = fetch_headlines(now.timestamp())
+    out["ok"]["headlines"], out["headlines"] = ok, heads
+    ok, tr = fetch_trump(now.timestamp())
+    out["ok"]["trump"], out["trump"] = ok, tr
+    if df is not None:
+        out["big_move"] = big_move(df, heads)
+    os.makedirs(DATA, exist_ok=True)
+    with open(LIVE, "w") as f:
+        json.dump(out, f, indent=1)
+    return out

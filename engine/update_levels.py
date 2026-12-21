@@ -158,6 +158,12 @@ def main():
         print("Daily bias:", b["bias"], "|", b["expected_day"], "|", b["confidence"], "| news ok:", b["news"]["ok"])
     except Exception as e:
         print("Daily bias skipped:", e)
+    try:
+        import live
+        lv = live.run(data)
+        print("Live:", len(lv["sessions"]), "session blocks | headlines:", len(lv["headlines"]), "| trump:", len(lv["trump"]), "|", lv["ok"])
+    except Exception as e:
+        print("Live notes skipped:", e)
     print("Wrote", os.path.abspath(OUT))
     print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
     print(data["paste_line"])
