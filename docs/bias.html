@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e14">
+<title>MNQ daily bias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav" aria-label="Pages">
+    <a href="./">GEX levels</a>
+    <a class="on" href="bias.html">Daily bias</a>
+    <span class="soon">3D views · soon</span>
+  </nav>
+
+  <div class="top">
+    <div>
+      <div class="eyebrow">MNQ · PRE-SESSION BRIEF</div>
+      <h1>Daily bias</h1>
+    </div>
+    <div class="chips" id="chips"><span class="chip">Loading…</span></div>
+  </div>
+
+  <div class="banner">
+    <div class="scene"><svg id="scene" viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div>
+    <div class="q" id="qbox"><div class="l">MINDSET</div><div class="t" id="quote"></div></div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <span class="note" id="qcount"></span>
+      <button class="btn" id="qnext" type="button" aria-label="Show next quote">Next</button>
+    </div>
+  </div>
+
+  <div id="main"></div>
+</div>
+
+<script src="quotes.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var GREEN='#00c853',PURPLE='#b266ff',ORANGE='#ff9800',AMBER='#ffc857';
+  var fmt=function(n,d){return Number(n).toLocaleString('en-US',{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})};
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+
+  /* quotes */
+  var qi=0,reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function showQuote(){
+    var day=Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000);
+    var idx=(day*5+(qi%5))%QUOTES.length,sc=SCENES[idx%4];
+    $('quote').textContent=QUOTES[idx];$('qcount').textContent=(qi%5+1)+' of 5 today';
+    $('scene').innerHTML='<circle cx="'+sc.cx+'" cy="'+sc.cy+'" r="16" fill="'+sc.sun+'"></circle><path d="'+sc.back+'" fill="'+sc.c1+'"></path><path d="'+sc.mid+'" fill="'+sc.c2+'"></path>';
+  }
+  function nextQuote(){var b=$('qbox');if(reduce){qi++;showQuote();return}b.style.opacity='0';setTimeout(function(){qi++;showQuote();b.style.opacity='1'},300)}
+  showQuote();$('qnext').addEventListener('click',nextQuote);if(!reduce)setInterval(nextQuote,12000);
+
+  var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function label(s){var m=/(\d+)-(\d+)-(\d+) (\d+):(\d+)/.exec(s||'');if(!m)return s;var d=new Date(+m[1],m[2]-1,+m[3],+m[4],+m[5]),h=d.getHours(),ap=h>=12?'PM':'AM';h=h%12||12;return DAYS[d.getDay()]+' '+MON[d.getMonth()]+' '+d.getDate()+', '+h+':'+String(d.getMinutes()).padStart(2,'0')+' '+ap+' ET'}
+
+  fetch('data/bias.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(function(){
+    $('chips').innerHTML='<span class="chip warn">Not ready yet</span>';
+    $('main').innerHTML='<div class="card"><div class="txt">Today\u2019s brief has not been built yet. It is made by the same daily job as the levels, and shows up after the next run.</div></div>';
+  });
+
+  function col(b){return b==='Bullish'?GREEN:b==='Bearish'?PURPLE:AMBER}
+
+  function render(b){
+    var t=b.tiles;
+    $('chips').innerHTML='<span class="chip">Built from data as of '+esc(label(b.generated_et))+'</span>';
+
+    var read='<div class="card" style="padding:24px"><div class="stack" style="gap:20px">'+
+      '<h2>Today\u2019s read</h2>'+
+      '<div class="tiles" style="gap:12px">'+
+        mini('Bias',b.bias,col(b.bias))+mini('Expected day',b.expected_day,'')+mini('Confidence',b.confidence,'')+
+      '</div>'+
+      '<div><div class="lbl">WHAT TO EXPECT TODAY</div><div class="txt">'+esc(b.expect)+'</div></div>'+
+      '<div><div class="lbl">WHY</div><div class="ul">'+b.why.map(function(w){return '<div class="li txt"><span class="dot" style="background:var(--soft)"></span><span>'+esc(w)+'</span></div>'}).join('')+'</div></div>'+
+      '<div class="note">A lean, not a prediction. Your order flow decides.</div>'+
+    '</div></div>';
+
+    var watch='<div class="card"><div class="head"><h2>Levels to watch <small>(MNQ)</small></h2></div>'+
+      b.watch.map(function(w){var c=w.name==='Call Wall'?GREEN:w.name==='Put Wall'?PURPLE:ORANGE;
+        return '<div class="lv"><b style="display:flex;align-items:center"><span class="dot" style="background:'+c+'"></span>'+esc(w.name)+'</b><span>'+fmt(w.mnq)+' <span style="color:var(--mute);font-size:13px">('+(w.mnq-b.price>=0?'+':'\u2212')+Math.abs(Math.round(w.mnq-b.price))+')</span></span></div>'}).join('')+
+      '<div class="note" style="margin-top:8px">Price used: '+fmt(b.price)+'</div></div>';
+
+    var n=b.news,nh;
+    if(!n.ok)nh='<div class="txt">The news feed was not available on the last run, so check a calendar yourself.</div>';
+    else if(!n.items.length)nh='<div class="txt">No high or medium US reports in the next 30 hours.</div>';
+    else nh=n.items.map(function(e){return '<div class="ev"><div class="tm">'+esc(e.time)+'</div><div><div style="font-weight:600;font-size:15px">'+esc(e.title)+'<span class="imp '+esc(e.impact)+'">'+esc(e.impact)+'</span></div><div class="txt" style="color:var(--soft);font-size:14px">'+esc(e.line)+'</div></div></div>'}).join('');
+    var news='<div class="card"><div class="head"><h2>News today <small>(ET)</small></h2></div>'+nh+
+      '<div class="note" style="margin-top:10px">Big news can move price in seconds. Many traders sit out the minute before and after.</div></div>';
+
+    var v=t.vix;
+    var tiles='<div class="tiles">'+
+      tile('GEX regime',t.regime,'',(t.net_gex_billion>=0?'+':'\u2212')+Math.abs(t.net_gex_billion).toFixed(2)+'B per 1% move')+
+      tile('VIX',v?String(v.level):'\u2014','',v?(v.change_pct>=0?'+':'\u2212')+Math.abs(v.change_pct)+'% \u00b7 '+(v.change_pct>5?'rising':v.change_pct<-5?'falling':'steady'):'not available')+
+      tile('Auction state',t.auction,'',esc(t.auction_sub))+
+      tile('Market structure',t.structure,'','5-day '+(t.ch5_pct>=0?'+':'\u2212')+Math.abs(t.ch5_pct)+'% \u00b7 '+Math.abs(t.from_ath_pct)+'% from 1-year high')+
+      tile('Expected move today','\u00b1'+t.expected_move+' pts','','The range options say is normal')+
+    '</div>';
+
+    var tr=b.trend,zone=function(z){return z?fmt(z[0])+' \u2013 '+fmt(z[1]):'\u2014'};
+    var trend='<div class="card" style="padding:24px"><div class="stack" style="gap:16px"><h2>If it trends</h2>'+
+      '<div class="tiles" style="gap:12px">'+
+      (b.bias!=='Bearish'?mini('Up: likely target zone',zone(tr.up),GREEN,true):'')+
+      (b.bias!=='Bullish'?mini('Down: likely target zone',zone(tr.down),PURPLE,true):'')+
+      (b.bias!=='Bearish'&&tr.fail_if_below?mini('Up idea fails if price closes below',fmt(tr.fail_if_below),'',true):'')+
+      (b.bias!=='Bullish'&&tr.fail_if_above?mini('Down idea fails if price closes above',fmt(tr.fail_if_above),'',true):'')+
+      '</div><div class="note">Zones are the nearest gamma walls in that direction. They are places to expect a reaction, not targets to hold for.</div></div></div>';
+
+    var why='<div class="card" style="padding:24px"><div class="stack" style="gap:12px"><h2>Why this read</h2><div class="txt">'+esc(b.why_read)+'</div>'+
+      '<div class="note">Built from the last few days of price, the VIX and the gamma levels. The numbers behind it stay out of sight.</div></div></div>';
+
+    var dev='<div class="card" style="padding:24px"><div class="stack" style="gap:10px"><h2>How the day is developing</h2><div class="txt" style="color:var(--soft)">Coming later: a short note for each session (Asia, London, US open, midday, close) that updates as the day goes on. It needs more frequent updates than the site does today.</div></div></div>';
+
+    $('main').innerHTML='<div style="display:flex;flex-direction:column;gap:24px">'+
+      '<div class="row" style="align-items:stretch"><div style="flex:999 1 520px;min-width:0">'+read+'</div><div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:24px">'+watch+news+'</div></div>'+
+      tiles+
+      '<div class="row" style="align-items:stretch"><div style="flex:1 1 360px;min-width:0">'+trend+'</div><div style="flex:1 1 360px;min-width:0">'+why+'</div></div>'+dev+
+      '<div class="note">Bias is a simple scoring of the gamma flip, the last 5 sessions, the last session\u2019s direction and the VIX. It describes the setup. It is not financial advice.</div></div>';
+  }
+  function mini(k,v,c,small){return '<div class="tile" style="padding:16px 18px"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+(small?' ':'')+' >'+v+'</div></div>'}
+  function tile(k,v,c,s){return '<div class="tile"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+'>'+v+'</div><div class="s">'+s+'</div></div>'}
+})();
+</script>
+</body>
+</html>

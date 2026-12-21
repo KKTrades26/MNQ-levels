@@ -152,6 +152,12 @@ def main():
     hist.append({"date": day, "mnq": data["mnq_price"],
                  "levels": [{"name": l["name"], "mnq": l["mnq"]} for l in data["levels"]]})
     json.dump(hist[-120:], open(hist_path, "w"), indent=1)
+    try:
+        import bias
+        b = bias.write(data)
+        print("Daily bias:", b["bias"], "|", b["expected_day"], "|", b["confidence"], "| news ok:", b["news"]["ok"])
+    except Exception as e:
+        print("Daily bias skipped:", e)
     print("Wrote", os.path.abspath(OUT))
     print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
     print(data["paste_line"])
