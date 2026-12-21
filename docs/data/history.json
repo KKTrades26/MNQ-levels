@@ -1,55 +1,55 @@
 [
  {
   "date": "2026-12-21",
-  "mnq": 28093.75,
+  "mnq": 28184.75,
   "levels": [
    {
     "name": "Call Wall",
-    "mnq": 28177.04
+    "mnq": 28268.31
    },
    {
     "name": "Call Wall 2",
-    "mnq": 28384.22
+    "mnq": 28476.16
    },
    {
     "name": "Call Wall 3",
-    "mnq": 29005.77
+    "mnq": 29099.73
    },
    {
     "name": "Call Wall 4",
-    "mnq": 28591.41
+    "mnq": 28684.02
    },
    {
     "name": "Put Wall",
-    "mnq": 27969.85
+    "mnq": 27021.18
    },
    {
     "name": "Put Wall 2",
-    "mnq": 26933.93
+    "mnq": 28060.45
    },
    {
     "name": "Put Wall 3",
-    "mnq": 27348.3
+    "mnq": 27436.89
    },
    {
     "name": "Put Wall 4",
-    "mnq": 27762.67
+    "mnq": 27852.6
    },
    {
     "name": "King",
-    "mnq": 28177.04
+    "mnq": 28268.31
    },
    {
     "name": "G-Flip",
-    "mnq": 28036.06
+    "mnq": 28061.65
    },
    {
     "name": "Charm",
-    "mnq": 27969.85
+    "mnq": 27436.89
    },
    {
     "name": "VEX",
-    "mnq": 29005.77
+    "mnq": 29099.73
    }
   ]
  }

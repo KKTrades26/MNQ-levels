@@ -1,0 +1,69 @@
+{
+ "generated_et": "2026-12-21 16:35",
+ "price": 28184.75,
+ "bias": "Bullish",
+ "expected_day": "Balanced",
+ "confidence": "High",
+ "score": 3,
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 123 pts below price, and it decides which way this leans. Options expect about \u00b1229 pts today.",
+ "why": [
+  "Gamma is positive and price is 123 pts above the gamma flip.",
+  "Last 5 sessions: +8.5%. The last session closed outside the one before it, so one side has been in control.",
+  "VIX is 17.0 (-2.2% on the day), steady."
+ ],
+ "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: bullish, with high confidence. Order flow decides; confirm at the levels.",
+ "watch": [
+  {
+   "name": "Call Wall",
+   "mnq": 28268.31
+  },
+  {
+   "name": "G-Flip",
+   "mnq": 28061.65
+  },
+  {
+   "name": "Put Wall",
+   "mnq": 27021.18
+  }
+ ],
+ "tiles": {
+  "regime": "Positive gamma",
+  "net_gex_billion": 2.75,
+  "vix": {
+   "level": 17.0,
+   "change_pct": -2.2
+  },
+  "auction": "Imbalanced",
+  "auction_sub": "Initiative buying \u00b7 closed above the prior range",
+  "structure": "Trending up",
+  "ch5_pct": 8.5,
+  "from_ath_pct": -10.9,
+  "expected_move": 229
+ },
+ "trend": {
+  "up": [
+   28268.31,
+   28476.16
+  ],
+  "down": [
+   27852.6,
+   28060.45
+  ],
+  "fail_if_below": 28061.65,
+  "fail_if_above": 28268.31
+ },
+ "news": {
+  "ok": true,
+  "items": [
+   {
+    "time": "Tue 10:00 AM",
+    "impact": "Medium",
+    "title": "CB Consumer Confidence",
+    "line": "How people feel about spending.",
+    "forecast": "101.6",
+    "previous": "103.3"
+   }
+  ],
+  "error": null
+ }
+}
