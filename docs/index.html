@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e14">
+<title>MNQ GEX levels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0e14;--card:#12161f;--line:#1e2533;--line2:#2a3243;--text:#e6e9ef;--mute:#8b93a7;--soft:#aab2c5;--green:#00c853;--purple:#b266ff;--orange:#ff9800;--amber:#ffc857}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1440px;margin:0 auto;padding:24px clamp(16px,4vw,40px) 48px;display:flex;flex-direction:column;gap:24px}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+.nav a,.nav span{padding:10px 16px;border-radius:999px;border:1px solid var(--line2);font-size:14px;font-weight:600;color:var(--soft);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.nav .on{background:#151a24;color:var(--text);border-color:#3a4358}
+.nav .soon{opacity:.55}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--mute)}
+h1{margin:6px 0 0;font-size:36px;font-weight:700;letter-spacing:-.02em}
+h2{margin:0;font-size:18px;font-weight:600}
+h2 small{color:var(--mute);font-weight:500;font-size:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#151a24;border:1px solid #232a38;border-radius:999px;padding:8px 14px;font-size:13px;color:var(--soft)}
+.chip.warn{background:#2a2111;border-color:#5c4515;color:var(--amber)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.tiles{display:flex;flex-wrap:wrap;gap:16px}
+.tile{flex:1 1 200px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tile .k{font-size:14px;font-weight:500;color:var(--mute)}
+.tile .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums}
+.tile .s{font-size:13px;color:var(--mute)}
+.banner{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.scene{flex:0 0 180px;max-width:100%;border-radius:10px;overflow:hidden;background:#0f131b}
+.scene svg{display:block;width:100%;height:84px}
+.q{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:8px;transition:opacity .3s ease}
+.q .l{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--mute)}
+.q .t{font-size:20px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line2);background:#151a24;color:var(--text);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.btn:hover{border-color:#3a4358}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--soft)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:0 8px;margin-bottom:14px}
+.gr{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,190px);align-items:center;gap:12px;height:26px;padding:0 8px;border-radius:6px}
+.gr .n{font-size:13px;font-variant-numeric:tabular-nums;color:var(--mute);text-align:right}
+.gr .bars{display:grid;grid-template-columns:1fr 1fr;height:14px}
+.gr .pl{display:flex;justify-content:flex-end;border-right:1px solid var(--line2)}
+.gr .pl div{background:var(--purple);border-radius:3px 0 0 3px}
+.gr .cl{display:flex}
+.gr .cl div{background:var(--green);border-radius:0 3px 3px 0}
+.gr .tg{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table{border-collapse:separate;border-spacing:0;width:100%}
+th,td{padding:13px 8px;font-size:14px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+thead th{font-size:13px;font-weight:600;color:var(--mute);border-bottom:1px solid #232a38;padding-top:0}
+th:first-child,td:first-child{text-align:left}
+tbody th{font-weight:600;text-align:left}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+td.m{color:var(--soft)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:10px;flex:none}
+.nm{display:flex;align-items:center;flex-wrap:wrap;gap:6px 0}
+.tag{font-size:11px;font-weight:600;color:var(--amber);border:1px solid #5c4515;border-radius:999px;padding:2px 8px;margin-left:10px}
+tr.price th,tr.price td{background:#1a2030;color:var(--text)}
+.lbl{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
+.txt{font-size:15px;line-height:1.55}
+.stack{display:flex;flex-direction:column;gap:20px}
+.note{font-size:13px;color:var(--mute)}
+.heat{display:grid;grid-template-columns:44px repeat(6,minmax(0,1fr)) 84px;gap:4px;align-items:center}
+.heat .c{height:26px;border-radius:4px}
+.heat .h{font-size:13px;color:var(--mute);text-align:center}
+.heat .y{font-size:13px;font-variant-numeric:tabular-nums;color:var(--mute);text-align:right;padding-right:6px}
+.heat .t{font-size:13px;font-weight:600;white-space:nowrap;padding-left:6px}
+.dotrow{display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--soft)}
+.paste{background:#0f131b;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--soft);word-break:break-all;line-height:1.5}
+.dots{display:flex;gap:6px;margin-top:6px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--green);opacity:.9}
+.dots i.e{background:none;border:2px solid var(--line2)}
+@media (max-width:640px){
+  h1{font-size:30px}
+  .gr{grid-template-columns:40px minmax(0,1fr) 96px}
+  .gr .tg{font-size:11px}
+  .heat{grid-template-columns:36px repeat(6,minmax(0,1fr)) 62px;gap:3px}
+  .heat .t{font-size:11px;padding-left:3px}
+  .card{padding:18px 12px 16px}
+  th,td{padding:12px 4px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <nav class="nav" aria-label="Pages">
+    <a class="on" href="./">GEX levels</a>
+    <span class="soon">Daily bias · soon</span>
+    <span class="soon">3D views · soon</span>
+  </nav>
+
+  <div class="top">
+    <div>
+      <div class="eyebrow">MNQ · MICRO E-MINI NASDAQ-100</div>
+      <h1>GEX levels</h1>
+    </div>
+    <div class="chips" id="chips"><span class="chip">Loading…</span></div>
+  </div>
+
+  <div class="banner">
+    <div class="scene"><svg id="scene" viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div>
+    <div class="q" id="qbox">
+      <div class="l">MINDSET</div>
+      <div class="t" id="quote"></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <span class="note" id="qcount" style="font-variant-numeric:tabular-nums"></span>
+      <button class="btn" id="qnext" type="button" aria-label="Show next quote">Next</button>
+    </div>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="row">
+    <div class="card" style="flex:999 1 560px">
+      <div class="head">
+        <h2>Gamma by strike <small>(QQQ)</small></h2>
+        <div class="legend"><span><i style="background:var(--purple)"></i>Puts</span><span><i style="background:var(--green)"></i>Calls</span></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:2px" id="strikes"></div>
+    </div>
+
+    <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:24px">
+      <div class="card" style="padding-bottom:14px">
+        <div class="head"><h2>Key levels <small>(MNQ)</small></h2></div>
+        <table>
+          <thead><tr><th scope="col" style="width:40%">Level</th><th scope="col">MNQ</th><th scope="col">QQQ</th><th scope="col">From price</th></tr></thead>
+          <tbody id="levels"></tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="head" style="margin-bottom:10px"><h2>TradingView paste line</h2></div>
+        <div class="paste" id="paste"></div>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn" id="copy" type="button">Copy line</button>
+          <span class="note" id="copied"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row" style="align-items:stretch">
+    <div class="card" style="flex:1 1 340px;padding:24px">
+      <div class="stack">
+        <h2>Gamma map</h2>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">Shows where options traders have bet the most. A brighter square means a bigger bet. Left to right is time until expiry. Top to bottom is price.</div></div>
+        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt" id="expect"></div></div>
+        <div><div class="lbl">WHAT TO DO</div>
+          <div class="txt" style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--green);margin-top:7px;width:8px;height:8px"></span><span><strong>Price reaches a bright green level:</strong> expect a pause or a turn. Do not chase. Look to take profit.</span></div>
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--purple);margin-top:7px;width:8px;height:8px"></span><span><strong>Price breaks a bright purple level and holds:</strong> expect faster moves. Do not fade it.</span></div>
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--orange);margin-top:7px;width:8px;height:8px"></span><span><strong>Price sits between them:</strong> expect chop. Trade smaller.</span></div>
+          </div>
+        </div>
+        <div class="note">These are leans, not promises. Let your own orderflow confirm.</div>
+      </div>
+    </div>
+
+    <div class="card" style="flex:999 1 460px">
+      <div class="head">
+        <h2>Strike by expiry <small>(QQQ)</small></h2>
+        <div class="legend"><span><i style="background:var(--purple)"></i>Puts</span><span><i style="background:var(--green)"></i>Calls</span></div>
+      </div>
+      <div id="heat" role="img" aria-label="Map of option activity by strike price and expiry, green for calls and purple for puts"></div>
+    </div>
+  </div>
+
+  <div class="card" style="padding:24px">
+    <div class="stack" style="gap:16px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px">
+        <h2>Scorecard: did the levels work?</h2>
+        <span class="note" id="scoreMeta"></span>
+      </div>
+      <div class="txt">A level worked if price touched it and then stalled or turned. This fills in by itself once the website has a few days of price history to check the levels against.</div>
+      <div id="score"></div>
+    </div>
+  </div>
+
+  <div class="row" style="align-items:stretch">
+    <div class="card" style="flex:999 1 460px">
+      <div class="head"><h2>Volatility by expiry</h2><span class="chip" id="ivchip"></span></div>
+      <svg id="iv" viewBox="0 0 680 280" role="img" aria-label="How much movement options expect for each expiry" style="display:block;width:100%;height:auto;max-width:760px;margin:0 auto"></svg>
+    </div>
+    <div class="card" style="flex:1 1 340px;padding:24px">
+      <div class="stack">
+        <h2>Volatility by expiry</h2>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">How much movement options traders expect for each expiry date. Taller bar = bigger move expected.</div></div>
+        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">A tall bar for tomorrow means a bumpy day. A bump in one later date usually means a known event, like the Fed or CPI.</div></div>
+        <div><div class="lbl">WHAT TO DO</div><div class="txt">Tall near bar: keep size small and targets wide. Flat bars: expect a calmer day. Never hold through the event itself.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note" id="foot">Levels are calculated from QQQ options (Yahoo Finance) and converted to MNQ. Charm and VEX are experimental. This is not financial advice.</div>
+</div>
+
+<script src="quotes.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var GREEN='#00c853',PURPLE='#b266ff',ORANGE='#ff9800';
+  var COLORS={'Call Wall':GREEN,'Put Wall':PURPLE,'King':'#ffd600','G-Flip':ORANGE,'Charm':'#26c6da','VEX':'#ba68c8'};
+  var fmt=function(n,d){return Number(n).toLocaleString('en-US',{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})};
+  var sgn=function(n){return (n>=0?'+':'\u2212')+fmt(Math.abs(n),0)};
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var baseName=function(n){return n.replace(/ \d+$/,'')};
+  var colorOf=function(n){return COLORS[baseName(n)]||'#8b93a7'};
+
+  /* ---------- quotes banner (5 per day, rotates every 12s) ---------- */
+  var qi=0,reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function showQuote(){
+    var day=Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000);
+    var idx=(day*5+(qi%5))%QUOTES.length, sc=SCENES[idx%4];
+    $('quote').textContent=QUOTES[idx];
+    $('qcount').textContent=(qi%5+1)+' of 5 today';
+    $('scene').innerHTML='<circle cx="'+sc.cx+'" cy="'+sc.cy+'" r="16" fill="'+sc.sun+'"></circle><path d="'+sc.back+'" fill="'+sc.c1+'"></path><path d="'+sc.mid+'" fill="'+sc.c2+'"></path>';
+  }
+  function nextQuote(){
+    var box=$('qbox');
+    if(reduce){qi++;showQuote();return}
+    box.style.opacity='0';
+    setTimeout(function(){qi++;showQuote();box.style.opacity='1'},300);
+  }
+  showQuote();
+  $('qnext').addEventListener('click',nextQuote);
+  if(!reduce) setInterval(nextQuote,12000);
+
+  /* ---------- load data ---------- */
+  fetch('data/levels.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(render).catch(function(e){
+      $('chips').innerHTML='<span class="chip warn">Could not load today\u2019s levels ('+esc(e.message)+')</span>';
+    });
+  fetch('data/history.json?t='+Date.now()).then(function(r){return r.ok?r.json():[]}).then(function(h){window.__hist=h;renderScore()}).catch(function(){renderScore()});
+
+  function parseET(s){var m=/(\d+)-(\d+)-(\d+) (\d+):(\d+)/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3],+m[4],+m[5]):null}
+  var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function label(d){var h=d.getHours(),ap=h>=12?'PM':'AM';h=h%12||12;return DAYS[d.getDay()]+' '+MON[d.getMonth()]+' '+d.getDate()+', '+h+':'+String(d.getMinutes()).padStart(2,'0')+' '+ap+' ET'}
+
+  function render(d){
+    var spot=d.qqq_price,price=d.mnq_price,L=d.levels;
+    var by=function(n){for(var i=0;i<L.length;i++)if(L[i].name===n)return L[i];return null};
+    var cw=by('Call Wall'),pw=by('Put Wall'),fl=by('G-Flip');
+
+    /* chips */
+    var gen=parseET(d.generated_et),chips='<span class="chip">QQQ options \u00b7 as of '+(gen?label(gen):esc(d.generated_et))+'</span>';
+    if(gen){var ageH=(Date.now()-new Date(gen.getTime()+(300-new Date().getTimezoneOffset())*60000).getTime())/36e5;
+      if(ageH>30)chips+='<span class="chip warn">Levels may be out of date</span>'}
+    chips+='<span class="chip">'+fmt(d.options_used,0)+' option contracts used</span>';
+    $('chips').innerHTML=chips;
+
+    /* tiles */
+    var net=d.net_gex_billion,pos=d.regime==='positive',dist=fl?fl.mnq-price:0;
+    $('tiles').innerHTML=
+      tile('Net GEX',(net>=0?'+':'\u2212')+Math.abs(net).toFixed(2)+'B',net>=0?GREEN:PURPLE,'per 1% move')+
+      tile('Regime',pos?'Positive gamma':'Negative gamma','',pos?'Price tends to chop and pin':'Moves can speed up and run')+
+      tile('MNQ price used',fmt(price),'',esc(d.mnq_source||''))+
+      tile('Gamma flip',fl?fmt(fl.mnq):'\u2014',ORANGE,fl?Math.abs(Math.round(dist))+' pts '+(dist<0?'below':'above')+' price':'')+
+      tile('Expected move today','\u00b1'+fmt(d.expected_move_mnq,0)+' pts','','The range options say is normal \u00b7 IV '+d.atm_iv_pct+'%');
+    function tile(k,v,c,s){return '<div class="tile"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+'>'+v+'</div><div class="s">'+s+'</div></div>'}
+
+    /* gamma by strike ($2 buckets around price) */
+    var step=2,b0=Math.floor(spot/step)*step,bk={};
+    d.gamma_by_strike.forEach(function(r){var k=Math.floor(r.strike/step)*step;(bk[k]=bk[k]||{c:0,p:0});bk[k].c+=r.call;bk[k].p+=Math.abs(r.put)});
+    var tags={};
+    L.forEach(function(l){var k=Math.floor(l.qqq/step)*step;(tags[k]=tags[k]||[]).push(l.name)});
+    tags[b0]=(tags[b0]||[]);
+    var keys=[];for(var k=b0+26;k>=b0-26;k-=step)keys.push(k);
+    var mx=1;keys.forEach(function(k){if(bk[k])mx=Math.max(mx,bk[k].c,bk[k].p)});
+    var html='';
+    keys.forEach(function(k){
+      var v=bk[k]||{c:0,p:0},names=tags[k]||[],isP=k===b0;
+      var tg=names.length?mergeNames(names):'';
+      var col=names.length?colorOf(names[0]):'var(--mute)';
+      if(isP){tg=(tg?tg+' \u00b7 ':'')+'Price \u00b7 QQQ '+spot.toFixed(2);if(!names.length)col='var(--text)'}
+      html+='<div class="gr" style="background:'+(isP?'#1a2030':'transparent')+'"><div class="n">'+k+'</div><div class="bars"><div class="pl"><div style="width:'+(v.p/mx*100).toFixed(0)+'%"></div></div><div class="cl"><div style="width:'+(v.c/mx*100).toFixed(0)+'%"></div></div></div><div class="tg" style="color:'+col+'">'+esc(tg)+'</div></div>';
+    });
+    $('strikes').innerHTML=html;
+
+    /* key levels table: merge equal prices */
+    var groups={};
+    L.forEach(function(l){var k=l.mnq.toFixed(2);(groups[k]=groups[k]||{mnq:l.mnq,qqq:l.qqq,names:[],exp:false}).names.push(l.name);if(l.experimental||/^(Charm|VEX)$/.test(l.name))groups[k].exp=groups[k].exp||/^(Charm|VEX)$/.test(l.name)});
+    var arr=Object.keys(groups).map(function(k){return groups[k]});
+    arr.push({mnq:price,qqq:spot,price:true,names:['Price now']});
+    arr.sort(function(a,b){return b.mnq-a.mnq});
+    var rows='';
+    arr.forEach(function(g){
+      var df=g.mnq-price,nm;
+      if(g.price)nm='<span class="nm"><span class="dot" style="background:var(--text)"></span>Price</span>';
+      else{
+        var hasExp=g.names.filter(function(n){return /^(Charm|VEX)$/.test(n)}).length;
+        var nms=g.names.slice().sort(rank);
+        nm='<span class="nm"><span class="dot" style="background:'+colorOf(nms[0])+'"></span>'+esc(mergeNames(nms))+(hasExp?'<span class="tag">experimental</span>':'')+'</span>';
+      }
+      rows+='<tr'+(g.price?' class="price"':'')+'><th scope="row">'+nm+'</th><td>'+fmt(g.mnq)+'</td><td class="m">'+fmt(g.qqq)+'</td><td class="m">'+(g.price?'\u2014':sgn(df))+'</td></tr>';
+    });
+    $('levels').innerHTML=rows;
+    function rank(a,b){var o=['Call Wall','Put Wall','King','G-Flip','Charm','VEX'];return o.indexOf(baseName(a))-o.indexOf(baseName(b))||a.localeCompare(b)}
+    function mergeNames(ns){return ns.slice().sort(rank).join(' + ')}
+
+    /* paste line */
+    $('paste').textContent=d.paste_line;
+    $('copy').addEventListener('click',function(){
+      var done=function(){$('copied').textContent='Copied. Paste it into the indicator.';setTimeout(function(){$('copied').textContent=''},4000)};
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(d.paste_line).then(done,function(){sel()});else sel();
+      function sel(){var r=document.createRange();r.selectNodeContents($('paste'));var s=getSelection();s.removeAllRanges();s.addRange(r);$('copied').textContent='Selected. Press Ctrl+C to copy.'}
+    });
+
+    /* expect text */
+    $('expect').textContent='Price tends to slow down or turn around near bright green squares. It tends to move faster if it breaks through bright purple ones. Right now the green peak is MNQ '+(cw?fmt(cw.mnq,0):'\u2014')+' and the purple peak is MNQ '+(pw?fmt(pw.mnq,0):'\u2014')+'.';
+
+    /* heatmap */
+    var H=d.heatmap,hm=1;
+    H.rows.forEach(function(r){r.values.forEach(function(v){hm=Math.max(hm,Math.abs(v))})});
+    var hh='<div class="heat"><div></div>'+H.expiries.map(function(e){return '<div class="h">'+e+'</div>'}).join('')+'<div></div>';
+    H.rows.forEach(function(r){
+      hh+='<div class="y">'+r.strike+'</div>';
+      r.values.forEach(function(v){
+        var a=Math.min(0.1+Math.pow(Math.abs(v)/hm,0.55)*0.9,1).toFixed(2);
+        hh+='<div class="c" style="background:'+(v>=0?'rgba(0,200,83,':'rgba(178,102,255,')+a+')"></div>';
+      });
+      var t='',c='var(--mute)';
+      L.forEach(function(l){if(Math.abs(l.qqq-r.strike)<2.5&&!t){if(/^(Call Wall|Put Wall|G-Flip)$/.test(l.name)){t=l.name;c=colorOf(l.name)}}});
+      hh+='<div class="t" style="color:'+c+'">'+t+'</div>';
+    });
+    hh+='</div><div class="note" style="padding:8px 0 0 48px">d = days, w = weeks, m = month until the options expire</div>';
+    $('heat').innerHTML=hh;
+
+    /* volatility by expiry bars */
+    var iv=d.iv_by_expiry;if(window.innerWidth<640){var keep=[0,1,3,7,10,18,32,39];iv=iv.filter(function(x){return keep.indexOf(x.days)>-1})}
+    var ivmax=Math.max.apply(null,iv.map(function(x){return x.iv})),ivmin=Math.min.apply(null,iv.map(function(x){return x.iv}));
+    var W=window.innerWidth<640?400:680;$('iv').setAttribute('viewBox','0 0 '+W+' 280');var x0=30,bw=Math.min(44,(W-x0-10)/iv.length-10),gap=((W-x0-10)-bw*iv.length)/iv.length,svg='<line x1="30" y1="235" x2="'+(W-10)+'" y2="235" stroke="#2a3243"></line>';
+    var top=0;iv.forEach(function(x,i){if(x.iv>iv[top].iv)top=i});
+    iv.forEach(function(x,i){
+      var h=Math.max(8,(x.iv/ (ivmax*1.12))*190),x1=x0+gap/2+i*(bw+gap),y=235-h,cx=x1+bw/2;
+      svg+='<rect x="'+x1.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="5" fill="'+(i===top?'#ffc857':GREEN)+'" fill-opacity="'+(i===top?.95:.85)+'"></rect>';
+      svg+='<text x="'+cx.toFixed(1)+'" y="'+(y-7).toFixed(1)+'" fill="#e6e9ef" font-size="13" font-weight="600" text-anchor="middle">'+x.iv+'%</text>';
+      svg+='<text x="'+cx.toFixed(1)+'" y="256" fill="#8b93a7" font-size="12" text-anchor="middle">'+(x.days===0?'today':x.days+'d')+'</text>';
+    });
+    $('iv').innerHTML=svg;
+    $('ivchip').textContent='Live from options \u00b7 d = days to expiry';
+    renderScore();
+  }
+
+  function renderScore(){
+    var h=window.__hist||[];
+    var n=h.length;
+    if(!$('score'))return;
+    $('scoreMeta').textContent=n+' day'+(n===1?'':'s')+' of levels saved';
+    $('score').innerHTML='<div class="pill" style="width:fit-content"><span class="dot" style="margin:0;background:var(--amber)"></span>Collecting data. The first results show after about 5 trading days. Real confidence takes 20+ days.</div>';
+  }
+})();
+</script>
+</body>
+</html>
