@@ -1,0 +1,155 @@
+{
+ "updated_et": "2026-12-21 16:53",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 331 pts (27,989 to 28,320), net +87 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
+   "open": 28195.75,
+   "high": 28319.75,
+   "low": 27989.0,
+   "close": 28283.0
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 156 pts (28,187 to 28,342), net -20 pts. Reached Call Wall, King.",
+   "live": false,
+   "open": 28282.5,
+   "high": 28342.5,
+   "low": 28186.75,
+   "close": 28262.5
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 362 pts (27,970 to 28,333), net -224 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
+   "open": 28262.75,
+   "high": 28333.0,
+   "low": 27970.5,
+   "close": 28038.5
+  },
+  {
+   "label": "12:00 PM \u00b7 Midday",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 146 pts (28,002 to 28,148), net +66 pts. Reached Put Wall 2, G-Flip.",
+   "live": false,
+   "open": 28039.0,
+   "high": 28147.5,
+   "low": 28001.75,
+   "close": 28105.25
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 119 pts (28,088 to 28,207), net +67 pts.",
+   "live": true,
+   "open": 28105.25,
+   "high": 28207.25,
+   "low": 28088.0,
+   "close": 28172.0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "ts": 1797889041.0
+  },
+  {
+   "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "ts": 1797888600.0
+  },
+  {
+   "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "ts": 1797887237.0
+  },
+  {
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "ts": 1797887084.0
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "ts": 1797883754.0
+  },
+  {
+   "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "ts": 1797883425.0
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "ts": 1797883200.0
+  },
+  {
+   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "ts": 1797882732.0
+  },
+  {
+   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "ts": 1797878708.0
+  },
+  {
+   "title": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+   "ts": 1797876960.0
+  }
+ ],
+ "trump": [
+  {
+   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
+   "link": "https://www.trumpstruth.org/statuses/44031",
+   "ts": 1797870619.0
+  },
+  {
+   "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a \u201cHope Certificate\u201d by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN regardless of the Demo",
+   "link": "https://www.trumpstruth.org/statuses/44030",
+   "ts": 1797863445.0
+  },
+  {
+   "text": "Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT",
+   "link": "https://www.trumpstruth.org/statuses/44029",
+   "ts": 1797829934.0
+  },
+  {
+   "text": "Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https://justthenews.com/government/congress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records",
+   "link": "https://www.trumpstruth.org/statuses/44026",
+   "ts": 1797828075.0
+  },
+  {
+   "text": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income data: https://justthenews.com/nation/economy/top-positive-us-economic-indicators-mainstream-media-not-reporting",
+   "link": "https://www.trumpstruth.org/statuses/44027",
+   "ts": 1797828048.0
+  }
+ ],
+ "big_move": {
+  "time": "Mon 9:39 AM",
+  "points": -130.8,
+  "possible": []
+ },
+ "ok": {
+  "prices": true,
+  "headlines": true,
+  "trump": true
+ },
+ "last_bar_et": "2026-12-21 16:43"
+}
