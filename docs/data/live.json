@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 08:37",
+ "updated_et": "2026-12-22 09:29",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,30 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 239 pts (27,711 to 27,950), net -184 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 239 pts (27,711 to 27,950), net -70 pts.",
    "live": true,
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27749.0
+   "close": 27862.75
   }
  ],
  "headlines": [
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797948535.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+   "ts": 1797948000.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
    "source": "MarketWatch",
@@ -59,13 +73,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Four investing themes emerging on Wall Street for 2027",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
-   "ts": 1797943273.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
@@ -77,13 +84,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
    "ts": 1797943012.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797942551.0,
    "sentiment": "neutral"
   },
   {
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 08:27"
+ "last_bar_et": "2026-12-22 09:19"
 }
