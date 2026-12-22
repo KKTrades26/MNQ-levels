@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 14:29",
+ "updated_et": "2026-12-22 15:17",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,14 +19,14 @@
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27858.75
+   "close": 27859.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -173 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -172 pts.",
    "live": false,
-   "open": 27859.25,
+   "open": 27859.0,
    "high": 27862.0,
    "low": 27627.5,
    "close": 27686.5
@@ -34,15 +34,53 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +64 pts.",
-   "live": true,
-   "open": 27686.5,
+   "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +48 pts.",
+   "live": false,
+   "open": 27687.0,
    "high": 27801.0,
    "low": 27577.75,
-   "close": 27751.0
+   "close": 27734.75
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 24 pts (27,730 to 27,755), net +7 pts.",
+   "live": true,
+   "open": 27734.5,
+   "high": 27754.75,
+   "low": 27730.25,
+   "close": 27741.25
   }
  ],
  "headlines": [
+  {
+   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "ts": 1797969573.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "ts": 1797969488.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "ts": 1797969209.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+   "ts": 1797968725.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "source": "CNBC",
@@ -51,24 +89,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "ts": 1797965343.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "ts": 1797964849.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "ts": 1797963904.0,
    "sentiment": "neutral"
   },
   {
@@ -97,20 +121,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
    "ts": 1797962700.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
-   "ts": 1797958010.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cybersecurity is turning into the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-   "ts": 1797957600.0,
    "sentiment": "neutral"
   }
  ],
@@ -148,7 +158,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 117.2,
+  "points": 118.0,
   "possible": []
  },
  "ok": {
@@ -157,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 14:19"
+ "last_bar_et": "2026-12-22 15:07"
 }
