@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 16:41",
+ "updated_et": "2026-12-22 16:44",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,14 +19,14 @@
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27859.75
+   "close": 27858.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -172 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -173 pts.",
    "live": false,
-   "open": 27859.0,
+   "open": 27859.25,
    "high": 27862.0,
    "low": 27627.5,
    "close": 27686.5
@@ -36,20 +36,20 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +48 pts.",
    "live": false,
-   "open": 27687.0,
+   "open": 27686.5,
    "high": 27801.0,
    "low": 27577.75,
-   "close": 27734.75
+   "close": 27734.5
   },
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 162 pts (27,700 to 27,863), net +120 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 162 pts (27,700 to 27,863), net +121 pts.",
    "live": true,
-   "open": 27734.5,
+   "open": 27735.25,
    "high": 27862.75,
    "low": 27700.25,
-   "close": 27854.5
+   "close": 27856.0
   }
  ],
  "headlines": [
@@ -158,7 +158,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 118.0,
+  "points": 117.2,
   "possible": []
  },
  "ok": {
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 16:31"
+ "last_bar_et": "2026-12-22 16:34"
 }

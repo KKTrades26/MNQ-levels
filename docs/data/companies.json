@@ -1,0 +1,189 @@
+{
+ "updated_et": "2026-12-22 16:44",
+ "weights_source": "Invesco official holdings",
+ "weights_date": "2026-12-21",
+ "mnq_price": 28184.75,
+ "total_pts": -167.1,
+ "up": 3,
+ "down": 5,
+ "agree": "Mixed",
+ "tiles": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc",
+   "weight": 7.49,
+   "price": 341.54,
+   "chg": -0.14,
+   "pts": -2.9,
+   "news": [
+    {
+     "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
+     "url": "https://247wallst.com/investing/etf/2026/12/22/the-firm-behind-american-funds-runs-a-38-billion-dividend-etf-it-has-beaten-the-sp-500-since-its-2022-launch/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral"
+    },
+    {
+     "title": "Is 65 Too Late For A Roth Conversion?",
+     "url": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22",
+     "source": "Trefis",
+     "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "weight": 5.15,
+   "price": 134.93,
+   "chg": -4.6,
+   "pts": -66.8,
+   "news": [
+    {
+     "title": "Wall Street weighs the fallout from new AI chip restrictions",
+     "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish"
+    },
+    {
+     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+     "source": "Yahoo Finance",
+     "tag": "bearish"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp",
+   "weight": 5.13,
+   "price": 458.91,
+   "chg": 0.03,
+   "pts": 0.5,
+   "news": [
+    {
+     "title": "Big Tech's AI spending kept growing this year: Chart",
+     "url": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral"
+    },
+    {
+     "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
+     "url": "https://247wallst.com/investing/etf/2026/12/22/the-firm-behind-american-funds-runs-a-38-billion-dividend-etf-it-has-beaten-the-sp-500-since-its-2022-launch/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com Inc",
+   "weight": 4.39,
+   "price": 272.83,
+   "chg": 1.19,
+   "pts": 14.7,
+   "news": [
+    {
+     "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
+     "url": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral"
+    },
+    {
+     "title": "Major US grid provider warns of power outages to come: What to know",
+     "url": "https://finance.yahoo.com/video/major-us-grid-provider-warns-of-power-outages-to-come-what-to-know-143456323.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc",
+   "weight": 4.31,
+   "price": 388.94,
+   "chg": -2.71,
+   "pts": -32.9,
+   "news": [
+    {
+     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+     "source": "Yahoo Finance",
+     "tag": "bearish"
+    },
+    {
+     "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
+     "url": "https://247wallst.com/investing/etf/2026/12/22/the-firm-behind-american-funds-runs-a-38-billion-dividend-etf-it-has-beaten-the-sp-500-since-its-2022-launch/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc",
+   "weight": 3.66,
+   "price": 773.91,
+   "chg": -3.26,
+   "pts": -33.6,
+   "news": [
+    {
+     "title": "Wall Street weighs the fallout from new AI chip restrictions",
+     "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish"
+    },
+    {
+     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+     "source": "Yahoo Finance",
+     "tag": "bearish"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices Inc",
+   "weight": 3.64,
+   "price": 475.64,
+   "chg": -5.8,
+   "pts": -59.5,
+   "news": [
+    {
+     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+     "source": "Yahoo Finance",
+     "tag": "bearish"
+    },
+    {
+     "title": "Wall Street weighs the fallout from new AI chip restrictions",
+     "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish"
+    }
+   ]
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms Inc",
+   "weight": 3.61,
+   "price": 732.04,
+   "chg": 1.32,
+   "pts": 13.4,
+   "news": [
+    {
+     "title": "Could AI spending peak earlier than investors expect by 2028?",
+     "url": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral"
+    },
+    {
+     "title": "Big Tech's AI spending kept growing this year: Chart",
+     "url": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral"
+    }
+   ]
+  }
+ ],
+ "earnings": []
+}

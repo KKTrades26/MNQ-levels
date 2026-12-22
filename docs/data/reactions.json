@@ -1,0 +1,146 @@
+{
+ "Housing Starts": [
+  {
+   "date": "2026-12-17",
+   "pts": -52.0
+  }
+ ],
+ "Housing Starts MoM": [
+  {
+   "date": "2026-12-17",
+   "pts": -52.0
+  }
+ ],
+ "Building Permits Prel": [
+  {
+   "date": "2026-12-17",
+   "pts": -52.0
+  }
+ ],
+ "Philadelphia Fed Manufacturing Index": [
+  {
+   "date": "2026-12-17",
+   "pts": -52.0
+  }
+ ],
+ "Initial Jobless Claims": [
+  {
+   "date": "2026-12-17",
+   "pts": -52.0
+  }
+ ],
+ "4-Week Bill Auction Allotted at High": [
+  {
+   "date": "2026-12-17",
+   "pts": 6.2
+  }
+ ],
+ "4-Week Bill Auction Bid-to-Cover": [
+  {
+   "date": "2026-12-17",
+   "pts": 6.2
+  }
+ ],
+ "4-Week Bill Auction Total Accepted": [
+  {
+   "date": "2026-12-17",
+   "pts": 6.2
+  }
+ ],
+ "Michigan Consumer Sentiment Final": [
+  {
+   "date": "2026-12-18",
+   "pts": -47.8
+  }
+ ],
+ "Chicago Fed National Activity Index": [
+  {
+   "date": "2026-12-21",
+   "pts": 27.5
+  }
+ ],
+ "3-Month Bill Auction Allotted at High": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "3-Month Bill Auction Bid-to-Cover": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "3-Month Bill Auction Total Accepted": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "6-Month Bill Auction Allotted at High": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "6-Month Bill Auction Bid-to-Cover": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "6-Month Bill Auction Total Accepted": [
+  {
+   "date": "2026-12-21",
+   "pts": -22.8
+  }
+ ],
+ "ADP Employment Change Weekly": [
+  {
+   "date": "2026-12-22",
+   "pts": 20.5
+  }
+ ],
+ "CB Consumer Confidence": [
+  {
+   "date": "2026-12-22",
+   "pts": -45.8
+  }
+ ],
+ "52-Week Bill Auction Allotted at High": [
+  {
+   "date": "2026-12-22",
+   "pts": -7.0
+  }
+ ],
+ "52-Week Bill Auction Bid-to-Cover": [
+  {
+   "date": "2026-12-22",
+   "pts": -7.0
+  }
+ ],
+ "52-Week Bill Auction Total Accepted": [
+  {
+   "date": "2026-12-22",
+   "pts": -7.0
+  }
+ ],
+ "20-Year Bond Auction Allotted at High": [
+  {
+   "date": "2026-12-22",
+   "pts": 21.5
+  }
+ ],
+ "20-Year Bond Auction Bid-to-Cover": [
+  {
+   "date": "2026-12-22",
+   "pts": 21.5
+  }
+ ],
+ "20-Year Bond Auction Total Accepted": [
+  {
+   "date": "2026-12-22",
+   "pts": 21.5
+  }
+ ]
+}
