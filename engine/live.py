@@ -151,7 +151,7 @@ def fetch_trump(now_ts):
                 ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
             except Exception:
                 continue
-            if not text or now_ts - ts > 48 * 3600:
+            if len(text) < 20 or text.lower().startswith("view image") or now_ts - ts > 48 * 3600:
                 continue
             out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts})
         return True, sorted(out, key=lambda x: -x["ts"])[:5]
