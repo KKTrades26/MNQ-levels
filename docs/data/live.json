@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 07:03",
+ "updated_et": "2026-12-22 07:28",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,36 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 125 pts (27,825 to 27,950), net -98 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 139 pts (27,811 to 27,950), net -101 pts.",
    "live": true,
    "open": 27933.25,
    "high": 27949.75,
-   "low": 27825.0,
-   "close": 27834.75
+   "low": 27810.75,
+   "close": 27832.25
   }
  ],
  "headlines": [
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "ts": 1797942413.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "ts": 1797941400.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+   "ts": 1797940801.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
    "source": "MarketWatch",
@@ -31,14 +52,7 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797937778.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "ts": 1797937020.0,
@@ -78,20 +92,6 @@
    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
    "ts": 1797912258.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "ts": 1797907712.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "ts": 1797899525.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 06:53"
+ "last_bar_et": "2026-12-22 07:18"
 }
