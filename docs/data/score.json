@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-21 22:20",
+ "updated_et": "2026-12-21 23:16",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -8,7 +8,7 @@
  "windows": [
   {
    "start": "2026-12-21 16:00",
-   "end": "2026-12-21 22:20",
+   "end": "2026-12-21 23:16",
    "closed": false,
    "levels": [
     {
@@ -44,8 +44,8 @@
     {
      "name": "Put Wall 2",
      "mnq": 28060.45,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Touched",
+     "touches": 1
     },
     {
      "name": "Put Wall 3",
@@ -68,8 +68,8 @@
     {
      "name": "G-Flip",
      "mnq": 28061.65,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Touched",
+     "touches": 1
     },
     {
      "name": "Charm",
@@ -85,7 +85,7 @@
     }
    ],
    "baseline_held": 21,
-   "baseline_broke": 6
+   "baseline_broke": 8
   }
  ],
  "by_type": {
@@ -95,21 +95,33 @@
    "broke": 0,
    "hold_rate": 100
   },
+  "Put Wall": {
+   "touched": 1,
+   "held": 0,
+   "broke": 0,
+   "hold_rate": null
+  },
   "King": {
    "touched": 1,
    "held": 1,
    "broke": 0,
    "hold_rate": 100
+  },
+  "G-Flip": {
+   "touched": 1,
+   "held": 0,
+   "broke": 0,
+   "hold_rate": null
   }
  },
  "total": {
-  "touched": 2,
+  "touched": 4,
   "held": 2,
   "broke": 0,
   "hold_rate": 100
  },
- "baseline_hold_rate": 78,
- "baseline_decided": 27,
+ "baseline_hold_rate": 72,
+ "baseline_decided": 29,
  "decided": 2,
  "first_start": "2026-12-21 16:00"
 }
