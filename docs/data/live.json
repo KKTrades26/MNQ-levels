@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-22 06:43",
+ "updated_et": "2026-12-22 07:03",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 358 pts (27,924 to 28,283), net -234 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 358 pts (27,924 to 28,283), net -234 pts. Reached G-Flip.",
    "live": false,
    "open": 28168.0,
    "high": 28283.0,
@@ -14,28 +14,28 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 120 pts (27,830 to 27,950), net -82 pts. Reached Put Wall 4.",
+   "text": "Sellers pushed price down and kept it there. Range 125 pts (27,825 to 27,950), net -98 pts.",
    "live": true,
    "open": 27933.25,
    "high": 27949.75,
-   "low": 27830.25,
-   "close": 27851.25
+   "low": 27825.0,
+   "close": 27834.75
   }
  ],
  "headlines": [
+  {
+   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "ts": 1797940620.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "ts": 1797937778.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-   "ts": 1797937320.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 06:33"
+ "last_bar_et": "2026-12-22 06:53"
 }
