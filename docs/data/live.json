@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 09:29",
+ "updated_et": "2026-12-22 10:21",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,53 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 239 pts (27,711 to 27,950), net -70 pts.",
-   "live": true,
+   "text": "Price pushed down, then got rejected and bounced. Range 239 pts (27,711 to 27,950), net -74 pts.",
+   "live": false,
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27862.75
+   "close": 27859.75
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 184 pts (27,678 to 27,862), net -164 pts.",
+   "live": true,
+   "open": 27859.0,
+   "high": 27862.0,
+   "low": 27677.5,
+   "close": 27694.75
   }
  ],
  "headlines": [
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "ts": 1797951848.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "ts": 1797951590.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "ts": 1797951398.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "ts": 1797950700.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
@@ -52,31 +90,10 @@
    "sentiment": "bearish"
   },
   {
-   "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here\u2019s what kept investors from flinching this time.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-   "ts": 1797944580.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "3 reasons this is a great time to buy stocks \u2014 and 3 stocks that insiders love",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-   "ts": 1797944460.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
    "ts": 1797944080.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
-   "ts": 1797943020.0,
    "sentiment": "neutral"
   },
   {
@@ -85,13 +102,6 @@
    "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
    "ts": 1797943012.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797942413.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -137,5 +147,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 09:19"
+ "last_bar_et": "2026-12-22 10:11"
 }
