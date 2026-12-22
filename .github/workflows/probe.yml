@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
+      - run: python engine/sample_ttwo.py
       - run: python engine/probe.py
       - name: Save results
         run: |
