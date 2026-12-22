@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 16:03",
+ "updated_et": "2026-12-22 16:41",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,14 +19,14 @@
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27858.75
+   "close": 27859.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -173 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -172 pts.",
    "live": false,
-   "open": 27859.25,
+   "open": 27859.0,
    "high": 27862.0,
    "low": 27627.5,
    "close": 27686.5
@@ -36,23 +36,44 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +48 pts.",
    "live": false,
-   "open": 27686.5,
+   "open": 27687.0,
    "high": 27801.0,
    "low": 27577.75,
-   "close": 27734.5
+   "close": 27734.75
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 102 pts (27,700 to 27,802), net +55 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 162 pts (27,700 to 27,863), net +120 pts.",
    "live": true,
-   "open": 27735.25,
-   "high": 27802.5,
+   "open": 27734.5,
+   "high": 27862.75,
    "low": 27700.25,
-   "close": 27790.0
+   "close": 27854.5
   }
  ],
  "headlines": [
+  {
+   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "ts": 1797974568.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "ts": 1797974280.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "ts": 1797973570.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
@@ -82,13 +103,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "ts": 1797972789.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
@@ -103,24 +117,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "ts": 1797969209.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
    "ts": 1797966867.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-   "ts": 1797963660.0,
    "sentiment": "neutral"
   }
  ],
@@ -158,7 +158,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 117.2,
+  "points": 118.0,
   "possible": []
  },
  "ok": {
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 15:53"
+ "last_bar_et": "2026-12-22 16:31"
 }
