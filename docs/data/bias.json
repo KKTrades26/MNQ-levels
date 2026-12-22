@@ -2,16 +2,16 @@
  "generated_et": "2026-12-21 18:30",
  "price": 28184.75,
  "bias": "Neutral",
- "expected_day": "Range",
+ "expected_day": "Balanced",
  "confidence": "Low",
  "score": 1,
  "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 123 pts below price, and it decides which way this leans. Options expect about \u00b1229 pts today.",
  "why": [
   "Gamma is positive and price is 123 pts above the gamma flip.",
-  "Last 5 sessions: +8.8%. The last session closed inside the one before it, so the market has been balanced.",
+  "Last 5 sessions: +8.6%. The last session closed outside the one before it, so one side has been in control.",
   "VIX is 17.0 (-2.2% on the day), steady."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -33,10 +33,10 @@
    "level": 17.0,
    "change_pct": -2.2
   },
-  "auction": "Balanced",
-  "auction_sub": "Responsive \u00b7 last close inside the prior range",
+  "auction": "Imbalanced",
+  "auction_sub": "Initiative selling \u00b7 closed below the prior range",
   "structure": "Trending up",
-  "ch5_pct": 8.8,
+  "ch5_pct": 8.6,
   "from_ath_pct": -10.9,
   "expected_move": 229
  },
@@ -62,6 +62,30 @@
     "line": "How people feel about spending.",
     "forecast": "101.6",
     "previous": "103.3"
+   },
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "High",
+    "title": "Core PCE Price Index m/m",
+    "line": "The Fed's favorite inflation number.",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "High",
+    "title": "Final GDP q/q",
+    "line": "Size of the economy. Moves price if far from forecast.",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+   },
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "Medium",
+    "title": "Final GDP Price Index q/q",
+    "line": "Size of the economy. Moves price if far from forecast.",
+    "forecast": "1.9%",
+    "previous": "1.9%"
    }
   ],
   "error": null
