@@ -35,6 +35,33 @@ BLOCKS = [  # name, start hour offset from 18:00 ET, end offset (hours)
 PRIORITY = ["Call Wall", "Put Wall", "G-Flip", "King"]
 
 
+BULL = ["rally", "rallies", "surge", "surges", "soar", "soars", "jump", "jumps", "gain", "gains", "rise", "rises",
+        "record high", "all-time high", "beat", "beats", "tops estimates", "upgrade", "upgrades", "strong", "optimism",
+        "rate cut", "rate cuts", "cuts rates", "easing", "boost", "boosts", "rebound", "rebounds", "climb", "climbs",
+        "raises guidance", "raises forecast", "lower inflation", "cooling inflation", "trade deal", "agreement",
+        "tax cut", "stimulus", "approved", "approves", "breakthrough", "eases", "relief", "pause tariffs"]
+BEAR = ["fall", "falls", "drop", "drops", "plunge", "plunges", "slump", "slumps", "slide", "slides", "tumble",
+        "tumbles", "selloff", "sell-off", "miss", "misses", "downgrade", "downgrades", "weak", "weaker", "recession",
+        "fear", "fears", "rate hike", "rate hikes", "hot inflation", "hotter", "tariff", "tariffs", "ban", "bans",
+        "probe", "lawsuit", "sues", "cut guidance", "cuts forecast", "warns", "warning", "layoffs", "crash", "sink",
+        "sinks", "slashes", "export controls", "restrictions", "sanctions", "shutdown", "default", "curb", "curbs"]
+BULL_FIX = ["tariff relief", "tariffs paused", "pause tariffs", "tariffs lifted", "drops tariffs", "ends tariffs"]
+
+
+RELIEF = re.compile(r"\b(paus|delay|lift|drop|end|suspend|scrap|cancel)\w* (the |new |all )?tariff")
+
+
+def sentiment(text):
+    """Rule-based guess from the words only. Not AI. Returns bullish, bearish or neutral."""
+    t = " " + re.sub(r"[^a-z0-9&\- ]", " ", text.lower()) + " "
+    b_fix = sum(1 for w in BULL_FIX if w in t) + len(RELIEF.findall(t))
+    b = sum(1 for w in BULL if " " + w + " " in t) + 2 * b_fix
+    r = sum(1 for w in BEAR if " " + w + " " in t)
+    if b_fix:
+        r = max(0, r - 1)
+    return "bullish" if b > r else "bearish" if r > b else "neutral"
+
+
 def get(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (levels-bot)"})
     return urllib.request.urlopen(req, timeout=timeout).read()
@@ -128,7 +155,7 @@ def fetch_headlines(now_ts):
                     continue
                 if now_ts - ts > 36 * 3600:
                     continue
-                items.append({"title": title, "source": src, "link": it.findtext("link") or "", "ts": ts})
+                items.append({"title": title, "source": src, "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(title)})
             ok = True
         except Exception:
             continue
@@ -153,7 +180,7 @@ def fetch_trump(now_ts):
                 continue
             if len(text) < 20 or text.lower().startswith("view image") or now_ts - ts > 48 * 3600:
                 continue
-            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts})
+            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(text)})
         return True, sorted(out, key=lambda x: -x["ts"])[:5]
     except Exception:
         return False, []
@@ -174,6 +201,18 @@ def run(levels_data):
         df.index = df.index.tz_convert(tz)
         out["sessions"] = sessions(df, levels_data["levels"], em, df.index[-1])
         out["ok"]["prices"] = True
+        try:
+            import score
+            prev = None
+            try:
+                prev = json.load(open(os.path.join(DATA, "score.json")))
+            except Exception:
+                pass
+            sc = score.run(df, df.index[-1], prev)
+            out["ok"]["score"] = True
+        except Exception as e:
+            out["ok"]["score"] = False
+            print("Scorecard skipped:", e)
         out["last_bar_et"] = df.index[-1].strftime("%Y-%m-%d %H:%M")
     except Exception as e:
         out["ok"]["prices"] = False

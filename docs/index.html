@@ -159,7 +159,8 @@
     .then(render).catch(function(e){
       $('chips').innerHTML='<span class="chip warn">Could not load today\u2019s levels ('+esc(e.message)+')</span>';
     });
-  fetch('data/history.json?t='+Date.now()).then(function(r){return r.ok?r.json():[]}).then(function(h){window.__hist=h;renderScore()}).catch(function(){renderScore()});
+  function loadScore(){fetch('data/score.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){window.__score=j;renderScore()}).catch(function(){window.__score=null;renderScore()})}
+  loadScore();setInterval(loadScore,300000);
 
   function parseET(s){var m=/(\d+)-(\d+)-(\d+) (\d+):(\d+)/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3],+m[4],+m[5]):null}
   var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -271,11 +272,24 @@
   }
 
   function renderScore(){
-    var h=window.__hist||[];
-    var n=h.length;
     if(!$('score'))return;
-    $('scoreMeta').textContent=n+' day'+(n===1?'':'s')+' of levels saved';
-    $('score').innerHTML='<div class="pill" style="width:fit-content"><span class="dot" style="margin:0;background:var(--amber)"></span>Collecting data. The first results show after about 5 trading days. Real confidence takes 20+ days.</div>';
+    var S=window.__score;
+    if(!S){$('scoreMeta').textContent='';$('score').innerHTML='<div class="pill" style="width:fit-content"><span class="dot" style="margin:0;background:var(--amber)"></span>The scorecard appears after the next 5-minute update.</div>';return}
+    var COL={'Held':GREEN,'Broke':'#ff6b6b','Touched':'#ffc857','Not touched':'#5a6378'};
+    var T=S.total,dec=S.decided,base=S.baseline_hold_rate;
+    $('scoreMeta').textContent='Scoring since '+S.first_start+' ET \u00b7 updated '+S.updated_et+' ET';
+    var tiles='<div class="tiles">'+
+      sTile('Levels touched',String(T.touched),'since scoring started')+
+      sTile('Held',T.hold_rate==null?'\u2014':T.hold_rate+'%',dec+' decided ('+T.held+' held, '+T.broke+' broke)',GREEN)+
+      sTile('Random lines',base==null?'\u2014':base+'%','same test on '+S.baseline_decided+' random lines')+'</div>';
+    function sTile(k,v,s2,c){return '<div class="tile" style="padding:16px 18px"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+'>'+v+'</div><div class="s">'+s2+'</div></div>'}
+    var warn=dec<30?'<div class="note">Only '+dec+' touches are decided so far. Under about 30, luck can look like skill, so do not trust the percentages yet.</div>':'';
+    var rows=Object.keys(S.by_type).map(function(k){var t=S.by_type[k];return '<tr><th scope="row">'+esc(k)+'</th><td>'+t.touched+'</td><td>'+t.held+'</td><td>'+t.broke+'</td><td>'+(t.hold_rate==null?'\u2014':t.hold_rate+'%')+'</td></tr>'}).join('');
+    var table=rows?'<table><thead><tr><th scope="col">Level type</th><th scope="col">Touched</th><th scope="col">Held</th><th scope="col">Broke</th><th scope="col">Hold rate</th></tr></thead><tbody>'+rows+'</tbody></table>':'<div class="txt" style="color:var(--soft)">No level has been touched yet. This fills in as price reaches them.</div>';
+    var w=S.windows[S.windows.length-1],cur='';
+    if(w)cur='<div><div class="lbl">CURRENT LEVELS (since '+esc(w.start)+' ET)</div><div class="dotrow">'+w.levels.map(function(l){return '<span class="pill"><span class="dot" style="margin:0;background:'+COL[l.status]+'"></span>'+esc(l.name)+' '+fmt(l.mnq,0)+' \u00b7 '+l.status+'</span>'}).join('')+'</div></div>';
+    $('score').innerHTML='<div class="stack" style="gap:16px">'+tiles+warn+cur+table+
+      '<div class="note">Touched = price came within '+S.thresholds.touch+' pts. Held = after touching, price moved '+S.thresholds.hold+' pts away before breaking '+S.thresholds.break+' pts through. Broke = it went '+S.thresholds.break+' pts through first. These numbers are guesses and can be tuned.</div></div>';
   }
 })();
 </script>

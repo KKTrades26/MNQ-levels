@@ -17,6 +17,10 @@ canvas.s3:active{cursor:grabbing}
 .leg{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft);margin-top:10px}
 .leg .bar{flex:1;max-width:260px;height:10px;border-radius:5px;background:linear-gradient(90deg,#3d5afe,#00e5ff,#00e676,#ffea00,#ff3d00)}
 @media (max-width:640px){canvas.s3{height:360px}}
+.nowbox{border-left:3px solid var(--green);background:#0f1a15;border-radius:0 10px 10px 0;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.nowbox .t{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--green)}
+.nowbox .r b{display:block;font-size:12px;letter-spacing:.06em;color:var(--mute);margin-bottom:2px}
+.nowbox .r span{font-size:15px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -32,7 +36,7 @@ canvas.s3:active{cursor:grabbing}
     <div class="chips" id="chips"><span class="chip">Loading…</span></div>
   </div>
 
-  <div class="row" style="align-items:stretch">
+  <div class="row" style="align-items:flex-start">
     <div class="card" style="flex:999 1 500px">
       <div class="head"><h2>Volatility surface</h2><span class="chip">Drag to rotate · scroll or pinch to zoom</span></div>
       <canvas class="s3" id="c1" aria-label="3D volatility surface"></canvas>
@@ -42,6 +46,7 @@ canvas.s3:active{cursor:grabbing}
     <div class="card" style="flex:1 1 340px;padding:24px">
       <div class="stack">
         <h2>Volatility surface</h2>
+        <div class="nowbox" id="now1"></div>
         <div><div class="lbl">WHAT IT IS</div><div class="txt">Strike price on one side, time until expiry on the other, and height for how much movement options expect. Red peaks are where the biggest moves are priced in. Blue flats are calm.</div></div>
         <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">The low-price side usually rises. That is normal fear of a drop. A new peak at one price and date is where the action is expected.</div></div>
         <div><div class="lbl">WHAT TO DO</div><div class="txt">Use it like a heat map. If a red peak sits near your levels, expect faster moves there. Flat blue: expect slower, tighter trading.</div></div>
@@ -50,7 +55,7 @@ canvas.s3:active{cursor:grabbing}
     </div>
   </div>
 
-  <div class="row" style="align-items:stretch">
+  <div class="row" style="align-items:flex-start">
     <div class="card" style="flex:999 1 500px">
       <div class="head"><h2>Gamma landscape</h2><span class="chip">Drag to rotate · scroll or pinch to zoom</span></div>
       <canvas class="s3" id="c2" aria-label="3D gamma landscape"></canvas>
@@ -60,6 +65,7 @@ canvas.s3:active{cursor:grabbing}
     <div class="card" style="flex:1 1 340px;padding:24px">
       <div class="stack">
         <h2>Gamma landscape</h2>
+        <div class="nowbox" id="now2"></div>
         <div><div class="lbl">WHAT IT IS</div><div class="txt">The gamma map as hills. Red hills are big call bets. Blue valleys are big put bets. The further back, the longer until those options expire.</div></div>
         <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">Price tends to slow or turn near a red hill. It tends to move faster if it falls into a blue valley. Hills fade the further the expiry is.</div></div>
         <div><div class="lbl">WHAT TO DO</div><div class="txt">Find the tallest red hill and the deepest blue valley closest to price. Those are your reaction zones. Let your orderflow confirm.</div></div>
@@ -126,7 +132,7 @@ canvas.s3:active{cursor:grabbing}
       // axis labels on the nearest edges
       ctx.fillStyle='#8b93a7';ctx.font='12px Inter,system-ui,sans-serif';ctx.textAlign='center';
       var fy=P(0,-1,0).d<P(0,1,0).d?-1:1; // y edge nearest the viewer
-      o.xt.forEach(function(t){var p=P(t.at*2-1,fy*1.12,0);ctx.fillText(t.s,p.x,p.y+4)});
+      o.xt.forEach(function(t){var p=P(t.at*2-1,fy*1.12,0);[].concat(t.s).forEach(function(ln,k){ctx.fillStyle=k?'#c9a4ff':'#8b93a7';ctx.fillText(ln,p.x,p.y+4+k*14)})});ctx.fillStyle='#8b93a7';
       var fx=P(1,0,0).x>P(-1,0,0).x?1:-1; // x edge on the right side
       o.yt.forEach(function(t){var p=P(fx*1.14,t.at*2-1,0);ctx.fillText(t.s,p.x,p.y+4)});
       ctx.textAlign='left';ctx.fillStyle='#aab2c5';
@@ -151,7 +157,9 @@ canvas.s3:active{cursor:grabbing}
     size();
   }
 
+  var RATIO=1,mq=function(q){return Math.round(q*RATIO).toLocaleString('en-US')};
   fetch('data/levels.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+    RATIO=d.ratio;
     $('chips').innerHTML='<span class="chip">QQQ options \u00b7 as of '+label(d.generated_et)+'</span>';
 
     /* 1) volatility surface: strikes x expiries, height = implied volatility */
@@ -162,8 +170,8 @@ canvas.s3:active{cursor:grabbing}
     var ex=S.expiries.map(function(e){return e===0?'today':e+'d'});
     var xs=[0,Math.floor(S.strikes.length/4),Math.floor(S.strikes.length/2),Math.floor(3*S.strikes.length/4),S.strikes.length-1];
     var ys=[0,Math.floor(ex.length/2),ex.length-1];
-    var s1=new Surface($('c1'),{z:upsample(z1,4,3),zmin:lo,zmax:hi,xl:'Strike price (QQQ)',yl:'Time to expiry',
-      xt:xs.map(function(i){return {at:i/(S.strikes.length-1),s:Math.round(S.strikes[i])}}),
+    var s1=new Surface($('c1'),{z:upsample(z1,4,3),zmin:lo,zmax:hi,xl:'Strike price: QQQ (grey) and MNQ (purple)',yl:'Time to expiry',
+      xt:xs.map(function(i){return {at:i/(S.strikes.length-1),s:[String(Math.round(S.strikes[i])),mq(S.strikes[i])]}}),
       yt:ys.map(function(i){return {at:i/(ex.length-1),s:ex[i]}}),onTilt:function(p){$('t1').value=Math.round(p*180/Math.PI)}});
     $('l1a').textContent=lo.toFixed(0)+'%';$('l1b').textContent=hi.toFixed(0)+'%+ expected movement';
     $('t1').addEventListener('input',function(){s1.setTilt(+this.value)});$('r1').addEventListener('click',function(){s1.reset();$('t1').value=45});
@@ -173,12 +181,30 @@ canvas.s3:active{cursor:grabbing}
     var z2=H.expiries.map(function(_,j){return rows.map(function(r){var v=r.values[j];return (v<0?-1:1)*Math.sqrt(Math.abs(v))})});
     var mn=Infinity,mx=-Infinity;z2.forEach(function(r){r.forEach(function(v){mn=Math.min(mn,v);mx=Math.max(mx,v)})});
     var m=Math.max(Math.abs(mn),Math.abs(mx));
-    var s2=new Surface($('c2'),{z:upsample(z2,5,3),zmin:-m,zmax:m,xl:'Strike price (QQQ)',yl:'Time to expiry',
-      xt:[0,Math.floor(rows.length/4),Math.floor(rows.length/2),Math.floor(3*rows.length/4),rows.length-1].map(function(i){return {at:i/(rows.length-1),s:rows[i].strike}}),
+    var s2=new Surface($('c2'),{z:upsample(z2,5,3),zmin:-m,zmax:m,xl:'Strike price: QQQ (grey) and MNQ (purple)',yl:'Time to expiry',
+      xt:[0,Math.floor(rows.length/4),Math.floor(rows.length/2),Math.floor(3*rows.length/4),rows.length-1].map(function(i){return {at:i/(rows.length-1),s:[String(rows[i].strike),mq(rows[i].strike)]}}),
       yt:H.expiries.map(function(e,j){return {at:j/(H.expiries.length-1),s:e}}),onTilt:function(p){$('t2').value=Math.round(p*180/Math.PI)}});
     $('l2a').textContent='Puts (valleys)';$('l2b').textContent='Calls (hills)';
     $('t2').addEventListener('input',function(){s2.setTilt(+this.value)});$('r2').addEventListener('click',function(){s2.reset();$('t2').value=45});
     var cw=d.levels.filter(function(l){return l.name==='Call Wall'})[0],pw=d.levels.filter(function(l){return l.name==='Put Wall'})[0];
+
+    /* plain-English "right now" boxes */
+    function box(el,title,see,expect,todo){$(el).innerHTML='<div class="t">'+title+'</div><div class="r"><b>WHAT YOU SEE</b><span>'+see+'</span></div><div class="r"><b>WHAT TO EXPECT</b><span>'+expect+'</span></div><div class="r"><b>WHAT TO DO</b><span>'+todo+'</span></div>'}
+    var ie=d.iv_by_expiry,near=ie.filter(function(x){return x.days>=1})[0]||ie[0],far=ie[ie.length-1];
+    var wk=S.expiries.reduce(function(b,e,i){return Math.abs(e-7)<Math.abs(S.expiries[b]-7)?i:b},0),row=S.iv[wk],mid=row[Math.floor(row.length/2)],lowIV=row[0],highIV=row[row.length-1];
+    var q=function(x){return 'QQQ '+Math.round(x)+' / MNQ '+mq(x)};
+    var bumpy=near.iv>far.iv*1.05,calm=near.iv<far.iv*0.95,fear=lowIV>highIV+3;
+    box('now1','RIGHT NOW',
+      'Tomorrow\u2019s options are priced at '+near.iv+'% movement. Next month is '+far.iv+'%. Low prices ('+q(S.strikes[0])+') cost '+lowIV+'%, high prices ('+q(S.strikes[S.strikes.length-1])+') cost '+highIV+'%.',
+      (bumpy?'A bumpier short term than usual. ':calm?'A calm short term. Bigger moves are priced further out. ':'A normal, even short term. ')+(fear?'People are paying extra to protect against a drop, so drops are feared more than rallies.':'No big fear of a drop or a rally.'),
+      bumpy?'Keep size smaller and targets wider. Expect fast moves.':calm?'Expect slower, tighter trading. Do not force trades.':'Trade your normal plan.');
+    var hv=-1,hi=-1,lv=1,li=-1,hj=0,lj=0;
+    H.rows.forEach(function(r,i){r.values.forEach(function(v,j){if(v>hv){hv=v;hi=i;hj=j}if(v<lv){lv=v;li=i;lj=j}})});
+    var hs=H.rows[hi].strike,ls=H.rows[li].strike,pr=d.mnq_price,hd=hs*RATIO-pr,ld=ls*RATIO-pr;
+    box('now2','RIGHT NOW',
+      'The tallest hill (biggest call bet) is at '+q(hs)+', expiring in '+H.expiries[hj]+'. The deepest valley (biggest put bet) is at '+q(ls)+', expiring in '+H.expiries[lj]+'.',
+      'The hill is '+Math.abs(Math.round(hd)).toLocaleString('en-US')+' MNQ pts '+(hd>=0?'above':'below')+' price, so it acts like a '+(hd>=0?'ceiling':'floor')+'. The valley is '+Math.abs(Math.round(ld)).toLocaleString('en-US')+' pts '+(ld>=0?'above':'below')+' price: '+(ld<0?'if price falls through it, moves can speed up.':'price is already below the hill and valley zone, so watch for a bounce.'),
+      'Watch '+mq(hs)+' and '+mq(ls)+' on your MNQ chart. Look for a pause or turn at the hill, and do not fade a fast break of the valley.');
     $('gnote').textContent='Right now the tallest hill is near MNQ '+(cw?Math.round(cw.mnq).toLocaleString():'\u2014')+' and the deepest valley near MNQ '+(pw?Math.round(pw.mnq).toLocaleString():'\u2014')+'.';
   }).catch(function(e){$('chips').innerHTML='<span class="chip warn">Could not load data ('+e.message+')</span>'});
 })();

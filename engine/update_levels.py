@@ -33,6 +33,9 @@ def get_mnq():
         want = df[(df.index.date == day) & (df.index.hour == 15) & (df.index.minute == 59)]
         if len(want):
             return float(want["Close"].iloc[-1]), f"MNQ 3:59 PM ET close on {day}"
+        now_et = et_now()
+        if now_et.date() == day and now_et.hour < 17:
+            return None, "WAIT: the 3:59 PM candle is not available yet (Yahoo is delayed)"
         before = df[(df.index.date == day) & ((df.index.hour < 16))]
         if len(before):
             return float(before["Close"].iloc[-1]), f"MNQ last candle before 4 PM on {day}"
@@ -129,6 +132,9 @@ def main():
         sys.exit("No usable options found.")
     if mnq is None:
         mnq, source = get_mnq()
+    if mnq is None and source.startswith("WAIT"):
+        print(source, "- keeping the previous levels. The next run will fix it.")
+        return
     if mnq is None:
         # fall back to the last known ratio so the site never goes blank
         try:
@@ -147,11 +153,13 @@ def main():
         hist = json.load(open(hist_path))
     except Exception:
         hist = []
-    day = data["generated_et"][:10]
-    hist = [h for h in hist if h["date"] != day]
-    hist.append({"date": day, "mnq": data["mnq_price"],
-                 "levels": [{"name": l["name"], "mnq": l["mnq"]} for l in data["levels"]]})
-    json.dump(hist[-120:], open(hist_path, "w"), indent=1)
+    snap = {"generated_et": data["generated_et"], "date": data["generated_et"][:10], "mnq": data["mnq_price"],
+            "levels": [{"name": l["name"], "mnq": l["mnq"]} for l in data["levels"]]}
+    for h in hist:  # older entries had no time stamp: they were made after the close
+        h.setdefault("generated_et", h["date"] + " 16:00")
+    if not hist or [(l["name"], l["mnq"]) for l in hist[-1]["levels"]] != [(l["name"], l["mnq"]) for l in snap["levels"]]:
+        hist.append(snap)
+    json.dump(hist[-200:], open(hist_path, "w"), indent=1)
     try:
         import bias
         b = bias.write(data)
