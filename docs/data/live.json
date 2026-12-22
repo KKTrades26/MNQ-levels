@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 15:17",
+ "updated_et": "2026-12-22 16:03",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,14 +19,14 @@
    "open": 27933.25,
    "high": 27949.75,
    "low": 27710.75,
-   "close": 27859.75
+   "close": 27858.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -172 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -173 pts.",
    "live": false,
-   "open": 27859.0,
+   "open": 27859.25,
    "high": 27862.0,
    "low": 27627.5,
    "close": 27686.5
@@ -36,35 +36,70 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +48 pts.",
    "live": false,
-   "open": 27687.0,
+   "open": 27686.5,
    "high": 27801.0,
    "low": 27577.75,
-   "close": 27734.75
+   "close": 27734.5
   },
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 24 pts (27,730 to 27,755), net +7 pts.",
+   "text": "Two-sided trade, no side in control. Range 102 pts (27,700 to 27,802), net +55 pts.",
    "live": true,
-   "open": 27734.5,
-   "high": 27754.75,
-   "low": 27730.25,
-   "close": 27741.25
+   "open": 27735.25,
+   "high": 27802.5,
+   "low": 27700.25,
+   "close": 27790.0
   }
  ],
  "headlines": [
   {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797973362.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "ts": 1797973200.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "ts": 1797973200.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "ts": 1797972986.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "ts": 1797969573.0,
+   "ts": 1797972789.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "ts": 1797970740.0,
    "sentiment": "neutral"
   },
   {
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "ts": 1797969488.0,
+   "ts": 1797970643.0,
    "sentiment": "neutral"
   },
   {
@@ -75,13 +110,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-   "ts": 1797968725.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
@@ -89,38 +117,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797964849.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
    "ts": 1797963660.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-   "ts": 1797963528.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "ts": 1797963000.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "What \u2018Trump accounts\u2019 can teach children about investing",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-   "ts": 1797962700.0,
    "sentiment": "neutral"
   }
  ],
@@ -158,7 +158,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 118.0,
+  "points": 117.2,
   "possible": []
  },
  "ok": {
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 15:07"
+ "last_bar_et": "2026-12-22 15:53"
 }
