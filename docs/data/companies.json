@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 18:02",
+ "updated_et": "2026-12-22 18:37",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -17,15 +17,15 @@
    "pts": -2.9,
    "news": [
     {
-     "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
-     "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html",
-     "source": " TheStreet",
+     "title": "5 Most Valuable Companies in the World Right Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
+     "source": "Insider Monkey",
      "tag": "neutral"
     },
     {
-     "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
-     "url": "https://247wallst.com/investing/etf/2026/12/22/the-firm-behind-american-funds-runs-a-38-billion-dividend-etf-it-has-beaten-the-sp-500-since-its-2022-launch/",
-     "source": "24/7 Wall St.",
+     "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
+     "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html",
+     "source": " TheStreet",
      "tag": "neutral"
     }
    ]
@@ -67,10 +67,10 @@
      "tag": "neutral"
     },
     {
-     "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
-     "source": "Motley Fool",
-     "tag": "bearish"
+     "title": "5 Most Valuable Companies in the World Right Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
+     "source": "Insider Monkey",
+     "tag": "neutral"
     }
    ]
   },
@@ -127,16 +127,16 @@
    "pts": -33.2,
    "news": [
     {
+     "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+     "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+     "source": "Reuters",
+     "tag": "neutral"
+    },
+    {
      "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
      "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html",
      "source": " TheStreet",
      "tag": "neutral"
-    },
-    {
-     "title": "Wall Street weighs the fallout from new AI chip restrictions",
-     "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
-     "source": "Yahoo Finance Video",
-     "tag": "bearish"
     }
    ]
   },
@@ -155,10 +155,10 @@
      "tag": "bearish"
     },
     {
-     "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-     "source": "Motley Fool",
-     "tag": "bearish"
+     "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+     "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+     "source": "Reuters",
+     "tag": "neutral"
     }
    ]
   },

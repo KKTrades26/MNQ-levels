@@ -1,58 +1,25 @@
 {
- "updated_et": "2026-12-22 18:02",
+ "updated_et": "2026-12-22 18:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 358 pts (27,924 to 28,283), net -234 pts. Reached Call Wall 2, Call Wall 3, King.",
-   "live": false,
-   "open": 28168.0,
-   "high": 28283.0,
-   "low": 27924.5,
-   "close": 27933.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 239 pts (27,711 to 27,950), net -74 pts. Reached Call Wall, G-Flip.",
-   "live": false,
-   "open": 27933.25,
-   "high": 27949.75,
-   "low": 27710.75,
-   "close": 27858.75
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -173 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": false,
-   "open": 27859.25,
-   "high": 27862.0,
-   "low": 27627.5,
-   "close": 27686.5
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +48 pts. Reached Put Wall 2, G-Flip.",
-   "live": false,
-   "open": 27686.5,
-   "high": 27801.0,
-   "low": 27577.75,
-   "close": 27734.5
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 189 pts (27,700 to 27,889), net +148 pts. Reached Call Wall, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 74 pts (27,862 to 27,936), net -10 pts.",
    "live": true,
-   "open": 27735.25,
-   "high": 27889.0,
-   "low": 27700.25,
-   "close": 27883.0
+   "open": 27880.25,
+   "high": 27936.25,
+   "low": 27862.5,
+   "close": 27869.75
   }
  ],
  "headlines": [
+  {
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "ts": 1797981872.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
    "source": "MarketWatch",
@@ -100,13 +67,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
    "ts": 1797973200.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "ts": 1797972986.0,
    "sentiment": "neutral"
   },
   {
@@ -158,7 +118,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 117.2,
+  "points": 118.0,
   "possible": []
  },
  "ok": {
@@ -167,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 16:59"
+ "last_bar_et": "2026-12-22 18:27"
 }
