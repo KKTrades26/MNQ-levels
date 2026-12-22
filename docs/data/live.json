@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 17:29",
+ "updated_et": "2026-12-22 17:59",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,10 +54,17 @@
  ],
  "headlines": [
   {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "ts": 1797979500.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "ts": 1797977700.0,
+   "ts": 1797979083.0,
    "sentiment": "neutral"
   },
   {
@@ -114,13 +121,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
    "ts": 1797970643.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-   "ts": 1797966867.0,
    "sentiment": "neutral"
   }
  ],
