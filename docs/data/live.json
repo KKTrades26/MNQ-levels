@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 05:59",
+ "updated_et": "2026-12-22 06:43",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,36 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 120 pts (27,830 to 27,950), net -76 pts. Reached Put Wall 4.",
+   "text": "Sellers pushed price down and kept it there. Range 120 pts (27,830 to 27,950), net -82 pts. Reached Put Wall 4.",
    "live": true,
    "open": 27933.25,
    "high": 27949.75,
    "low": 27830.25,
-   "close": 27857.5
+   "close": 27851.25
   }
  ],
  "headlines": [
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "ts": 1797937778.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "ts": 1797937320.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "ts": 1797937020.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
    "source": "MarketWatch",
@@ -36,13 +57,6 @@
    "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
    "ts": 1797933480.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797933054.0,
-   "sentiment": "bearish"
   },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
@@ -78,20 +92,6 @@
    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
    "ts": 1797899525.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "ts": 1797895501.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "ts": 1797895500.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 05:49"
+ "last_bar_et": "2026-12-22 06:33"
 }
