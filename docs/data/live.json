@@ -1,18 +1,42 @@
 {
- "updated_et": "2026-12-22 02:30",
+ "updated_et": "2026-12-22 03:28",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 352 pts (27,931 to 28,283), net -203 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": true,
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 358 pts (27,924 to 28,283), net -234 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
    "open": 28168.0,
    "high": 28283.0,
-   "low": 27931.25,
-   "close": 27965.25
+   "low": 27924.5,
+   "close": 27933.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 56 pts (27,892 to 27,948), net -1 pts.",
+   "live": true,
+   "open": 27933.25,
+   "high": 27947.5,
+   "low": 27892.0,
+   "close": 27932.5
   }
  ],
  "headlines": [
+  {
+   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "ts": 1797927390.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "ts": 1797926580.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
    "source": "CNBC",
@@ -68,20 +92,6 @@
    "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
    "ts": 1797888600.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "ts": 1797887237.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "ts": 1797887084.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -127,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 02:20"
+ "last_bar_et": "2026-12-22 03:18"
 }
