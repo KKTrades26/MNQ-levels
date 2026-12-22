@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 10:21",
+ "updated_et": "2026-12-22 11:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,20 +24,41 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 184 pts (27,678 to 27,862), net -164 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 196 pts (27,666 to 27,862), net -119 pts.",
    "live": true,
    "open": 27859.0,
    "high": 27862.0,
-   "low": 27677.5,
-   "close": 27694.75
+   "low": 27665.75,
+   "close": 27740.25
   }
  ],
  "headlines": [
   {
+   "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "ts": 1797955898.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "ts": 1797955800.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797955170.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797951848.0,
+   "ts": 1797955131.0,
    "sentiment": "bearish"
   },
   {
@@ -62,32 +83,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797948535.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
    "ts": 1797948000.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "ts": 1797946020.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "ts": 1797945060.0,
-   "sentiment": "bearish"
   },
   {
    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -137,9 +137,12 @@
   }
  ],
  "big_move": {
-  "time": "Mon 9:39 AM",
-  "points": -130.8,
-  "possible": []
+  "time": "Tue 10:18 AM",
+  "points": 118.0,
+  "possible": [
+   "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
+  ]
  },
  "ok": {
   "prices": true,
@@ -147,5 +150,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 10:11"
+ "last_bar_et": "2026-12-22 11:05"
 }
