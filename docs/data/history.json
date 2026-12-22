@@ -108,5 +108,60 @@
     "mnq": 29931.15
    }
   ]
+ },
+ {
+  "generated_et": "2026-12-22 17:29",
+  "date": "2026-12-22",
+  "mnq": 27822.5,
+  "levels": [
+   {
+    "name": "Call Wall",
+    "mnq": 27856.18
+   },
+   {
+    "name": "Call Wall 2",
+    "mnq": 28271.94
+   },
+   {
+    "name": "Call Wall 3",
+    "mnq": 28064.06
+   },
+   {
+    "name": "Call Wall 4",
+    "mnq": 29103.47
+   },
+   {
+    "name": "Put Wall",
+    "mnq": 27440.41
+   },
+   {
+    "name": "Put Wall 2",
+    "mnq": 27648.29
+   },
+   {
+    "name": "Put Wall 3",
+    "mnq": 27024.65
+   },
+   {
+    "name": "Put Wall 4",
+    "mnq": 26608.89
+   },
+   {
+    "name": "King",
+    "mnq": 28271.94
+   },
+   {
+    "name": "G-Flip",
+    "mnq": 27774.27
+   },
+   {
+    "name": "Charm",
+    "mnq": 28271.94
+   },
+   {
+    "name": "VEX",
+    "mnq": 25985.24
+   }
+  ]
  }
 ]
