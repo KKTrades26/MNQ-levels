@@ -8,7 +8,7 @@
  "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 123 pts below price, and it decides which way this leans. Options expect about \u00b1229 pts today.",
  "why": [
   "Gamma is positive and price is 123 pts above the gamma flip.",
-  "Last 5 sessions: +9.0%. The last session closed inside the one before it, so the market has been balanced.",
+  "Last 5 sessions: +8.8%. The last session closed inside the one before it, so the market has been balanced.",
   "VIX is 17.0 (-2.2% on the day), steady."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
@@ -36,7 +36,7 @@
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Trending up",
-  "ch5_pct": 9.0,
+  "ch5_pct": 8.8,
   "from_ath_pct": -10.9,
   "expected_move": 229
  },
