@@ -56,7 +56,7 @@
   "status": 200,
   "bytes": 27100,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.1,
+  "secs": 0.2,
   "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-20\", \"effectiveBusinessDate\": \"2026-12-18\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 114892087, \"percentageOfTotalNetAssets\": 8.170311, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
@@ -107,23 +107,23 @@
  },
  "invesco_csv": {
   "status": 200,
-  "bytes": 440676,
+  "bytes": 440698,
   "type": "text/html;charset=utf-8",
-  "secs": 0.4,
+  "secs": 0.6,
   "head": "<!--\n* This file is created specifically to update\n* lang attribute in html tag and\n* data-language attribute body tag\n* based on the country and language\n* in SPA pages\n-->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head><script>\n;window.NREUM||(NREUM={});NREUM.init={session_replay:{enabled:true,block_selector:'',mask_text_selector:'*',sampling_rate:10.0,error_sampling_rate:100.0,mask_all_inputs:true,co"
  },
  "invesco_page": {
   "status": 200,
   "bytes": 254340,
   "type": "text/html;charset=utf-8",
-  "secs": 0.3,
+  "secs": 0.2,
   "head": "\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head><script>\n;window.NREUM||(NREUM={});NREUM.init={session_replay:{enabled:true,block_selector:'',mask_text_selector:'*',sampling_rate:10.0,error_sampling_rate:"
  },
  "slickcharts_nasdaq100": {
   "status": 200,
   "bytes": 146292,
   "type": "text/html",
-  "secs": 0.2,
+  "secs": 0.1,
   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"widt",
   "parsed_rows": [
    [
