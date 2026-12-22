@@ -15,6 +15,8 @@
 .pl.bullish{color:#00c853;border-color:#0b4d27}.pl.bearish{color:#b266ff;border-color:#4a2a70}.pl.neutral{color:#8b93a7}
 .ds{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .scroll{overflow-x:auto}
+.t th,.t td{text-align:left}
+.t td:nth-child(n+3),.t th:nth-child(n+3){text-align:right}
 @media(max-width:600px){.hide{display:none}}
 </style></head><body><div class="wrap">
 <nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a class="on" href="calendar.html">Calendar</a><a  href="companies.html">Company news</a></nav>
@@ -28,11 +30,11 @@ function load(f,cb,err){fetch('data/'+f+'?t='+Date.now()).then(function(r){retur
 function fmtLast(r){
   if(!r.last_n)return '<span class="sm">no saved moves yet</span>';
   var a=r.last.reduce(function(s,x){return s+Math.abs(x)},0)/r.last.length;
-  return '<span class="sm">Last '+r.last_n+' times, first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'
+  return '<span class="sm">Last '+r.last_n+(r.last_n===1?' time':' times')+', first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'
 }
 function render(d){
   var now=Date.now(),ev=d.events,next=null;
-  ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
+  var cut=now-36*3600000;ev=ev.filter(function(e){return new Date(e.iso).getTime()>cut});ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
   $('chips').innerHTML='<span class="chip">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>';
   var h='';
   if(next){var m=Math.round((next.t-now)/60000),cd=m>=60?Math.floor(m/60)+'h '+(m%60)+'m':m+' min';

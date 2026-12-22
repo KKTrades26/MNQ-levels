@@ -15,6 +15,7 @@
 .pl.bullish{color:#00c853;border-color:#0b4d27}.pl.bearish{color:#b266ff;border-color:#4a2a70}.pl.neutral{color:#8b93a7}
 .ds{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .scroll{overflow-x:auto}
+.tiles .tile{flex:1 1 22%;min-width:200px}
 @media(max-width:600px){.hide{display:none}}
 </style></head><body><div class="wrap">
 <nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a  href="calendar.html">Calendar</a><a class="on" href="companies.html">Company news</a></nav>
@@ -31,7 +32,7 @@ function render(d){
   h+='<div class="card"><div class="sm">RIGHT NOW</div><div style="font-size:24px;font-weight:700;margin:4px 0">The big 8 are pulling MNQ <span class="'+cl+'">'+(t>=0?'+':'')+t.toFixed(0)+' pts</span></div><div style="font-size:15px">'+d.up+' up, '+d.down+' down &middot; <b>'+esc(d.agree)+'</b>. '+(d.agree==='Mixed'?'They disagree, so expect chop.':'They agree, so the move has support.')+'</div></div>';
   h+='<div class="tiles">'+d.tiles.map(function(x){var c=x.chg>=0?'bl':'br';return '<div class="tile"><div class="k">'+esc(x.ticker)+' &middot; '+x.weight.toFixed(1)+'% of QQQ</div><div class="v">$'+x.price.toFixed(2)+'</div><div class="s"><b class="'+c+'">'+(x.chg>=0?'+':'')+x.chg.toFixed(2)+'%</b> &middot; <b class="'+c+'">'+(x.pts>=0?'+':'')+x.pts.toFixed(0)+' MNQ pts</b></div></div>'}).join('')+'</div>';
   if(d.earnings&&d.earnings.length){h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Earnings coming (big Nasdaq names)</h2></div><table class="t"><tr><th>Company</th><th>When (ET)</th><th></th></tr>'+d.earnings.map(function(e){return '<tr><td><b>'+esc(e.ticker)+'</b></td><td>'+esc(e.when)+'</td><td>'+(e.after_close?'<span class="pl neutral">after close</span>':'')+(e.eps_est!=null?' <span class="sm">EPS est '+e.eps_est.toFixed(2)+'</span>':'')+'</td></tr>'}).join('')+'</table><div class="sm" style="margin-top:8px">After-close reports move MNQ in the evening session, which is when you trade.</div></div>'}
-  var news=[];d.tiles.forEach(function(x){x.news.forEach(function(n){news.push({tk:x.ticker,pts:x.weight,n:n})})});
+  var news=[],seen={};d.tiles.forEach(function(x){x.news.forEach(function(n){if(seen[n.title])return;seen[n.title]=1;news.push({tk:x.ticker,pts:x.weight,n:n})})});
   h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">News on the big stocks</h2></div>'+(news.length?news.map(function(o){var q=o.n;return '<div style="padding:10px 0;border-bottom:1px solid #1e2533"><span class="pl '+esc(q.tag)+'">'+esc(q.tag.toUpperCase())+'</span> <b>'+esc(o.tk)+'</b> &middot; '+(q.url?'<a href="'+esc(q.url)+'" target="_blank" rel="noopener" style="color:#e6e9ef">'+esc(q.title)+'</a>':esc(q.title))+'<div class="sm">'+esc(q.source)+' &middot; '+esc(o.tk)+' is '+o.pts.toFixed(1)+'% of the Nasdaq-100 fund, so a 1% move in it is about '+(o.pts/100*d.mnq_price/100).toFixed(1)+' MNQ pts.</div></div>'}).join(''):'<div class="sm">No headlines right now.</div>')+'<div class="sm" style="margin-top:8px">Tags come from the words in the headline, not AI. MNQ points = weight &times; stock move &times; MNQ price.</div></div>';
   $('main').innerHTML=h}
 load('companies.json',render);setInterval(function(){load('companies.json',render)},300000);

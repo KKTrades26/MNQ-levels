@@ -13,7 +13,7 @@ ET = ZoneInfo("America/New_York")
 KEEP = ["non-farm", "nonfarm", "payroll", "cpi", "ppi", "pce", "fomc", "fed ", "powell", "jobless", "claims", "unemployment",
         "retail sales", "gdp", "ism", "jolts", "consumer confidence", "sentiment", "adp", "durable", "housing starts",
         "existing home", "new home", "philadelphia", "empire", "interest rate", "employment"]
-SKIP = ["auction", "allotted", "bid-to-cover", "machinery", "chicago", "weekly employment", "api ", "baker", "total accepted", "mom ex", "building permits", "housing starts mom"]
+SKIP = ["auction", "allotted", "bid-to-cover", "machinery", "chicago", "employment change weekly", "api ", "baker", "total accepted", "mom ex", "building permits", "housing starts mom"]
 LOWER_BETTER = ["unemployment", "claims", "cpi", "ppi", "pce", "price index", "inflation", "deficit"]
 WHY = [("non-farm", "Jobs report. One of the biggest movers of the month."), ("payroll", "Jobs report. One of the biggest movers of the month."),
        ("cpi", "Inflation report. Changes what people expect the Fed to do."), ("ppi", "Wholesale inflation. Can move price if it surprises."),
