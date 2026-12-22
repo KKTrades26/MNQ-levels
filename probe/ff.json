@@ -1,0 +1,61 @@
+{
+ "thisweek": {
+  "n": 50,
+  "sample": [
+   {
+    "title": "ADP Weekly Employment Change",
+    "country": "USD",
+    "date": "2026-12-22T08:15:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "1.3K"
+   },
+   {
+    "title": "CB Consumer Confidence",
+    "country": "USD",
+    "date": "2026-12-22T10:00:00-05:00",
+    "impact": "Medium",
+    "forecast": "101.6",
+    "previous": "103.3"
+   },
+   {
+    "title": "Richmond Manufacturing Index",
+    "country": "USD",
+    "date": "2026-12-22T10:00:00-05:00",
+    "impact": "Low",
+    "forecast": "4",
+    "previous": "3"
+   },
+   {
+    "title": "API Weekly Statistical Bulletin",
+    "country": "USD",
+    "date": "2026-12-22T16:30:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "Core PCE Price Index m/m",
+    "country": "USD",
+    "date": "2026-12-23T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "Final GDP q/q",
+    "country": "USD",
+    "date": "2026-12-23T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+   }
+  ]
+ },
+ "nextweek": {
+  "error": "HTTP Error 404: Not Found"
+ },
+ "lastweek": {
+  "error": "HTTP Error 404: Not Found"
+ }
+}

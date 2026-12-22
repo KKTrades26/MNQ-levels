@@ -3,7 +3,7 @@
   "status": 200,
   "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.1,
+  "secs": 0.3,
   "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
@@ -56,7 +56,7 @@
   "status": 200,
   "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.1,
+  "secs": 0.2,
   "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
@@ -109,7 +109,7 @@
   "status": 200,
   "bytes": 440622,
   "type": "text/html;charset=utf-8",
-  "secs": 0.5,
+  "secs": 0.9,
   "head": "<!--\n* This file is created specifically to update\n* lang attribute in html tag and\n* data-language attribute body tag\n* based on the country and language\n* in SPA pages\n-->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head><script>\n;window.NREUM||(NREUM={});NREUM.init={session_replay:{enabled:true,block_selector:'',mask_text_selector:'*',sampling_rate:10.0,error_sampling_rate:100.0,mask_all_inputs:true,co"
  },
  "invesco_page": {
@@ -121,14 +121,14 @@
  },
  "slickcharts_nasdaq100": {
   "status": 200,
-  "bytes": 145930,
+  "bytes": 145936,
   "type": "text/html",
   "secs": 0.3,
   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"widt",
   "parsed_rows": [
    [
     "AAPL",
-    "12.21"
+    "12.23"
    ],
    [
     "MSFT",
@@ -136,7 +136,7 @@
    ],
    [
     "NVDA",
-    "8.00"
+    "7.99"
    ],
    [
     "AMZN",
@@ -144,14 +144,14 @@
    ],
    [
     "SPCX",
-    "4.95"
+    "4.94"
    ]
   ],
   "row_count": 101
  },
  "stockanalysis_qqq": {
   "status": 200,
-  "bytes": 99081,
+  "bytes": 99088,
   "type": "text/html",
   "secs": 0.2,
   "head": "<!doctype html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\t\t<meta name=\"viewport\" content=",
@@ -164,7 +164,7 @@
   "status": 200,
   "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.0,
+  "secs": 0.1,
   "head": "{ \"cusip\":"
  },
  "invesco_top": {
@@ -228,9 +228,9 @@
  },
  "yf_info_TTWO": {
   "longName": "Take-Two Interactive Software, Inc.",
-  "marketCap": "39475834880",
+  "marketCap": "39586291712",
   "trailingPE": "None",
-  "forwardPE": "20.191904",
+  "forwardPE": "20.248402",
   "fiftyTwoWeekHigh": "265.94",
   "fiftyTwoWeekLow": "183.86",
   "beta": "0.823",
@@ -285,7 +285,7 @@
   }
  ],
  "yf_price_targets_TTWO": {
-  "current": "210.72",
+  "current": "211.45",
   "high": "350.0",
   "low": "170.0",
   "mean": "290.14",
@@ -419,9 +419,9 @@
  ],
  "yf_ANT_info": {
   "longName": "Anthropic, PBC",
-  "marketCap": "1854418583552",
-  "currentPrice": "138.7348",
-  "regularMarketPrice": "138.7348",
+  "marketCap": "1855891570688",
+  "currentPrice": "138.845",
+  "regularMarketPrice": "138.845",
   "quoteType": "EQUITY",
   "exchange": "NMS",
   "recommendationKey": "strong_buy",
@@ -437,7 +437,7 @@
    137.5,
    155.07,
    148.5,
-   138.71
+   138.85
   ]
  },
  "yf_ANT_earn": {
