@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 04:20",
+ "updated_et": "2026-12-22 05:13",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,29 +13,36 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 76 pts (27,872 to 27,948), net -8 pts.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 98 pts (27,852 to 27,950), net -65 pts. Reached Put Wall 4.",
    "live": true,
    "open": 27933.25,
-   "high": 27947.5,
-   "low": 27872.0,
-   "close": 27925.75
+   "high": 27949.75,
+   "low": 27852.25,
+   "close": 27868.0
   }
  ],
  "headlines": [
+  {
+   "title": "\u2018Million Dollar Listing\u2019 star Josh Flagg\u2019s real estate empire grows with a $17.2 million NYC purchase",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "ts": 1797933480.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "ts": 1797933054.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "ts": 1797928967.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797928786.0,
-   "sentiment": "bearish"
   },
   {
    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
@@ -80,18 +87,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "ts": 1797890891.0,
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "ts": 1797893495.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "ts": 1797890820.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 04:10"
+ "last_bar_et": "2026-12-22 05:03"
 }
