@@ -1,10 +1,10 @@
 {
  "invesco_api_daily": {
   "status": 200,
-  "bytes": 27100,
+  "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.2,
-  "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-20\", \"effectiveBusinessDate\": \"2026-12-18\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 114892087, \"percentageOfTotalNetAssets\": 8.170311, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
+  "secs": 0.1,
+  "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
     "cusip",
@@ -19,8 +19,8 @@
     {
      "ticker": "AAPL",
      "issuerName": "Apple Inc",
-     "units": 114892087,
-     "percentageOfTotalNetAssets": 8.170311,
+     "units": 104519200,
+     "percentageOfTotalNetAssets": 7.489036,
      "securityTypeName": "Common Stock",
      "cusip": "037833100",
      "currency": "USD",
@@ -30,8 +30,8 @@
     {
      "ticker": "NVDA",
      "issuerName": "NVIDIA Corp",
-     "units": 189726247,
-     "percentageOfTotalNetAssets": 5.650953,
+     "units": 173333417,
+     "percentageOfTotalNetAssets": 5.146047,
      "securityTypeName": "Common Stock",
      "cusip": "67066G104",
      "currency": "USD",
@@ -41,8 +41,8 @@
     {
      "ticker": "MSFT",
      "issuerName": "Microsoft Corp",
-     "units": 58457296,
-     "percentageOfTotalNetAssets": 5.564953,
+     "units": 53411099,
+     "percentageOfTotalNetAssets": 5.133435,
      "securityTypeName": "Common Stock",
      "cusip": "594918104",
      "currency": "USD",
@@ -54,10 +54,10 @@
  },
  "invesco_api_monthly": {
   "status": 200,
-  "bytes": 27100,
+  "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.2,
-  "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-20\", \"effectiveBusinessDate\": \"2026-12-18\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 114892087, \"percentageOfTotalNetAssets\": 8.170311, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
+  "secs": 0.1,
+  "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
     "cusip",
@@ -72,8 +72,8 @@
     {
      "ticker": "AAPL",
      "issuerName": "Apple Inc",
-     "units": 114892087,
-     "percentageOfTotalNetAssets": 8.170311,
+     "units": 104519200,
+     "percentageOfTotalNetAssets": 7.489036,
      "securityTypeName": "Common Stock",
      "cusip": "037833100",
      "currency": "USD",
@@ -83,8 +83,8 @@
     {
      "ticker": "NVDA",
      "issuerName": "NVIDIA Corp",
-     "units": 189726247,
-     "percentageOfTotalNetAssets": 5.650953,
+     "units": 173333417,
+     "percentageOfTotalNetAssets": 5.146047,
      "securityTypeName": "Common Stock",
      "cusip": "67066G104",
      "currency": "USD",
@@ -94,8 +94,8 @@
     {
      "ticker": "MSFT",
      "issuerName": "Microsoft Corp",
-     "units": 58457296,
-     "percentageOfTotalNetAssets": 5.564953,
+     "units": 53411099,
+     "percentageOfTotalNetAssets": 5.133435,
      "securityTypeName": "Common Stock",
      "cusip": "594918104",
      "currency": "USD",
@@ -107,9 +107,9 @@
  },
  "invesco_csv": {
   "status": 200,
-  "bytes": 440698,
+  "bytes": 440622,
   "type": "text/html;charset=utf-8",
-  "secs": 0.6,
+  "secs": 0.5,
   "head": "<!--\n* This file is created specifically to update\n* lang attribute in html tag and\n* data-language attribute body tag\n* based on the country and language\n* in SPA pages\n-->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head><script>\n;window.NREUM||(NREUM={});NREUM.init={session_replay:{enabled:true,block_selector:'',mask_text_selector:'*',sampling_rate:10.0,error_sampling_rate:100.0,mask_all_inputs:true,co"
  },
  "invesco_page": {
@@ -121,39 +121,39 @@
  },
  "slickcharts_nasdaq100": {
   "status": 200,
-  "bytes": 146292,
+  "bytes": 145930,
   "type": "text/html",
-  "secs": 0.1,
+  "secs": 0.3,
   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"widt",
   "parsed_rows": [
    [
     "AAPL",
-    "12.03"
+    "12.21"
    ],
    [
     "MSFT",
-    "8.25"
+    "8.36"
    ],
    [
     "NVDA",
-    "8.22"
+    "8.00"
    ],
    [
     "AMZN",
-    "7.06"
+    "7.22"
    ],
    [
     "SPCX",
-    "4.99"
+    "4.95"
    ]
   ],
   "row_count": 101
  },
  "stockanalysis_qqq": {
   "status": 200,
-  "bytes": 99817,
+  "bytes": 99081,
   "type": "text/html",
-  "secs": 0.1,
+  "secs": 0.2,
   "head": "<!doctype html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\t\t<meta name=\"viewport\" content=",
   "has_NVDA": true
  },
@@ -162,7 +162,7 @@
  },
  "invesco_full": {
   "status": 200,
-  "bytes": 27100,
+  "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
   "secs": 0.0,
   "head": "{ \"cusip\":"
@@ -228,9 +228,9 @@
  },
  "yf_info_TTWO": {
   "longName": "Take-Two Interactive Software, Inc.",
-  "marketCap": "39309217792",
+  "marketCap": "39475834880",
   "trailingPE": "None",
-  "forwardPE": "20.106678",
+  "forwardPE": "20.191904",
   "fiftyTwoWeekHigh": "265.94",
   "fiftyTwoWeekLow": "183.86",
   "beta": "0.823",
@@ -285,7 +285,7 @@
   }
  ],
  "yf_price_targets_TTWO": {
-  "current": "209.97",
+  "current": "210.72",
   "high": "350.0",
   "low": "170.0",
   "mean": "290.14",
@@ -343,21 +343,21 @@
  ],
  "yf_news_TTWO": [
   {
-   "title": "Roblox Soars 9% as Oppenheimer Calls Holiday Engagement Surge \u201cThe Strongest Since 2019\u201d",
+   "title": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
    "keys": [
     "id",
     "content"
    ]
   },
   {
-   "title": "Take-Two Is Down 19% From Its July High Despite GTA VI\u2019s Record Launch. Will $200 Hold?",
+   "title": "Wall Street Analysts Believe Take-Two (TTWO) Could Rally 39.61%: Here's is How to Trade",
    "keys": [
     "id",
     "content"
    ]
   },
   {
-   "title": "\u201cNobody\u2019s Gonna Need a Game Engine Anymore,\u201d per Emad Mostaque. So Where Does That Leave Roblox?",
+   "title": "Roblox Soars 11% in a Week as Oppenheimer Calls Its Holiday Engagement \u201cThe Strongest Since 2019\u201d",
    "keys": [
     "id",
     "content"
@@ -365,10 +365,10 @@
   }
  ],
  "yf_hist_TTWO_5m": {
-  "rows": 390
+  "rows": 338
  },
  "yf_hist_TTWO_1y": {
-  "rows": 251
+  "rows": 252
  },
  "yf_hist_TTWO_max": {
   "rows": 1550
@@ -387,8 +387,8 @@
    "name": "TAKE TWO INTERACTIVE SOFTWARE I"
   },
   {
-   "symbol": "TKE.DE",
-   "name": "TAKE-TWO INTERACTIVE SOFTW.INCR"
+   "symbol": "T1TW34.SA",
+   "name": "TAKE,TWO INTDRN"
   },
   {
    "symbol": "TTWO-USD.SW",
@@ -409,19 +409,19 @@
    "name": "Leverage Shares 2X Short Anthro"
   },
   {
-   "symbol": "ANTO",
-   "name": "Direxion Daily Anthropic Bull 2"
-  },
-  {
    "symbol": "ANUU",
    "name": "Leverage Shares 2X Long Anthrop"
+  },
+  {
+   "symbol": "ANTO",
+   "name": "Direxion Daily Anthropic Bull 2"
   }
  ],
  "yf_ANT_info": {
   "longName": "Anthropic, PBC",
-  "marketCap": "1984946503680",
-  "currentPrice": "148.5",
-  "regularMarketPrice": "148.5",
+  "marketCap": "1854418583552",
+  "currentPrice": "138.7348",
+  "regularMarketPrice": "138.7348",
   "quoteType": "EQUITY",
   "exchange": "NMS",
   "recommendationKey": "strong_buy",
@@ -430,14 +430,14 @@
   "firstTradeDateMilliseconds": "1795098600000"
  },
  "yf_ANT_hist": {
-  "daily_rows": 22,
-  "m5_rows": 390,
+  "daily_rows": 23,
+  "m5_rows": 338,
   "last": [
-   129.22,
    131.4,
    137.5,
    155.07,
-   NaN
+   148.5,
+   138.71
   ]
  },
  "yf_ANT_earn": {
