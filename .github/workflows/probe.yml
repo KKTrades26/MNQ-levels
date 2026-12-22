@@ -5,6 +5,7 @@ on:
     paths:
       - "engine/probe.py"
       - "engine/sample_ttwo.py"
+      - "engine/probe_worker.py"
       - ".github/workflows/probe.yml"
   workflow_dispatch:
 
@@ -24,6 +25,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
+      - run: python engine/probe_worker.py
       - run: python engine/sample_ttwo.py
       - run: python engine/probe.py
       - name: Save results
