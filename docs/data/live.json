@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 13:33",
+ "updated_et": "2026-12-22 14:29",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,16 +33,37 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 117 pts (27,578 to 27,695), net -2 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 223 pts (27,578 to 27,801), net +64 pts.",
    "live": true,
    "open": 27686.5,
-   "high": 27695.0,
+   "high": 27801.0,
    "low": 27577.75,
-   "close": 27684.5
+   "close": 27751.0
   }
  ],
  "headlines": [
+  {
+   "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "ts": 1797966867.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "ts": 1797965343.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797964849.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
    "source": "CNBC",
@@ -79,20 +100,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-   "ts": 1797961545.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797961470.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
@@ -104,13 +111,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
    "ts": 1797957600.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "ts": 1797957152.0,
    "sentiment": "neutral"
   }
  ],
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 13:23"
+ "last_bar_et": "2026-12-22 14:19"
 }
