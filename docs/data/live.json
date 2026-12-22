@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-21 20:37",
+ "updated_et": "2026-12-21 21:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 192 pts (28,092 to 28,283), net -8 pts. Reached Call Wall, King.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 192 pts (28,092 to 28,283), net +18 pts. Reached Call Wall, King.",
    "live": true,
    "open": 28168.0,
    "high": 28283.0,
    "low": 28091.5,
-   "close": 28159.5
+   "close": 28185.5
   }
  ],
  "headlines": [
@@ -17,88 +17,103 @@
    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "ts": 1797899525.0
+   "ts": 1797899525.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "ts": 1797895501.0
+   "ts": 1797895501.0,
+   "sentiment": "neutral"
   },
   {
    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "ts": 1797895500.0
+   "ts": 1797895500.0,
+   "sentiment": "neutral"
   },
   {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "ts": 1797890891.0
+   "ts": 1797890891.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "ts": 1797890820.0
+   "ts": 1797890820.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "ts": 1797888600.0
+   "ts": 1797888600.0,
+   "sentiment": "neutral"
   },
   {
    "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "ts": 1797887237.0
+   "ts": 1797887237.0,
+   "sentiment": "neutral"
   },
   {
    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "ts": 1797887084.0
+   "ts": 1797887084.0,
+   "sentiment": "neutral"
   },
   {
    "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
    "source": "CNBC",
    "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-   "ts": 1797883425.0
+   "ts": 1797883425.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-   "ts": 1797882732.0
+   "ts": 1797882732.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
   {
    "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMPView image",
    "link": "https://www.trumpstruth.org/statuses/44036",
-   "ts": 1797892085.0
+   "ts": 1797892085.0,
+   "sentiment": "neutral"
   },
   {
-   "text": "View image",
-   "link": "https://www.trumpstruth.org/statuses/44032",
-   "ts": 1797892070.0
+   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
+   "link": "https://www.trumpstruth.org/statuses/44031",
+   "ts": 1797870619.0,
+   "sentiment": "neutral"
   },
   {
-   "text": "View image",
-   "link": "https://www.trumpstruth.org/statuses/44033",
-   "ts": 1797892063.0
+   "text": "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a \u201cHope Certificate\u201d by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN regardless of the Demo",
+   "link": "https://www.trumpstruth.org/statuses/44030",
+   "ts": 1797863445.0,
+   "sentiment": "bearish"
   },
   {
-   "text": "View image",
-   "link": "https://www.trumpstruth.org/statuses/44034",
-   "ts": 1797892057.0
+   "text": "Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT",
+   "link": "https://www.trumpstruth.org/statuses/44029",
+   "ts": 1797829934.0,
+   "sentiment": "neutral"
   },
   {
-   "text": "View image",
-   "link": "https://www.trumpstruth.org/statuses/44035",
-   "ts": 1797892048.0
+   "text": "Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https://justthenews.com/government/congress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records",
+   "link": "https://www.trumpstruth.org/statuses/44026",
+   "ts": 1797828075.0,
+   "sentiment": "neutral"
   }
  ],
  "big_move": {
@@ -108,8 +123,9 @@
  },
  "ok": {
   "prices": true,
+  "score": true,
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 20:27"
+ "last_bar_et": "2026-12-21 21:00"
 }

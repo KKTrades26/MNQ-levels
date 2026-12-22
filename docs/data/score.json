@@ -1,0 +1,115 @@
+{
+ "updated_et": "2026-12-21 21:00",
+ "thresholds": {
+  "touch": 10,
+  "hold": 30,
+  "break": 15
+ },
+ "windows": [
+  {
+   "start": "2026-12-21 16:00",
+   "end": "2026-12-21 21:00",
+   "closed": false,
+   "levels": [
+    {
+     "name": "Call Wall",
+     "mnq": 28268.31,
+     "status": "Held",
+     "touches": 1
+    },
+    {
+     "name": "Call Wall 2",
+     "mnq": 28476.16,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 3",
+     "mnq": 29099.73,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 4",
+     "mnq": 28684.02,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall",
+     "mnq": 27021.18,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 2",
+     "mnq": 28060.45,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 3",
+     "mnq": 27436.89,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 4",
+     "mnq": 27852.6,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "King",
+     "mnq": 28268.31,
+     "status": "Held",
+     "touches": 1
+    },
+    {
+     "name": "G-Flip",
+     "mnq": 28061.65,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Charm",
+     "mnq": 27436.89,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "VEX",
+     "mnq": 29099.73,
+     "status": "Not touched",
+     "touches": 0
+    }
+   ],
+   "baseline_held": 20,
+   "baseline_broke": 7
+  }
+ ],
+ "by_type": {
+  "Call Wall": {
+   "touched": 1,
+   "held": 1,
+   "broke": 0,
+   "hold_rate": 100
+  },
+  "King": {
+   "touched": 1,
+   "held": 1,
+   "broke": 0,
+   "hold_rate": 100
+  }
+ },
+ "total": {
+  "touched": 2,
+  "held": 2,
+  "broke": 0,
+  "hold_rate": 100
+ },
+ "baseline_hold_rate": 74,
+ "baseline_decided": 27,
+ "decided": 2,
+ "first_start": "2026-12-21 16:00"
+}
