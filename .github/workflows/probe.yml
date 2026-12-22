@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "engine/probe.py"
+      - "engine/sample_ttwo.py"
       - ".github/workflows/probe.yml"
   workflow_dispatch:
 
