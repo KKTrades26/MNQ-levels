@@ -65,6 +65,15 @@ if b: R["stockanalysis_qqq"]["has_NVDA"] = b"NVDA" in b
 b = fetch("nasdaq_api_ndx", "https://api.nasdaq.com/api/quote/list-type/nasdaq100", headers={"Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}, maxlen=300)
 if b: holdings_json("nasdaq_api_ndx", b)
 
+def inv_top():
+    j = json.loads(fetch("invesco_full", inv, maxlen=10))
+    rows = j["holdings"]
+    top = [(r["ticker"], round(r["percentageOfTotalNetAssets"], 3)) for r in rows[:15]]
+    return {"effectiveBusinessDate": j["effectiveBusinessDate"], "n": len(rows), "top15": top,
+            "sum_all": round(sum(r["percentageOfTotalNetAssets"] for r in rows), 2),
+            "non_stock": [(r["ticker"], r["securityTypeName"], round(r["percentageOfTotalNetAssets"], 3)) for r in rows if r["securityTypeName"] != "Common Stock"][:6]}
+step("invesco_top", inv_top)
+
 # ---------------- yfinance
 try:
     import yfinance as yf
@@ -89,6 +98,9 @@ try:
     step("yf_hist_TTWO_max", lambda: {"rows": len(yf.Ticker("TTWO").history(period="max", interval="1wk"))})
     step("yf_search_take_two", lambda: [{"symbol": q.get("symbol"), "name": q.get("shortname")} for q in yf.Search("take two", max_results=5).quotes])
     step("yf_search_anthropic", lambda: [{"symbol": q.get("symbol"), "name": q.get("shortname")} for q in yf.Search("anthropic", max_results=5).quotes])
+    step("yf_ANT_info", lambda: {k: str(yf.Ticker("ANT").info.get(k))[:100] for k in ["longName", "marketCap", "currentPrice", "regularMarketPrice", "quoteType", "exchange", "recommendationKey", "numberOfAnalystOpinions", "targetMeanPrice", "firstTradeDateMilliseconds"]})
+    step("yf_ANT_hist", lambda: {"daily_rows": len(yf.Ticker("ANT").history(period="1y", interval="1d")), "m5_rows": len(yf.Ticker("ANT").history(period="5d", interval="5m")), "last": yf.Ticker("ANT").history(period="5d", interval="1d")["Close"].round(2).tolist()})
+    step("yf_ANT_earn", lambda: yf.Ticker("ANT").get_earnings_dates(limit=4).reset_index().astype(str).to_dict("records"))
 except Exception as e:
     R["yfinance"] = {"error": str(e)[:300]}
 
