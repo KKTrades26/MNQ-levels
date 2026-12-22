@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-21 18:30",
+ "updated_et": "2026-12-21 19:02",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 127 pts (28,156 to 28,283), net +92 pts. Reached Call Wall, King.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 127 pts (28,156 to 28,283), net +60 pts. Reached Call Wall, King.",
    "live": true,
    "open": 28168.0,
    "high": 28283.0,
    "low": 28155.75,
-   "close": 28260.5
+   "close": 28228.5
   }
  ],
  "headlines": [
@@ -62,16 +62,16 @@
    "ts": 1797883425.0
   },
   {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "ts": 1797883200.0
-  },
-  {
    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
    "ts": 1797882732.0
+  },
+  {
+   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "ts": 1797878708.0
   }
  ],
  "trump": [
@@ -111,5 +111,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 18:20"
+ "last_bar_et": "2026-12-21 18:52"
 }
