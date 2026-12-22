@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 11:15",
+ "updated_et": "2026-12-22 12:08",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,20 +24,62 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 196 pts (27,666 to 27,862), net -119 pts.",
+   "text": "Sellers pushed price down and kept it there. Range 234 pts (27,628 to 27,862), net -160 pts.",
    "live": true,
    "open": 27859.0,
    "high": 27862.0,
-   "low": 27665.75,
-   "close": 27740.25
+   "low": 27627.5,
+   "close": 27698.75
   }
  ],
  "headlines": [
   {
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "ts": 1797958975.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "ts": 1797958171.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
-   "ts": 1797955898.0,
+   "ts": 1797958010.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Cybersecurity is turning into the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+   "ts": 1797957600.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "ts": 1797957152.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797957011.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "ts": 1797956700.0,
    "sentiment": "neutral"
   },
   {
@@ -45,13 +87,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
    "ts": 1797955800.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797955170.0,
    "sentiment": "neutral"
   },
   {
@@ -67,44 +102,15 @@
    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
    "ts": 1797951590.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "ts": 1797951398.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "ts": 1797950700.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
-   "ts": 1797948000.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "ts": 1797944080.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "ts": 1797943012.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
+   "link": "https://www.trumpstruth.org/statuses/44038",
+   "ts": 1797957879.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https://justthenews.com/accountability/watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
    "link": "https://www.trumpstruth.org/statuses/44037",
@@ -128,20 +134,13 @@
    "link": "https://www.trumpstruth.org/statuses/44030",
    "ts": 1797863445.0,
    "sentiment": "bearish"
-  },
-  {
-   "text": "Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT",
-   "link": "https://www.trumpstruth.org/statuses/44029",
-   "ts": 1797829934.0,
-   "sentiment": "neutral"
   }
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
   "points": 118.0,
   "possible": [
-   "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
+   "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote"
   ]
  },
  "ok": {
@@ -150,5 +149,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 11:05"
+ "last_bar_et": "2026-12-22 11:58"
 }
