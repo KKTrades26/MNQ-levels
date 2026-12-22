@@ -9,7 +9,7 @@
  "why": [
   "Gamma is positive and price is 123 pts above the gamma flip.",
   "Last 5 sessions: +8.5%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 17.0 (-2.2% on the day), steady."
+  "VIX is 17.6 (+3.5% on the day), steady."
  ],
  "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -30,8 +30,8 @@
   "regime": "Positive gamma",
   "net_gex_billion": 2.75,
   "vix": {
-   "level": 17.0,
-   "change_pct": -2.2
+   "level": 17.6,
+   "change_pct": 3.5
   },
   "auction": "Imbalanced",
   "auction_sub": "Initiative selling \u00b7 closed below the prior range",

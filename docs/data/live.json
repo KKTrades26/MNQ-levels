@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 03:28",
+ "updated_et": "2026-12-22 04:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,20 +14,27 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 56 pts (27,892 to 27,948), net -1 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 76 pts (27,872 to 27,948), net -8 pts.",
    "live": true,
    "open": 27933.25,
    "high": 27947.5,
-   "low": 27892.0,
-   "close": 27932.5
+   "low": 27872.0,
+   "close": 27925.75
   }
  ],
  "headlines": [
   {
-   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "ts": 1797928967.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797927390.0,
+   "ts": 1797928786.0,
    "sentiment": "bearish"
   },
   {
@@ -85,13 +92,6 @@
    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
    "ts": 1797890820.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "ts": 1797888600.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 03:18"
+ "last_bar_et": "2026-12-22 04:10"
 }
