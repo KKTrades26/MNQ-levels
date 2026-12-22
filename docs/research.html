@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0e14">
+<title>Stock research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.stack{display:flex;flex-direction:column;gap:24px}
+.bl{color:#00c853}.br{color:#b266ff}.nu{color:#8b93a7}
+.t{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.t th{text-align:left;font-size:12px;color:#8b93a7;font-weight:600;padding:6px 8px;border-bottom:1px solid #1e2533}
+.t td{padding:10px 8px;border-bottom:1px solid #1e2533;vertical-align:top}
+.t tr.next td{background:#161c28}
+.sm{font-size:12px;color:#8b93a7;line-height:1.5}
+.pl{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;border:1px solid #232a38}
+.pl.bullish{color:#00c853;border-color:#0b4d27}.pl.bearish{color:#b266ff;border-color:#4a2a70}.pl.neutral{color:#8b93a7}
+.ds{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.scroll{overflow-x:auto}
+.tiles .tile{flex:1 1 22%;min-width:200px}
+@media(max-width:600px){.hide{display:none}}
+.sr{position:relative;flex:1 1 320px}
+.sr input{width:100%;box-sizing:border-box;background:#12161f;border:1px solid #232a38;border-radius:12px;padding:12px 14px;font-size:16px;color:#e6e9ef;font-family:inherit}
+.dd{position:absolute;left:0;right:0;top:100%;margin-top:4px;background:#12161f;border:1px solid #232a38;border-radius:12px;z-index:5;overflow:hidden}
+.dd div{padding:10px 14px;cursor:pointer;font-size:14px}.dd div:hover{background:#1a2030}
+.pill{background:#151a24;border:1px solid #232a38;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#aab2c5;cursor:pointer;font-family:inherit}
+.pill.on{background:#1a2030;border-color:#3a4358;color:#e6e9ef}
+canvas{display:block;width:100%;touch-action:none;cursor:crosshair}
+.bar{height:10px;border-radius:5px;display:flex;overflow:hidden;background:#1a2030}
+.vb{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#151a24;color:#8b93a7;border:1px solid #232a38;margin:0 6px 6px 0}
+.vb.on{background:#00c853;color:#0b0e14;border-color:#00c853}.vb.on.warn{background:#ffc857;border-color:#ffc857}.vb.on.bad{background:#b266ff;border-color:#b266ff}
+.two{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}.two>.a{flex:999 1 620px;min-width:0}.two>.b{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:24px}
+</style></head><body><div class="wrap">
+<nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a href="calendar.html">Calendar</a><a href="companies.html">Company news</a><a class="on" href="research.html">Research</a></nav>
+<div class="top"><div><div class="eyebrow">LOOK UP ANY STOCK</div><h1>Stock research</h1></div><div class="chips" id="chips"><span class="chip">Loading…</span></div></div>
+<div class="stack">
+<div class="card"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="sr"><input id="q" placeholder="Search any stock or company, e.g. Take-Two, Anthropic, NVDA" autocomplete="off"><div class="dd" id="dd" style="display:none"></div></div><div id="wl" style="display:flex;gap:8px;flex-wrap:wrap"></div></div></div>
+<div id="main"></div></div></div>
+<script>
+var API='https://empty-hill-c668mnq-helper.keyaank28.workers.dev';
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var GREEN='#00c853',PURPLE='#b266ff',AMBER='#ffc857';
+function api(p){return fetch(API+p).then(function(r){return r.json()})}
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var WL=lsGet('wl',['TTWO','ANT','NVDA']),CUR=null,TF='6M',ST={},bars=[],view={n:100,off:0};
+var TFS={'1D':['1d','5m'],'5D':['5d','15m'],'1M':['1mo','60m'],'6M':['6mo','1d'],'1Y':['1y','1d'],'5Y':['5y','1wk'],'All':['max','1mo']};
+function rw(o){return o&&o.raw!=null?o.raw:(typeof o==='number'?o:null)}
+function f2(n,d){return n==null?'–':Number(n).toLocaleString('en-US',{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})}
+function big(n){if(n==null)return '–';var a=Math.abs(n);return a>=1e12?(n/1e12).toFixed(2)+'T':a>=1e9?(n/1e9).toFixed(1)+'B':a>=1e6?(n/1e6).toFixed(1)+'M':f2(n,0)}
+var BULL=['rally','surge','soar','jump','gain','rise','beat','beats','record','upgrade','upgrades','strong','growth','boost','win','wins','approval','buy'];
+var BEAR=['fall','falls','drop','drops','plunge','slump','slide','tumble','miss','misses','cut','cuts','downgrade','downgrades','weak','lawsuit','probe','recall','warn','warns','sinks','sink','layoffs','ban','fine','risk','delay'];
+function tag(t){var w=' '+t.toLowerCase().replace(/[^a-z0-9 ]/g,' ')+' ',b=0,r=0;BULL.forEach(function(x){if(w.indexOf(' '+x+' ')>-1)b++});BEAR.forEach(function(x){if(w.indexOf(' '+x+' ')>-1)r++});return b>r?'bullish':r>b?'bearish':'neutral'}
+function renderWL(){$('wl').innerHTML=WL.map(function(s){return '<span class="pill'+(s===CUR?' on':'')+'" data-s="'+esc(s)+'">'+esc(s)+' <span data-x="'+esc(s)+'" style="opacity:.5;margin-left:4px">&times;</span></span>'}).join('')}
+$('wl').addEventListener('click',function(e){var x=e.target.getAttribute('data-x');if(x){WL=WL.filter(function(s){return s!==x});lsSet('wl',WL);renderWL();return}var p=e.target.closest('[data-s]');if(p)pick(p.getAttribute('data-s'))});
+var dt;$('q').addEventListener('input',function(){clearTimeout(dt);var v=this.value.trim();if(v.length<2){$('dd').style.display='none';return}dt=setTimeout(function(){api('/search?q='+encodeURIComponent(v)).then(function(j){var q=(j.quotes||[]).filter(function(x){return x.quoteType==='EQUITY'||x.quoteType==='ETF'});$('dd').innerHTML=q.map(function(x){return '<div data-s="'+esc(x.symbol)+'"><b>'+esc(x.symbol)+'</b> &middot; '+esc(x.shortname||x.longname||'')+' <span class="nu">'+esc(x.exchDisp||'')+'</span></div>'}).join('')||'<div class="nu">No match</div>';$('dd').style.display='block'}).catch(function(){})},250)});
+$('q').addEventListener('keydown',function(e){if(e.key==='Enter'){var f=$('dd').querySelector('[data-s]');if(f)pick(f.getAttribute('data-s'))}});
+$('dd').addEventListener('click',function(e){var p=e.target.closest('[data-s]');if(p)pick(p.getAttribute('data-s'))});
+document.addEventListener('click',function(e){if(!e.target.closest('.sr'))$('dd').style.display='none'});
+function pick(s){$('dd').style.display='none';$('q').value='';if(WL.indexOf(s)<0){WL.push(s);lsSet('wl',WL)}load(s)}
+
+function load(sym){
+  CUR=sym;renderWL();ST={};TF='6M';
+  $('main').innerHTML='<div class="card"><div class="sm">Loading '+esc(sym)+'…</div></div>';
+  Promise.all([api('/summary?s='+sym).catch(function(){return {}}),api('/chart?s='+sym+'&range=1y&interval=1d').catch(function(){return {}}),api('/news?s='+sym).catch(function(){return {}}),fetch('data/companies.json').then(function(r){return r.json()}).catch(function(){return null})]).then(function(r){
+    var qs=r[0].quoteSummary&&r[0].quoteSummary.result&&r[0].quoteSummary.result[0]||{};
+    var ch=r[1].chart&&r[1].chart.result&&r[1].chart.result[0];
+    if(!ch){$('main').innerHTML='<div class="card"><div class="sm">Could not load '+esc(sym)+'. Try another one.</div></div>';return}
+    var daily=parse(ch);ST={sym:sym,qs:qs,daily:daily,meta:ch.meta,news:(r[2].news||[]),co:r[3]};
+    draw();setTF('6M',true)}).catch(function(e){$('main').innerHTML='<div class="card"><div class="sm">Something failed: '+esc(e)+'</div></div>'})}
+function parse(ch){var t=ch.timestamp||[],q=ch.indicators.quote[0],o=[];for(var i=0;i<t.length;i++){if(q.close[i]!=null&&q.open[i]!=null)o.push({t:t[i]*1000,o:q.open[i],h:q.high[i],l:q.low[i],c:q.close[i]})}return o}
+function sma(a,n){if(a.length<n)return null;var s=0;for(var i=a.length-n;i<a.length;i++)s+=a[i].c;return s/n}
+function rsi(a){if(a.length<16)return null;var g=0,l=0;for(var i=a.length-14;i<a.length;i++){var d=a[i].c-a[i-1].c;if(d>0)g+=d;else l-=d}return l===0?100:100-100/(1+g/l)}
+function verdict(){
+  var qs=ST.qs,fd=qs.financialData||{},px=ST.meta.regularMarketPrice,d=ST.daily,mean=rw(fd.recommendationMean),tgt=rw(fd.targetMeanPrice),n=rw(fd.numberOfAnalystOpinions)||0;
+  var s50=sma(d,50),s200=sma(d,200),rs=rsi(d),up=tgt?(tgt/px-1)*100:null,L=[],v,why;
+  if(mean==null||n<3){return {v:'NONE',why:'Not enough analysts cover this stock, so there is no simple read.',L:['⚠️ Fewer than 3 analysts']}}
+  var A=mean<=2.0?'strong':mean<=2.6?'good':mean<=3.4?'mixed':'weak';
+  L.push((A==='strong'||A==='good'?'✅':A==='mixed'?'⚠️':'❌')+' Analysts: '+(fd.recommendationKey||'').replace('_',' ')+' (mean '+mean.toFixed(1)+' of 5, '+n+' analysts)');
+  if(up!=null)L.push((up>=10?'✅':up>=0?'⚠️':'❌')+' Price is '+Math.abs(up).toFixed(0)+'% '+(up>=0?'below':'above')+' the average target');
+  if(rs!=null)L.push((rs<=35?'✅ RSI '+rs.toFixed(0)+' = pushed down hard (bounce zone)':rs>=70?'⚠️ RSI '+rs.toFixed(0)+' = overheated':'⚠️ RSI '+rs.toFixed(0)+' = normal'));
+  if(s50&&s200)L.push((px>s50&&px>s200?'✅ Above its 50-day and 200-day average = uptrend':px<s50&&px<s200?'⚠️ Below its 50-day and 200-day average = still a downtrend':'⚠️ Mixed trend (between its averages)'));
+  var ed=rw(((qs.calendarEvents||{}).earnings||{}).earningsDate&&qs.calendarEvents.earnings.earningsDate[0]);if(ed){var dd=Math.round((ed*1000-Date.now())/864e5);if(dd>=0&&dd<=14)L.push('⚠️ Earnings in '+dd+' days. Big move risk, so size small before it')}
+  var hot=rs!=null&&(rs>=70||(s50&&px>s50*1.12)),dn=s50&&px<s50;
+  if(A==='weak'){v=dn?'SELL':'HOLD';why=dn?'Analysts are negative and the price is falling.':'Analysts are negative but the price is holding up.'}
+  else if(A==='mixed'){v='HOLD';why='Analysts are split. No edge either way.'}
+  else if(hot){v='WAIT FOR A DIP';why='Analysts like it, but price ran hot. Let it cool off first.'}
+  else if(rs!=null&&rs<=40&&(up==null||up>=10)){v='BUY THE DIP';why='Analysts like it and it already fell. Buying in 2 or 3 smaller pieces is safer than all at once.'}
+  else if(!dn&&(up==null||up>=5)){v='BUY NOW';why='Analysts like it and the trend is up.'}
+  else if(dn){v='WAIT FOR A DIP';why='Analysts like it but it is still falling. Wait for it to settle.'}
+  else{v='HOLD';why='Little upside left to the analysts\' target.'}
+  return {v:v,why:why,L:L}}
+var VB=['BUY NOW','BUY THE DIP','WAIT FOR A DIP','HOLD','SELL'];
+function draw(){
+  var qs=ST.qs,pr=qs.price||{},sd=qs.summaryDetail||{},fd=qs.financialData||{},ks=qs.defaultKeyStatistics||{},ap=qs.assetProfile||{},m=ST.meta;
+  var px=m.regularMarketPrice,prev=m.chartPreviousClose||m.previousClose,chg=px-prev,pc=chg/prev*100,cl=chg>=0?'bl':'br';
+  var name=pr.longName||pr.shortName||m.longName||m.shortName||ST.sym;
+  var V=verdict(),tr=((qs.recommendationTrend||{}).trend||[])[0]||{},tot=(tr.strongBuy||0)+(tr.buy||0)+(tr.hold||0)+(tr.sell||0)+(tr.strongSell||0);
+  var tg=rw(fd.targetMeanPrice),tl=rw(fd.targetLowPrice),th=rw(fd.targetHighPrice);
+  var h='<div class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end"><div><div style="font-size:28px;font-weight:700">'+esc(name)+'</div><div class="sm">'+esc(ST.sym)+' &middot; '+esc(m.fullExchangeName||m.exchangeName||'')+(ap.sector?' &middot; '+esc(ap.sector):'')+'</div><div style="margin-top:8px;display:flex;gap:14px;align-items:baseline"><span style="font-size:38px;font-weight:700">$'+f2(px)+'</span><b class="'+cl+'" style="font-size:18px">'+(chg>=0?'+':'')+f2(chg)+' ('+(pc>=0?'+':'')+f2(pc)+'%)</b><span class="sm">delayed a few minutes</span></div></div></div></div>';
+  h+='<div class="two"><div class="a stack"><div class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px"><div id="tfs" style="display:flex;gap:8px;flex-wrap:wrap">'+Object.keys(TFS).map(function(k){return '<button class="pill" data-tf="'+k+'">'+k+'</button>'}).join('')+'</div><div style="display:flex;gap:8px;align-items:center"><span class="sm">Scroll to zoom · drag to move</span><button class="pill" id="zo">−</button><button class="pill" id="zi">+</button><button class="pill" id="zr">Reset</button></div></div><div id="lg" class="sm" style="margin:10px 0;min-height:18px"></div><canvas id="cv" height="380"></canvas><div class="sm" style="margin-top:8px">Candles · view only, no drawing tools</div></div>';
+  // earnings
+  var ce=(qs.calendarEvents||{}).earnings||{},nd=ce.earningsDate&&ce.earningsDate[0],eh=((qs.earningsHistory||{}).history||[]).slice().reverse();
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Earnings</h2></div>';
+  h+=nd?'<div style="font-size:16px"><b>Next:</b> '+new Date(rw(nd)*1000).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})+(rw(ce.earningsAverage)!=null?' &middot; EPS estimate '+f2(rw(ce.earningsAverage)):'')+'</div>':'<div class="sm">No next earnings date yet.</div>';
+  if(eh.length){h+='<table class="t" style="margin-top:10px"><tr><th>Quarter</th><th style="text-align:right">Estimate</th><th style="text-align:right">Actual</th><th style="text-align:right">Surprise</th></tr>'+eh.map(function(e){var a=rw(e.epsActual),b=rw(e.epsEstimate),sp=rw(e.surprisePercent),c=a==null||b==null?'':a>=b?'bl':'br';return '<tr><td>'+esc(e.quarter&&e.quarter.fmt||'')+'</td><td style="text-align:right">'+f2(b)+'</td><td style="text-align:right" class="'+c+'"><b>'+f2(a)+'</b></td><td style="text-align:right" class="'+c+'">'+(sp==null?'–':(sp>=0?'+':'')+(sp*100).toFixed(0)+'%')+'</td></tr>'}).join('')+'</table><div class="sm" style="margin-top:6px"><span class="bl">Green</span> = beat the estimate, <span class="br">purple</span> = missed.</div>'}else h+='<div class="sm" style="margin-top:6px">No past earnings reports yet (recently listed or not covered).</div>';
+  h+='</div>';
+  // news
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Important news</h2></div>'+(ST.news.length?ST.news.slice(0,8).map(function(n){var t=tag(n.title||'');return '<div style="padding:10px 0;border-bottom:1px solid #1e2533"><span class="pl '+t+'">'+t.toUpperCase()+'</span> <a href="'+esc(n.link)+'" target="_blank" rel="noopener" style="color:#e6e9ef"><b>'+esc(n.title)+'</b></a><div class="sm">'+esc(n.publisher||'')+(n.providerPublishTime?' &middot; '+new Date(n.providerPublishTime*1000).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'')+'</div></div>'}).join(''):'<div class="sm">No recent news.</div>')+'<div class="sm" style="margin-top:8px">Tags come from the words in the headline, not AI.</div></div></div>';
+  // right column
+  h+='<div class="b"><div class="card" style="border-color:#5c4515"><div class="head"><h2 style="margin:0;font-size:18px">What to do</h2><span class="sm">simple rules, not advice</span></div><div>'+VB.map(function(x){var on=x===V.v;return '<span class="vb'+(on?' on'+(x==='WAIT FOR A DIP'||x==='HOLD'?' warn':x==='SELL'?' bad':''):'')+'">'+x+'</span>'}).join('')+'</div><div style="font-size:15px;line-height:1.55;margin:6px 0"><b>'+(V.v==='NONE'?'No read.':V.v.charAt(0)+V.v.slice(1).toLowerCase()+'.')+'</b> '+esc(V.why)+'</div><div class="sm" style="display:flex;flex-direction:column;gap:5px;font-size:13px;color:#aab2c5">'+V.L.map(function(x){return '<div>'+esc(x)+'</div>'}).join('')+'</div><div class="sm" style="margin-top:8px">How it decides: analysts + gap to target + trend + RSI. A checklist, not a prediction.</div></div>';
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Analyst opinion</h2><span class="sm">'+(rw(fd.numberOfAnalystOpinions)||0)+' analysts</span></div>'+(tot?'<div style="text-align:center;font-size:24px;font-weight:700;color:'+GREEN+';margin:4px 0 10px">'+esc(String(fd.recommendationKey||'').replace('_',' ').replace(/\b\w/g,function(c){return c.toUpperCase()}))+'</div><div class="bar">'+[['strongBuy','#00c853'],['buy','#69d98e'],['hold','#5a6378'],['sell','#ff9800'],['strongSell','#ff6b6b']].map(function(k){return '<div style="width:'+((tr[k[0]]||0)/tot*100)+'%;background:'+k[1]+'"></div>'}).join('')+'</div><div class="sm" style="display:flex;justify-content:space-between;margin:6px 0 12px"><span>Strong buy '+(tr.strongBuy||0)+'</span><span>Buy '+(tr.buy||0)+'</span><span>Hold '+(tr.hold||0)+'</span><span>Sell '+((tr.sell||0)+(tr.strongSell||0))+'</span></div>':'<div class="sm">No analyst ratings.</div>');
+  if(tl!=null&&th!=null&&th>tl){var pos=function(v){return Math.max(0,Math.min(100,(v-tl)/(th-tl)*100))};h+='<div class="sm" style="font-weight:600;letter-spacing:.06em">PRICE TARGET (12 MONTHS)</div><div style="position:relative;height:44px;margin-top:8px"><div style="position:absolute;left:0;right:0;top:20px;height:4px;background:#1a2030;border-radius:2px"></div><div style="position:absolute;left:'+pos(tg)+'%;top:14px;width:3px;height:16px;background:'+AMBER+'"></div><div style="position:absolute;left:'+pos(px)+'%;top:8px;width:2px;height:28px;background:#e6e9ef"></div></div><div class="sm" style="display:flex;justify-content:space-between"><span>Low '+f2(tl,0)+'</span><span style="color:'+AMBER+'">Avg '+f2(tg,0)+'</span><span>High '+f2(th,0)+'</span></div><div class="sm" style="margin-top:4px">White line = price now ('+f2(px,0)+')</div>'}
+  h+='</div>';
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Key numbers</h2></div><table class="t">'+[['Market cap',big(rw(pr.marketCap)||rw(sd.marketCap))],['P/E (forward)',f2(rw(sd.forwardPE))],['52-week high',f2(rw(sd.fiftyTwoWeekHigh))],['52-week low',f2(rw(sd.fiftyTwoWeekLow))],['Beta',f2(rw(sd.beta))],['Dividend yield',rw(sd.dividendYield)?(rw(sd.dividendYield)*100).toFixed(2)+'%':'None'],['Short % of float',rw(ks.shortPercentOfFloat)!=null?(rw(ks.shortPercentOfFloat)*100).toFixed(1)+'%':'–']].map(function(r){return '<tr><td>'+r[0]+'</td><td style="text-align:right"><b>'+r[1]+'</b></td></tr>'}).join('')+'</table></div>';
+  var co=ST.co&&ST.co.tiles&&ST.co.tiles.filter(function(t){return t.ticker===ST.sym})[0];
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Effect on MNQ</h2></div><div style="font-size:14px;line-height:1.55">'+(co?'<b>'+esc(co.ticker)+'</b> is '+co.weight.toFixed(1)+'% of the Nasdaq-100 fund. A 1% move in it is about <b>'+(co.weight/100*ST.co.mnq_price/100).toFixed(1)+' MNQ points</b>. Today it is moving MNQ <b class="'+(co.pts>=0?'bl':'br')+'">'+(co.pts>=0?'+':'')+co.pts.toFixed(0)+' pts</b>.':'Not one of the 8 biggest Nasdaq-100 stocks, so it has only a small direct pull on MNQ. Its earnings can still move the sector.')+'</div></div>';
+  if(ap.longBusinessSummary)h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">What they do</h2></div><div class="sm" style="font-size:13px;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden">'+esc(ap.longBusinessSummary)+'</div></div>';
+  h+='</div></div>';
+  $('main').innerHTML=h;
+  $('tfs').addEventListener('click',function(e){var k=e.target.getAttribute('data-tf');if(k)setTF(k)});
+  $('zi').onclick=function(){zoom(.7,.5)};$('zo').onclick=function(){zoom(1.4,.5)};$('zr').onclick=function(){setTF(TF,true)};
+  bindCanvas()}
+function setTF(k,force){
+  TF=k;var bs=document.querySelectorAll('[data-tf]');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('on',bs[i].getAttribute('data-tf')===k);
+  var go=function(b){bars=b;var n=b.length;view.n=Math.min(n,k==='1D'?n:k==='6M'?Math.min(n,126):n);view.off=n-view.n;paint()};
+  if(ST['tf'+k])return go(ST['tf'+k]);
+  var c=TFS[k];api('/chart?s='+ST.sym+'&range='+c[0]+'&interval='+c[1]).then(function(j){var r=j.chart&&j.chart.result&&j.chart.result[0];if(!r)return;ST['tf'+k]=parse(r);if(TF===k)go(ST['tf'+k])})}
+var hov=null;
+function paint(){
+  var cv=$('cv');if(!cv||!bars.length)return;var dpr=window.devicePixelRatio||1,W=cv.clientWidth,H=380;cv.width=W*dpr;cv.height=H*dpr;
+  var g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  var n=view.n,off=Math.max(0,Math.min(bars.length-n,Math.round(view.off)));view.off=off;var vis=bars.slice(off,off+n),R=64,B=24,pw=W-R,ph=H-B;
+  var hi=-1e18,lo=1e18;vis.forEach(function(b){if(b.h>hi)hi=b.h;if(b.l<lo)lo=b.l});var pd=(hi-lo)*.06||1;hi+=pd;lo-=pd;
+  var Y=function(v){return 6+(hi-v)/(hi-lo)*(ph-6)},st=pw/vis.length,bw=Math.max(1,st*.64);
+  g.font='12px Inter,sans-serif';g.textAlign='left';
+  for(var i=0;i<5;i++){var v=lo+(hi-lo)*i/4,y=Y(v);g.strokeStyle='#1e2533';g.beginPath();g.moveTo(0,y);g.lineTo(pw,y);g.stroke();g.fillStyle='#8b93a7';g.fillText(v.toFixed(v>100?0:2),pw+6,y+4)}
+  vis.forEach(function(b,i){var x=st*(i+.5),c=b.c>=b.o?GREEN:PURPLE;g.strokeStyle=c;g.fillStyle=c;g.beginPath();g.moveTo(x,Y(b.h));g.lineTo(x,Y(b.l));g.stroke();var t=Y(Math.max(b.o,b.c)),hh=Math.max(1,Math.abs(Y(b.o)-Y(b.c)));g.fillRect(x-bw/2,t,bw,hh)});
+  g.fillStyle='#8b93a7';g.textAlign='center';var intr=(TF==='1D'||TF==='5D'||TF==='1M');
+  for(var k=0;k<5;k++){var ix=Math.floor(vis.length*(k+.5)/5),d=new Date(vis[ix].t);g.fillText(intr?d.toLocaleString('en-US',{month:'short',day:'numeric',hour:TF==='1D'?'numeric':undefined,minute:TF==='1D'?'2-digit':undefined}):d.toLocaleDateString('en-US',{month:'short',year:TF==='5Y'||TF==='All'||TF==='1Y'?'2-digit':undefined,day:TF==='5Y'||TF==='All'?undefined:'numeric'}),st*(ix+.5),H-6)}
+  var last=bars[bars.length-1].c,yl=Y(last);if(yl>0&&yl<ph){g.strokeStyle=AMBER;g.setLineDash([4,4]);g.beginPath();g.moveTo(0,yl);g.lineTo(pw,yl);g.stroke();g.setLineDash([]);g.fillStyle=AMBER;g.fillRect(pw+2,yl-9,58,18);g.fillStyle='#0b0e14';g.textAlign='center';g.fillText(last.toFixed(2),pw+31,yl+4)}
+  if(hov!=null&&hov>=0&&hov<vis.length){var hx=st*(hov+.5);g.strokeStyle='#3a4358';g.beginPath();g.moveTo(hx,0);g.lineTo(hx,ph);g.stroke();var b=vis[hov];$('lg').innerHTML='O <b>'+b.o.toFixed(2)+'</b> &nbsp;H <b>'+b.h.toFixed(2)+'</b> &nbsp;L <b>'+b.l.toFixed(2)+'</b> &nbsp;C <b style="color:'+(b.c>=b.o?GREEN:PURPLE)+'">'+b.c.toFixed(2)+'</b> &nbsp;<span class="nu">'+new Date(b.t).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:intr?'numeric':undefined,minute:intr?'2-digit':undefined})+'</span>'}
+  else{var b2=vis[vis.length-1];$('lg').innerHTML='O <b>'+b2.o.toFixed(2)+'</b> &nbsp;H <b>'+b2.h.toFixed(2)+'</b> &nbsp;L <b>'+b2.l.toFixed(2)+'</b> &nbsp;C <b>'+b2.c.toFixed(2)+'</b> &nbsp;<span class="nu">'+TF+' · '+bars.length+' candles</span>'}}
+function zoom(f,anchor){var n=view.n,nn=Math.max(10,Math.min(bars.length,Math.round(n*f)));view.off=view.off+(n-nn)*anchor;view.n=nn;paint()}
+function bindCanvas(){var cv=$('cv'),drag=null,pts={};
+  cv.addEventListener('wheel',function(e){e.preventDefault();var r=cv.getBoundingClientRect();zoom(e.deltaY<0?.85:1.18,Math.max(0,Math.min(1,(e.clientX-r.left)/(r.width-64))))},{passive:false});
+  cv.addEventListener('pointerdown',function(e){cv.setPointerCapture(e.pointerId);pts[e.pointerId]=e.clientX;drag={x:e.clientX,off:view.off}});
+  cv.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect(),st=(r.width-64)/view.n;hov=Math.floor((e.clientX-r.left)/st);if(drag&&Object.keys(pts).length===1){view.off=drag.off-(e.clientX-drag.x)/st}paint()});
+  cv.addEventListener('pointerup',function(e){delete pts[e.pointerId];drag=null});cv.addEventListener('pointerleave',function(){hov=null;paint()});
+  window.addEventListener('resize',paint)}
+$('chips').innerHTML='<span class="chip">Free Yahoo data, delayed a few minutes</span>';renderWL();load(WL[0]||'TTWO');
+</script></body></html>
