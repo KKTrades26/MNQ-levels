@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 12:52",
+ "updated_et": "2026-12-22 13:33",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,16 +33,51 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 110 pts (27,578 to 27,688), net -62 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 117 pts (27,578 to 27,695), net -2 pts.",
    "live": true,
    "open": 27686.5,
-   "high": 27687.5,
+   "high": 27695.0,
    "low": 27577.75,
-   "close": 27625.0
+   "close": 27684.5
   }
  ],
  "headlines": [
+  {
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "ts": 1797963904.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "ts": 1797963660.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "ts": 1797963528.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "ts": 1797963000.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "What \u2018Trump accounts\u2019 can teach children about investing",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+   "ts": 1797962700.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
    "source": "CNBC",
@@ -56,41 +91,6 @@
    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "ts": 1797961470.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": 1797961311.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "ts": 1797961213.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "ts": 1797960600.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-   "ts": 1797958975.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-   "ts": 1797958171.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 12:42"
+ "last_bar_et": "2026-12-22 13:23"
 }
