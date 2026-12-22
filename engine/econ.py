@@ -12,7 +12,8 @@ D = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 ET = ZoneInfo("America/New_York")
 KEEP = ["non-farm", "nonfarm", "payroll", "cpi", "ppi", "pce", "fomc", "fed ", "powell", "jobless", "claims", "unemployment",
         "retail sales", "gdp", "ism", "jolts", "consumer confidence", "sentiment", "adp", "durable", "housing starts",
-        "existing home", "new home", "philadelphia", "empire", "interest rate", "treasury", "auction", "employment"]
+        "existing home", "new home", "philadelphia", "empire", "interest rate", "employment"]
+SKIP = ["auction", "allotted", "bid-to-cover", "machinery", "chicago", "weekly employment", "api ", "baker", "total accepted", "mom ex", "building permits", "housing starts mom"]
 LOWER_BETTER = ["unemployment", "claims", "cpi", "ppi", "pce", "price index", "inflation", "deficit"]
 WHY = [("non-farm", "Jobs report. One of the biggest movers of the month."), ("payroll", "Jobs report. One of the biggest movers of the month."),
        ("cpi", "Inflation report. Changes what people expect the Fed to do."), ("ppi", "Wholesale inflation. Can move price if it surprises."),
@@ -53,7 +54,8 @@ def fetch_tv(now):
     for e in j.get("result", []):
         t = e.get("title", "")
         imp = e.get("importance", -1)
-        if not (imp >= 1 or (imp == 0 and any(k in t.lower() for k in KEEP))):
+        tl = t.lower()
+        if any(k in tl for k in SKIP) or not (imp >= 1 or (imp == 0 and any(k in tl for k in KEEP))):
             continue
         dt = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(ET)
         out.append({"dt": dt, "title": t, "impact": "High" if imp >= 1 else "Medium",
