@@ -1,18 +1,32 @@
 {
- "updated_et": "2026-12-21 21:40",
+ "updated_et": "2026-12-21 22:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 192 pts (28,092 to 28,283), net -33 pts. Reached Call Wall, King.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 192 pts (28,092 to 28,283), net -30 pts. Reached Call Wall, King.",
    "live": true,
    "open": 28168.0,
    "high": 28283.0,
    "low": 28091.5,
-   "close": 28135.25
+   "close": 28138.0
   }
  ],
  "headlines": [
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "ts": 1797907946.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "ts": 1797907712.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "source": "CNBC",
@@ -68,20 +82,6 @@
    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
    "ts": 1797887084.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-   "ts": 1797883425.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-   "ts": 1797882732.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 21:30"
+ "last_bar_et": "2026-12-21 22:20"
 }
