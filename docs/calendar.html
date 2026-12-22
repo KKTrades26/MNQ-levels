@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0e14">
+<title>MNQ calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.stack{display:flex;flex-direction:column;gap:24px}
+.bl{color:#00c853}.br{color:#b266ff}.nu{color:#8b93a7}
+.t{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.t th{text-align:left;font-size:12px;color:#8b93a7;font-weight:600;padding:6px 8px;border-bottom:1px solid #1e2533}
+.t td{padding:10px 8px;border-bottom:1px solid #1e2533;vertical-align:top}
+.t tr.next td{background:#161c28}
+.sm{font-size:12px;color:#8b93a7;line-height:1.5}
+.pl{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;border:1px solid #232a38}
+.pl.bullish{color:#00c853;border-color:#0b4d27}.pl.bearish{color:#b266ff;border-color:#4a2a70}.pl.neutral{color:#8b93a7}
+.ds{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.hide{display:none}}
+</style></head><body><div class="wrap">
+<nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a class="on" href="calendar.html">Calendar</a><a  href="companies.html">Company news</a></nav>
+<div class="top"><div><div class="eyebrow">US REPORTS THAT MOVE MNQ</div><h1>Economic calendar</h1></div><div class="chips" id="chips"><span class="chip">Loading…</span></div></div>
+<div class="stack" id="main"></div></div>
+<script>
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+function load(f,cb,err){fetch('data/'+f+'?t='+Date.now()).then(function(r){return r.json()}).then(cb).catch(function(){$('main').innerHTML='<div class="card"><div class="sm">'+(err||'Data is not ready yet. It appears after the next update.')+'</div></div>'})}
+
+function fmtLast(r){
+  if(!r.last_n)return '<span class="sm">no saved moves yet</span>';
+  var a=r.last.reduce(function(s,x){return s+Math.abs(x)},0)/r.last.length;
+  return '<span class="sm">Last '+r.last_n+' times, first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'
+}
+function render(d){
+  var now=Date.now(),ev=d.events,next=null;
+  ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
+  $('chips').innerHTML='<span class="chip">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>';
+  var h='';
+  if(next){var m=Math.round((next.t-now)/60000),cd=m>=60?Math.floor(m/60)+'h '+(m%60)+'m':m+' min';
+    h+='<div class="card"><div class="sm">NEXT BIG ONE</div><div style="font-size:22px;font-weight:700;margin:4px 0">'+esc(next.title)+' &middot; '+esc(next.day)+' '+esc(next.time)+' ET</div><div style="font-size:15px">In <b>'+cd+'</b>. '+esc(next.why)+'</div><div style="margin-top:8px">'+fmtLast(next)+'</div></div>'}
+  var days={},order=[];ev.forEach(function(e){if(!days[e.day]){days[e.day]=[];order.push(e.day)}days[e.day].push(e)});
+  var today=new Date().toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'America/New_York'}).replace(',','');
+  order.forEach(function(k){
+    var rows=days[k].map(function(e){
+      var c=e.result==='better'?'bl':e.result==='worse'?'br':'';
+      var dot=e.impact==='High'?'#ff6b6b':'#ff9800';
+      return '<tr'+(next&&e.iso===next.iso?' class="next"':'')+'><td style="white-space:nowrap">'+esc(e.time)+'</td><td><span class="ds" style="background:'+dot+'"></span><b>'+esc(e.title)+'</b><div class="sm">'+esc(e.why)+'</div><div>'+fmtLast(e)+'</div></td><td class="'+c+'"><b>'+(e.actual?esc(e.actual):'&ndash;')+'</b></td><td>'+esc(e.forecast||'')+'</td><td class="hide">'+esc(e.previous||'')+'</td></tr>'}).join('');
+    h+='<div class="card scroll"><div class="head"><h2 style="margin:0;font-size:18px">'+esc(k)+(k===today?' &middot; today':'')+'</h2></div><table class="t"><tr><th>Time (ET)</th><th>Report</th><th>Actual</th><th>Forecast</th><th class="hide">Previous</th></tr>'+rows+'</table></div>'});
+  if(!ev.length)h+='<div class="card"><div class="sm">No big US reports in the next days.</div></div>';
+  h+='<div class="card"><div class="sm"><b>Colors:</b> <span class="bl">green</span> = better than forecast, <span class="br">purple</span> = worse. For inflation and unemployment, lower is better. Red dot = big mover, orange dot = medium. Only US reports shown, because overnight Asia and Europe events do not move MNQ much. Point moves are saved by the bot after every report, so the "last times" line fills in over the next weeks.</div></div>';
+  $('main').innerHTML=h}
+load('calendar.json',render);setInterval(function(){load('calendar.json',render)},300000);
+</script></body></html>

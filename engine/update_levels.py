@@ -172,6 +172,11 @@ def main():
         print("Live:", len(lv["sessions"]), "session blocks | headlines:", len(lv["headlines"]), "| trump:", len(lv["trump"]), "|", lv["ok"])
     except Exception as e:
         print("Live notes skipped:", e)
+    try:
+        import refresh_live
+        refresh_live.extra(data)
+    except Exception as e:
+        print("Calendar/companies skipped:", e)
     print("Wrote", os.path.abspath(OUT))
     print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
     print(data["paste_line"])

@@ -2,7 +2,7 @@
 Does NOT download options (those only change once a day). Run:  python engine/refresh_live.py"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import live, bias
+import live, bias, econ as cal, companies
 
 LEVELS = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "levels.json")
 
@@ -18,6 +18,14 @@ def main():
         print("Bias:", b["bias"], "| news ok:", b["news"]["ok"])
     except Exception as e:
         print("Bias skipped:", e)
+    extra(data)
+
+def extra(data):
+    for name, fn in (("Calendar", lambda: cal.run()), ("Companies", lambda: companies.run(data))):
+        try:
+            fn(); print(name, "ok")
+        except Exception as e:
+            print(name, "skipped:", e)
 
 if __name__ == "__main__":
     main()
