@@ -1,18 +1,24 @@
 {
- "updated_et": "2026-12-21 19:02",
+ "updated_et": "2026-12-21 20:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 127 pts (28,156 to 28,283), net +60 pts. Reached Call Wall, King.",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 192 pts (28,092 to 28,283), net -8 pts. Reached Call Wall, King.",
    "live": true,
    "open": 28168.0,
    "high": 28283.0,
-   "low": 28155.75,
-   "close": 28228.5
+   "low": 28091.5,
+   "close": 28159.5
   }
  ],
  "headlines": [
+  {
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "ts": 1797899525.0
+  },
   {
    "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
    "source": "CNBC",
@@ -66,12 +72,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
    "ts": 1797882732.0
-  },
-  {
-   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "ts": 1797878708.0
   }
  ],
  "trump": [
@@ -111,5 +111,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-21 18:52"
+ "last_bar_et": "2026-12-21 20:27"
 }
