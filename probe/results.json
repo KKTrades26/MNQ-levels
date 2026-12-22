@@ -3,7 +3,7 @@
   "status": 200,
   "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.2,
+  "secs": 0.1,
   "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
@@ -56,7 +56,7 @@
   "status": 200,
   "bytes": 27083,
   "type": "text/plain;charset=UTF-8",
-  "secs": 0.1,
+  "secs": 0.0,
   "head": "{ \"cusip\": \"QQQ\", \"effectiveDate\": \"2026-12-21\", \"effectiveBusinessDate\": \"2026-12-21\", \"totalNumberOfHoldings\": 106, \"holdings\": [ { \"ticker\": \"AAPL\", \"issuerName\": \"Apple Inc\", \"units\": 104519200, \"percentageOfTotalNetAssets\": 7.489036, \"securityTypeName\": \"Common Stock\", \"cusip\": \"037833100\", \"currency\": \"USD\", \"localCurrencyName\": \"US Dollar\", \"securityTypeCode\": \"COM\" }, { \"ticker\": \"NVDA\", \"",
   "parsed": {
    "keys": [
@@ -109,7 +109,7 @@
   "status": 200,
   "bytes": 440622,
   "type": "text/html;charset=utf-8",
-  "secs": 0.4,
+  "secs": 0.2,
   "head": "<!--\n* This file is created specifically to update\n* lang attribute in html tag and\n* data-language attribute body tag\n* based on the country and language\n* in SPA pages\n-->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head><script>\n;window.NREUM||(NREUM={});NREUM.init={session_replay:{enabled:true,block_selector:'',mask_text_selector:'*',sampling_rate:10.0,error_sampling_rate:100.0,mask_all_inputs:true,co"
  },
  "invesco_page": {
@@ -121,22 +121,22 @@
  },
  "slickcharts_nasdaq100": {
   "status": 200,
-  "bytes": 145943,
+  "bytes": 145984,
   "type": "text/html",
   "secs": 0.2,
   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"widt",
   "parsed_rows": [
    [
     "AAPL",
-    "12.22"
+    "12.16"
    ],
    [
     "MSFT",
-    "8.35"
+    "8.33"
    ],
    [
     "NVDA",
-    "7.99"
+    "7.97"
    ],
    [
     "AMZN",
@@ -144,16 +144,16 @@
    ],
    [
     "SPCX",
-    "4.94"
+    "5.03"
    ]
   ],
   "row_count": 101
  },
  "stockanalysis_qqq": {
   "status": 200,
-  "bytes": 99093,
+  "bytes": 101401,
   "type": "text/html",
-  "secs": 0.2,
+  "secs": 0.1,
   "head": "<!doctype html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\t\t<meta name=\"viewport\" content=",
   "has_NVDA": true
  },
@@ -228,9 +228,9 @@
  },
  "yf_info_TTWO": {
   "longName": "Take-Two Interactive Software, Inc.",
-  "marketCap": "39525752832",
+  "marketCap": "39724830720",
   "trailingPE": "None",
-  "forwardPE": "20.217436",
+  "forwardPE": "20.319263",
   "fiftyTwoWeekHigh": "265.94",
   "fiftyTwoWeekLow": "183.86",
   "beta": "0.823",
@@ -285,7 +285,7 @@
   }
  ],
  "yf_price_targets_TTWO": {
-  "current": "211.12663",
+  "current": "212.19",
   "high": "350.0",
   "low": "170.0",
   "mean": "290.14",
@@ -343,21 +343,21 @@
  ],
  "yf_news_TTWO": [
   {
-   "title": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
+   "title": "What Next For Unity Stock After The Jump?",
    "keys": [
     "id",
     "content"
    ]
   },
   {
-   "title": "Wall Street Analysts Believe Take-Two (TTWO) Could Rally 39.61%: Here's is How to Trade",
+   "title": "What Explains Monday's Move In Roblox Stock?",
    "keys": [
     "id",
     "content"
    ]
   },
   {
-   "title": "Roblox Soars 11% in a Week as Oppenheimer Calls Its Holiday Engagement \u201cThe Strongest Since 2019\u201d",
+   "title": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
    "keys": [
     "id",
     "content"
@@ -365,10 +365,10 @@
   }
  ],
  "yf_hist_TTWO_5m": {
-  "rows": 338
+  "rows": 390
  },
  "yf_hist_TTWO_1y": {
-  "rows": 252
+  "rows": 251
  },
  "yf_hist_TTWO_max": {
   "rows": 1550
@@ -419,9 +419,9 @@
  ],
  "yf_ANT_info": {
   "longName": "Anthropic, PBC",
-  "marketCap": "1862040027136",
-  "currentPrice": "139.305",
-  "regularMarketPrice": "139.305",
+  "marketCap": "1842591825920",
+  "currentPrice": "137.85",
+  "regularMarketPrice": "137.85",
   "quoteType": "EQUITY",
   "exchange": "NMS",
   "recommendationKey": "strong_buy",
@@ -431,13 +431,13 @@
  },
  "yf_ANT_hist": {
   "daily_rows": 23,
-  "m5_rows": 339,
+  "m5_rows": 390,
   "last": [
    131.4,
    137.5,
    155.07,
    148.5,
-   139.31
+   137.85
   ]
  },
  "yf_ANT_earn": {

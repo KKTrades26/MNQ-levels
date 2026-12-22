@@ -1,0 +1,38 @@
+{
+ "root": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 104,
+  "head": "{\"ok\":true,\"routes\":[\"/search?q=\",\"/chart?s=&range=&interval=\",\"/summary?s=\",\"/news?s=\",\"/quote?s=A,B\"]}"
+ },
+ "search": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 2141,
+  "head": "{\"explains\":[],\"count\":7,\"quotes\":[{\"exchange\":\"NMS\",\"shortname\":\"Anthropic, PBC\",\"quoteType\":\"EQUITY\",\"symbol\":\"ANT\",\"index\":\"quotes\",\"score\":1256719.0,\"typeDisp\":\"Equity\",\"longname\":\"Anthropic, PBC\",\"exchDisp\":\"NASDAQ\",\"sector\":\"Technology\",\"industry\":\"Software\u2014Application\",\"dispSecIndFlag\":true,\""
+ },
+ "quote": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 169,
+  "head": "{\"TTWO\":{\"price\":212.19,\"prev\":209.97,\"time\":1797973200},\"ANT\":{\"price\":137.85,\"prev\":148.5,\"time\":1797973201},\"NQ=F\":{\"price\":27868.5,\"prev\":28177.5,\"time\":1797976121}}"
+ },
+ "chart": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 37137,
+  "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"ANT\",\"exchangeName\":\"NMS\",\"isCMEFuture\":false,\"fullExchangeName\":\"NasdaqGS\",\"instrumentType\":\"EQUITY\",\"firstTradeDate\":1795098600,\"regularMarketTime\":1797973201,\"hasPrePostMarketData\":true,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneNa"
+ },
+ "summary": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 19711,
+  "head": "{\"quoteSummary\":{\"result\":[{\"assetProfile\":{\"address1\":\"110 West 44th Street\",\"city\":\"New York\",\"state\":\"NY\",\"zip\":\"10036\",\"country\":\"United States\",\"phone\":\"646 536 2842\",\"website\":\"https://www.take2games.com\",\"industry\":\"Electronic Gaming & Multimedia\",\"industryKey\":\"electronic-gaming-multimedia\","
+ },
+ "news": {
+  "status": 200,
+  "cors": "https://kktrades26.github.io",
+  "len": 7328,
+  "head": "{\"explains\":[],\"count\":10,\"quotes\":[],\"news\":[{\"uuid\":\"b6148a1e-8fb6-3ef1-8519-61339aed2c57\",\"title\":\"What Next For Unity Stock After The Jump?\",\"publisher\":\"Trefis\",\"link\":\"https://finance.yahoo.com/markets/stocks/articles/next-unity-stock-jump-204937591.html\",\"providerPublishTime\":1797972577,\"type"
+ }
+}

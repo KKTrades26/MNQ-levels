@@ -1,5 +1,5 @@
 {
- "n": 233,
+ "n": 245,
  "keys": [
   "id",
   "title",
@@ -261,26 +261,27 @@
    "date": "2026-12-21T16:30:00.000Z"
   },
   {
-   "id": "1001694229401",
-   "title": "5-Year TIPS Auction Allotted at High",
+   "id": "1001665475401",
+   "title": "MBA 5/1 ARM Contract Rate",
    "country": "US",
-   "indicator": "5Y TIPS Auc - HAP*",
-   "category": "bnd",
-   "period": "Dec. 22, 2026",
-   "referenceDate": "2026-12-22T00:00:00Z",
-   "referencePeriod": "22 Dec 2026",
-   "source": "Department of the Treasury",
-   "source_url": "https://www.treasurydirect.gov",
+   "indicator": "MBA 5-Yr Contract Rate\n",
+   "comment": "In the US, the MBA Weekly Mortgage Application Survey is a comprehensive overview of the nationwide mortgage market and covers all types of mortgage originators, including commercial banks, thrift institutions and mortgage banking companies. The entire market is represented by the Market Index which covers all mortgage applications during the week, whether for a purchase or to refinance. The survey covers over 75% of all US retail residential mortgage applications.",
+   "category": "hse",
+   "period": "w/o Dec. 14, 2026",
+   "referenceDate": "2026-12-18T00:00:00Z",
+   "referencePeriod": "18 Dec 2026",
+   "source": "Mortgage Bankers Association of America",
+   "source_url": "http://www.mortgagebankers.org/",
    "actual": null,
-   "previous": null,
+   "previous": 6.15,
    "forecast": null,
    "actualRaw": null,
-   "previousRaw": null,
+   "previousRaw": 6.15,
    "forecastRaw": null,
    "currency": "USD",
    "unit": "%",
    "importance": 0,
-   "date": "2026-12-22T18:00:00.000Z"
+   "date": "2026-12-23T12:00:00.000Z"
   }
  ]
 }
