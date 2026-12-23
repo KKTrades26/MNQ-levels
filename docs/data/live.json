@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 06:13",
+ "updated_et": "2026-12-23 06:57",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,20 +14,41 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -10 pts. Reached Call Wall, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -29 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.75,
    "high": 27861.75,
    "low": 27767.25,
-   "close": 27850.5
+   "close": 27831.5
   }
  ],
  "headlines": [
   {
+   "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+   "ts": 1798026720.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "ts": 1798024121.0,
+   "ts": 1798026056.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "ts": 1798024740.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "ts": 1798024560.0,
    "sentiment": "neutral"
   },
   {
@@ -38,24 +59,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "ts": 1798023180.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Treasury yields are little changed ahead of PCE inflation data",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "ts": 1798020364.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The S&P 500 would be trading at 3,290 \u2014 if you take out all Fed decision days",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "ts": 1798019940.0,
    "sentiment": "neutral"
   },
   {
@@ -84,13 +91,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
    "ts": 1797981872.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "ts": 1797979083.0,
    "sentiment": "neutral"
   }
  ],
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 06:03"
+ "last_bar_et": "2026-12-23 06:47"
 }
