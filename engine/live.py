@@ -20,9 +20,10 @@ FEEDS = [
     ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
 ]
 TRUMP_FEED = "https://trumpstruth.org/feed"
-KEYWORDS = ["fed ", "federal reserve", "powell", "rate cut", "rate hike", "inflation", "cpi", "jobs report",
+KEYWORDS = ["fed", "federal reserve", "powell", "rate cut", "rate hike", "inflation", "cpi", "jobs report",
             "payroll", "tariff", "trump", "nasdaq", "s&p", "nvidia", "apple", "microsoft", "tesla", "amazon",
-            "meta ", "alphabet", "google", "treasury", "yield", "stocks", "wall street", "ai ", "chip", "earnings",
+            "meta", "alphabet", "google", "treasury", "yield", "yields", "stocks", "wall street",
+            "ai chip", "ai chips", "chip", "chips", "earnings",
             "oil", "dollar", "recession", "shutdown", "china"]
 
 BLOCKS = [  # name, start hour offset from 18:00 ET, end offset (hours)
@@ -49,6 +50,26 @@ BULL_FIX = ["tariff relief", "tariffs paused", "pause tariffs", "tariffs lifted"
 
 
 RELIEF = re.compile(r"\b(paus|delay|lift|drop|end|suspend|scrap|cancel)\w* (the |new |all )?tariff")
+YIELD_UP = re.compile(r"\b(yield|yields|treasury)\b.{0,40}\b(rise|rises|rising|rose|jump|jumps|climb|climbs|above|high)\b")
+YIELD_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|climb|climbs)\b.{0,40}\b(yield|yields|treasury)\b")
+INFLATION_HOT = re.compile(r"\binflation\b.{0,40}\b(elevated|hot|hotter|rise|rises|rising|high|sticky|accelerat\w*)\b")
+INFLATION_HOT_REV = re.compile(r"\b(elevated|hot|hotter|sticky|high)\b.{0,20}\binflation\b")
+
+
+def keyword_hit(title, keywords=None):
+    """Word-boundary match so 'ai ' cannot tag a lifestyle story, and 'said' is not 'ai'."""
+    keywords = KEYWORDS if keywords is None else keywords
+    low = " " + re.sub(r"[^a-z0-9&+\- ]", " ", (title or "").lower()) + " "
+    for raw in keywords:
+        k = (raw or "").strip().lower()
+        if not k:
+            continue
+        if " " in k or "&" in k:
+            if f" {k} " in low or k in low:
+                return True
+        elif re.search(r"\b" + re.escape(k) + r"\b", low):
+            return True
+    return False
 
 
 def sentiment(text):
@@ -59,7 +80,26 @@ def sentiment(text):
     r = sum(1 for w in BEAR if " " + w + " " in t)
     if b_fix:
         r = max(0, r - 1)
+    # Rising yields / sticky inflation are cautious for Nasdaq, even if the verb is "rises".
+    if YIELD_UP.search(t) or YIELD_UP_REV.search(t) or INFLATION_HOT.search(t) or INFLATION_HOT_REV.search(t):
+        r += 2
+        for w in ("rise", "rises", "rising", "jump", "jumps", "climb", "climbs"):
+            if " " + w + " " in t:
+                b = max(0, b - 1)
     return "bullish" if b > r else "bearish" if r > b else "neutral"
+
+
+def junk_trump_post(text):
+    """Drop image-only / raw RT leftovers anywhere in the copied Truth Social text."""
+    t = (text or "").strip()
+    low = t.lower()
+    if len(t) < 20:
+        return True
+    if "view image" in low:
+        return True
+    if "rt: https://truthsocial.com/" in low or "rt:https://truthsocial.com/" in low:
+        return True
+    return False
 
 
 def get(url, timeout=20):
@@ -146,8 +186,7 @@ def fetch_headlines(now_ts):
             root = ET.fromstring(get(url))
             for it in root.iter("item"):
                 title = clean(it.findtext("title"))
-                low = " " + title.lower() + " "
-                if not any(k in low for k in KEYWORDS):
+                if not keyword_hit(title):
                     continue
                 try:
                     ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
@@ -178,7 +217,7 @@ def fetch_trump(now_ts):
                 ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
             except Exception:
                 continue
-            if len(text) < 20 or text.lower().startswith("view image") or now_ts - ts > 48 * 3600:
+            if junk_trump_post(text) or now_ts - ts > 48 * 3600:
                 continue
             out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(text)})
         return True, sorted(out, key=lambda x: -x["ts"])[:5]
