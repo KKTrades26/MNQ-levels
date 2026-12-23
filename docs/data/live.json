@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 16:41",
+ "updated_et": "2026-12-23 17:22",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,27 +44,48 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 132 pts (28,054 to 28,186), net +112 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +142 pts.",
    "live": true,
    "open": 28057.75,
-   "high": 28185.75,
+   "high": 28203.75,
    "low": 28053.75,
-   "close": 28170.25
+   "close": 28199.5
   }
  ],
  "headlines": [
   {
-   "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "ts": 1798061832.0,
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "ts": 1798064393.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "ts": 1798063980.0,
+   "sentiment": "bullish"
   },
   {
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "ts": 1798061258.0,
+   "ts": 1798063969.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "ts": 1798063380.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "ts": 1798061832.0,
    "sentiment": "neutral"
   },
   {
@@ -80,20 +101,6 @@
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "ts": 1798059722.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-   "ts": 1798055460.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "ts": 1798048477.0,
-   "sentiment": "neutral"
   },
   {
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -115,13 +122,6 @@
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1798041856.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "source": "CNBC Economy",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "ts": 1798038966.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -161,5 +161,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 16:31"
+ "last_bar_et": "2026-12-23 16:59"
 }

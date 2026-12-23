@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 16:31",
+ "updated_et": "2026-12-23 16:59",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -170,14 +170,14 @@
   },
   {
    "start": "2026-12-23 15:53",
-   "end": "2026-12-23 16:31",
+   "end": "2026-12-23 16:59",
    "closed": false,
    "levels": [
     {
      "name": "Call Wall",
      "mnq": 28212.65,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Held",
+     "touches": 1
     },
     {
      "name": "Call Wall 2",
@@ -224,8 +224,8 @@
     {
      "name": "King",
      "mnq": 28212.65,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Held",
+     "touches": 1
     },
     {
      "name": "G-Flip",
@@ -246,14 +246,14 @@
      "touches": 0
     }
    ],
-   "baseline_held": 3,
-   "baseline_broke": 4
+   "baseline_held": 4,
+   "baseline_broke": 6
   }
  ],
  "by_type": {
   "Call Wall": {
-   "touched": 3,
-   "held": 3,
+   "touched": 4,
+   "held": 4,
    "broke": 0,
    "hold_rate": 100
   },
@@ -264,8 +264,8 @@
    "hold_rate": 67
   },
   "King": {
-   "touched": 1,
-   "held": 1,
+   "touched": 2,
+   "held": 2,
    "broke": 0,
    "hold_rate": 100
   },
@@ -277,13 +277,13 @@
   }
  },
  "total": {
-  "touched": 9,
-  "held": 6,
+  "touched": 11,
+  "held": 8,
   "broke": 3,
-  "hold_rate": 67
+  "hold_rate": 73
  },
- "baseline_hold_rate": 71,
- "baseline_decided": 101,
- "decided": 9,
+ "baseline_hold_rate": 70,
+ "baseline_decided": 104,
+ "decided": 11,
  "first_start": "2026-12-21 16:00"
 }

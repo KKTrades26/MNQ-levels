@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-23 16:41",
+ "updated_et": "2026-12-23 17:22",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28170.25,
+ "mnq_price": 28199.5,
  "mnq_source": "quote last",
  "total_pts": 83.4,
  "up": 6,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-     "source": "Reuters",
+     "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+     "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Wed 4:30 PM ET",
-     "ts": 1798061401.0
+     "published": "Wed 4:51 PM ET",
+     "ts": 1798062698.0
     },
     {
-     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
-     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
-     "source": "Yahoo Finance Video",
+     "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+     "url": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 10:07 AM ET",
-     "ts": 1798038453.0
+     "published": "Wed 4:50 PM ET",
+     "ts": 1798062602.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+     "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 4:51 PM ET",
+     "ts": 1798062698.0
+    },
+    {
      "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
      "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html",
      "source": "GuruFocus.com",
      "tag": "bullish",
      "published": "Wed 3:22 PM ET",
      "ts": 1798057373.0
-    },
-    {
-     "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
-     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno",
-     "source": "TheStreet",
-     "tag": "bullish",
-     "published": "Wed 2:47 PM ET",
-     "ts": 1798055220.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla delivers its first Cybercab to a private owner",
+     "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Wed 4:47 PM ET",
+     "ts": 1798062437.0
+    },
+    {
      "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Wed 4:13 PM ET",
      "ts": 1798060398.0
-    },
-    {
-     "title": "Tesla delivers first Cybercab to private buyer",
-     "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html",
-     "source": "Investing.com",
-     "tag": "neutral",
-     "published": "Wed 3:47 PM ET",
-     "ts": 1798058834.0
     }
    ]
   }
