@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 20:16",
+ "updated_et": "2026-12-22 21:11",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -170,7 +170,7 @@
   },
   {
    "start": "2026-12-22 17:29",
-   "end": "2026-12-22 20:16",
+   "end": "2026-12-22 21:11",
    "closed": false,
    "levels": [
     {
@@ -230,8 +230,8 @@
     {
      "name": "G-Flip",
      "mnq": 27774.27,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Broke",
+     "touches": 1
     },
     {
      "name": "Charm",
@@ -246,8 +246,8 @@
      "touches": 0
     }
    ],
-   "baseline_held": 10,
-   "baseline_broke": 6
+   "baseline_held": 18,
+   "baseline_broke": 10
   }
  ],
  "by_type": {
@@ -270,20 +270,20 @@
    "hold_rate": 100
   },
   "G-Flip": {
-   "touched": 1,
+   "touched": 2,
    "held": 0,
-   "broke": 1,
+   "broke": 2,
    "hold_rate": 0
   }
  },
  "total": {
-  "touched": 6,
+  "touched": 7,
   "held": 4,
-  "broke": 2,
-  "hold_rate": 67
+  "broke": 3,
+  "hold_rate": 57
  },
- "baseline_hold_rate": 69,
- "baseline_decided": 61,
- "decided": 6,
+ "baseline_hold_rate": 68,
+ "baseline_decided": 73,
+ "decided": 7,
  "first_start": "2026-12-21 16:00"
 }
