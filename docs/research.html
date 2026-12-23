@@ -35,6 +35,7 @@ canvas{display:block;width:100%;touch-action:none;cursor:crosshair}
 <meta name="apple-mobile-web-app-title" content="MNQ">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 </head><body><div class="wrap">
+<script src="research-utils.js"></script>
 <nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a href="calendar.html">Calendar</a><a href="companies.html">Company news</a><a class="on" href="research.html">Research</a></nav>
 <div class="top"><div><div class="eyebrow">LOOK UP ANY STOCK</div><h1>Stock research</h1></div><div class="chips" id="chips"><span class="chip">Loading…</span></div></div>
 <div class="stack">
@@ -45,7 +46,7 @@ var API='https://empty-hill-c668mnq-helper.keyaank28.workers.dev';
 var $=function(i){return document.getElementById(i)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 var GREEN='#00c853',PURPLE='#b266ff',AMBER='#ffc857';
-function api(p){return fetch(API+p).then(function(r){return r.json()})}
+function api(p){return fetch(API+p).then(function(r){return r.json().then(function(j){if(!r.ok&&j&&typeof j==='object'){j.retry=true;if(!j.error)j.error='Request failed ('+r.status+')'}return j})})}
 function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var WL=lsGet('wl',['TTWO','ANT','NVDA']),CUR=null,TF='6M',ST={},bars=[],view={n:100,off:0};
@@ -67,11 +68,13 @@ function pick(s){$('dd').style.display='none';$('q').value='';if(WL.indexOf(s)<0
 function load(sym){
   CUR=sym;renderWL();ST={};TF='6M';
   $('main').innerHTML='<div class="card"><div class="sm">Loading '+esc(sym)+'…</div></div>';
-  Promise.all([api('/summary?s='+sym).catch(function(){return {}}),api('/chart?s='+sym+'&range=1y&interval=1d').catch(function(){return {}}),api('/news?s='+sym).catch(function(){return {}}),fetch('data/companies.json').then(function(r){return r.json()}).catch(function(){return null})]).then(function(r){
-    var qs=r[0].quoteSummary&&r[0].quoteSummary.result&&r[0].quoteSummary.result[0]||{};
+  Promise.all([api('/summary?s='+sym).catch(function(){return {error:'Company details did not load. Retry in a moment.',retry:true}}),api('/chart?s='+sym+'&range=1y&interval=1d').catch(function(){return {}}),api('/news?s='+sym).catch(function(){return {}}),fetch('data/companies.json').then(function(r){return r.json()}).catch(function(){return null}),api('/quote?s='+sym).catch(function(){return {}}),api('/chart?s='+sym+'&range=1d&interval=5m').catch(function(){return {}})]).then(function(r){
+    var summaryBad=window.MNQResearch?MNQResearch.summaryUnavailable(r[0]):!(r[0].quoteSummary&&r[0].quoteSummary.result&&r[0].quoteSummary.result[0]);
+    var qs=(!summaryBad&&r[0].quoteSummary&&r[0].quoteSummary.result&&r[0].quoteSummary.result[0])||{};
     var ch=r[1].chart&&r[1].chart.result&&r[1].chart.result[0];
     if(!ch){$('main').innerHTML='<div class="card"><div class="sm">Could not load '+esc(sym)+'. Try another one.</div></div>';return}
-    var daily=parse(ch);ST={sym:sym,qs:qs,daily:daily,meta:ch.meta,news:(r[2].news||[]),co:r[3]};
+    var daily=parse(ch);var q=r[4]&&r[4][sym]||null;var ch1=r[5].chart&&r[5].chart.result&&r[5].chart.result[0];
+    ST={sym:sym,qs:qs,daily:daily,meta:ch.meta,news:(r[2].news||[]),co:r[3],quote:q,meta1d:ch1&&ch1.meta,summaryBad:summaryBad,summaryNote:summaryBad?(window.MNQResearch?MNQResearch.summaryErrorText(r[0]):'Company details did not load. Retry in a moment.'):''};
     draw();setTF('6M',true)}).catch(function(e){$('main').innerHTML='<div class="card"><div class="sm">Something failed: '+esc(e)+'</div></div>'})}
 function parse(ch){var t=ch.timestamp||[],q=ch.indicators.quote[0],o=[];for(var i=0;i<t.length;i++){if(q.close[i]!=null&&q.open[i]!=null)o.push({t:t[i]*1000,o:q.open[i],h:q.high[i],l:q.low[i],c:q.close[i]})}return o}
 function sma(a,n){if(a.length<n)return null;var s=0;for(var i=a.length-n;i<a.length;i++)s+=a[i].c;return s/n}
@@ -79,6 +82,7 @@ function rsi(a){if(a.length<16)return null;var g=0,l=0;for(var i=a.length-14;i<a
 function verdict(){
   var qs=ST.qs,fd=qs.financialData||{},px=ST.meta.regularMarketPrice,d=ST.daily,mean=rw(fd.recommendationMean),tgt=rw(fd.targetMeanPrice),n=rw(fd.numberOfAnalystOpinions)||0;
   var s50=sma(d,50),s200=sma(d,200),rs=rsi(d),up=tgt?(tgt/px-1)*100:null,L=[],v,why;
+  if(ST.summaryBad){return {v:'NONE',why:ST.summaryNote||'Company details did not load. Retry in a moment.',L:['⚠️ Summary feed unavailable']}}
   if(mean==null||n<3){return {v:'NONE',why:'Not enough analysts cover this stock, so there is no simple read.',L:['⚠️ Fewer than 3 analysts']}}
   var A=mean<=2.0?'strong':mean<=2.6?'good':mean<=3.4?'mixed':'weak';
   L.push((A==='strong'||A==='good'?'✅':A==='mixed'?'⚠️':'❌')+' Analysts: '+(fd.recommendationKey||'').replace('_',' ')+' (mean '+mean.toFixed(1)+' of 5, '+n+' analysts)');
@@ -98,11 +102,14 @@ function verdict(){
 var VB=['BUY NOW','BUY THE DIP','WAIT FOR A DIP','HOLD','SELL'];
 function draw(){
   var qs=ST.qs,pr=qs.price||{},sd=qs.summaryDetail||{},fd=qs.financialData||{},ks=qs.defaultKeyStatistics||{},ap=qs.assetProfile||{},m=ST.meta;
-  var px=m.regularMarketPrice,prev=m.chartPreviousClose||m.previousClose,chg=px-prev,pc=chg/prev*100,cl=chg>=0?'bl':'br';
+  var chgPack=window.MNQResearch?MNQResearch.todayChange(ST.quote,ST.meta1d,m.regularMarketPrice):{px:m.regularMarketPrice,prev:(ST.meta1d&& (ST.meta1d.previousClose||ST.meta1d.chartPreviousClose))||m.previousClose,chg:null,pc:null};
+  var px=chgPack.px!=null?chgPack.px:m.regularMarketPrice,prev=chgPack.prev,chg=chgPack.chg!=null?chgPack.chg:(prev!=null?px-prev:0),pc=chgPack.pc!=null?chgPack.pc:(prev?chg/prev*100:0),cl=chg>=0?'bl':'br';
   var name=pr.longName||pr.shortName||m.longName||m.shortName||ST.sym;
   var V=verdict(),tr=((qs.recommendationTrend||{}).trend||[])[0]||{},tot=(tr.strongBuy||0)+(tr.buy||0)+(tr.hold||0)+(tr.sell||0)+(tr.strongSell||0);
   var tg=rw(fd.targetMeanPrice),tl=rw(fd.targetLowPrice),th=rw(fd.targetHighPrice);
-  var h='<div class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end"><div><div style="font-size:28px;font-weight:700">'+esc(name)+'</div><div class="sm">'+esc(ST.sym)+' &middot; '+esc(m.fullExchangeName||m.exchangeName||'')+(ap.sector?' &middot; '+esc(ap.sector):'')+'</div><div style="margin-top:8px;display:flex;gap:14px;align-items:baseline"><span style="font-size:38px;font-weight:700">$'+f2(px)+'</span><b class="'+cl+'" style="font-size:18px">'+(chg>=0?'+':'')+f2(chg)+' ('+(pc>=0?'+':'')+f2(pc)+'%)</b><span class="sm">delayed a few minutes</span></div></div></div></div>';
+  var h='';
+  if(ST.summaryBad)h+='<div class="card" style="border-color:#5c4515"><div class="sm">COMPANY DETAILS</div><div style="font-size:15px;margin:6px 0">'+esc(ST.summaryNote)+'</div><button class="pill" id="retrySum" type="button">Retry</button></div>';
+  h+='<div class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end"><div><div style="font-size:28px;font-weight:700">'+esc(name)+'</div><div class="sm">'+esc(ST.sym)+' &middot; '+esc(m.fullExchangeName||m.exchangeName||'')+(ap.sector?' &middot; '+esc(ap.sector):'')+'</div><div style="margin-top:8px;display:flex;gap:14px;align-items:baseline"><span style="font-size:38px;font-weight:700">$'+f2(px)+'</span><b class="'+cl+'" style="font-size:18px">'+(chg>=0?'+':'')+f2(chg)+' ('+(pc>=0?'+':'')+f2(pc)+'%)</b><span class="sm">today · delayed a few minutes</span></div></div></div></div>';
   h+='<div class="two"><div class="a stack"><div class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px"><div id="tfs" style="display:flex;gap:8px;flex-wrap:wrap">'+Object.keys(TFS).map(function(k){return '<button class="pill" data-tf="'+k+'">'+k+'</button>'}).join('')+'</div><div style="display:flex;gap:8px;align-items:center"><span class="sm">Scroll to zoom · drag to move</span><button class="pill" id="zo">−</button><button class="pill" id="zi">+</button><button class="pill" id="zr">Reset</button></div></div><div id="lg" class="sm" style="margin:10px 0;min-height:18px"></div><canvas id="cv" height="380"></canvas><div class="sm" style="margin-top:8px">Candles · view only, no drawing tools</div></div>';
   // earnings
   var ce=(qs.calendarEvents||{}).earnings||{},nd=ce.earningsDate&&ce.earningsDate[0],eh=((qs.earningsHistory||{}).history||[]).slice().reverse();
@@ -113,16 +120,18 @@ function draw(){
   // news
   h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Important news</h2></div>'+(ST.news.length?ST.news.slice(0,8).map(function(n){var t=tag(n.title||'');return '<div style="padding:10px 0;border-bottom:1px solid #1e2533"><span class="pl '+t+'">'+t.toUpperCase()+'</span> <a href="'+esc(n.link)+'" target="_blank" rel="noopener" style="color:#e6e9ef"><b>'+esc(n.title)+'</b></a><div class="sm">'+esc(n.publisher||'')+(n.providerPublishTime?' &middot; '+new Date(n.providerPublishTime*1000).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'')+'</div></div>'}).join(''):'<div class="sm">No recent news.</div>')+'<div class="sm" style="margin-top:8px">Tags come from the words in the headline, not AI.</div></div></div>';
   // right column
-  h+='<div class="b"><div class="card" style="border-color:#5c4515"><div class="head"><h2 style="margin:0;font-size:18px">What to do</h2><span class="sm">simple rules, not advice</span></div><div>'+VB.map(function(x){var on=x===V.v;return '<span class="vb'+(on?' on'+(x==='WAIT FOR A DIP'||x==='HOLD'?' warn':x==='SELL'?' bad':''):'')+'">'+x+'</span>'}).join('')+'</div><div style="font-size:15px;line-height:1.55;margin:6px 0"><b>'+(V.v==='NONE'?'No read.':V.v.charAt(0)+V.v.slice(1).toLowerCase()+'.')+'</b> '+esc(V.why)+'</div><div class="sm" style="display:flex;flex-direction:column;gap:5px;font-size:13px;color:#aab2c5">'+V.L.map(function(x){return '<div>'+esc(x)+'</div>'}).join('')+'</div><div class="sm" style="margin-top:8px">How it decides: analysts + gap to target + trend + RSI. A checklist, not a prediction.</div></div>';
+  h+='<div class="b"><div class="card" style="border-color:#5c4515"><div class="head"><h2 style="margin:0;font-size:18px">What to do</h2><span class="sm">simple rules, not advice</span></div><div>'+VB.map(function(x){var on=x===V.v;return '<span class="vb'+(on?' on'+(x==='WAIT FOR A DIP'||x==='HOLD'?' warn':x==='SELL'?' bad':''):'')+'">'+x+'</span>'}).join('')+'</div><div style="font-size:15px;line-height:1.55;margin:6px 0"><b>'+(V.v==='NONE'?(ST.summaryBad?'Unavailable.':'No read.'):V.v.charAt(0)+V.v.slice(1).toLowerCase()+'.')+'</b> '+esc(V.why)+'</div><div class="sm" style="display:flex;flex-direction:column;gap:5px;font-size:13px;color:#aab2c5">'+V.L.map(function(x){return '<div>'+esc(x)+'</div>'}).join('')+'</div><div class="sm" style="margin-top:8px">How it decides: analysts + gap to target + trend + RSI. A checklist, not a prediction.</div></div>';
   h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Analyst opinion</h2><span class="sm">'+(rw(fd.numberOfAnalystOpinions)||0)+' analysts</span></div>'+(tot?'<div style="text-align:center;font-size:24px;font-weight:700;color:'+GREEN+';margin:4px 0 10px">'+esc(String(fd.recommendationKey||'').replace('_',' ').replace(/\b\w/g,function(c){return c.toUpperCase()}))+'</div><div class="bar">'+[['strongBuy','#00c853'],['buy','#69d98e'],['hold','#5a6378'],['sell','#ff9800'],['strongSell','#ff6b6b']].map(function(k){return '<div style="width:'+((tr[k[0]]||0)/tot*100)+'%;background:'+k[1]+'"></div>'}).join('')+'</div><div class="sm" style="display:flex;justify-content:space-between;margin:6px 0 12px"><span>Strong buy '+(tr.strongBuy||0)+'</span><span>Buy '+(tr.buy||0)+'</span><span>Hold '+(tr.hold||0)+'</span><span>Sell '+((tr.sell||0)+(tr.strongSell||0))+'</span></div>':'<div class="sm">No analyst ratings.</div>');
   if(tl!=null&&th!=null&&th>tl){var pos=function(v){return Math.max(0,Math.min(100,(v-tl)/(th-tl)*100))};h+='<div class="sm" style="font-weight:600;letter-spacing:.06em">PRICE TARGET (12 MONTHS)</div><div style="position:relative;height:44px;margin-top:8px"><div style="position:absolute;left:0;right:0;top:20px;height:4px;background:#1a2030;border-radius:2px"></div><div style="position:absolute;left:'+pos(tg)+'%;top:14px;width:3px;height:16px;background:'+AMBER+'"></div><div style="position:absolute;left:'+pos(px)+'%;top:8px;width:2px;height:28px;background:#e6e9ef"></div></div><div class="sm" style="display:flex;justify-content:space-between"><span>Low '+f2(tl,0)+'</span><span style="color:'+AMBER+'">Avg '+f2(tg,0)+'</span><span>High '+f2(th,0)+'</span></div><div class="sm" style="margin-top:4px">White line = price now ('+f2(px,0)+')</div>'}
   h+='</div>';
-  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Key numbers</h2></div><table class="t">'+[['Market cap',big(rw(pr.marketCap)||rw(sd.marketCap))],['P/E (forward)',f2(rw(sd.forwardPE))],['52-week high',f2(rw(sd.fiftyTwoWeekHigh))],['52-week low',f2(rw(sd.fiftyTwoWeekLow))],['Beta',f2(rw(sd.beta))],['Dividend yield',rw(sd.dividendYield)?(rw(sd.dividendYield)*100).toFixed(2)+'%':'None'],['Short % of float',rw(ks.shortPercentOfFloat)!=null?(rw(ks.shortPercentOfFloat)*100).toFixed(1)+'%':'–']].map(function(r){return '<tr><td>'+r[0]+'</td><td style="text-align:right"><b>'+r[1]+'</b></td></tr>'}).join('')+'</table></div>';
+  var yldPct=window.MNQResearch?MNQResearch.dividendYieldPct(sd,ks):(function(){var y=rw(sd.dividendYield);if(y==null)y=rw(sd.yield);if(y==null)y=rw(sd.trailingAnnualDividendYield);if(y==null)y=rw(ks.yield);return y==null?null:(y>1?y:y*100)})();
+  h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Key numbers</h2></div><table class="t">'+[['Market cap',big(rw(pr.marketCap)||rw(sd.marketCap))],['P/E (forward)',f2(rw(sd.forwardPE))],['52-week high',f2(rw(sd.fiftyTwoWeekHigh))],['52-week low',f2(rw(sd.fiftyTwoWeekLow))],['Beta',f2(rw(sd.beta))],['Dividend yield',yldPct!=null?yldPct.toFixed(2)+'%':'None'],['Short % of float',rw(ks.shortPercentOfFloat)!=null?(rw(ks.shortPercentOfFloat)*100).toFixed(1)+'%':'–']].map(function(r){return '<tr><td>'+r[0]+'</td><td style="text-align:right"><b>'+r[1]+'</b></td></tr>'}).join('')+'</table></div>';
   var co=ST.co&&ST.co.tiles&&ST.co.tiles.filter(function(t){return t.ticker===ST.sym})[0];
   h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">Effect on MNQ</h2></div><div style="font-size:14px;line-height:1.55">'+(co?'<b>'+esc(co.ticker)+'</b> is '+co.weight.toFixed(1)+'% of the Nasdaq-100 fund. A 1% move in it is about <b>'+(co.weight/100*ST.co.mnq_price/100).toFixed(1)+' MNQ points</b>. Today it is moving MNQ <b class="'+(co.pts>=0?'bl':'br')+'">'+(co.pts>=0?'+':'')+co.pts.toFixed(0)+' pts</b>.':'Not one of the 8 biggest Nasdaq-100 stocks, so it has only a small direct pull on MNQ. Its earnings can still move the sector.')+'</div></div>';
   if(ap.longBusinessSummary)h+='<div class="card"><div class="head"><h2 style="margin:0;font-size:18px">What they do</h2></div><div class="sm" style="font-size:13px;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden">'+esc(ap.longBusinessSummary)+'</div></div>';
   h+='</div></div>';
   $('main').innerHTML=h;
+  if($('retrySum'))$('retrySum').onclick=function(){load(ST.sym)};
   $('tfs').addEventListener('click',function(e){var k=e.target.getAttribute('data-tf');if(k)setTF(k)});
   $('zi').onclick=function(){zoom(.7,.5)};$('zo').onclick=function(){zoom(1.4,.5)};$('zr').onclick=function(){setTF(TF,true)};
   bindCanvas()}
@@ -154,5 +163,5 @@ function bindCanvas(){var cv=$('cv'),drag=null,pts={};
   cv.addEventListener('pointerup',function(e){delete pts[e.pointerId];drag=null});cv.addEventListener('pointerleave',function(){hov=null;paint()});
   window.addEventListener('resize',paint)}
 $('chips').innerHTML='<span class="chip">Free Yahoo data, delayed a few minutes</span>';renderWL();load(WL[0]||'TTWO');
-</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</script><script src="livebar.js"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body></html>

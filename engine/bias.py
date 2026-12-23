@@ -6,8 +6,11 @@ Builds docs/data/bias.json (the Daily bias page) from:
 Every rule below is simple and written out so it can be checked and tuned.
 Nothing here is a prediction. It describes the setup.
 """
-import json, os, urllib.request
+import json, os, sys, urllib.request
 from datetime import datetime, timedelta
+
+sys.path.insert(0, os.path.dirname(__file__))
+import quotes
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "bias.json")
 CAL_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
@@ -44,6 +47,14 @@ def explain(title):
     return "US economic report. It can move price at the release."
 
 
+def news_in_window(dt, now_et):
+    """Keep same-day US reports after release, plus the next 30 hours."""
+    same_day = dt.date() == now_et.date()
+    upcoming = now_et <= dt <= now_et + timedelta(hours=30)
+    recent = now_et - timedelta(hours=2) <= dt <= now_et
+    return same_day or upcoming or recent
+
+
 def fetch_news(now_et):
     """Returns (ok, items). Never raises."""
     try:
@@ -55,10 +66,11 @@ def fetch_news(now_et):
             if e.get("country") != "USD" or e.get("impact") not in ("High", "Medium"):
                 continue
             dt = datetime.fromisoformat(e["date"]).astimezone(ZoneInfo("America/New_York"))
-            if now_et - timedelta(hours=2) <= dt <= now_et + timedelta(hours=30):
+            if news_in_window(dt, now_et):
                 items.append({"dt": dt, "time": dt.strftime("%a %-I:%M %p"), "impact": e["impact"],
                               "title": e.get("title", ""), "line": explain(e.get("title", "")),
-                              "forecast": e.get("forecast", ""), "previous": e.get("previous", "")})
+                              "forecast": e.get("forecast", ""), "previous": e.get("previous", ""),
+                              "released": dt <= now_et})
         items.sort(key=lambda x: x["dt"])
         for i in items:
             del i["dt"]
@@ -67,9 +79,46 @@ def fetch_news(now_et):
         return False, [str(ex)[:120]]
 
 
-def build(levels, daily, vix, news_ok, news):
+def vix_session(vix, ticker=None, now=None):
+    """VIX level and on-the-day % using the actual prior trading day, not a skipped bar."""
+    now = quotes.now_et(now)
+    snap = None
+    if ticker is not None:
+        snap = quotes.session_change(ticker, now=now)
+        if snap["price"] is not None and snap["chg_pct"] is not None:
+            return snap["price"], snap["chg_pct"]
+    rows = quotes.clean_close_rows(vix)
+    if not rows:
+        return None, 0.0
+    today = now.date()
+    expected_prev = quotes.prior_weekday(today)
+    last_px, last_day = rows[-1][1], rows[-1][0]
+    prior = [r for r in rows if r[0] < (today if last_day == today else last_day)]
+    if last_day < today:
+        # Daily history has not printed today; last close is not "on the day".
+        if snap and snap["price"] is not None and snap["prev"] is not None:
+            return snap["price"], snap["chg_pct"] if snap["chg_pct"] is not None else 0.0
+        return last_px, 0.0
+    prev_row = None
+    for r in reversed(rows[:-1]):
+        if r[0] < last_day:
+            prev_row = r
+            break
+    if prev_row is None:
+        return last_px, 0.0
+    if prev_row[0] < expected_prev and last_day == today:
+        # Skipped a session: do not call a two-day move "on the day".
+        if snap and snap["prev"] is not None and snap["chg_pct"] is not None:
+            return last_px, snap["chg_pct"]
+        return last_px, 0.0
+    return last_px, pct(last_px, prev_row[1])
+
+
+def build(levels, daily, vix, news_ok, news, live_price=None, price_source=None, vix_ticker=None, now=None):
     """levels: dict from levels.json. daily: DataFrame of MNQ daily (Open/High/Low/Close). vix: DataFrame."""
-    price = levels["mnq_price"]
+    snap_price = levels["mnq_price"]
+    price = quotes.finite_price(live_price) or snap_price
+    price_source = price_source or ("live MNQ" if quotes.finite_price(live_price) else "levels snapshot")
     by = {l["name"]: l["mnq"] for l in levels["levels"]}
     flip = by.get("G-Flip")
     regime = levels["regime"]
@@ -86,8 +135,7 @@ def build(levels, daily, vix, news_ok, news):
     ath = max(highs[-250:])
     from_ath = pct(price, ath)
 
-    vc = list(vix["Close"].dropna())
-    vix_lvl, vix_ch = (vc[-1], pct(vc[-1], vc[-2])) if len(vc) >= 2 else (None, 0.0)
+    vix_lvl, vix_ch = vix_session(vix, ticker=vix_ticker, now=now)
 
     # --- auction state: where did the last session close compared with the session before it
     if p_lo <= s_close <= p_hi:
@@ -162,6 +210,8 @@ def build(levels, daily, vix, news_ok, news):
     return {
         "generated_et": levels["generated_et"],
         "price": price,
+        "price_source": price_source,
+        "levels_price": snap_price,
         "bias": bias, "expected_day": day, "confidence": confidence, "score": score,
         "expect": expect, "why": why, "why_read": why_read,
         "watch": watch,
@@ -182,10 +232,14 @@ def write(levels):
     import yfinance as yf
     from zoneinfo import ZoneInfo
     now_et = datetime.now(ZoneInfo("America/New_York"))
-    daily = yf.Ticker("MNQ=F").history(period="1y", interval="1d")
-    vix = yf.Ticker("^VIX").history(period="10d", interval="1d")
+    mnq_t = yf.Ticker("MNQ=F")
+    daily = mnq_t.history(period="1y", interval="1d")
+    vix_t = yf.Ticker("^VIX")
+    vix = vix_t.history(period="10d", interval="1d")
+    live_px, live_src = quotes.live_price("MNQ=F", fallback=levels.get("mnq_price"), now=now_et, ticker=mnq_t)
     ok, news = fetch_news(now_et)
-    data = build(levels, daily, vix, ok, news)
+    data = build(levels, daily, vix, ok, news, live_price=live_px, price_source=live_src,
+                 vix_ticker=vix_t, now=now_et)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(data, f, indent=1)

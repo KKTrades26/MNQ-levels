@@ -5,7 +5,7 @@ Source: TradingView's public calendar feed (has Actual numbers); Forex Factory f
 Only US reports that can move MNQ. No overnight Asia/Europe events.
 """
 import json, os, urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 D = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -28,6 +28,154 @@ WHY = [("non-farm", "Jobs report. One of the biggest movers of the month."), ("p
 def why(t):
     t = t.lower()
     return next((v for k, v in WHY if k in t), "US economic report. It can move price at the release.")
+
+
+def easter_date(year):
+    """Anonymous Gregorian algorithm. Returns date of Western Easter Sunday."""
+    a = year % 19
+    b = year // 100
+    c = year % 100
+    d = b // 4
+    e = b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i = c // 4
+    k = c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    day = ((h + l - 7 * m + 114) % 31) + 1
+    return date(year, month, day)
+
+
+def nth_weekday(year, month, weekday, n):
+    d = date(year, month, 1)
+    d += timedelta(days=(weekday - d.weekday()) % 7)
+    d += timedelta(weeks=n - 1)
+    return d
+
+
+def last_weekday(year, month, weekday):
+    if month == 12:
+        d = date(year + 1, 1, 1) - timedelta(days=1)
+    else:
+        d = date(year, month + 1, 1) - timedelta(days=1)
+    d -= timedelta(days=(d.weekday() - weekday) % 7)
+    return d
+
+
+def observed_fixed(d):
+    """Saturday holidays observe Friday; Sunday holidays observe Monday."""
+    if d.weekday() == 5:
+        return d - timedelta(days=1)
+    if d.weekday() == 6:
+        return d + timedelta(days=1)
+    return d
+
+
+def us_market_holidays(year):
+    """NYSE-style full closes and 1:00 PM ET early closes for one calendar year."""
+    rows = []
+
+    def add(d, name, kind, note):
+        rows.append({"date": d, "name": name, "kind": kind, "note": note})
+
+    ny = date(year, 1, 1)
+    ny_obs = observed_fixed(ny)
+    if ny.weekday() == 5:
+        add(date(year - 1, 12, 31), "New Year's Day", "closed",
+            "US cash market closed (New Year's Day observed).")
+    else:
+        add(ny_obs, "New Year's Day", "closed", "US cash market closed for New Year's Day.")
+
+    add(nth_weekday(year, 1, 0, 3), "MLK Day", "closed",
+        "US cash market closed for Martin Luther King Jr. Day.")
+    add(nth_weekday(year, 2, 0, 3), "Presidents' Day", "closed",
+        "US cash market closed for Presidents' Day.")
+    add(easter_date(year) - timedelta(days=2), "Good Friday", "closed",
+        "US cash market closed for Good Friday.")
+    add(last_weekday(year, 5, 0), "Memorial Day", "closed",
+        "US cash market closed for Memorial Day.")
+
+    june = observed_fixed(date(year, 6, 19))
+    add(june, "Juneteenth", "closed", "US cash market closed for Juneteenth.")
+
+    july4 = date(year, 7, 4)
+    july_obs = observed_fixed(july4)
+    add(july_obs, "Independence Day", "closed", "US cash market closed for Independence Day.")
+    july3 = date(year, 7, 3)
+    if july3.weekday() < 5 and july3 != july_obs:
+        add(july3, "Independence Day eve", "early_close",
+            "US cash market closes early at 1:00 PM ET.")
+
+    add(nth_weekday(year, 9, 0, 1), "Labor Day", "closed",
+        "US cash market closed for Labor Day.")
+    thanksgiving = nth_weekday(year, 11, 3, 4)
+    add(thanksgiving, "Thanksgiving", "closed", "US cash market closed for Thanksgiving.")
+    add(thanksgiving + timedelta(days=1), "Black Friday", "early_close",
+        "US cash market closes early at 1:00 PM ET (Black Friday).")
+
+    christmas = date(year, 12, 25)
+    xmas_obs = observed_fixed(christmas)
+    add(xmas_obs, "Christmas Day", "closed", "US cash market closed for Christmas Day.")
+    eve = date(year, 12, 24)
+    if christmas.weekday() == 5:
+        # Christmas Saturday: Friday is the observed holiday; Thursday is the early close.
+        add(date(year, 12, 23), "Christmas Eve", "early_close",
+            "US cash market closes early at 1:00 PM ET (Christmas Eve).")
+    elif eve.weekday() < 5 and eve != xmas_obs:
+        add(eve, "Christmas Eve", "early_close",
+            "US cash market closes early at 1:00 PM ET (Christmas Eve).")
+    return rows
+
+
+def holiday_notices(now, days_back=1, days_ahead=10):
+    """Upcoming and just-passed US market holiday / early-close notices."""
+    now = now.astimezone(ET) if now.tzinfo else now.replace(tzinfo=ET)
+    start = (now - timedelta(days=days_back)).date()
+    end = (now + timedelta(days=days_ahead)).date()
+    years = {start.year, end.year, now.year}
+    seen, out = set(), []
+    for year in sorted(years):
+        for h in us_market_holidays(year):
+            key = (h["date"].isoformat(), h["name"], h["kind"])
+            if key in seen:
+                continue
+            if start <= h["date"] <= end:
+                seen.add(key)
+                out.append({
+                    "iso": h["date"].isoformat(),
+                    "day": h["date"].strftime("%a %b %-d"),
+                    "name": h["name"],
+                    "kind": h["kind"],
+                    "note": h["note"],
+                    "time": "1:00 PM" if h["kind"] == "early_close" else "Closed",
+                })
+    out.sort(key=lambda x: x["iso"])
+    return out
+
+
+def mark_combined_releases(rows):
+    """When several reports print in the same minute, the 5-min MNQ move is shared."""
+    counts = {}
+    for r in rows:
+        key = (r.get("iso") or "")[:16]
+        counts[key] = counts.get(key, 0) + 1
+    for r in rows:
+        key = (r.get("iso") or "")[:16]
+        n = counts.get(key, 1)
+        r["same_minute_count"] = n
+        if n > 1:
+            r["combined_release"] = True
+            r["combined_note"] = (
+                f"The 5-min move is the combined {r.get('time', '')} release move, "
+                "not this report alone."
+            )
+        else:
+            r["combined_release"] = False
+            r["combined_note"] = ""
+    return rows
 
 
 def get(url, hdr=None):
@@ -140,7 +288,9 @@ def run():
                      "previous": fmt(e["previous"], e["unit"], e["scale"]),
                      "result": verdict(e["title"], e["actual"], e["forecast"]) if e["actual"] is not None else "",
                      "last": [x["pts"] for x in h], "last_n": len(h)})
-    json.dump({"updated_et": now.strftime("%Y-%m-%d %H:%M"), "source": src, "events": rows},
+    mark_combined_releases(rows)
+    json.dump({"updated_et": now.strftime("%Y-%m-%d %H:%M"), "source": src, "events": rows,
+               "holidays": holiday_notices(now)},
               open(os.path.join(D, "calendar.json"), "w"), indent=1)
     return rows
 

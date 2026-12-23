@@ -34,15 +34,17 @@ var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){re
 function load(f,cb,err){fetch('data/'+f+'?t='+Date.now()).then(function(r){return r.json()}).then(cb).catch(function(){$('main').innerHTML='<div class="card"><div class="sm">'+(err||'Data is not ready yet. It appears after the next update.')+'</div></div>'})}
 
 function fmtLast(r){
-  if(!r.last_n)return '<span class="sm">no saved moves yet</span>';
+  if(!r.last_n)return '<span class="sm">no saved moves yet</span>'+(r.combined_note?'<div class="sm">'+esc(r.combined_note)+'</div>':'');
   var a=r.last.reduce(function(s,x){return s+Math.abs(x)},0)/r.last.length;
-  return '<span class="sm">Last '+r.last_n+(r.last_n===1?' time':' times')+', first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'
+  return '<span class="sm">Last '+r.last_n+(r.last_n===1?' time':' times')+', first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'+(r.combined_note?'<div class="sm">'+esc(r.combined_note)+'</div>':'')
 }
 function render(d){
   var now=Date.now(),ev=d.events,next=null;
   var cut=now-36*3600000;ev=ev.filter(function(e){return new Date(e.iso).getTime()>cut});ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
   $('chips').innerHTML='<span class="chip">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>';
   var h='';
+  if(d.holidays&&d.holidays.length){
+    h+='<div class="card"><div class="sm">US MARKET HOURS</div>'+d.holidays.map(function(x){return '<div style="padding:8px 0;border-bottom:1px solid #1e2533"><b>'+esc(x.name)+'</b> &middot; '+esc(x.day)+' &middot; '+esc(x.time)+' ET<div class="sm">'+esc(x.note)+'</div></div>'}).join('')+'</div>'}
   if(next){var m=Math.round((next.t-now)/60000),cd=m>=60?Math.floor(m/60)+'h '+(m%60)+'m':m+' min';
     h+='<div class="card"><div class="sm">NEXT BIG ONE</div><div style="font-size:22px;font-weight:700;margin:4px 0">'+esc(next.title)+' &middot; '+esc(next.day)+' '+esc(next.time)+' ET</div><div style="font-size:15px">In <b>'+cd+'</b>. '+esc(next.why)+'</div><div style="margin-top:8px">'+fmtLast(next)+'</div></div>'}
   var days={},order=[];ev.forEach(function(e){if(!days[e.day]){days[e.day]=[];order.push(e.day)}days[e.day].push(e)});
@@ -51,11 +53,11 @@ function render(d){
     var rows=days[k].map(function(e){
       var c=e.result==='better'?'bl':e.result==='worse'?'br':'';
       var dot=e.impact==='High'?'#ff6b6b':'#ff9800';
-      return '<tr'+(next&&e.iso===next.iso?' class="next"':'')+'><td style="white-space:nowrap">'+esc(e.time)+'</td><td><span class="ds" style="background:'+dot+'"></span><b>'+esc(e.title)+'</b><div class="sm">'+esc(e.why)+'</div><div>'+fmtLast(e)+'</div></td><td class="'+c+'"><b>'+(e.actual?esc(e.actual):'&ndash;')+'</b></td><td>'+esc(e.forecast||'')+'</td><td class="hide">'+esc(e.previous||'')+'</td></tr>'}).join('');
+      return '<tr'+(next&&e.iso===next.iso?' class="next"':'')+'><td style="white-space:nowrap">'+esc(e.time)+(e.combined_release?'<div class="sm">shared '+esc(e.time)+' move</div>':'')+'</td><td><span class="ds" style="background:'+dot+'"></span><b>'+esc(e.title)+'</b><div class="sm">'+esc(e.why)+'</div><div>'+fmtLast(e)+'</div></td><td class="'+c+'"><b>'+(e.actual?esc(e.actual):'&ndash;')+'</b></td><td>'+esc(e.forecast||'')+'</td><td class="hide">'+esc(e.previous||'')+'</td></tr>'}).join('');
     h+='<div class="card scroll"><div class="head"><h2 style="margin:0;font-size:18px">'+esc(k)+(k===today?' &middot; today':'')+'</h2></div><table class="t"><tr><th>Time (ET)</th><th>Report</th><th>Actual</th><th>Forecast</th><th class="hide">Previous</th></tr>'+rows+'</table></div>'});
   if(!ev.length)h+='<div class="card"><div class="sm">No big US reports in the next days.</div></div>';
   h+='<div class="card"><div class="sm"><b>Colors:</b> <span class="bl">green</span> = better than forecast, <span class="br">purple</span> = worse. For inflation and unemployment, lower is better. Red dot = big mover, orange dot = medium. Only US reports shown, because overnight Asia and Europe events do not move MNQ much. Point moves are saved by the bot after every report, so the "last times" line fills in over the next weeks.</div></div>';
   $('main').innerHTML=h}
 load('calendar.json',render);setInterval(function(){load('calendar.json',render)},300000);
-</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</script><script src="livebar.js"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body></html>

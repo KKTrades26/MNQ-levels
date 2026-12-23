@@ -58,7 +58,7 @@ canvas.s3:active{cursor:grabbing}
         <div><div class="lbl">WHAT IT IS</div><div class="txt">Strike price on one side, time until expiry on the other, and height for how much movement options expect. Red peaks are where the biggest moves are priced in. Blue flats are calm.</div></div>
         <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">The low-price side usually rises. That is normal fear of a drop. A new peak at one price and date is where the action is expected.</div></div>
         <div><div class="lbl">WHAT TO DO</div><div class="txt">Use it like a heat map. If a red peak sits near your levels, expect faster moves there. Flat blue: expect slower, tighter trading.</div></div>
-        <div class="note">Built from today's real options prices. Far-out strikes are clipped so they do not flatten the middle.</div>
+        <div class="note" id="vnote">Built from this snapshot's options prices. Far-out strikes are clipped so they do not flatten the middle.</div>
       </div>
     </div>
   </div>
@@ -200,22 +200,31 @@ canvas.s3:active{cursor:grabbing}
     var ie=d.iv_by_expiry,near=ie.filter(function(x){return x.days>=1})[0]||ie[0],far=ie[ie.length-1];
     var wk=S.expiries.reduce(function(b,e,i){return Math.abs(e-7)<Math.abs(S.expiries[b]-7)?i:b},0),row=S.iv[wk],mid=row[Math.floor(row.length/2)],lowIV=row[0],highIV=row[row.length-1];
     var q=function(x){return 'QQQ '+Math.round(x)+' / MNQ '+mq(x)};
+    var stale=window.MNQChart&&MNQChart.levelsAreStale(d.generated_et);
+    var asof=label(d.generated_et);
+    $('vnote').textContent=(stale?'Built from options prices as of '+asof+'. This snapshot is older than the current session. ':'Built from today\'s real options prices. ')+'Far-out strikes are clipped so they do not flatten the middle.';
     var bumpy=near.iv>far.iv*1.05,calm=near.iv<far.iv*0.95,fear=lowIV>highIV+3;
-    box('now1','RIGHT NOW',
-      'Tomorrow\u2019s options are priced at '+near.iv+'% movement. Next month is '+far.iv+'%. Low prices ('+q(S.strikes[0])+') cost '+lowIV+'%, high prices ('+q(S.strikes[S.strikes.length-1])+') cost '+highIV+'%.',
+    var nearTxt=(!stale&&near.days===1)?'Tomorrow\u2019s options in this snapshot are priced at ':('Near-term options ('+near.days+'d) in this snapshot are priced at ');
+    box('now1','RIGHT NOW · IMPLIED VOLATILITY',
+      nearTxt+near.iv+'% movement. This box measures how much movement options expect, not gamma walls. Next month is '+far.iv+'%. Low prices ('+q(S.strikes[0])+') cost '+lowIV+'%, high prices ('+q(S.strikes[S.strikes.length-1])+') cost '+highIV+'%.',
       (bumpy?'A bumpier short term than usual. ':calm?'A calm short term. Bigger moves are priced further out. ':'A normal, even short term. ')+(fear?'People are paying extra to protect against a drop, so drops are feared more than rallies.':'No big fear of a drop or a rally.'),
       bumpy?'Keep size smaller and targets wider. Expect fast moves.':calm?'Expect slower, tighter trading. Do not force trades.':'Trade your normal plan.');
     var hv=-1,hi=-1,lv=1,li=-1,hj=0,lj=0;
     H.rows.forEach(function(r,i){r.values.forEach(function(v,j){if(v>hv){hv=v;hi=i;hj=j}if(v<lv){lv=v;li=i;lj=j}})});
     var hs=H.rows[hi].strike,ls=H.rows[li].strike,pr=d.mnq_price,hd=hs*RATIO-pr,ld=ls*RATIO-pr;
-    box('now2','RIGHT NOW',
-      'The tallest hill (most positive net GEX) is at '+q(hs)+', expiring in '+H.expiries[hj]+'. The deepest valley (most negative net GEX) is at '+q(ls)+', expiring in '+H.expiries[lj]+'.',
-      'The hill is '+Math.abs(Math.round(hd)).toLocaleString('en-US')+' MNQ pts '+(hd>=0?'above':'below')+' price, so it acts like a '+(hd>=0?'ceiling':'floor')+'. The valley is '+Math.abs(Math.round(ld)).toLocaleString('en-US')+' pts '+(ld>=0?'above':'below')+' price: '+(ld<0?'if price falls through it, moves can speed up.':'price is already below the hill and valley zone, so watch for a bounce.'),
-      'Watch '+mq(hs)+' and '+mq(ls)+' on your MNQ chart. Look for a pause or turn at the hill, and do not fade a fast break of the valley.');
-    $('gnote').textContent='Right now the tallest hill is near MNQ '+mq(hs)+' and the deepest valley near MNQ '+mq(ls)+'.';
+    var cw=null,pw=null;(d.levels||[]).forEach(function(l){if(l.name==='Call Wall')cw=l;if(l.name==='Put Wall')pw=l});
+    var wallNote='';
+    if(cw)wallNote+=' The Call Wall on the levels page is '+q(cw.qqq)+' (total call gamma across expiries).';
+    if(pw)wallNote+=' The Put Wall is '+q(pw.qqq)+' (total put gamma across expiries).';
+    box('now2','RIGHT NOW · TALLEST HEATMAP CELL',
+      'This box measures the single strike-and-expiry cell with the most positive net GEX, which can differ from the Call Wall. The tallest cell is at '+q(hs)+', expiring in '+H.expiries[hj]+'. The deepest valley cell (most negative net GEX) is at '+q(ls)+', expiring in '+H.expiries[lj]+'.'+wallNote,
+      'The tallest cell is '+Math.abs(Math.round(hd)).toLocaleString('en-US')+' MNQ pts '+(hd>=0?'above':'below')+' the snapshot price. The valley cell is '+Math.abs(Math.round(ld)).toLocaleString('en-US')+' pts '+(ld>=0?'above':'below')+' that price: '+(ld<0?'if price falls through it, moves can speed up.':'watch how price behaves around that cell.'),
+      'Watch '+mq(hs)+' and '+mq(ls)+' on your MNQ chart for the heatmap peaks. Use the Call Wall / Put Wall on the levels page for the all-expiry walls.');
+    $('gnote').textContent=(stale?'Snapshot as of '+asof+'. ':'')+'The tallest heatmap cell is near MNQ '+mq(hs)+' and the deepest valley cell near MNQ '+mq(ls)+'. These are single cells, not the Call Wall / Put Wall.';
   }).catch(function(e){$('chips').innerHTML='<span class="chip warn">Could not load data ('+e.message+')</span>'});
 })();
 </script>
+<script src="livebar.js"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>

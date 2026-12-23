@@ -26,7 +26,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 | `probe/` | Saved probe output from the Probe sources workflow. |
 | `requirements.txt` | `yfinance` and `pandas`. |
 
-`README.md` is a short project blurb. `engine/live.py` and `engine/refresh_live.py` still say the live job runs every 30 minutes; the workflow runs it every 5 minutes.
+`README.md` is a short project blurb. The live job (`.github/workflows/live.yml`) runs every 5 minutes.
 
 ## Current known issues / next up
 
@@ -34,6 +34,88 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
 - `grok/x-notes.md` has no entries yet.
 - Keyaan said NOT to build the Tonight page.
+- Cloudflare Worker (`worker/worker.js`) must be redeployed for `/summary` crumb retry, `/quote` daily-change fields, and research.html quote fallbacks to take effect on the live site. GitHub Pages only serves `docs/`.
+
+## X / Macro Tweets Live Feed — Spec for Claude Mockup
+
+Keyaan wants **Claude to design a mockup first**, the same way `mockups/tonight.png` was a picture before any page was built. Do **not** build the live X tweets feature into the website until Keyaan approves that mockup.
+
+This section is the spec for that mockup. It is not a request to ship the feed.
+
+### Why a mockup first
+
+The site already has six tabs. A live macro-tweet strip is a new surface. Claude should draw it (PNG in `mockups/`, like the other pictures) so Keyaan can say yes or no before anyone writes page code.
+
+### $0 architecture (what actually works)
+
+Free X embeds and Nitter/RSS mirrors are blocked, so the website cannot pull tweets by itself.
+
+The $0 path:
+
+1. A **scheduled Grok Bot routine** runs during market hours: **weekdays about 7:00 AM–5:00 PM ET, every 15–30 minutes**.
+2. That routine uses **Grok Bot's built-in X access** (not the public embed, not Nitter) to fetch MNQ-relevant macro posts.
+3. It writes/updates **`docs/data/x_feed.json`** (via pull request, same as other Grok notes — do not push to `main`).
+4. After the mockup is approved, the website would read that JSON. Until then, only the mockup exists.
+
+Grok Bot's current repo rule is still: only edit `grok/` unless Keyaan asks for something else. Writing `docs/data/x_feed.json` needs Keyaan's explicit go-ahead.
+
+### Verified X accounts to include
+
+| Handle | Who |
+| --- | --- |
+| `@DeItaone` | Walter Bloomberg. **Note: NOT `@WalterBloomberg`.** The live handle is `@DeItaone` (capital i in DeItaone). |
+| `@FirstSquawk` | First Squawk |
+| `@LiveSquawk` | Live Squawk |
+| `@financialjuice` | Financial Juice |
+| `@KobeissiLetter` | The Kobeissi Letter |
+| `@NickTimiraos` | Nick Timiraos (Fed / WSJ) |
+
+### Proposed `docs/data/x_feed.json` schema
+
+Claude should design the mockup against these exact fields:
+
+```json
+{
+  "updated_et": "2026-12-23 15:30",
+  "cadence_note": "Weekdays ~7:00 AM-5:00 PM ET, every 15-30 min via Grok Bot X access",
+  "posts": [
+    {
+      "id": "1234567890",
+      "handle": "DeItaone",
+      "display_name": "Walter Bloomberg",
+      "text": "FED'S WILLIAMS: ...",
+      "url": "https://x.com/DeItaone/status/1234567890",
+      "created_at_et": "2026-12-23 15:12",
+      "category": "fed",
+      "impact": "high",
+      "mnq_relevant": true
+    }
+  ]
+}
+```
+
+Field notes for the mockup:
+
+- `updated_et`: when the JSON was last refreshed, America/New_York, `YYYY-MM-DD HH:MM`.
+- `cadence_note`: short human line for the footer.
+- `posts[].id`: X status id as a string.
+- `posts[].handle`: without `@`.
+- `posts[].display_name`: Walter Bloomberg, First Squawk, etc.
+- `posts[].text`: post body, plain text.
+- `posts[].url`: link to the post on X.
+- `posts[].created_at_et`: post time in ET, same stamp shape as `updated_et`.
+- `posts[].category`: one of `fed`, `macro`, `treasury`, `geopolitics`, `other` (mockup can show these as chips).
+- `posts[].impact`: `high`, `medium`, or `low`.
+- `posts[].mnq_relevant`: boolean. The mockup can hide `false` rows or dim them.
+
+### Honest caveat (trial / paused state)
+
+If Keyaan's Grok Bot trial ends without renewing, the X feed **stops pulling new tweets**. The mockup and later UI should handle that: if `updated_et` is stale (for example more than ~45 minutes old during market hours), show a clear **"Feed paused / last updated …"** state instead of looking live.
+
+### What Claude should deliver
+
+- A PNG mockup in `mockups/` (same pattern as `tonight.png`).
+- No website implementation until Keyaan approves the picture.
 
 ## Handoff Log
 
@@ -45,6 +127,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-23 — Grok Bot (site-wide bug fixes + X feed spec)
+- Changed: Fixed company-news daily % after skipped Yahoo bars, live MNQ points, and off-ticker headlines. Research page now uses today's quote/1d previous close, shows a retry note when `/summary` fails, and falls back ETF yield fields. Bias uses live MNQ, true VIX day change, same-day morning reports, tighter headlines, and 5-minute wording. 3D Right now boxes name what they measure. Calendar shows US holidays/early closes and combined same-minute moves. Live bar shows ET and delay on all 6 tabs. Added the X/Walter Bloomberg mockup spec.
+- Files: `engine/quotes.py`, `engine/companies.py`, `engine/bias.py`, `engine/live.py`, `engine/econ.py`, `worker/worker.js`, `docs/research.html`, `docs/research-utils.js`, `docs/livebar.js`, `docs/companies.html`, `docs/bias.html`, `docs/surfaces.html`, `docs/calendar.html`, `docs/sw.js`, `tests/test_site_fixes.py`, `tests/test_research_utils.js`, `HANDOFF.md`
+- Still open: Redeploy the Cloudflare Worker. Next live job will rewrite `docs/data/*.json`. Claude mockup for the X feed is not built yet. Tonight page stays unbuilt.
 
 ### 2026-12-23 — Grok Bot (GEX audit fixes)
 - Changed: Fixed the four audit bugs. Spot fetch survives NaN/missing Yahoo daily bars. Flat pre-market IV snapshots are skipped. 0DTE clock/IV handling is ET-based and symmetric. Frontend stale warning, heatmap legend, and $2 wall tags are corrected. Removed the junk `2026-12-22 07:03` history/score window. Added unit tests.
