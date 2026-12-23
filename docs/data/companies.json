@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 14:37",
+ "updated_et": "2026-12-23 15:18",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": -36.4,
+ "total_pts": -24.4,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,9 +12,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 342.86,
-   "chg": 0.25,
-   "pts": 5.2,
+   "price": 342.38,
+   "chg": 0.11,
+   "pts": 2.3,
    "news": [
     {
      "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
@@ -34,9 +34,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 458.83,
-   "chg": 0.02,
-   "pts": 0.2,
+   "price": 459.28,
+   "chg": 0.11,
+   "pts": 1.6,
    "news": [
     {
      "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
@@ -56,19 +56,19 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 138.9,
-   "chg": -1.79,
-   "pts": -24.8,
+   "price": 139.71,
+   "chg": -1.23,
+   "pts": -17.0,
    "news": [
     {
-     "title": "Which cheap chip stocks are winning out",
-     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+     "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+     "url": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral"
     },
     {
-     "title": "Why Jensen Huang's apology tour doesn't matter",
-     "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
+     "title": "Which cheap chip stocks are winning out",
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral"
     }
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 272.34,
-   "chg": 1.01,
-   "pts": 12.6,
+   "price": 272.57,
+   "chg": 1.09,
+   "pts": 13.7,
    "news": [
     {
      "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
@@ -100,9 +100,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 396.24,
-   "chg": -0.89,
-   "pts": -10.5,
+   "price": 398.17,
+   "chg": -0.4,
+   "pts": -4.8,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -111,9 +111,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-     "source": "Reuters",
+     "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno",
+     "source": "TheStreet",
      "tag": "bullish"
     }
    ]
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 730.85,
-   "chg": 1.16,
-   "pts": 11.9,
+   "price": 730.63,
+   "chg": 1.13,
+   "pts": 11.6,
    "news": [
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
@@ -144,9 +144,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 769.01,
-   "chg": -3.87,
-   "pts": -38.6,
+   "price": 771.13,
+   "chg": -3.61,
+   "pts": -36.0,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -155,9 +155,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-     "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/",
-     "source": "Motley Fool",
+     "title": "Is Too Much Of Your Money In Intel Stock?",
+     "url": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23",
+     "source": "Trefis",
      "tag": "neutral"
     }
    ]
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 394.55,
-   "chg": 0.77,
-   "pts": 7.5,
+   "price": 393.16,
+   "chg": 0.41,
+   "pts": 4.1,
    "news": [
     {
      "title": "Tesla delivers first Cybercab to private individual",

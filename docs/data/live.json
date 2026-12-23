@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 14:37",
+ "updated_et": "2026-12-23 15:18",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,14 +9,14 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.0
+   "close": 27860.5
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -90 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27860.25,
+   "open": 27860.75,
    "high": 27861.75,
    "low": 27726.75,
    "close": 27769.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27769.25,
+   "open": 27768.25,
    "high": 28004.5,
    "low": 27700.25,
    "close": 27924.75
@@ -34,15 +34,32 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 137 pts (27,920 to 28,058), net +105 pts.",
-   "live": true,
-   "open": 27924.25,
-   "high": 28057.5,
+   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +134 pts. Reached Call Wall 3.",
+   "live": false,
+   "open": 27923.75,
+   "high": 28063.25,
    "low": 27920.25,
-   "close": 28029.25
+   "close": 28057.25
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 21 pts (28,054 to 28,074), net +7 pts. Reached Call Wall 3.",
+   "live": true,
+   "open": 28057.75,
+   "high": 28074.5,
+   "low": 28053.75,
+   "close": 28064.5
   }
  ],
  "headlines": [
+  {
+   "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+   "ts": 1798055460.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "source": "CNBC",
@@ -105,13 +122,6 @@
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1798041856.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "source": "CNBC Economy",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "ts": 1798038966.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -148,7 +158,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
@@ -157,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 14:27"
+ "last_bar_et": "2026-12-23 15:08"
 }
