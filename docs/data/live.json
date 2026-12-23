@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 18:03",
+ "updated_et": "2026-12-23 18:07",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,14 +9,14 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.0
+   "close": 27860.5
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -90 pts. Reached Put Wall 3, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Put Wall 3, G-Flip.",
    "live": false,
-   "open": 27860.25,
+   "open": 27860.75,
    "high": 27861.75,
    "low": 27726.75,
    "close": 27769.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Put Wall 3, G-Flip.",
    "live": false,
-   "open": 27769.25,
+   "open": 27768.25,
    "high": 28004.5,
    "low": 27700.25,
    "close": 27924.75
@@ -34,19 +34,19 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +133 pts. Reached Put Wall.",
+   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +134 pts. Reached Put Wall.",
    "live": false,
-   "open": 27924.25,
+   "open": 27923.75,
    "high": 28063.25,
    "low": 27920.25,
-   "close": 28057.5
+   "close": 28057.25
   },
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +141 pts. Reached Put Wall.",
+   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +142 pts. Reached Put Wall.",
    "live": true,
-   "open": 28058.75,
+   "open": 28057.75,
    "high": 28203.75,
    "low": 28053.75,
    "close": 28199.5
@@ -158,7 +158,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
