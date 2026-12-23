@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 12:16",
+ "updated_et": "2026-12-23 12:59",
  "source": "TradingView calendar feed",
  "events": [
   {
@@ -390,7 +390,7 @@
    "impact": "Medium",
    "why": "Weekly jobs number. Small unless it surprises.",
    "actual": "",
-   "forecast": "",
+   "forecast": "190K",
    "previous": "181K",
    "result": "",
    "last": [

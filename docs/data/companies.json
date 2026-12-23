@@ -1,31 +1,31 @@
 {
- "updated_et": "2026-12-23 12:16",
+ "updated_et": "2026-12-23 12:59",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": -99.2,
- "up": 2,
- "down": 6,
- "agree": "Mostly down",
+ "total_pts": -61.0,
+ "up": 3,
+ "down": 5,
+ "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 341.78,
-   "chg": -0.07,
-   "pts": -1.4,
+   "price": 341.73,
+   "chg": -0.08,
+   "pts": -1.7,
    "news": [
     {
-     "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-     "url": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/",
-     "source": "24/7 Wall St.",
+     "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
      "tag": "neutral"
     },
     {
-     "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
-     "url": "https://www.tikr.com/blog/qualcomm-keeps-sliding-tigress-financial-sees-76-upside?ref=yahoofinance&tlnk=yf-261223-6w3jvh7f",
-     "source": "TIKR",
+     "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
+     "url": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 457.66,
-   "chg": -0.24,
-   "pts": -3.5,
+   "price": 458.11,
+   "chg": -0.14,
+   "pts": -2.0,
    "news": [
     {
-     "title": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
-     "url": "https://www.trefis.com/stock/msft/articles/637962/is-ai-a-bubble-ask-microsoft-alphabet-meta-amazon/2026-12-23",
-     "source": "Trefis",
+     "title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html",
+     "source": "Insider Monkey",
      "tag": "neutral"
     },
     {
-     "title": "Fidelity becomes latest UK firm hit by data breach as customer warned of scam risk",
-     "url": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html",
-     "source": "The Independent",
+     "title": "What Has Oracle Stopped Telling Its Shareholders?",
+     "url": "https://www.trefis.com/stock/orcl/articles/637982/what-has-oracle-stopped-telling-its-shareholders/2026-12-23",
+     "source": "Trefis",
      "tag": "neutral"
     }
    ]
@@ -56,9 +56,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 135.98,
-   "chg": -3.86,
-   "pts": -53.4,
+   "price": 137.96,
+   "chg": -2.46,
+   "pts": -34.0,
    "news": [
     {
      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
@@ -78,20 +78,20 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 271.34,
-   "chg": 0.64,
-   "pts": 8.0,
+   "price": 271.73,
+   "chg": 0.78,
+   "pts": 9.8,
    "news": [
     {
-     "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-     "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
+     "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+     "url": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
      "source": "Yahoo Finance",
      "tag": "neutral"
     },
     {
-     "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
-     "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
-     "source": "Yahoo Finance Video",
+     "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
+     "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
+     "source": "Yahoo Finance",
      "tag": "neutral"
     }
    ]
@@ -100,21 +100,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 395.15,
-   "chg": -1.16,
-   "pts": -13.7,
+   "price": 396.21,
+   "chg": -0.9,
+   "pts": -10.6,
    "news": [
     {
-     "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
-     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/",
+     "title": "3 Stocks Where Analyst Targets Point to More Gains Ahead",
+     "url": "https://247wallst.com/investing/2026/12/23/3-stocks-where-analyst-targets-point-to-more-gains-ahead/",
      "source": "24/7 Wall St.",
-     "tag": "neutral"
+     "tag": "bullish"
     },
     {
-     "title": "Anthropic Soars 9% on Dan Ives\u2019 $200 Bull Case as It Ships Models \u201cWithout Cutting Price\u201d",
-     "url": "https://www.tikr.com/blog/anthropic-soars-9-on-dan-ives-200-bull-case-as-it-ships-models-without-cutting-price?ref=yahoofinance&tlnk=yf-261223-pfg6568j",
-     "source": "TIKR",
-     "tag": "bullish"
+     "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
+     "tag": "neutral"
     }
    ]
   },
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 729.93,
-   "chg": 1.03,
-   "pts": 10.6,
+   "price": 731.33,
+   "chg": 1.22,
+   "pts": 12.6,
    "news": [
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
@@ -144,21 +144,21 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 763.5,
-   "chg": -4.56,
-   "pts": -45.5,
+   "price": 766.79,
+   "chg": -4.15,
+   "pts": -41.4,
    "news": [
     {
-     "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
-     "url": "https://247wallst.com/investing/2026/12/23/the-potential-2027-market-superstar-nobody-is-talking-about/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral"
+     "title": "AI Stocks Dominated Wall Street In 2026. But Moderna's 730% Surge Is Set To Make It The S&P 500's Biggest Winner.",
+     "url": "https://www.ibtimes.com/moderna-stock-surge-cancer-vaccine-fda-review-3811240",
+     "source": "International Business Times",
+     "tag": "bullish"
     },
     {
-     "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
-     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/",
+     "title": "3 Stocks Where Analyst Targets Point to More Gains Ahead",
+     "url": "https://247wallst.com/investing/2026/12/23/3-stocks-where-analyst-targets-point-to-more-gains-ahead/",
      "source": "24/7 Wall St.",
-     "tag": "neutral"
+     "tag": "bullish"
     }
    ]
   },
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 391.43,
-   "chg": -0.03,
-   "pts": -0.3,
+   "price": 394.05,
+   "chg": 0.64,
+   "pts": 6.3,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -177,10 +177,10 @@
      "tag": "bullish"
     },
     {
-     "title": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-struggles-reclaim-400-165109363.html",
-     "source": "GuruFocus.com",
-     "tag": "bearish"
+     "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+     "url": "https://www.fool.com/investing/2026/12/23/tesla-spacex-rocket-lab-head-into-2027-price-where-id-buy-each/",
+     "source": "Motley Fool",
+     "tag": "neutral"
     }
    ]
   }

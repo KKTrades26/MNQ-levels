@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 12:16",
+ "updated_et": "2026-12-23 12:59",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,14 +9,14 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.5
+   "close": 27860.0
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -90 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27860.75,
+   "open": 27860.25,
    "high": 27861.75,
    "low": 27726.75,
    "close": 27769.75
@@ -26,23 +26,44 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27768.25,
+   "open": 27769.25,
    "high": 28004.5,
    "low": 27700.25,
    "close": 27924.75
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Quiet, tight range. Range 34 pts (27,920 to 27,954), net +16 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 109 pts (27,920 to 28,030), net +97 pts.",
    "live": true,
-   "open": 27923.75,
-   "high": 27954.0,
+   "open": 27924.25,
+   "high": 28029.5,
    "low": 27920.25,
-   "close": 27939.75
+   "close": 28021.25
   }
  ],
  "headlines": [
+  {
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "ts": 1798048477.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "ts": 1798048093.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "How AI helped us plan our 55th anniversary trip to Italy",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "ts": 1798047840.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
    "source": "CNBC",
@@ -91,27 +112,6 @@
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1798041856.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "ts": 1798041600.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "ts": 1798040400.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "ts": 1798038966.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -148,7 +148,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "points": 153.8,
   "possible": []
  },
  "ok": {
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 12:06"
+ "last_bar_et": "2026-12-23 12:49"
 }
