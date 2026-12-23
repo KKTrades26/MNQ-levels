@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 05:25",
+ "updated_et": "2026-12-23 06:13",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,36 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -20 pts. Reached Call Wall, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -10 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.75,
    "high": 27861.75,
    "low": 27767.25,
-   "close": 27841.25
+   "close": 27850.5
   }
  ],
  "headlines": [
+  {
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "ts": 1798024121.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "SoftBank\u2019s $200 billion OpenAI bet: Why Masayoshi Son isn\u2019t worried about a dot-com repeat",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+   "ts": 1798023480.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "ts": 1798023180.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Treasury yields are little changed ahead of PCE inflation data",
    "source": "CNBC",
@@ -66,31 +87,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "ts": 1797979500.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1797979083.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "ts": 1797974568.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "ts": 1797973362.0,
    "sentiment": "neutral"
   }
  ],
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 05:15"
+ "last_bar_et": "2026-12-23 06:03"
 }

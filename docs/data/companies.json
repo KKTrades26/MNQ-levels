@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 05:25",
+ "updated_et": "2026-12-23 06:13",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -17,15 +17,15 @@
    "pts": 26.2,
    "news": [
     {
-     "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
-     "url": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/",
-     "source": "24/7 Wall St.",
+     "title": "Prediction: A $10,000 Investment in Apple Made Now Will Be Worth This Much by 2030",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-a-usd10-000-investment-in-apple-made-now-will-be-worth-this-much-by-2030/",
+     "source": "Motley Fool",
      "tag": "neutral"
     },
     {
-     "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
-     "source": "Stocktwits",
+     "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
+     "url": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -39,14 +39,14 @@
    "pts": 2.2,
    "news": [
     {
-     "title": "Wall Street weighs the fallout from new AI chip restrictions",
-     "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
-     "source": "Yahoo Finance Video",
-     "tag": "bearish"
+     "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+     "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral"
     },
     {
-     "title": "2026 laid bare the race between the US and China for AI dominance",
-     "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html",
+     "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+     "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
      "source": "Yahoo Finance",
      "tag": "neutral"
     }
@@ -61,15 +61,15 @@
    "pts": 20.9,
    "news": [
     {
-     "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-     "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html",
-     "source": "Benzinga",
+     "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+     "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+     "source": "Yahoo Finance",
      "tag": "neutral"
     },
     {
-     "title": "5 Most Valuable Companies in the World Right Now",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
-     "source": "Insider Monkey",
+     "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?",
+     "url": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm",
+     "source": "TIKR",
      "tag": "neutral"
     }
    ]
@@ -83,15 +83,15 @@
    "pts": 24.2,
    "news": [
     {
-     "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
-     "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html",
-     "source": "Simply Wall St.",
+     "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+     "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+     "source": "Yahoo Finance",
      "tag": "neutral"
     },
     {
-     "title": "McDermott completes expanded subsea campaign in Brazil",
-     "url": "https://www.offshore-technology.com/news/mcdermott-subsea-campaign-brazil/",
-     "source": "Offshore Technology",
+     "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 3.",
+     "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-3/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -111,8 +111,8 @@
      "tag": "bearish"
     },
     {
-     "title": "CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle",
-     "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677",
+     "title": "Three Semis Drive \u201cAbout 40% of Earnings Growth Next Year,\u201d per Bryn Talkington. Micron, Nvidia and Broadcom Can\u2019t Slip",
+     "url": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282",
      "source": "TIKR",
      "tag": "neutral"
     }
@@ -127,14 +127,14 @@
    "pts": -8.0,
    "news": [
     {
-     "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/",
-     "source": "Motley Fool",
+     "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+     "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+     "source": "Reuters",
      "tag": "neutral"
     },
     {
-     "title": "Micron Has Said It Will \u201cDistribute 100% of Free Cash Flow,\u201d per Jim Lebenthal. So Why Call Its Buyback Opportunistic?",
-     "url": "https://www.tikr.com/blog/micron-has-said-it-will-distribute-100-of-free-cash-flow-per-jim-lebenthal-so-why-call-its-buyback-opportunistic?ref=yahoofinance&tlnk=yf-261223-j25rc3vr",
+     "title": "Three Semis Drive \u201cAbout 40% of Earnings Growth Next Year,\u201d per Bryn Talkington. Micron, Nvidia and Broadcom Can\u2019t Slip",
+     "url": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282",
      "source": "TIKR",
      "tag": "neutral"
     }
@@ -155,9 +155,9 @@
      "tag": "bearish"
     },
     {
-     "title": "AMD Slides Again as Congress Passes Chip Export Curbs. Mizuho Still Sees 30% Upside",
-     "url": "https://www.tikr.com/blog/amd-slides-again-as-congress-passes-chip-export-curbs-mizuho-still-sees-30-upside?ref=yahoofinance&tlnk=yf-261223-gmrvrrgm",
-     "source": "TIKR",
+     "title": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks Are Feeling It.",
+     "url": "https://www.ibtimes.com/house-passes-match-act-ai-chip-export-controls-3811209",
+     "source": "International Business Times",
      "tag": "bearish"
     }
    ]
@@ -177,9 +177,9 @@
      "tag": "bullish"
     },
     {
-     "title": "What Makes Meta Platforms (META) One of the World\u2019s 10 Most Valuable Companies?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html",
-     "source": "Insider Monkey",
+     "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+     "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+     "source": "Yahoo Finance",
      "tag": "neutral"
     }
    ]
