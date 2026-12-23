@@ -1,55 +1,15 @@
 {
- "updated_et": "2026-12-23 18:07",
+ "updated_et": "2026-12-23 18:42",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 351 pts (27,585 to 27,936), net -20 pts. Reached Put Wall 3, G-Flip.",
-   "live": false,
-   "open": 27880.25,
-   "high": 27936.25,
-   "low": 27585.25,
-   "close": 27860.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Put Wall 3, G-Flip.",
-   "live": false,
-   "open": 27860.75,
-   "high": 27861.75,
-   "low": 27726.75,
-   "close": 27769.75
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Put Wall 3, G-Flip.",
-   "live": false,
-   "open": 27768.25,
-   "high": 28004.5,
-   "low": 27700.25,
-   "close": 27924.75
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +134 pts. Reached Put Wall.",
-   "live": false,
-   "open": 27923.75,
-   "high": 28063.25,
-   "low": 27920.25,
-   "close": 28057.25
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +142 pts. Reached Put Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 84 pts (28,174 to 28,258), net +10 pts. Reached Call Wall, King.",
    "live": true,
-   "open": 28057.75,
-   "high": 28203.75,
-   "low": 28053.75,
-   "close": 28199.5
+   "open": 28216.25,
+   "high": 28258.25,
+   "low": 28174.25,
+   "close": 28226.25
   }
  ],
  "headlines": [
@@ -126,6 +86,18 @@
  ],
  "trump": [
   {
+   "text": "The Biggest Problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+   "link": "https://www.trumpstruth.org/statuses/44072",
+   "ts": 1798068959.0,
+   "sentiment": "bearish"
+  },
+  {
+   "text": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly ",
+   "link": "https://www.trumpstruth.org/statuses/44071",
+   "ts": 1798068806.0,
+   "sentiment": "neutral"
+  },
+  {
    "text": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
    "link": "https://www.trumpstruth.org/statuses/44070",
    "ts": 1798064827.0,
@@ -142,23 +114,11 @@
    "link": "https://www.trumpstruth.org/statuses/44041",
    "ts": 1797996374.0,
    "sentiment": "neutral"
-  },
-  {
-   "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
-   "link": "https://www.trumpstruth.org/statuses/44038",
-   "ts": 1797957879.0,
-   "sentiment": "neutral"
-  },
-  {
-   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https://justthenews.com/accountability/watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
-   "link": "https://www.trumpstruth.org/statuses/44037",
-   "ts": 1797945790.0,
-   "sentiment": "neutral"
   }
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "points": 153.8,
   "possible": []
  },
  "ok": {
@@ -167,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 16:59"
+ "last_bar_et": "2026-12-23 18:32"
 }
