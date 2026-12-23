@@ -18,7 +18,13 @@
 .t th,.t td{text-align:left}
 .t td:nth-child(n+3),.t th:nth-child(n+3){text-align:right}
 @media(max-width:600px){.hide{display:none}}
-</style></head><body><div class="wrap">
+</style><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MNQ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head><body><div class="wrap">
 <nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a href="surfaces.html">3D views</a><a class="on" href="calendar.html">Calendar</a><a href="companies.html">Company news</a><a href="research.html">Research</a></nav>
 <div class="top"><div><div class="eyebrow">US REPORTS THAT MOVE MNQ</div><h1>Economic calendar</h1></div><div class="chips" id="chips"><span class="chip">Loading…</span></div></div>
 <div class="stack" id="main"></div></div>
@@ -51,4 +57,5 @@ function render(d){
   h+='<div class="card"><div class="sm"><b>Colors:</b> <span class="bl">green</span> = better than forecast, <span class="br">purple</span> = worse. For inflation and unemployment, lower is better. Red dot = big mover, orange dot = medium. Only US reports shown, because overnight Asia and Europe events do not move MNQ much. Point moves are saved by the bot after every report, so the "last times" line fills in over the next weeks.</div></div>';
   $('main').innerHTML=h}
 load('calendar.json',render);setInterval(function(){load('calendar.json',render)},300000);
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body></html>
