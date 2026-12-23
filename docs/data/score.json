@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 15:08",
+ "updated_et": "2026-12-23 15:43",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -89,8 +89,8 @@
   },
   {
    "start": "2026-12-22 17:29",
-   "end": "2026-12-23 15:08",
-   "closed": false,
+   "end": "2026-12-23 15:53",
+   "closed": true,
    "levels": [
     {
      "name": "Call Wall",
@@ -165,7 +165,7 @@
      "touches": 0
     }
    ],
-   "baseline_held": 37,
+   "baseline_held": 38,
    "baseline_broke": 12
   }
  ],

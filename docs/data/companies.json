@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 15:18",
+ "updated_et": "2026-12-23 15:53",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 27822.5,
- "total_pts": -24.4,
+ "mnq_price": 28074.5,
+ "total_pts": -12.4,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,9 +12,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 342.38,
-   "chg": 0.11,
-   "pts": 2.3,
+   "price": 342.27,
+   "chg": 0.08,
+   "pts": 1.6,
    "news": [
     {
      "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 459.28,
-   "chg": 0.11,
-   "pts": 1.6,
+   "price": 459.91,
+   "chg": 0.25,
+   "pts": 3.7,
    "news": [
+    {
+     "title": "Leaving Nvidia? What To Decide About Your Company Stock",
+     "url": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23",
+     "source": "Trefis",
+     "tag": "neutral"
+    },
     {
      "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
      "url": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html",
      "source": "GuruFocus.com",
-     "tag": "neutral"
-    },
-    {
-     "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
      "tag": "neutral"
     }
    ]
@@ -56,9 +56,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 139.71,
-   "chg": -1.23,
-   "pts": -17.0,
+   "price": 140.15,
+   "chg": -0.92,
+   "pts": -12.8,
    "news": [
     {
      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 272.57,
-   "chg": 1.09,
-   "pts": 13.7,
+   "price": 272.85,
+   "chg": 1.2,
+   "pts": 15.1,
    "news": [
     {
      "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
@@ -100,9 +100,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 398.17,
-   "chg": -0.4,
-   "pts": -4.8,
+   "price": 399.48,
+   "chg": -0.08,
+   "pts": -0.9,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -111,10 +111,10 @@
      "tag": "neutral"
     },
     {
-     "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
-     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno",
-     "source": "TheStreet",
-     "tag": "bullish"
+     "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+     "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral"
     }
    ]
   },
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 730.63,
-   "chg": 1.13,
-   "pts": 11.6,
+   "price": 730.37,
+   "chg": 1.09,
+   "pts": 11.3,
    "news": [
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
@@ -144,9 +144,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 771.13,
-   "chg": -3.61,
-   "pts": -36.0,
+   "price": 770.22,
+   "chg": -3.72,
+   "pts": -37.5,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -155,9 +155,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Is Too Much Of Your Money In Intel Stock?",
-     "url": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23",
-     "source": "Trefis",
+     "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-this-is-what-a-usd1-000-investment-in-micron-stock-will-be-worth-by-2028/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 393.16,
-   "chg": 0.41,
-   "pts": 4.1,
+   "price": 394.29,
+   "chg": 0.7,
+   "pts": 7.0,
    "news": [
     {
      "title": "Tesla delivers first Cybercab to private individual",

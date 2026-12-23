@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-23 15:18",
+ "updated_et": "2026-12-23 15:53",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 351 pts (27,585 to 27,936), net -20 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 351 pts (27,585 to 27,936), net -20 pts. Reached Put Wall 3, G-Flip.",
    "live": false,
    "open": 27880.25,
    "high": 27936.25,
@@ -14,7 +14,7 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Put Wall 3.",
    "live": false,
    "open": 27860.75,
    "high": 27861.75,
@@ -24,7 +24,7 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Call Wall, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Put Wall, Put Wall 3, G-Flip.",
    "live": false,
    "open": 27768.25,
    "high": 28004.5,
@@ -34,7 +34,7 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +134 pts. Reached Call Wall 3.",
+   "text": "Buyers pushed price up and kept it there. Range 143 pts (27,920 to 28,063), net +134 pts. Reached Put Wall.",
    "live": false,
    "open": 27923.75,
    "high": 28063.25,
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Quiet, tight range. Range 21 pts (28,054 to 28,074), net +7 pts. Reached Call Wall 3.",
+   "text": "Two-sided trade, no side in control. Range 41 pts (28,054 to 28,094), net +17 pts.",
    "live": true,
    "open": 28057.75,
-   "high": 28074.5,
+   "high": 28094.5,
    "low": 28053.75,
-   "close": 28064.5
+   "close": 28074.5
   }
  ],
  "headlines": [
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 15:08"
+ "last_bar_et": "2026-12-23 15:43"
 }
