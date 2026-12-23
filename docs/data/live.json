@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-23 00:47",
+ "updated_et": "2026-12-23 01:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 351 pts (27,585 to 27,936), net -204 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 351 pts (27,585 to 27,936), net -193 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27676.5
+   "close": 27687.5
   }
  ],
  "headlines": [
+  {
+   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "ts": 1798005601.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump says 'no immediate plan' for new military action against Iran",
    "source": "CNBC",
@@ -75,13 +82,6 @@
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "ts": 1797973200.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-   "ts": 1797973200.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -118,7 +118,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 118.0,
+  "points": 117.2,
   "possible": []
  },
  "ok": {
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 00:37"
+ "last_bar_et": "2026-12-23 01:25"
 }

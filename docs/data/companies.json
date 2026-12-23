@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 00:47",
+ "updated_et": "2026-12-23 01:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -23,8 +23,8 @@
      "tag": "neutral"
     },
     {
-     "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
+     "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+     "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
      "source": "Motley Fool",
      "tag": "neutral"
     }
@@ -89,9 +89,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Major US grid provider warns of power outages to come: What to know",
-     "url": "https://finance.yahoo.com/video/major-us-grid-provider-warns-of-power-outages-to-come-what-to-know-143456323.html",
-     "source": "Yahoo Finance Video",
+     "title": "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-still-060934692.html",
+     "source": "Simply Wall St.",
      "tag": "bearish"
     }
    ]
@@ -127,16 +127,16 @@
    "pts": -8.0,
    "news": [
     {
+     "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx",
+     "source": "Stocktwits",
+     "tag": "bullish"
+    },
+    {
      "title": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
      "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/",
      "source": "Motley Fool",
      "tag": "bearish"
-    },
-    {
-     "title": "Talk Went From \u201cAI Infrastructure Shortages Through 2031\u201d to Falling Spot Prices, per Dan Niles. Micron\u2019s Floors Matter Now",
-     "url": "https://www.tikr.com/blog/talk-went-from-ai-infrastructure-shortages-through-2031-to-falling-spot-prices-per-dan-niles-microns-floors-matter-now?ref=yahoofinance&tlnk=yf-261222-6gfhr8w5",
-     "source": "TIKR",
-     "tag": "neutral"
     }
    ]
   },
