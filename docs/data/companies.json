@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 15:53",
+ "updated_et": "2026-12-23 16:01",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 28074.5,
- "total_pts": -12.4,
+ "total_pts": -1.5,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,20 +12,20 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 342.27,
-   "chg": 0.08,
-   "pts": 1.6,
+   "price": 342.43,
+   "chg": 0.12,
+   "pts": 2.6,
    "news": [
     {
-     "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-     "source": "Reuters",
-     "tag": "bullish"
+     "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral"
     },
     {
-     "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-     "url": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G",
-     "source": "Stocktwits",
+     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
      "tag": "neutral"
     }
    ]
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 459.91,
-   "chg": 0.25,
-   "pts": 3.7,
+   "price": 460.21,
+   "chg": 0.32,
+   "pts": 4.6,
    "news": [
+    {
+     "title": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-339-upside-203853657.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral"
+    },
     {
      "title": "Leaving Nvidia? What To Decide About Your Company Stock",
      "url": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23",
      "source": "Trefis",
-     "tag": "neutral"
-    },
-    {
-     "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
-     "url": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html",
-     "source": "GuruFocus.com",
      "tag": "neutral"
     }
    ]
@@ -56,9 +56,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 140.15,
-   "chg": -0.92,
-   "pts": -12.8,
+   "price": 140.81,
+   "chg": -0.45,
+   "pts": -6.2,
    "news": [
     {
      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 272.85,
-   "chg": 1.2,
-   "pts": 15.1,
+   "price": 273.24,
+   "chg": 1.34,
+   "pts": 17.0,
    "news": [
     {
      "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
@@ -100,9 +100,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 399.48,
-   "chg": -0.08,
-   "pts": -0.9,
+   "price": 399.65,
+   "chg": -0.04,
+   "pts": -0.4,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 730.37,
-   "chg": 1.09,
-   "pts": 11.3,
+   "price": 730.22,
+   "chg": 1.07,
+   "pts": 11.1,
    "news": [
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
@@ -144,9 +144,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 770.22,
-   "chg": -3.72,
-   "pts": -37.5,
+   "price": 771.03,
+   "chg": -3.62,
+   "pts": -36.4,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 394.29,
-   "chg": 0.7,
-   "pts": 7.0,
+   "price": 394.02,
+   "chg": 0.63,
+   "pts": 6.3,
    "news": [
     {
      "title": "Tesla delivers first Cybercab to private individual",

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 15:53",
+ "updated_et": "2026-12-23 16:01",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -43,13 +43,13 @@
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 41 pts (28,054 to 28,094), net +17 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 48 pts (28,054 to 28,102), net +43 pts.",
    "live": true,
    "open": 28057.75,
-   "high": 28094.5,
+   "high": 28102.0,
    "low": 28053.75,
-   "close": 28074.5
+   "close": 28100.75
   }
  ],
  "headlines": [
@@ -96,13 +96,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "How AI helped us plan our 55th anniversary trip to Italy",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "ts": 1798047840.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
@@ -121,6 +114,13 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1798041856.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "source": "CNBC Economy",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "ts": 1798038966.0,
    "sentiment": "neutral"
   }
  ],
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 15:43"
+ "last_bar_et": "2026-12-23 15:51"
 }
