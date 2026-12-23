@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 17:22",
+ "updated_et": "2026-12-23 17:29",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 28199.5,
@@ -50,20 +50,20 @@
    "prev_source": "intraday close on 2026-12-22",
    "news": [
     {
+     "title": "Microsoft CEO flags a costly new threat facing businesses",
+     "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Wed 5:17 PM ET",
+     "ts": 1798064220.0
+    },
+    {
      "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
      "source": "Benzinga Prediction Markets",
      "tag": "neutral",
      "published": "Wed 2:00 PM ET",
      "ts": 1798052411.0
-    },
-    {
-     "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Wed 1:19 PM ET",
-     "ts": 1798049947.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Wed 5:09 PM ET",
+     "ts": 1798063786.0
+    },
+    {
      "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 4:51 PM ET",
      "ts": 1798062698.0
-    },
-    {
-     "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
-     "url": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 4:50 PM ET",
-     "ts": 1798062602.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+     "url": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 5:20 PM ET",
+     "ts": 1798064403.0
+    },
+    {
      "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
      "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 3:27 PM ET",
      "ts": 1798057631.0
-    },
-    {
-     "title": "VOX ETF: Almost Half Is Meta and Alphabet",
-     "url": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Wed 3:20 PM ET",
-     "ts": 1798057206.0
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 17:22",
+ "updated_et": "2026-12-23 17:29",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,7 +14,7 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Put Wall 3.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Put Wall 3, G-Flip.",
    "live": false,
    "open": 27860.75,
    "high": 27861.75,
@@ -24,7 +24,7 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Put Wall, Put Wall 3, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Put Wall 3, G-Flip.",
    "live": false,
    "open": 27768.25,
    "high": 28004.5,
@@ -44,7 +44,7 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +142 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 150 pts (28,054 to 28,204), net +142 pts. Reached Put Wall.",
    "live": true,
    "open": 28057.75,
    "high": 28203.75,
@@ -125,6 +125,12 @@
   }
  ],
  "trump": [
+  {
+   "text": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
+   "link": "https://www.trumpstruth.org/statuses/44070",
+   "ts": 1798064827.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies. He had a style that was unique \u2014 The coolest of them all! I watched Clint from many different angles, including Politics, where he was one of the few that had the Courage in Holl",
    "link": "https://www.trumpstruth.org/statuses/44069",
