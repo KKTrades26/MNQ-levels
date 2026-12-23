@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 23:06",
+ "updated_et": "2026-12-22 23:57",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -61,16 +61,16 @@
    "pts": 20.9,
    "news": [
     {
+     "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+     "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html",
+     "source": "Benzinga",
+     "tag": "neutral"
+    },
+    {
      "title": "5 Most Valuable Companies in the World Right Now",
      "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
      "source": "Insider Monkey",
      "tag": "neutral"
-    },
-    {
-     "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
-     "source": "Motley Fool",
-     "tag": "bearish"
     }
    ]
   },
