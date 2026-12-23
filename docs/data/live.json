@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-22 22:12",
+ "updated_et": "2026-12-22 23:06",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 351 pts (27,585 to 27,936), net -236 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 351 pts (27,585 to 27,936), net -228 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27643.75
+   "close": 27652.75
   }
  ],
  "headlines": [
@@ -86,33 +86,33 @@
  ],
  "trump": [
   {
-   "text": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it\u2019s worth or, Venezuela, which was a Complete and Total Victory, and which War has be",
-   "link": "https://www.trumpstruth.org/statuses/44039",
-   "ts": 1797960663.0,
-   "sentiment": "bullish"
-  },
-  {
-   "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
-   "link": "https://www.trumpstruth.org/statuses/44038",
-   "ts": 1797957879.0,
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833618767282021View imageQuoted Donald J. TrumpView video",
+   "link": "https://www.trumpstruth.org/statuses/44066",
+   "ts": 1797998353.0,
    "sentiment": "neutral"
   },
   {
-   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https://justthenews.com/accountability/watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
-   "link": "https://www.trumpstruth.org/statuses/44037",
-   "ts": 1797945790.0,
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833607252740816View imageQuoted Donald J. TrumpView video",
+   "link": "https://www.trumpstruth.org/statuses/44064",
+   "ts": 1797998172.0,
    "sentiment": "neutral"
   },
   {
-   "text": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMPView image",
-   "link": "https://www.trumpstruth.org/statuses/44036",
-   "ts": 1797892085.0,
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833581294866598View imageQuoted Donald J. TrumpView video",
+   "link": "https://www.trumpstruth.org/statuses/44062",
+   "ts": 1797997771.0,
    "sentiment": "neutral"
   },
   {
-   "text": "We\u2019re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
-   "link": "https://www.trumpstruth.org/statuses/44031",
-   "ts": 1797870619.0,
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833542336820840View imageQuoted Donald J. TrumpView video",
+   "link": "https://www.trumpstruth.org/statuses/44048",
+   "ts": 1797997178.0,
+   "sentiment": "neutral"
+  },
+  {
+   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833534367770731View imageQuoted Donald J. TrumpView video",
+   "link": "https://www.trumpstruth.org/statuses/44046",
+   "ts": 1797997060.0,
    "sentiment": "neutral"
   }
  ],
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 22:02"
+ "last_bar_et": "2026-12-22 22:56"
 }
