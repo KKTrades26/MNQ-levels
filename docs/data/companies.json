@@ -1,31 +1,31 @@
 {
- "updated_et": "2026-12-22 19:13",
+ "updated_et": "2026-12-22 20:26",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
- "total_pts": -165.0,
- "up": 3,
- "down": 5,
- "agree": "Mixed",
+ "total_pts": 90.8,
+ "up": 6,
+ "down": 2,
+ "agree": "Mostly up",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.49,
-   "price": 341.54,
-   "chg": -0.14,
-   "pts": -2.9,
+   "price": 342.01,
+   "chg": 1.26,
+   "pts": 26.2,
    "news": [
     {
-     "title": "5 Most Valuable Companies in the World Right Now",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
-     "source": "Insider Monkey",
+     "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+     "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
+     "source": "Motley Fool",
      "tag": "neutral"
     },
     {
-     "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
-     "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html",
-     "source": " TheStreet",
+     "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -34,9 +34,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.15,
-   "price": 134.93,
-   "chg": -4.6,
-   "pts": -65.9,
+   "price": 141.44,
+   "chg": 0.16,
+   "pts": 2.2,
    "news": [
     {
      "title": "Wall Street weighs the fallout from new AI chip restrictions",
@@ -45,10 +45,10 @@
      "tag": "bearish"
     },
     {
-     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+     "title": "2026 laid bare the race between the US and China for AI dominance",
+     "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html",
      "source": "Yahoo Finance",
-     "tag": "bearish"
+     "tag": "neutral"
     }
    ]
   },
@@ -56,9 +56,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.13,
-   "price": 458.91,
-   "chg": 0.03,
-   "pts": 0.5,
+   "price": 458.76,
+   "chg": 1.46,
+   "pts": 20.9,
    "news": [
     {
      "title": "Big Tech's AI spending kept growing this year: Chart",
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.39,
-   "price": 272.83,
-   "chg": 1.19,
-   "pts": 14.6,
+   "price": 269.62,
+   "chg": 1.98,
+   "pts": 24.2,
    "news": [
     {
      "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
@@ -100,9 +100,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.31,
-   "price": 388.94,
-   "chg": -2.71,
-   "pts": -32.5,
+   "price": 399.79,
+   "chg": 2.24,
+   "pts": 26.8,
    "news": [
     {
      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
@@ -111,10 +111,10 @@
      "tag": "bearish"
     },
     {
-     "title": "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-does-broadcom-avgo-rank-233329005.html",
+     "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
      "source": "Insider Monkey",
-     "tag": "neutral"
+     "tag": "bullish"
     }
    ]
   },
@@ -122,21 +122,21 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.66,
-   "price": 773.91,
-   "chg": -3.26,
-   "pts": -33.2,
+   "price": 800.0,
+   "chg": -0.79,
+   "pts": -8.0,
    "news": [
     {
-     "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
-     "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
-     "source": "Reuters",
+     "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
+     "url": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/",
+     "source": "Motley Fool",
      "tag": "neutral"
     },
     {
-     "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
-     "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html",
-     "source": " TheStreet",
-     "tag": "neutral"
+     "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
+     "source": "Insider Monkey",
+     "tag": "bullish"
     }
    ]
   },
@@ -144,9 +144,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.64,
-   "price": 475.64,
-   "chg": -5.8,
-   "pts": -58.8,
+   "price": 504.94,
+   "chg": -1.54,
+   "pts": -15.6,
    "news": [
     {
      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
@@ -166,9 +166,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 732.04,
-   "chg": 1.32,
-   "pts": 13.3,
+   "price": 722.49,
+   "chg": 1.41,
+   "pts": 14.1,
    "news": [
     {
      "title": "Could AI spending peak earlier than investors expect by 2028?",

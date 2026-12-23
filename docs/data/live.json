@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-22 19:13",
+ "updated_et": "2026-12-22 20:26",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 89 pts (27,847 to 27,936), net -22 pts. Reached Call Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 131 pts (27,805 to 27,936), net -34 pts. Reached Call Wall.",
    "live": true,
    "open": 27880.25,
    "high": 27936.25,
-   "low": 27847.0,
-   "close": 27858.25
+   "low": 27805.25,
+   "close": 27846.0
   }
  ],
  "headlines": [
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "ts": 1797983811.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
    "source": "CNBC",
@@ -70,13 +77,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "ts": 1797970740.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
@@ -118,7 +118,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 117.2,
+  "points": 118.0,
   "possible": []
  },
  "ok": {
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 19:02"
+ "last_bar_et": "2026-12-22 20:16"
 }
