@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-22 23:57",
+ "updated_et": "2026-12-23 00:47",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 351 pts (27,585 to 27,936), net -145 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 351 pts (27,585 to 27,936), net -204 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27735.5
+   "close": 27676.5
   }
  ],
  "headlines": [
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 23:47"
+ "last_bar_et": "2026-12-23 00:37"
 }
