@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 10:29",
+ "updated_et": "2026-12-23 11:23",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": -131.5,
+ "total_pts": -116.3,
  "up": 2,
  "down": 6,
  "agree": "Mostly down",
@@ -12,21 +12,21 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 341.2,
-   "chg": -0.24,
-   "pts": -5.0,
+   "price": 341.26,
+   "chg": -0.22,
+   "pts": -4.6,
    "news": [
     {
-     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
-     "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
-     "source": "24/7 Wall St.",
-     "tag": "bearish"
+     "title": "One Reason To Buy MP Materials Stock Now",
+     "url": "https://www.trefis.com/stock/mp/articles/637913/one-reason-to-buy-mp-materials-stock-now/2026-12-23",
+     "source": "Trefis",
+     "tag": "neutral"
     },
     {
-     "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
-     "url": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/",
-     "source": "24/7 Wall St.",
-     "tag": "bearish"
+     "title": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
+     "tag": "bullish"
     }
    ]
   },
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 454.83,
-   "chg": -0.86,
-   "pts": -12.4,
+   "price": 457.15,
+   "chg": -0.35,
+   "pts": -5.1,
    "news": [
     {
-     "title": "Fidelity becomes latest UK firm hit by data breach as customer information accessed",
-     "url": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html",
-     "source": "The Independent",
-     "tag": "neutral"
+     "title": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
+     "tag": "bullish"
     },
     {
-     "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/funds-semiconductor-exposure-fit-big-150917810.html",
-     "source": "Simply Wall St.",
+     "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics\u2014I\u2019m Buying Anyway",
+     "url": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -56,21 +56,21 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 135.48,
-   "chg": -4.22,
-   "pts": -58.3,
+   "price": 135.88,
+   "chg": -3.93,
+   "pts": -54.4,
    "news": [
+    {
+     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral"
+    },
     {
      "title": "S&P's credit downgrade of Nvidia should not be ignored",
      "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html",
      "source": "Yahoo Finance Video",
      "tag": "bearish"
-    },
-    {
-     "title": "The US-China battle for AI dominance - beyond the chips",
-     "url": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral"
     }
    ]
   },
@@ -78,20 +78,20 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 270.8,
-   "chg": 0.44,
-   "pts": 5.5,
+   "price": 270.73,
+   "chg": 0.41,
+   "pts": 5.1,
    "news": [
+    {
+     "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
+     "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral"
+    },
     {
      "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
      "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
      "source": "Yahoo Finance",
-     "tag": "neutral"
-    },
-    {
-     "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years?",
-     "url": "https://www.fool.com/investing/2026/12/23/amazon-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-10-years/",
-     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -100,21 +100,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 395.83,
-   "chg": -0.99,
-   "pts": -11.7,
+   "price": 394.84,
+   "chg": -1.24,
+   "pts": -14.6,
    "news": [
     {
-     "title": "Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-house-ai-chip-150918764.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish"
+     "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral"
     },
     {
-     "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-upgraded-ultragenyx-downgraded-wall-133157671.html",
-     "source": "The Fly",
-     "tag": "neutral"
+     "title": "Anthropic Soars 9% on Dan Ives\u2019 $200 Bull Case as It Ships Models \u201cWithout Cutting Price\u201d",
+     "url": "https://www.tikr.com/blog/anthropic-soars-9-on-dan-ives-200-bull-case-as-it-ships-models-without-cutting-price?ref=yahoofinance&tlnk=yf-261223-pfg6568j",
+     "source": "TIKR",
+     "tag": "bullish"
     }
    ]
   },
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 727.3,
-   "chg": 0.67,
-   "pts": 6.8,
+   "price": 724.61,
+   "chg": 0.29,
+   "pts": 3.0,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -133,9 +133,9 @@
      "tag": "bullish"
     },
     {
-     "title": "Meta Platforms (META) Is Drawing Fresh Attention So What Is Behind It?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-drawing-fresh-150942178.html",
-     "source": "Simply Wall St.",
+     "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia",
+     "url": "https://247wallst.com/investing/2026/12/23/amd-could-win-big-even-if-it-never-becomes-the-next-nvidia/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -144,20 +144,20 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 763.41,
-   "chg": -4.57,
-   "pts": -45.6,
+   "price": 764.02,
+   "chg": -4.5,
+   "pts": -44.9,
    "news": [
     {
-     "title": "Here are the two very different AI market visions taking shape for next year",
-     "url": "https://finance.yahoo.com/video/here-are-the-two-very-different-ai-market-visions-taking-shape-for-next-year-152201938.html",
-     "source": "Yahoo Finance Video",
+     "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
+     "url": "https://247wallst.com/investing/2026/12/23/the-potential-2027-market-superstar-nobody-is-talking-about/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     },
     {
-     "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
-     "url": "https://www.fool.com/investing/2026/12/23/is-micron-stock-cheap-at-under-usd810-here-s-what-its-valuation-says/",
-     "source": "Motley Fool",
+     "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 387.24,
-   "chg": -1.1,
-   "pts": -10.8,
+   "price": 391.16,
+   "chg": -0.1,
+   "pts": -1.0,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -177,8 +177,8 @@
      "tag": "bullish"
     },
     {
-     "title": "\u2018The Landlord of the AI Buildout,\u2019 Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Starship\u2019s First Full Recovery Drove His Target Up to $250",
-     "url": "https://247wallst.com/investing/2026/12/23/the-landlord-of-the-ai-buildout-says-dan-ives-of-spacex-spcx-has-surged-20-in-a-month-and-starships-first-full-recovery-drove-his-target-up-to-250/",
+     "title": "\u2018Tesla Went From Zero to 2M Cars/Year,\u2019 Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
+     "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/",
      "source": "24/7 Wall St.",
      "tag": "neutral"
     }

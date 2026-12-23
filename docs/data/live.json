@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 10:29",
+ "updated_et": "2026-12-23 11:23",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,15 +24,50 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +74 pts. Reached Call Wall, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +145 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27768.25,
    "high": 28004.5,
    "low": 27700.25,
-   "close": 27842.25
+   "close": 27913.0
   }
  ],
  "headlines": [
+  {
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798041909.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "ts": 1798041856.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "ts": 1798041600.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "ts": 1798040784.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "ts": 1798040400.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
    "source": "CNBC",
@@ -46,13 +81,6 @@
    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
    "ts": 1798038198.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "ts": 1798037612.0,
-   "sentiment": "bullish"
   },
   {
    "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
@@ -69,38 +97,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798035824.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
    "ts": 1798027201.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "ts": 1798026056.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "ts": 1798015575.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "ts": 1797995467.0,
    "sentiment": "neutral"
   }
  ],
@@ -150,5 +150,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 10:19"
+ "last_bar_et": "2026-12-23 11:13"
 }
