@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 07:53",
+ "updated_et": "2026-12-23 08:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,44 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -36 pts. Reached Call Wall, G-Flip.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 94 pts (27,767 to 27,862), net -76 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.75,
    "high": 27861.75,
    "low": 27767.25,
-   "close": 27824.5
+   "close": 27784.25
   }
  ],
  "headlines": [
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "ts": 1798033824.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798033281.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "ts": 1798032960.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "ts": 1798032806.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
    "source": "MarketWatch",
@@ -38,25 +66,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "The S&P 500 winning streak was snapped. Here\u2019s why 309 stocks tell a different story.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
-   "ts": 1798027500.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
    "ts": 1798027201.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-   "ts": 1798026720.0,
-   "sentiment": "bearish"
   },
   {
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
@@ -66,31 +80,17 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "ts": 1798024740.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "ts": 1798024560.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "SoftBank\u2019s $200 billion OpenAI bet: Why Masayoshi Son isn\u2019t worried about a dot-com repeat",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-   "ts": 1798023480.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
+   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798020364.0,
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "ts": 1798015575.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "ts": 1797995467.0,
    "sentiment": "neutral"
   }
  ],
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 07:43"
+ "last_bar_et": "2026-12-23 08:40"
 }

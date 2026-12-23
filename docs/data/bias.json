@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-22 18:02",
  "price": 27822.5,
- "bias": "Bullish",
+ "bias": "Neutral",
  "expected_day": "Range",
- "confidence": "High",
- "score": 3,
+ "confidence": "Low",
+ "score": 1,
  "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 48 pts below price, and it decides which way this leans. Options expect about \u00b1275 pts today.",
  "why": [
   "Gamma is positive and price is 48 pts above the gamma flip.",
-  "Last 5 sessions: +6.0%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 17.2 (+1.2% on the day), steady."
+  "Last 5 sessions: +5.8%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 17.1 (+0.7% on the day), steady."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: bullish, with high confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -30,13 +30,13 @@
   "regime": "Positive gamma",
   "net_gex_billion": 0.35,
   "vix": {
-   "level": 17.2,
-   "change_pct": 1.2
+   "level": 17.1,
+   "change_pct": 0.7
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Trending up",
-  "ch5_pct": 6.0,
+  "ch5_pct": 5.8,
   "from_ath_pct": -12.0,
   "expected_move": 275
  },

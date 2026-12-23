@@ -27,6 +27,10 @@
   {
    "date": "2026-12-17",
    "pts": -52.0
+  },
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
   }
  ],
  "4-Week Bill Auction Allotted at High": [
@@ -141,6 +145,84 @@
   {
    "date": "2026-12-22",
    "pts": 21.5
+  }
+ ],
+ "Personal Spending MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Services Prices ex Energy & Housing MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Prices ex Food, Energy & Housing MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Price Index MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "Core PCE Price Index MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Price Index YoY": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "Personal Income MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "GDP Price Index QoQ Final": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "GDP Growth Rate QoQ Final": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Prices ex Food, Energy & Housing QoQ Final": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "PCE Services Prices ex Energy & Housing QoQ Final": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "Durable Goods Orders MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
+  }
+ ],
+ "Durable Goods Orders Ex Transp MoM": [
+  {
+   "date": "2026-12-23",
+   "pts": -42.0
   }
  ]
 }
