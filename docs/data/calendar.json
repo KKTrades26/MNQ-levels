@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 09:39",
+ "updated_et": "2026-12-23 10:29",
  "source": "TradingView calendar feed",
  "events": [
   {
@@ -343,12 +343,14 @@
    "title": "New Home Sales",
    "impact": "Medium",
    "why": "US economic report. It can move price at the release.",
-   "actual": "",
+   "actual": "0.562M",
    "forecast": "0.65M",
-   "previous": "0.701M",
-   "result": "",
-   "last": [],
-   "last_n": 0
+   "previous": "0.632M",
+   "result": "worse",
+   "last": [
+    -27.0
+   ],
+   "last_n": 1
   },
   {
    "iso": "2026-12-23T10:00:00-05:00",
@@ -357,12 +359,14 @@
    "title": "New Home Sales MoM",
    "impact": "Medium",
    "why": "US economic report. It can move price at the release.",
-   "actual": "",
+   "actual": "-11.1%",
    "forecast": "",
-   "previous": "14.2%",
+   "previous": "2.8%",
    "result": "",
-   "last": [],
-   "last_n": 0
+   "last": [
+    -27.0
+   ],
+   "last_n": 1
   },
   {
    "iso": "2026-12-28T10:30:00-05:00",

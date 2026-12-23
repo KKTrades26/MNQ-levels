@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 09:39",
+ "updated_et": "2026-12-23 10:29",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": -140.6,
+ "total_pts": -131.5,
  "up": 2,
  "down": 6,
  "agree": "Mostly down",
@@ -12,21 +12,21 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 341.41,
-   "chg": -0.18,
-   "pts": -3.7,
+   "price": 341.2,
+   "chg": -0.24,
+   "pts": -5.0,
    "news": [
     {
-     "title": "What Could Send Apple Stock Higher?",
-     "url": "https://www.trefis.com/stock/aapl/articles/637925/what-could-send-apple-stock-higher/2026-12-23",
-     "source": "Trefis",
-     "tag": "neutral"
+     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+     "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
+     "source": "24/7 Wall St.",
+     "tag": "bearish"
     },
     {
-     "title": "Apple\u2019s iPhone sales and AI prospects keep Yorkville at $400",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104032/apple-s-iphone-sales-and-ai-prospects-keep-yorkville-at-400-1104032.html",
-     "source": "Proactive",
-     "tag": "neutral"
+     "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
+     "url": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/",
+     "source": "24/7 Wall St.",
+     "tag": "bearish"
     }
    ]
   },
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 457.29,
-   "chg": -0.32,
-   "pts": -4.6,
+   "price": 454.83,
+   "chg": -0.86,
+   "pts": -12.4,
    "news": [
     {
-     "title": "Token Prices Are \u201cGoing to Go Way Up,\u201d Says IBM\u2019s CEO. That Would Rescue Microsoft and Amazon\u2019s AI Payback",
-     "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7",
-     "source": "TIKR",
+     "title": "Fidelity becomes latest UK firm hit by data breach as customer information accessed",
+     "url": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html",
+     "source": "The Independent",
      "tag": "neutral"
     },
     {
-     "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/heavy-ai-capex-squeeze-amazons-132600120.html",
-     "source": "Zacks",
+     "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/funds-semiconductor-exposure-fit-big-150917810.html",
+     "source": "Simply Wall St.",
      "tag": "neutral"
     }
    ]
@@ -56,20 +56,20 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 134.57,
-   "chg": -4.86,
-   "pts": -67.2,
+   "price": 135.48,
+   "chg": -4.22,
+   "pts": -58.3,
    "news": [
+    {
+     "title": "S&P's credit downgrade of Nvidia should not be ignored",
+     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish"
+    },
     {
      "title": "The US-China battle for AI dominance - beyond the chips",
      "url": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html",
      "source": "Yahoo Finance Video",
-     "tag": "neutral"
-    },
-    {
-     "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-     "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
-     "source": "Yahoo Finance",
      "tag": "neutral"
     }
    ]
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 271.95,
-   "chg": 0.86,
-   "pts": 10.8,
+   "price": 270.8,
+   "chg": 0.44,
+   "pts": 5.5,
    "news": [
     {
      "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
@@ -89,9 +89,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Musk Says SpaceX Launches About 90% of \u201cTotal Earth Payload to Orbit.\u201d Rocket Lab Is Fighting for the Rest",
-     "url": "https://www.tikr.com/blog/musk-says-spacex-launches-about-90-of-total-earth-payload-to-orbit-rocket-lab-is-fighting-for-the-rest?ref=yahoofinance&tlnk=yf-261223-rv6m9qr2",
-     "source": "TIKR",
+     "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years?",
+     "url": "https://www.fool.com/investing/2026/12/23/amazon-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-10-years/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -100,20 +100,20 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 389.79,
-   "chg": -2.5,
-   "pts": -29.5,
+   "price": 395.83,
+   "chg": -0.99,
+   "pts": -11.7,
    "news": [
     {
-     "title": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
-     "url": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral"
+     "title": "Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-house-ai-chip-150918764.html",
+     "source": "Simply Wall St.",
+     "tag": "bearish"
     },
     {
-     "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
-     "url": "https://247wallst.com/investing/2026/12/23/after-selling-amazon-stock-this-congressman-bought-anthropic-and-spacex/",
-     "source": "24/7 Wall St.",
+     "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-upgraded-ultragenyx-downgraded-wall-133157671.html",
+     "source": "The Fly",
      "tag": "neutral"
     }
    ]
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 729.72,
-   "chg": 1.0,
-   "pts": 10.3,
+   "price": 727.3,
+   "chg": 0.67,
+   "pts": 6.8,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -133,9 +133,9 @@
      "tag": "bullish"
     },
     {
-     "title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
-     "url": "https://www.tikr.com/blog/meta-is-near-its-high-keybanc-sees-another-22?ref=yahoofinance&tlnk=yf-261223-fjr67c3m",
-     "source": "TIKR",
+     "title": "Meta Platforms (META) Is Drawing Fresh Attention So What Is Behind It?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-drawing-fresh-150942178.html",
+     "source": "Simply Wall St.",
      "tag": "neutral"
     }
    ]
@@ -144,20 +144,20 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 765.0,
-   "chg": -4.37,
-   "pts": -43.6,
+   "price": 763.41,
+   "chg": -4.57,
+   "pts": -45.6,
    "news": [
     {
-     "title": "Why Is Sandisk Stock Falling?",
-     "url": "https://www.trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23",
-     "source": "Trefis",
+     "title": "Here are the two very different AI market visions taking shape for next year",
+     "url": "https://finance.yahoo.com/video/here-are-the-two-very-different-ai-market-visions-taking-shape-for-next-year-152201938.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral"
     },
     {
-     "title": "\u2018I\u2019d Still Rather Own Micron,\u2019 Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027",
-     "url": "https://247wallst.com/investing/2026/12/23/id-still-rather-own-micron-says-jim-cramer-mu-stock-has-soared-168-this-year-and-its-ai-memory-is-already-sold-out-for-2027/",
-     "source": "24/7 Wall St.",
+     "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
+     "url": "https://www.fool.com/investing/2026/12/23/is-micron-stock-cheap-at-under-usd810-here-s-what-its-valuation-says/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 386.35,
-   "chg": -1.33,
-   "pts": -13.0,
+   "price": 387.24,
+   "chg": -1.1,
+   "pts": -10.8,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -177,8 +177,8 @@
      "tag": "bullish"
     },
     {
-     "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
-     "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/",
+     "title": "\u2018The Landlord of the AI Buildout,\u2019 Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Starship\u2019s First Full Recovery Drove His Target Up to $250",
+     "url": "https://247wallst.com/investing/2026/12/23/the-landlord-of-the-ai-buildout-says-dan-ives-of-spacex-spcx-has-surged-20-in-a-month-and-starships-first-full-recovery-drove-his-target-up-to-250/",
      "source": "24/7 Wall St.",
      "tag": "neutral"
     }
