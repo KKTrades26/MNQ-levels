@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 13:50",
+ "updated_et": "2026-12-23 14:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,14 +9,14 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.5
+   "close": 27860.0
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -90 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27860.75,
+   "open": 27860.25,
    "high": 27861.75,
    "low": 27726.75,
    "close": 27769.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27768.25,
+   "open": 27769.25,
    "high": 28004.5,
    "low": 27700.25,
    "close": 27924.75
@@ -34,15 +34,22 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 128 pts (27,920 to 28,049), net +115 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 137 pts (27,920 to 28,058), net +105 pts.",
    "live": true,
-   "open": 27923.75,
-   "high": 28048.75,
+   "open": 27924.25,
+   "high": 28057.5,
    "low": 27920.25,
-   "close": 28039.0
+   "close": 28029.25
   }
  ],
  "headlines": [
+  {
+   "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "ts": 1798051801.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
    "source": "CNBC",
@@ -86,13 +93,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "ts": 1798045140.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
@@ -108,7 +108,7 @@
   },
   {
    "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "source": "CNBC",
+   "source": "CNBC Economy",
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "ts": 1798038966.0,
    "sentiment": "neutral"
@@ -148,7 +148,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "points": 153.8,
   "possible": []
  },
  "ok": {
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 13:40"
+ "last_bar_et": "2026-12-23 14:27"
 }

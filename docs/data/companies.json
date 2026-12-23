@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-23 13:50",
+ "updated_et": "2026-12-23 14:37",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": -42.8,
- "up": 4,
+ "total_pts": -36.4,
+ "up": 5,
  "down": 3,
  "agree": "Mixed",
  "tiles": [
@@ -12,20 +12,20 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 342.8,
-   "chg": 0.23,
-   "pts": 4.9,
+   "price": 342.86,
+   "chg": 0.25,
+   "pts": 5.2,
    "news": [
     {
-     "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html",
-     "source": "Insider Monkey",
-     "tag": "neutral"
-    },
-    {
-     "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact",
+     "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
      "source": "Reuters",
+     "tag": "bullish"
+    },
+    {
+     "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+     "url": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G",
+     "source": "Stocktwits",
      "tag": "neutral"
     }
    ]
@@ -34,20 +34,20 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 458.76,
-   "chg": -0.0,
-   "pts": -0.0,
+   "price": 458.83,
+   "chg": 0.02,
+   "pts": 0.2,
    "news": [
     {
-     "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html",
-     "source": "Insider Monkey",
+     "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
+     "url": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html",
+     "source": "GuruFocus.com",
      "tag": "neutral"
     },
     {
-     "title": "\u2018Oracle Could Fail, Yes,\u2019 Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something \u2018Catastrophically Stupid\u2019",
-     "url": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/",
-     "source": "24/7 Wall St.",
+     "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
      "tag": "neutral"
     }
    ]
@@ -56,9 +56,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 139.04,
-   "chg": -1.7,
-   "pts": -23.5,
+   "price": 138.9,
+   "chg": -1.79,
+   "pts": -24.8,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 272.14,
-   "chg": 0.93,
-   "pts": 11.7,
+   "price": 272.34,
+   "chg": 1.01,
+   "pts": 12.6,
    "news": [
     {
      "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
@@ -100,9 +100,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 395.36,
-   "chg": -1.11,
-   "pts": -13.1,
+   "price": 396.24,
+   "chg": -0.89,
+   "pts": -10.5,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -111,10 +111,10 @@
      "tag": "neutral"
     },
     {
-     "title": "Why Did Marvell Stock Fall On Tuesday?",
-     "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23",
-     "source": "Trefis",
-     "tag": "bearish"
+     "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
+     "tag": "bullish"
     }
    ]
   },
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 730.51,
-   "chg": 1.11,
-   "pts": 11.4,
+   "price": 730.85,
+   "chg": 1.16,
+   "pts": 11.9,
    "news": [
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
@@ -144,9 +144,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 768.7,
-   "chg": -3.91,
-   "pts": -39.0,
+   "price": 769.01,
+   "chg": -3.87,
+   "pts": -38.6,
    "news": [
     {
      "title": "Which cheap chip stocks are winning out",
@@ -155,9 +155,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Baird Picked Seagate and GlobalFoundries for 2027. Hard Drives Look Like the Safer Shortage",
-     "url": "https://www.tikr.com/blog/baird-picked-seagate-and-globalfoundries-for-2027-hard-drives-look-like-the-safer-shortage?ref=yahoofinance&tlnk=yf-261223-4x8hqfrf",
-     "source": "TIKR",
+     "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
+     "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/",
+     "source": "Motley Fool",
      "tag": "neutral"
     }
    ]
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 393.46,
-   "chg": 0.49,
-   "pts": 4.8,
+   "price": 394.55,
+   "chg": 0.77,
+   "pts": 7.5,
    "news": [
     {
      "title": "Tesla delivers first Cybercab to private individual",
