@@ -139,6 +139,11 @@ Newest first. Copy this shape for each new entry:
 - Files: `engine/quotes.py`, `engine/companies.py`, `engine/bias.py`, `engine/live.py`, `engine/econ.py`, `worker/worker.js`, `docs/research.html`, `docs/research-utils.js`, `docs/livebar.js`, `docs/companies.html`, `docs/bias.html`, `docs/surfaces.html`, `docs/calendar.html`, `docs/sw.js`, `tests/test_site_fixes.py`, `tests/test_research_utils.js`, `HANDOFF.md`
 - Still open: Redeploy the Cloudflare Worker. Next live job will rewrite `docs/data/*.json`. Claude mockup for the X feed is not built yet. Tonight page stays unbuilt.
 
+### 2026-12-23 — Claude (X feed mockup)
+- Changed: Reviewed and merged PR #4 (all tests pass, live run verified). Drew the X feed mockup: `mockups/x-feed.png` (also on the design canvas). Fixed workflow save step to auto-resolve data-file conflicts.
+- Files: `mockups/x-feed.png`, `mockups/README.md`, `.github/workflows/*.yml`
+- Still open: X feed is NOT approved yet. Do not build it or write `docs/data/x_feed.json` until Keyaan says yes. Keyaan still has to paste the new `worker/worker.js` into Cloudflare (Research page uses it).
+
 ### 2026-12-23 — Grok Bot (GEX audit fixes)
 - Changed: Fixed the four audit bugs. Spot fetch survives NaN/missing Yahoo daily bars. Flat pre-market IV snapshots are skipped. 0DTE clock/IV handling is ET-based and symmetric. Frontend stale warning, heatmap legend, and $2 wall tags are corrected. Removed the junk `2026-12-22 07:03` history/score window. Added unit tests.
 - Files: `engine/gex.py`, `engine/update_levels.py`, `docs/index.html`, `docs/surfaces.html`, `docs/chart-utils.js`, `docs/sw.js`, `docs/data/history.json`, `docs/data/score.json`, `tests/test_gex_audit.py`, `tests/test_chart_utils.js`, `HANDOFF.md`
