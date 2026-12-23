@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 17:29",
+ "updated_et": "2026-12-23 18:03",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 28199.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html",
-     "source": "Simply Wall St.",
+     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Wed 5:09 PM ET",
-     "ts": 1798063786.0
+     "published": "Wed 10:07 AM ET",
+     "ts": 1798038453.0
     },
     {
-     "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
-     "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Wed 4:51 PM ET",
-     "ts": 1798062698.0
+     "title": "S&P's credit downgrade of Nvidia should not be ignored",
+     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish",
+     "published": "Wed 9:53 AM ET",
+     "ts": 1798037596.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 5:39 PM ET",
+     "ts": 1798065543.0
+    },
+    {
      "title": "Tesla delivers its first Cybercab to a private owner",
      "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Wed 4:47 PM ET",
      "ts": 1798062437.0
-    },
-    {
-     "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Wed 4:13 PM ET",
-     "ts": 1798060398.0
     }
    ]
   }
