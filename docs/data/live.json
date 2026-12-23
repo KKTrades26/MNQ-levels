@@ -1,15 +1,25 @@
 {
- "updated_et": "2026-12-23 02:48",
+ "updated_et": "2026-12-23 03:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 351 pts (27,585 to 27,936), net -48 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": true,
+   "text": "Price pushed down, then got rejected and bounced. Range 351 pts (27,585 to 27,936), net -20 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27831.75
+   "close": 27860.0
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 68 pts (27,794 to 27,862), net -54 pts. Reached Call Wall.",
+   "live": true,
+   "open": 27860.25,
+   "high": 27861.75,
+   "low": 27793.75,
+   "close": 27805.75
   }
  ],
  "headlines": [
@@ -118,7 +128,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 118.0,
+  "points": 117.2,
   "possible": []
  },
  "ok": {
@@ -127,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 02:38"
+ "last_bar_et": "2026-12-23 03:30"
 }

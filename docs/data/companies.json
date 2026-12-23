@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 02:48",
+ "updated_et": "2026-12-23 03:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -89,9 +89,9 @@
      "tag": "neutral"
     },
     {
-     "title": "McDermott completes expanded subsea campaign in Brazil",
-     "url": "https://www.offshore-technology.com/news/mcdermott-subsea-campaign-brazil/",
-     "source": "Offshore Technology",
+     "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
+     "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html",
+     "source": "Simply Wall St.",
      "tag": "neutral"
     }
    ]
@@ -127,16 +127,16 @@
    "pts": -8.0,
    "news": [
     {
+     "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate",
+     "url": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec",
+     "source": "Stocktwits",
+     "tag": "neutral"
+    },
+    {
      "title": "Is Micron Stock a Buy Right Now?",
      "url": "https://www.fool.com/investing/2026/12/23/is-micron-stock-a-buy-right-now/",
      "source": "Motley Fool",
      "tag": "neutral"
-    },
-    {
-     "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx",
-     "source": "Stocktwits",
-     "tag": "bullish"
     }
    ]
   },
@@ -155,10 +155,10 @@
      "tag": "bearish"
     },
     {
-     "title": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html",
-     "source": "Simply Wall St.",
-     "tag": "bullish"
+     "title": "Nvidia\u2019s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-smuggling-problem-takes-072415070.html",
+     "source": "Benzinga",
+     "tag": "neutral"
     }
    ]
   },
