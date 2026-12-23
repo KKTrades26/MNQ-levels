@@ -11,6 +11,12 @@ Shared notes for Claude and Grok Bot. Read this before changing the repo so the 
 5. Grok Bot: follow `grok/README.md` for X/news notes. Only edit files inside `grok/` unless Keyaan asks for something else.
 6. When you finish, add a short dated entry at the top of the Handoff Log: what you changed, files touched, and anything still open.
 
+## MERGE RULE (from Keyaan, 2026-12-23) - applies to every agent
+- **Never merge your own pull request.** Open it and stop. Claude reviews it and merges it.
+- Do not push to `main` and do not enable auto-merge.
+- Before you stop, write in the pull request what you changed and which files.
+- Exception: none. If unsure, leave the pull request open and tell Keyaan.
+
 ## Project overview
 
 Daily MNQ gamma levels from free delayed QQQ options data. The live site is [https://kktrades26.github.io/MNQ-levels/](https://kktrades26.github.io/MNQ-levels/).

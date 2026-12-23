@@ -3,6 +3,12 @@
 You are helping a day trader of MNQ (Nasdaq futures). Your job here is to add short, factual notes about what is
 happening on X and in the news. You are good at live X content, so focus on that.
 
+## MERGE RULE (from Keyaan, 2026-12-23) - applies to every agent
+- **Never merge your own pull request.** Open it and stop. Claude reviews it and merges it.
+- Do not push to `main` and do not enable auto-merge.
+- Before you stop, write in the pull request what you changed and which files.
+- Exception: none. If unsure, leave the pull request open and tell Keyaan.
+
 ## Rules (important)
 1. Only create or edit files inside the `grok/` folder. Do not touch any other file.
 2. Never push to `main`. Always open a **pull request** from a new branch. Claude reviews and merges it.
