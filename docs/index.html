@@ -96,9 +96,9 @@
     <div class="card" style="flex:999 1 460px">
       <div class="head">
         <h2>Strike by expiry <small>(QQQ)</small></h2>
-        <div class="legend"><span><i style="background:var(--purple)"></i>Puts</span><span><i style="background:var(--green)"></i>Calls</span></div>
+        <div class="legend"><span><i style="background:var(--purple)"></i>Negative net GEX</span><span><i style="background:var(--green)"></i>Positive net GEX</span></div>
       </div>
-      <div id="heat" role="img" aria-label="Map of option activity by strike price and expiry, green for calls and purple for puts"></div>
+      <div id="heat" role="img" aria-label="Map of net gamma exposure by strike price and expiry, green for positive net GEX and purple for negative net GEX"></div>
     </div>
   </div>
 
@@ -132,6 +132,7 @@
 </div>
 
 <script src="quotes.js"></script>
+<script src="chart-utils.js"></script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -181,9 +182,8 @@
 
     /* chips */
     var gen=parseET(d.generated_et),chips='<span class="chip">QQQ options \u00b7 as of '+(gen?label(gen):esc(d.generated_et))+'</span>';
-    if(gen){var ageH=(Date.now()-new Date(gen.getTime()+(300-new Date().getTimezoneOffset())*60000).getTime())/36e5;
-      if(ageH>30)chips+='<span class="chip warn">Levels may be out of date</span>'}
-    chips+='<span class="chip">'+fmt(d.options_used,0)+' option contracts used</span>';
+    if(window.MNQChart&&MNQChart.levelsAreStale(d.generated_et))chips+='<span class="chip warn">Levels may be out of date</span>';
+    chips+='<span class="chip">'+fmt(d.options_used,0)+' option quotes used</span>';
     $('chips').innerHTML=chips;
 
     /* tiles */
@@ -197,10 +197,11 @@
     function tile(k,v,c,s){return '<div class="tile"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+'>'+v+'</div><div class="s">'+s+'</div></div>'}
 
     /* gamma by strike ($2 buckets around price) */
-    var step=2,b0=Math.floor(spot/step)*step,bk={};
-    d.gamma_by_strike.forEach(function(r){var k=Math.floor(r.strike/step)*step;(bk[k]=bk[k]||{c:0,p:0});bk[k].c+=r.call;bk[k].p+=Math.abs(r.put)});
+    var step=2,bucket=function(x){return (window.MNQChart?MNQChart.bucketStrike(x,step):Math.round(x/step)*step)};
+    var b0=bucket(spot),bk={};
+    d.gamma_by_strike.forEach(function(r){var k=bucket(r.strike);(bk[k]=bk[k]||{c:0,p:0});bk[k].c+=r.call;bk[k].p+=Math.abs(r.put)});
     var tags={};
-    L.forEach(function(l){var k=Math.floor(l.qqq/step)*step;(tags[k]=tags[k]||[]).push(l.name)});
+    L.forEach(function(l){var k=bucket(l.qqq);(tags[k]=tags[k]||[]).push(l.name)});
     tags[b0]=(tags[b0]||[]);
     var keys=[];for(var k=b0+26;k>=b0-26;k-=step)keys.push(k);
     var mx=1;keys.forEach(function(k){if(bk[k])mx=Math.max(mx,bk[k].c,bk[k].p)});
@@ -260,7 +261,7 @@
       L.forEach(function(l){if(Math.abs(l.qqq-r.strike)<2.5&&!t){if(/^(Call Wall|Put Wall|G-Flip)$/.test(l.name)){t=l.name;c=colorOf(l.name)}}});
       hh+='<div class="t" style="color:'+c+'">'+t+'</div>';
     });
-    hh+='</div><div class="note" style="padding:8px 0 0 48px">d = days, w = weeks, m = month until the options expire</div>';
+    hh+='</div><div class="note" style="padding:8px 0 0 48px">'+(H.expiries.indexOf('0d')>-1?'0d = expires today, ':'')+'d = days, w = weeks, m = month until the options expire. Colour is net GEX.</div>';
     $('heat').innerHTML=hh;
 
     /* volatility by expiry bars */
@@ -275,7 +276,7 @@
       svg+='<text x="'+cx.toFixed(1)+'" y="256" fill="#8b93a7" font-size="12" text-anchor="middle">'+(x.days===0?'today':x.days+'d')+'</text>';
     });
     $('iv').innerHTML=svg;
-    $('ivchip').textContent='Live from options \u00b7 d = days to expiry';
+    $('ivchip').textContent='Snapshot from options \u00b7 d = days to expiry';
     renderScore();
   }
 

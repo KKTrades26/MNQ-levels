@@ -23,22 +23,30 @@ def get_mnq():
     try:
         import yfinance as yf
         df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
+        df = gex.clean_close_series(df)
         if df is None or len(df) == 0:
             return None, "no MNQ data"
         idx = df.index.tz_convert("America/New_York") if df.index.tz is not None else df.index
         df = df.copy(); df.index = idx
         is_open, day = gex.market_state()
         if is_open:
-            return float(df["Close"].iloc[-1]), "MNQ live price"
+            px = gex.finite_price(df["Close"].iloc[-1])
+            if px is None:
+                return None, "MNQ live price is NaN"
+            return px, "MNQ live price"
         want = df[(df.index.date == day) & (df.index.hour == 15) & (df.index.minute == 59)]
         if len(want):
-            return float(want["Close"].iloc[-1]), f"MNQ 3:59 PM ET close on {day}"
+            px = gex.finite_price(want["Close"].iloc[-1])
+            if px is not None:
+                return px, f"MNQ 3:59 PM ET close on {day}"
         now_et = et_now()
         if now_et.date() == day and now_et.hour < 17:
             return None, "WAIT: the 3:59 PM candle is not available yet (Yahoo is delayed)"
         before = df[(df.index.date == day) & ((df.index.hour < 16))]
         if len(before):
-            return float(before["Close"].iloc[-1]), f"MNQ last candle before 4 PM on {day}"
+            px = gex.finite_price(before["Close"].iloc[-1])
+            if px is not None:
+                return px, f"MNQ last candle before 4 PM on {day}"
         return None, "no 3:59 candle found"
     except Exception as e:
         return None, f"MNQ fetch failed: {e}"
@@ -70,7 +78,8 @@ def build(spot, opts, mnq, source):
                   "put": round(bs[k]["put"] / 1e6, 1)} for k in near]
 
     # heat map: net GEX by strike bucket (step 5) x expiry bucket
-    buckets = [("1d", 0, 1), ("2d", 2, 2), ("3d", 3, 3), ("1w", 4, 7), ("2w", 8, 14), ("1m", 15, 45)]
+    # 0d is 0DTE only; 1d is next-day expiry. Mixing them hid expired 0DTE in "1d".
+    buckets = [("0d", 0, 0), ("1d", 1, 1), ("2d", 2, 2), ("3d", 3, 3), ("1w", 4, 7), ("2w", 8, 14), ("1m", 15, 45)]
     centre = round(spot / 5) * 5
     rows = [centre + 5 * s for s in range(8, -9, -1)]
     heat = {"expiries": [b[0] for b in buckets], "rows": []}
@@ -122,14 +131,37 @@ def build(spot, opts, mnq, source):
     }
 
 
+def keep_previous(reason):
+    print(reason, "- keeping the previous levels.json. The next run will retry.")
+    return
+
+
 def main():
     args = sys.argv[1:]
     mnq, source = (None, "")
     if "--mnq" in args:
         mnq, source = float(args[args.index("--mnq") + 1]), "typed by hand"
-    spot, opts = gex.load_yahoo()
+    try:
+        spot, opts = gex.load_yahoo()
+    except gex.SnapshotRejected as e:
+        keep_previous(f"Skipping junk options snapshot: {e}")
+        return
+    except gex.SpotUnavailable as e:
+        keep_previous(f"QQQ spot not available ({e})")
+        return
+    except Exception as e:
+        keep_previous(f"Levels update failed ({e})")
+        return
+    if gex.finite_price(spot) is None:
+        keep_previous("QQQ spot is NaN or missing")
+        return
     if not opts:
-        sys.exit("No usable options found.")
+        keep_previous("No usable options found")
+        return
+    ok, reason = gex.snapshot_quality(spot, opts)
+    if not ok:
+        keep_previous(f"Skipping junk options snapshot: {reason}")
+        return
     if mnq is None:
         mnq, source = get_mnq()
     if mnq is None and source.startswith("WAIT"):
@@ -143,6 +175,9 @@ def main():
             source = f"fallback: last known ratio ({source})"
         except Exception:
             sys.exit(f"Could not get an MNQ price ({source}). Run with --mnq 28126")
+    if gex.finite_price(mnq) is None:
+        keep_previous("MNQ price is NaN or missing")
+        return
     data = build(spot, opts, mnq, source)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
