@@ -45,6 +45,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-23 — Claude (mockups)
+- Changed: Added `mockups/` with PNG pictures of the design ideas (see `mockups/README.md`). `tonight.png` is the new AMT + GEX page idea, not built yet.
+- Files: `mockups/*`
+- Still open: Waiting on Keyaan to approve Tonight before building it.
+
 ### 2026-12-23 — Claude
 - Changed: Fixed the NaN QQQ spot crash. `gex.load_yahoo()` now drops empty closes; if none, it keeps the old levels and exits cleanly. Merged PR #1. Fixed "every 30 minutes" wording in two docstrings.
 - Files: `engine/gex.py`, `engine/live.py`, `engine/refresh_live.py`, `HANDOFF.md`
