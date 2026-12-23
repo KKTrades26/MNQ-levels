@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-22 21:21",
+ "updated_et": "2026-12-22 22:12",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 275 pts (27,661 to 27,936), net -213 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 351 pts (27,585 to 27,936), net -236 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 27880.25,
    "high": 27936.25,
-   "low": 27661.0,
-   "close": 27667.0
+   "low": 27585.25,
+   "close": 27643.75
   }
  ],
  "headlines": [
+  {
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "ts": 1797995467.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "source": "CNBC",
@@ -75,13 +82,6 @@
    "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
    "ts": 1797973200.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "ts": 1797970643.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-22 21:11"
+ "last_bar_et": "2026-12-22 22:02"
 }
