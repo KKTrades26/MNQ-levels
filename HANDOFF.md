@@ -30,9 +30,10 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 
 ## Current known issues / next up
 
-- **(FIXED 2026-12-23 by Claude) NaN QQQ spot crashed the daily levels job.** `gex.load_yahoo()` does `float(t.history(period="5d")["Close"].iloc[-1])` with no check for a missing or NaN close. `engine/update_levels.py` then calls `build()`, which hits `centre = round(spot / 5) * 5` and raises `ValueError: cannot convert float NaN to integer`. This already failed **Update levels** on 2026-12-22 (manual run) and 2026-12-23 12:03 UTC (scheduled). Next step: reject a bad QQQ spot, keep the previous `docs/data/levels.json`, and exit cleanly.
-- After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The later weekday runs at 22:00 and 22:30 UTC can still refresh it if Yahoo returns a real close.
+- **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
+- After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
 - `grok/x-notes.md` has no entries yet.
+- Keyaan said NOT to build the Tonight page.
 
 ## Handoff Log
 
@@ -44,6 +45,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-23 — Grok Bot (GEX audit fixes)
+- Changed: Fixed the four audit bugs. Spot fetch survives NaN/missing Yahoo daily bars. Flat pre-market IV snapshots are skipped. 0DTE clock/IV handling is ET-based and symmetric. Frontend stale warning, heatmap legend, and $2 wall tags are corrected. Removed the junk `2026-12-22 07:03` history/score window. Added unit tests.
+- Files: `engine/gex.py`, `engine/update_levels.py`, `docs/index.html`, `docs/surfaces.html`, `docs/chart-utils.js`, `docs/sw.js`, `docs/data/history.json`, `docs/data/score.json`, `tests/test_gex_audit.py`, `tests/test_chart_utils.js`, `HANDOFF.md`
+- Still open: Next scheduled levels job should publish a fresh snapshot. Score windows will fully rescore on the next live job.
 
 ### 2026-12-23 — Claude (mockups)
 - Changed: Added `mockups/` with PNG pictures of the design ideas (see `mockups/README.md`). `tonight.png` is the new AMT + GEX page idea, not built yet.

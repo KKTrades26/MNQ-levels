@@ -74,7 +74,7 @@ canvas.s3:active{cursor:grabbing}
       <div class="stack">
         <h2>Gamma landscape</h2>
         <div class="nowbox" id="now2"></div>
-        <div><div class="lbl">WHAT IT IS</div><div class="txt">The gamma map as hills. Red hills are big call bets. Blue valleys are big put bets. The further back, the longer until those options expire.</div></div>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">The gamma map as hills. Red hills are positive net GEX. Blue valleys are negative net GEX. The further back, the longer until those options expire.</div></div>
         <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">Price tends to slow or turn near a red hill. It tends to move faster if it falls into a blue valley. Hills fade the further the expiry is.</div></div>
         <div><div class="lbl">WHAT TO DO</div><div class="txt">Find the tallest red hill and the deepest blue valley closest to price. Those are your reaction zones. Let your orderflow confirm.</div></div>
         <div class="note" id="gnote"></div>
@@ -85,6 +85,7 @@ canvas.s3:active{cursor:grabbing}
   <div class="note">Both pictures are drawn from the same daily options data as the levels page. They are a way to see it, not a signal on their own.</div>
 </div>
 
+<script src="chart-utils.js"></script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -168,7 +169,7 @@ canvas.s3:active{cursor:grabbing}
   var RATIO=1,mq=function(q){return Math.round(q*RATIO).toLocaleString('en-US')};
   fetch('data/levels.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
     RATIO=d.ratio;
-    $('chips').innerHTML='<span class="chip">QQQ options \u00b7 as of '+label(d.generated_et)+'</span>';
+    $('chips').innerHTML='<span class="chip">QQQ options \u00b7 as of '+label(d.generated_et)+'</span>'+(window.MNQChart&&MNQChart.levelsAreStale(d.generated_et)?'<span class="chip warn">Levels may be out of date</span>':'');
 
     /* 1) volatility surface: strikes x expiries, height = implied volatility */
     var S=d.iv_surface,flat=[];S.iv.forEach(function(r){r.forEach(function(v){if(v!=null)flat.push(v)})});
@@ -192,10 +193,8 @@ canvas.s3:active{cursor:grabbing}
     var s2=new Surface($('c2'),{z:upsample(z2,5,3),zmin:-m,zmax:m,xl:'Strike price: QQQ (grey) and MNQ (purple)',yl:'Time to expiry',
       xt:[0,Math.floor(rows.length/4),Math.floor(rows.length/2),Math.floor(3*rows.length/4),rows.length-1].map(function(i){return {at:i/(rows.length-1),s:[String(rows[i].strike),mq(rows[i].strike)]}}),
       yt:H.expiries.map(function(e,j){return {at:j/(H.expiries.length-1),s:e}}),onTilt:function(p){$('t2').value=Math.round(p*180/Math.PI)}});
-    $('l2a').textContent='Puts (valleys)';$('l2b').textContent='Calls (hills)';
+    $('l2a').textContent='Negative net GEX (valleys)';$('l2b').textContent='Positive net GEX (hills)';
     $('t2').addEventListener('input',function(){s2.setTilt(+this.value)});$('r2').addEventListener('click',function(){s2.reset();$('t2').value=45});
-    var cw=d.levels.filter(function(l){return l.name==='Call Wall'})[0],pw=d.levels.filter(function(l){return l.name==='Put Wall'})[0];
-
     /* plain-English "right now" boxes */
     function box(el,title,see,expect,todo){$(el).innerHTML='<div class="t">'+title+'</div><div class="r"><b>WHAT YOU SEE</b><span>'+see+'</span></div><div class="r"><b>WHAT TO EXPECT</b><span>'+expect+'</span></div><div class="r"><b>WHAT TO DO</b><span>'+todo+'</span></div>'}
     var ie=d.iv_by_expiry,near=ie.filter(function(x){return x.days>=1})[0]||ie[0],far=ie[ie.length-1];
@@ -210,10 +209,10 @@ canvas.s3:active{cursor:grabbing}
     H.rows.forEach(function(r,i){r.values.forEach(function(v,j){if(v>hv){hv=v;hi=i;hj=j}if(v<lv){lv=v;li=i;lj=j}})});
     var hs=H.rows[hi].strike,ls=H.rows[li].strike,pr=d.mnq_price,hd=hs*RATIO-pr,ld=ls*RATIO-pr;
     box('now2','RIGHT NOW',
-      'The tallest hill (biggest call bet) is at '+q(hs)+', expiring in '+H.expiries[hj]+'. The deepest valley (biggest put bet) is at '+q(ls)+', expiring in '+H.expiries[lj]+'.',
+      'The tallest hill (most positive net GEX) is at '+q(hs)+', expiring in '+H.expiries[hj]+'. The deepest valley (most negative net GEX) is at '+q(ls)+', expiring in '+H.expiries[lj]+'.',
       'The hill is '+Math.abs(Math.round(hd)).toLocaleString('en-US')+' MNQ pts '+(hd>=0?'above':'below')+' price, so it acts like a '+(hd>=0?'ceiling':'floor')+'. The valley is '+Math.abs(Math.round(ld)).toLocaleString('en-US')+' pts '+(ld>=0?'above':'below')+' price: '+(ld<0?'if price falls through it, moves can speed up.':'price is already below the hill and valley zone, so watch for a bounce.'),
       'Watch '+mq(hs)+' and '+mq(ls)+' on your MNQ chart. Look for a pause or turn at the hill, and do not fade a fast break of the valley.');
-    $('gnote').textContent='Right now the tallest hill is near MNQ '+(cw?Math.round(cw.mnq).toLocaleString():'\u2014')+' and the deepest valley near MNQ '+(pw?Math.round(pw.mnq).toLocaleString():'\u2014')+'.';
+    $('gnote').textContent='Right now the tallest hill is near MNQ '+mq(hs)+' and the deepest valley near MNQ '+mq(ls)+'.';
   }).catch(function(e){$('chips').innerHTML='<span class="chip warn">Could not load data ('+e.message+')</span>'});
 })();
 </script>

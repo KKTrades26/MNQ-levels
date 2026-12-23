@@ -14,7 +14,8 @@ import json
 import math
 import re
 import sys
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 MAX_DAYS = 45          # only use expirations within this many days
 CONTRACT = 100         # shares per option contract
@@ -23,75 +24,595 @@ N_WALLS = 4            # how many call walls / put walls to show
 MIN_GAP = 3.0          # walls must be at least this many QQQ dollars apart
 SYMBOL = re.compile(r"^([A-Z]+)(\d{6})([CP])(\d{8})$")
 
+ET = ZoneInfo("America/New_York")
+# QQQ / equity index options keep trading until 16:15 ET.
+OPTION_CLOSE_HOUR = 16
+OPTION_CLOSE_MINUTE = 15
+MIN_T_SECONDS = 60     # keep Black-Scholes defined in the last minute
+IV_MIN = 0.01          # 1% floor: 0DTE ATM IV is often below the old 5% cut
+IV_MAX = 3.0
+SECONDS_PER_YEAR = 365.0 * 24.0 * 3600.0
+
+
+class SpotUnavailable(Exception):
+    """Yahoo did not return a usable QQQ/NDX spot after every fallback."""
+
+
+class SnapshotRejected(Exception):
+    """Option chain failed sanity checks (flat IV, empty ATM quotes, etc.)."""
+
 
 def load(path):
     with open(path) as f:
         return json.load(f)
 
 
-def load_yahoo():
+def now_et(now=None):
+    if now is None:
+        return datetime.now(ET)
+    if now.tzinfo is None:
+        return now.replace(tzinfo=ET)
+    return now.astimezone(ET)
+
+
+def finite_price(value):
+    """Return a positive finite float, or None."""
     try:
-        import yfinance as yf
-    except ImportError:
-        print("Missing helper. In this black window type:   pip install yfinance")
-        print("Then run the script again.")
-        sys.exit(1)
-    t = yf.Ticker("QQQ")
-    closes = t.history(period="5d")["Close"].dropna()
-    if closes.empty:
-        print("QQQ price not available from Yahoo right now. Keeping the old levels.")
-        sys.exit(0)
-    spot = float(closes.iloc[-1])
-    today = date.today()
-    out = []
-    for exp in t.options:
-        days = (datetime.strptime(exp, "%Y-%m-%d").date() - today).days
-        if days < 0 or days > MAX_DAYS:
+        v = float(value)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(v) or v <= 0:
+        return None
+    return v
+
+
+def finite_number(value):
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(v):
+        return None
+    return v
+
+
+def expiry_close(exp_date):
+    return datetime(
+        exp_date.year, exp_date.month, exp_date.day,
+        OPTION_CLOSE_HOUR, OPTION_CLOSE_MINUTE, tzinfo=ET,
+    )
+
+
+def contract_clock(exp_date, now=None):
+    """Days-to-expiry and year-fraction T using America/New_York.
+
+    Returns None when the contract is already expired (after 16:15 ET on
+    expiry day) or outside MAX_DAYS.
+    """
+    now = now_et(now)
+    close = expiry_close(exp_date)
+    if now >= close:
+        return None
+    days = (exp_date - now.date()).days
+    if days < 0 or days > MAX_DAYS:
+        return None
+    seconds = max((close - now).total_seconds(), MIN_T_SECONDS)
+    return days, seconds / SECONDS_PER_YEAR
+
+
+def _bar_date(ts):
+    if ts is None:
+        return None
+    try:
+        if getattr(ts, "tzinfo", None) is not None or getattr(ts, "tz", None) is not None:
+            try:
+                ts = ts.tz_convert(ET) if hasattr(ts, "tz_convert") else ts.astimezone(ET)
+            except Exception:
+                try:
+                    ts = ts.astimezone(ET)
+                except Exception:
+                    pass
+        if hasattr(ts, "date"):
+            d = ts.date()
+            return d() if callable(d) else d
+    except Exception:
+        return None
+    return None
+
+
+def clean_close_series(df):
+    """Drop NaN / non-finite / non-positive closes. Returns a filtered frame or None."""
+    if df is None:
+        return None
+    try:
+        if len(df) == 0 or "Close" not in df:
+            return None
+    except Exception:
+        return None
+    out = df.copy()
+    closes = []
+    keep = []
+    for i, raw in enumerate(out["Close"].tolist()):
+        px = finite_price(raw)
+        keep.append(px is not None)
+        closes.append(px if px is not None else float("nan"))
+    out = out.loc[keep].copy()
+    if len(out) == 0:
+        return None
+    return out
+
+
+def last_valid_close(df):
+    cleaned = clean_close_series(df)
+    if cleaned is None:
+        return None, None
+    px = finite_price(cleaned["Close"].iloc[-1])
+    day = _bar_date(cleaned.index[-1])
+    return px, day
+
+
+def _history(ticker, period, interval=None):
+    try:
+        if interval:
+            return ticker.history(period=period, interval=interval)
+        return ticker.history(period=period)
+    except TypeError:
+        try:
+            return ticker.history(period=period)
+        except Exception:
+            return None
+    except Exception:
+        return None
+
+
+def _lookup_price(obj, keys):
+    if obj is None:
+        return None
+    for key in keys:
+        raw = None
+        try:
+            if isinstance(obj, dict):
+                raw = obj.get(key)
+            else:
+                try:
+                    raw = obj[key]
+                except Exception:
+                    raw = getattr(obj, key, None)
+        except Exception:
+            raw = getattr(obj, key, None)
+        px = finite_price(raw)
+        if px is not None:
+            return px
+    return None
+
+
+def _quote_fallbacks(ticker):
+    """fast_info / info / option-chain underlyingPrice."""
+    sources = []
+    fast = getattr(ticker, "fast_info", None)
+    px = _lookup_price(fast, (
+        "last_price", "lastPrice", "regular_market_price", "regularMarketPrice",
+        "previous_close", "previousClose",
+    ))
+    if px is not None:
+        sources.append((px, "fast_info"))
+        return sources
+    info = None
+    try:
+        info = ticker.info
+    except Exception:
+        info = getattr(ticker, "info", None)
+    px = _lookup_price(info, (
+        "regularMarketPrice", "currentPrice", "postMarketPrice",
+        "preMarketPrice", "previousClose", "regularMarketPreviousClose",
+    ))
+    if px is not None:
+        sources.append((px, "info"))
+        return sources
+    # Last resort: some Yahoo option payloads carry underlyingPrice.
+    try:
+        expiries = list(getattr(ticker, "options", []) or [])
+    except Exception:
+        expiries = []
+    if expiries:
+        try:
+            chain = ticker.option_chain(expiries[0])
+            under = getattr(chain, "underlying", None)
+            px = _lookup_price(under, ("regularMarketPrice", "underlyingPrice", "lastPrice"))
+            if px is None and isinstance(under, dict):
+                px = _lookup_price(under, ("regularMarketPrice", "underlyingPrice"))
+            if px is not None:
+                sources.append((px, "options underlyingPrice"))
+        except Exception:
+            pass
+    return sources
+
+
+def expected_session_date(now=None):
+    """Cash-session date the spot should belong to."""
+    now = now_et(now)
+    mins = now.hour * 60 + now.minute
+    is_open = now.weekday() < 5 and 9 * 60 + 30 <= mins < 16 * 60
+    day = now.date()
+    if not is_open and (now.weekday() >= 5 or mins < 9 * 60 + 30):
+        day -= timedelta(days=1)
+        while day.weekday() >= 5:
+            day -= timedelta(days=1)
+    return is_open, day
+
+
+def fetch_spot(ticker, now=None, symbol="QQQ"):
+    """Resilient spot: drop NaN daily rows, then fall back to intraday / quotes.
+
+    Yahoo sometimes returns a NaN daily close or skips a session entirely
+    (QQQ/^NDX missing 2026-12-22). Never convert NaN to a price.
+    """
+    now = now_et(now)
+    is_open, session_day = expected_session_date(now)
+
+    daily = _history(ticker, "10d")
+    daily_px, daily_day = last_valid_close(daily)
+    daily_dates = set()
+    cleaned_daily = clean_close_series(daily)
+    if cleaned_daily is not None:
+        daily_dates = {_bar_date(i) for i in cleaned_daily.index}
+        daily_dates.discard(None)
+    daily_stale = (
+        daily_px is None
+        or daily_day is None
+        or daily_day < session_day
+        or session_day not in daily_dates
+    )
+
+    # During the cash session, or when the daily bar is missing/NaN, prefer a
+    # live/intraday print so a hole in Yahoo's daily history cannot freeze spot.
+    prefer_fresh = is_open or daily_stale or daily_px is None
+
+    if prefer_fresh:
+        for interval, period, label in (("1m", "1d", "1m bars"), ("5m", "5d", "5m bars")):
+            intra = _history(ticker, period, interval=interval)
+            px, _day = last_valid_close(intra)
+            if px is not None:
+                return px, f"{symbol} {label}"
+        for px, label in _quote_fallbacks(ticker):
+            return px, f"{symbol} {label}"
+
+    if daily_px is not None:
+        return daily_px, f"{symbol} last valid daily close"
+
+    for interval, period, label in (("1m", "1d", "1m bars"), ("5m", "5d", "5m bars")):
+        intra = _history(ticker, period, interval=interval)
+        px, _day = last_valid_close(intra)
+        if px is not None:
+            return px, f"{symbol} {label}"
+    for px, label in _quote_fallbacks(ticker):
+        return px, f"{symbol} {label}"
+
+    raise SpotUnavailable(f"no usable {symbol} spot from Yahoo daily, intraday, or quote fallbacks")
+
+
+def _row_get(row, key, default=None):
+    try:
+        if hasattr(row, "get"):
+            return row.get(key, default)
+        return row[key]
+    except Exception:
+        return default
+
+
+def _mid_price(row):
+    bid = finite_price(_row_get(row, "bid"))
+    ask = finite_price(_row_get(row, "ask"))
+    last = finite_price(_row_get(row, "lastPrice"))
+    if bid is not None and ask is not None:
+        return 0.5 * (bid + ask)
+    if last is not None:
+        return last
+    if ask is not None:
+        return ask
+    if bid is not None:
+        return bid
+    return None
+
+
+def _norm_cdf(x):
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def bs_price(S, K, T, iv, call=True):
+    if T <= 0 or iv <= 0 or S <= 0 or K <= 0:
+        return max(S - K, 0.0) if call else max(K - S, 0.0)
+    sq = iv * math.sqrt(T)
+    d1 = (math.log(S / K) + (RATE + 0.5 * iv * iv) * T) / sq
+    d2 = d1 - sq
+    df = math.exp(-RATE * T)
+    if call:
+        return S * _norm_cdf(d1) - K * df * _norm_cdf(d2)
+    return K * df * _norm_cdf(-d2) - S * _norm_cdf(-d1)
+
+
+def implied_vol(price, S, K, T, call=True):
+    """Black-Scholes implied vol by bisection. Returns None if it cannot invert."""
+    px = finite_price(price)
+    if px is None or T <= 0 or S <= 0 or K <= 0:
+        return None
+    intrinsic = max(S - K, 0.0) if call else max(K - S, 0.0)
+    if px < intrinsic * 0.5:
+        return None
+    lo, hi = 1e-4, 5.0
+    plo, phi = bs_price(S, K, T, lo, call), bs_price(S, K, T, hi, call)
+    if not (plo <= px <= phi or phi <= px <= plo):
+        # price outside the bracket: still try, but reject wild results later
+        if px > phi:
+            return None
+    for _ in range(60):
+        mid = 0.5 * (lo + hi)
+        pm = bs_price(S, K, T, mid, call)
+        if pm > px:
+            hi = mid
+        else:
+            lo = mid
+    iv = 0.5 * (lo + hi)
+    if IV_MIN < iv < IV_MAX:
+        return iv
+    return None
+
+
+def _usable_yahoo_iv(raw):
+    iv = finite_number(raw)
+    if iv is None:
+        return None
+    # Yahoo placeholder / missing IV is ~0 or a tiny number, not a real quote.
+    if iv <= 0.001:
+        return None
+    if IV_MIN < iv < IV_MAX:
+        return iv
+    # Below the floor but not a placeholder: treat as missing so calls and puts
+    # take the same fallback path instead of dropping only the cheap side.
+    return None
+
+
+def _collect_side(df, is_call):
+    rows = []
+    if df is None:
+        return rows
+    try:
+        iterator = df.iterrows()
+    except Exception:
+        return rows
+    for _, r in iterator:
+        strike = finite_price(_row_get(r, "strike"))
+        oi = finite_number(_row_get(r, "openInterest")) or 0.0
+        if strike is None:
             continue
-        chain = t.option_chain(exp)
-        for df, is_call in ((chain.calls, True), (chain.puts, False)):
-            for _, r in df.iterrows():
-                iv = float(r["impliedVolatility"])
-                oi = float(r["openInterest"])
-                # skip missing values and junk volatility (Yahoo shows junk when the market is closed)
-                if not (0.05 < iv < 3.0) or not (oi > 0):
-                    continue
-                out.append({
-                    "call": is_call,
-                    "strike": float(r["strike"]),
-                    "T": max(days, 0.5) / 365.0,
-                    "days": days,
-                    "iv": iv,
-                    "oi": oi,
-                })
+        rows.append({
+            "call": is_call,
+            "strike": strike,
+            "oi": oi,
+            "yahoo_iv": _usable_yahoo_iv(_row_get(r, "impliedVolatility")),
+            "raw_iv": finite_number(_row_get(r, "impliedVolatility")),
+            "mid": _mid_price(r),
+            "bid": finite_number(_row_get(r, "bid")),
+            "ask": finite_number(_row_get(r, "ask")),
+        })
+    return rows
+
+
+def resolve_chain_iv(calls, puts, spot, T):
+    """Fill missing/low IV symmetrically for calls and puts.
+
+    Yahoo 0DTE often prints ~3% call IV and ~5% put IV. The old 5% floor
+    dropped only the calls. We keep real low IV, and when IV is missing we
+    invert the mid, then use the same-strike peer, then an ATM reference.
+    """
+    by_strike_call = {r["strike"]: r for r in calls}
+    by_strike_put = {r["strike"]: r for r in puts}
+
+    atm_ivs = []
+    if calls or puts:
+        strikes = [r["strike"] for r in calls + puts]
+        if strikes:
+            k0 = min(strikes, key=lambda x: abs(x - spot))
+            for side in (by_strike_call.get(k0), by_strike_put.get(k0)):
+                if side and side["yahoo_iv"] is not None:
+                    atm_ivs.append(side["yahoo_iv"])
+    atm_ref = sum(atm_ivs) / len(atm_ivs) if atm_ivs else None
+
+    resolved = []
+    for row in calls + puts:
+        iv = row["yahoo_iv"]
+        if iv is None and row["mid"] is not None:
+            iv = implied_vol(row["mid"], spot, row["strike"], T, call=row["call"])
+        if iv is None:
+            peer_map = by_strike_put if row["call"] else by_strike_call
+            peer = peer_map.get(row["strike"])
+            if peer is not None:
+                iv = peer["yahoo_iv"]
+                if iv is None and peer["mid"] is not None:
+                    iv = implied_vol(peer["mid"], spot, peer["strike"], T, call=peer["call"])
+        if iv is None:
+            iv = atm_ref
+        if iv is None or not (IV_MIN < iv < IV_MAX):
+            continue
+        if not (row["oi"] > 0):
+            continue
+        resolved.append({
+            "call": row["call"],
+            "strike": row["strike"],
+            "T": T,
+            "iv": iv,
+            "oi": row["oi"],
+            "bid": row["bid"],
+            "ask": row["ask"],
+            "mid": row["mid"],
+        })
+    return resolved, atm_ref
+
+
+def snapshot_quality(spot, opts):
+    """Reject junk Yahoo chains (flat pre-market IV, empty ATM market, etc.)."""
+    if not opts:
+        return False, "no usable option rows"
+    if finite_price(spot) is None:
+        return False, "spot is missing or NaN"
+    if len(opts) < 40:
+        return False, f"too few usable option rows ({len(opts)})"
+
+    ivs = [o["iv"] for o in opts]
+    mean = sum(ivs) / len(ivs)
+    var = sum((x - mean) ** 2 for x in ivs) / len(ivs)
+    std = math.sqrt(var)
+    uniq = len({round(iv, 3) for iv in ivs})
+    modal = max(({round(iv, 3) for iv in ivs}), key=lambda v: sum(1 for x in ivs if round(x, 3) == v))
+    modal_share = sum(1 for x in ivs if round(x, 3) == modal) / len(ivs)
+
+    by_days = {}
+    for o in opts:
+        by_days.setdefault(o["days"], []).append(o["iv"])
+    expiry_means = [sum(v) / len(v) for v in by_days.values()]
+    expiry_flat = False
+    if len(expiry_means) >= 3:
+        emean = sum(expiry_means) / len(expiry_means)
+        evar = sum((x - emean) ** 2 for x in expiry_means) / len(expiry_means)
+        expiry_flat = math.sqrt(evar) < 0.002 and uniq <= 4
+
+    if (std < 0.004 and uniq <= 3) or modal_share >= 0.85 or expiry_flat:
+        return False, (
+            f"flat/placeholder IV across strikes/expiries "
+            f"(std={std:.4f}, unique={uniq}, modal_share={modal_share:.2f}, mean={mean:.3%})"
+        )
+
+    atm = [o for o in opts if abs(o["strike"] - spot) <= max(3.0, 0.01 * spot)]
+    if len(atm) < 2:
+        return False, "no usable ATM calls and puts near spot"
+    atm_sides = {bool(o["call"]) for o in atm}
+    if atm_sides != {True, False}:
+        return False, "ATM chain is missing one side (calls or puts)"
+
+    quoted = 0
+    for o in atm:
+        bid, ask, mid = o.get("bid"), o.get("ask"), o.get("mid")
+        if (finite_price(bid) is not None or finite_price(ask) is not None
+                or finite_price(mid) is not None or o.get("oi", 0) > 0):
+            quoted += 1
+    if quoted == 0:
+        return False, "ATM strikes have no bid/ask/OI"
+
+    net = sum(gex_of(o, spot) for o in opts)
+    if abs(net) < 1.0 and std < 0.01:
+        return False, f"net GEX is ~0 with degenerate IV (net={net:.4f}, iv_std={std:.4f})"
+    return True, "ok"
+
+
+def load_yahoo(now=None, ticker=None):
+    if ticker is None:
+        try:
+            import yfinance as yf
+        except ImportError:
+            print("Missing helper. In this black window type:   pip install yfinance")
+            print("Then run the script again.")
+            sys.exit(1)
+        ticker = yf.Ticker("QQQ")
+    now = now_et(now)
+    spot, spot_src = fetch_spot(ticker, now=now, symbol="QQQ")
+    print(f"QQQ spot: {spot:.2f} ({spot_src})")
+    out = []
+    raw_atm_quotes = []
+    try:
+        expiries = list(ticker.options or [])
+    except Exception as e:
+        raise SnapshotRejected(f"could not list QQQ expiries: {e}")
+    for exp in expiries:
+        try:
+            exp_date = datetime.strptime(exp, "%Y-%m-%d").date()
+        except Exception:
+            continue
+        clock = contract_clock(exp_date, now)
+        if clock is None:
+            continue
+        days, T = clock
+        try:
+            chain = ticker.option_chain(exp)
+        except Exception:
+            continue
+        calls = _collect_side(getattr(chain, "calls", None), True)
+        puts = _collect_side(getattr(chain, "puts", None), False)
+        resolved, _atm = resolve_chain_iv(calls, puts, spot, T)
+        for row in resolved:
+            raw_atm_quotes.append(row)
+            out.append({
+                "call": row["call"],
+                "strike": row["strike"],
+                "T": T,
+                "days": days,
+                "iv": row["iv"],
+                "oi": row["oi"],
+            })
+    # Quality uses bid/ask when present; gex math only needs the slim dicts.
+    quality_rows = []
+    for slim, raw in zip(out, raw_atm_quotes):
+        q = dict(slim)
+        q["bid"] = raw.get("bid")
+        q["ask"] = raw.get("ask")
+        q["mid"] = raw.get("mid")
+        quality_rows.append(q)
+    ok, reason = snapshot_quality(spot, quality_rows)
+    if not ok:
+        raise SnapshotRejected(reason)
     return spot, out
 
 
-def parse(raw):
+def parse(raw, now=None):
     d = raw["data"]
-    spot = float(d["current_price"])
-    today = date.today()
-    out = []
+    spot = finite_price(d["current_price"])
+    if spot is None:
+        raise SpotUnavailable("file spot is missing or NaN")
+    now = now_et(now)
+    grouped = {}
     for o in d["options"]:
         m = SYMBOL.match(o.get("option", ""))
         if not m:
             continue
         exp = datetime.strptime(m.group(2), "%y%m%d").date()
-        days = (exp - today).days
-        if days < 0 or days > MAX_DAYS:
+        clock = contract_clock(exp, now)
+        if clock is None:
             continue
-        iv = float(o.get("iv") or 0)
-        oi = float(o.get("open_interest") or 0)
-        if iv <= 0 or oi <= 0:
-            continue
-        out.append({
-            "call": m.group(3) == "C",
-            "strike": int(m.group(4)) / 1000.0,
-            "T": max(days, 0.5) / 365.0,
-            "days": days,
-            "iv": iv,
-            "oi": oi,
-        })
+        days, T = clock
+        grouped.setdefault((exp, days, T), []).append((o, m))
+    out = []
+    for (exp, days, T), items in grouped.items():
+        calls, puts = [], []
+        for o, m in items:
+            row = {
+                "strike": int(m.group(4)) / 1000.0,
+                "openInterest": o.get("open_interest") or 0,
+                "impliedVolatility": o.get("iv") or 0,
+                "bid": o.get("bid"),
+                "ask": o.get("ask"),
+                "lastPrice": o.get("last") or o.get("lastPrice"),
+            }
+            (calls if m.group(3) == "C" else puts).append(row)
+        # reuse the Yahoo resolver on dict-like rows
+        class _Frame:
+            def __init__(self, rows):
+                self._rows = rows
+            def iterrows(self):
+                for i, r in enumerate(self._rows):
+                    yield i, r
+        resolved, _ = resolve_chain_iv(
+            _collect_side(_Frame(calls), True),
+            _collect_side(_Frame(puts), False),
+            spot, T,
+        )
+        for row in resolved:
+            out.append({
+                "call": row["call"],
+                "strike": row["strike"],
+                "T": T,
+                "days": days,
+                "iv": row["iv"],
+                "oi": row["oi"],
+            })
     return spot, out
 
 
@@ -188,21 +709,12 @@ def levels(spot, opts):
     }
 
 
-def market_state():
+def market_state(now=None):
     """Is the US stock market open right now, and which day's close is the data from?"""
     try:
-        from zoneinfo import ZoneInfo
-        now = datetime.now(ZoneInfo("America/New_York"))
+        return expected_session_date(now)
     except Exception:
         return None, None
-    mins = now.hour * 60 + now.minute
-    is_open = now.weekday() < 5 and 9 * 60 + 30 <= mins < 16 * 60
-    day = now.date()
-    if not is_open and (now.weekday() >= 5 or mins < 9 * 60 + 30):
-        day -= timedelta(days=1)
-        while day.weekday() >= 5:
-            day -= timedelta(days=1)
-    return is_open, day
 
 
 def ask_mnq(spot):
@@ -244,6 +756,14 @@ def main():
             spot, opts = parse(load(path))
         else:
             spot, opts = load_yahoo()
+    except SnapshotRejected as e:
+        print("Skipping junk options snapshot:", e)
+        print("Keeping any previous levels. The next run will retry.")
+        sys.exit(0)
+    except SpotUnavailable as e:
+        print("QQQ price not available from Yahoo right now:", e)
+        print("Keeping the old levels.")
+        sys.exit(0)
     except Exception as e:
         print("Could not get the options data:", e)
         print("Send me this error message and I will fix it.")
