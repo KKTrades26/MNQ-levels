@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 12:59",
+ "updated_et": "2026-12-23 13:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,14 +9,14 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.0
+   "close": 27860.5
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -90 pts. Reached Call Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 135 pts (27,727 to 27,862), net -91 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27860.25,
+   "open": 27860.75,
    "high": 27861.75,
    "low": 27726.75,
    "close": 27769.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 304 pts (27,700 to 28,004), net +156 pts. Reached Call Wall, G-Flip.",
    "live": false,
-   "open": 27769.25,
+   "open": 27768.25,
    "high": 28004.5,
    "low": 27700.25,
    "close": 27924.75
@@ -34,15 +34,29 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 109 pts (27,920 to 28,030), net +97 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 128 pts (27,920 to 28,049), net +115 pts.",
    "live": true,
-   "open": 27924.25,
-   "high": 28029.5,
+   "open": 27923.75,
+   "high": 28048.75,
    "low": 27920.25,
-   "close": 28021.25
+   "close": 28039.0
   }
  ],
  "headlines": [
+  {
+   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798051601.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "ts": 1798049280.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "source": "CNBC",
@@ -65,13 +79,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798045851.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
@@ -86,13 +93,6 @@
    "sentiment": "bullish"
   },
   {
-   "title": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-   "ts": 1798044900.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
@@ -100,17 +100,17 @@
    "sentiment": "bullish"
   },
   {
-   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-   "ts": 1798043700.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "ts": 1798041856.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "ts": 1798038966.0,
    "sentiment": "neutral"
   }
  ],
@@ -148,7 +148,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 12:49"
+ "last_bar_et": "2026-12-23 13:40"
 }
