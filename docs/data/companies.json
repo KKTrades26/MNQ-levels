@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 04:32",
+ "updated_et": "2026-12-23 05:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -17,15 +17,15 @@
    "pts": 26.2,
    "news": [
     {
-     "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
-     "source": "Stocktwits",
+     "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
+     "url": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     },
     {
-     "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
-     "source": "Motley Fool",
+     "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
+     "source": "Stocktwits",
      "tag": "neutral"
     }
    ]
@@ -127,16 +127,16 @@
    "pts": -8.0,
    "news": [
     {
+     "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral"
+    },
+    {
      "title": "Micron Has Said It Will \u201cDistribute 100% of Free Cash Flow,\u201d per Jim Lebenthal. So Why Call Its Buyback Opportunistic?",
      "url": "https://www.tikr.com/blog/micron-has-said-it-will-distribute-100-of-free-cash-flow-per-jim-lebenthal-so-why-call-its-buyback-opportunistic?ref=yahoofinance&tlnk=yf-261223-j25rc3vr",
      "source": "TIKR",
      "tag": "neutral"
-    },
-    {
-     "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
-     "url": "https://www.fool.com/investing/2026/12/23/3-numbers-from-micron-s-earnings-that-are-a-major-warning-for-investors-that-the-stock-may-have-already-peaked/",
-     "source": "Motley Fool",
-     "tag": "bearish"
     }
    ]
   },
@@ -155,10 +155,10 @@
      "tag": "bearish"
     },
     {
-     "title": "Nvidia\u2019s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-smuggling-problem-takes-072415070.html",
-     "source": "Benzinga",
-     "tag": "neutral"
+     "title": "AMD Slides Again as Congress Passes Chip Export Curbs. Mizuho Still Sees 30% Upside",
+     "url": "https://www.tikr.com/blog/amd-slides-again-as-congress-passes-chip-export-curbs-mizuho-still-sees-30-upside?ref=yahoofinance&tlnk=yf-261223-gmrvrrgm",
+     "source": "TIKR",
+     "tag": "bearish"
     }
    ]
   },
@@ -177,9 +177,9 @@
      "tag": "bullish"
     },
     {
-     "title": "Could AI spending peak earlier than investors expect by 2028?",
-     "url": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html",
-     "source": "Yahoo Finance Video",
+     "title": "What Makes Meta Platforms (META) One of the World\u2019s 10 Most Valuable Companies?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html",
+     "source": "Insider Monkey",
      "tag": "neutral"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 04:32",
+ "updated_et": "2026-12-23 05:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,20 +9,34 @@
    "open": 27880.25,
    "high": 27936.25,
    "low": 27585.25,
-   "close": 27860.0
+   "close": 27860.5
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -14 pts. Reached Call Wall, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -20 pts. Reached Call Wall, G-Flip.",
    "live": true,
-   "open": 27860.25,
+   "open": 27860.75,
    "high": 27861.75,
    "low": 27767.25,
-   "close": 27846.5
+   "close": 27841.25
   }
  ],
  "headlines": [
+  {
+   "title": "Treasury yields are little changed ahead of PCE inflation data",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798020364.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The S&P 500 would be trading at 3,290 \u2014 if you take out all Fed decision days",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "ts": 1798019940.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
    "source": "CNBC",
@@ -73,24 +87,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "ts": 1797974280.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "ts": 1797973362.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "ts": 1797973200.0,
    "sentiment": "neutral"
   }
  ],
@@ -128,7 +128,7 @@
  ],
  "big_move": {
   "time": "Tue 10:18 AM",
-  "points": 117.2,
+  "points": 118.0,
   "possible": []
  },
  "ok": {
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 04:22"
+ "last_bar_et": "2026-12-23 05:15"
 }

@@ -9,7 +9,7 @@
  "why": [
   "Gamma is positive and price is 48 pts above the gamma flip.",
   "Last 5 sessions: +6.1%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 17.2 (+1.2% on the day), steady."
+  "VIX is 17.3 (+1.6% on the day), steady."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: bullish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -30,8 +30,8 @@
   "regime": "Positive gamma",
   "net_gex_billion": 0.35,
   "vix": {
-   "level": 17.2,
-   "change_pct": 1.2
+   "level": 17.3,
+   "change_pct": 1.6
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
