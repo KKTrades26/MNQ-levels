@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-23 16:05",
+ "updated_et": "2026-12-23 16:41",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28132.25,
+ "mnq_price": 28170.25,
  "mnq_source": "quote last",
- "total_pts": 83.2,
+ "total_pts": 83.4,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -73,7 +73,7 @@
    "weight": 4.97,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 50.5,
+   "pts": 50.6,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -83,8 +83,8 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
      "source": "Reuters",
      "tag": "neutral",
-     "published": "Wed 4:00 PM ET",
-     "ts": 1798059628.0
+     "published": "Wed 4:30 PM ET",
+     "ts": 1798061401.0
     },
     {
      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
-     "url": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
-     "source": "Yahoo Finance",
+     "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-heres-what-a-1000-investment-in-amazon-could-be-worth-by-2036/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 12:27 PM ET",
-     "ts": 1798046864.0
+     "published": "Wed 4:20 PM ET",
+     "ts": 1798060802.0
     },
     {
-     "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-     "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-     "source": "Yahoo Finance",
+     "title": "Is Now a Good Time to Buy Amazon Stock?",
+     "url": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 11:39 AM ET",
-     "ts": 1798043978.0
+     "published": "Wed 4:04 PM ET",
+     "ts": 1798059841.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-this-is-what-a-usd1-000-investment-in-micron-stock-will-be-worth-by-2028/",
-     "source": "Motley Fool",
+     "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/2026-outperformer-micron-technology-mu-212358618.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Wed 3:35 PM ET",
-     "ts": 1798058102.0
+     "published": "Wed 4:23 PM ET",
+     "ts": 1798061038.0
     },
     {
-     "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-rebounds-market-200607727.html",
-     "source": "Simply Wall St.",
-     "tag": "bullish",
-     "published": "Wed 3:06 PM ET",
-     "ts": 1798056367.0
+     "title": "Micron Is \u201cSold Out Until the End of 2028,\u201d per Stephanie Link. Even Micron\u2019s CEO Doesn\u2019t Claim That Much",
+     "url": "https://www.tikr.com/blog/micron-is-sold-out-until-the-end-of-2028-per-stephanie-link-even-microns-ceo-doesnt-claim-that-much?ref=yahoofinance&tlnk=yf-261223-qrrv53jm",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 4:07 PM ET",
+     "ts": 1798060022.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Wed 4:13 PM ET",
+     "ts": 1798060398.0
+    },
+    {
      "title": "Tesla delivers first Cybercab to private buyer",
      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html",
      "source": "Investing.com",
      "tag": "neutral",
      "published": "Wed 3:47 PM ET",
      "ts": 1798058834.0
-    },
-    {
-     "title": "Musk: Tesla\u2019s First Customer Cybercab \u201cDelivered Itself, Naturally.\u201d Now Tesla Has to Sell Thousands More",
-     "url": "https://www.tikr.com/blog/musk-teslas-first-customer-cybercab-delivered-itself-naturally-now-tesla-has-to-sell-thousands-more?ref=yahoofinance&tlnk=yf-261223-v3cwwfx7",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 3:02 PM ET",
-     "ts": 1798056172.0
     }
    ]
   }
