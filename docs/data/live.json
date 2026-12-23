@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 08:50",
+ "updated_et": "2026-12-23 09:39",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,35 +13,35 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 94 pts (27,767 to 27,862), net -76 pts. Reached Call Wall, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 135 pts (27,727 to 27,862), net -76 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.75,
    "high": 27861.75,
-   "low": 27767.25,
-   "close": 27784.25
+   "low": 27726.75,
+   "close": 27784.75
   }
  ],
  "headlines": [
   {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "ts": 1798033824.0,
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "ts": 1798035900.0,
    "sentiment": "neutral"
   },
   {
    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798033281.0,
+   "ts": 1798035824.0,
    "sentiment": "bullish"
   },
   {
-   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-   "ts": 1798032960.0,
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "ts": 1798035619.0,
    "sentiment": "neutral"
   },
   {
@@ -56,13 +56,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
    "ts": 1798029060.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Elon Musk\u2019s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn\u2019t celebrating yet.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-   "ts": 1798028400.0,
    "sentiment": "neutral"
   },
   {
@@ -92,9 +85,22 @@
    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "ts": 1797995467.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "ts": 1797983811.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies. He had a style that was unique \u2014 The coolest of them all! I watched Clint from many different angles, including Politics, where he was one of the few that had the Courage in Holl",
+   "link": "https://www.trumpstruth.org/statuses/44069",
+   "ts": 1798035880.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833618767282021View imageQuoted Donald J. TrumpView video",
    "link": "https://www.trumpstruth.org/statuses/44066",
@@ -118,12 +124,6 @@
    "link": "https://www.trumpstruth.org/statuses/44048",
    "ts": 1797997178.0,
    "sentiment": "neutral"
-  },
-  {
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833534367770731View imageQuoted Donald J. TrumpView video",
-   "link": "https://www.trumpstruth.org/statuses/44046",
-   "ts": 1797997060.0,
-   "sentiment": "neutral"
   }
  ],
  "big_move": {
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 08:40"
+ "last_bar_et": "2026-12-23 09:29"
 }

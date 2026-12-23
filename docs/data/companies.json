@@ -1,31 +1,31 @@
 {
- "updated_et": "2026-12-23 08:50",
+ "updated_et": "2026-12-23 09:39",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": 103.1,
- "up": 6,
- "down": 2,
- "agree": "Mostly up",
+ "total_pts": -140.6,
+ "up": 2,
+ "down": 6,
+ "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
-   "price": 342.01,
-   "chg": 1.26,
-   "pts": 26.5,
+   "price": 341.41,
+   "chg": -0.18,
+   "pts": -3.7,
    "news": [
+    {
+     "title": "What Could Send Apple Stock Higher?",
+     "url": "https://www.trefis.com/stock/aapl/articles/637925/what-could-send-apple-stock-higher/2026-12-23",
+     "source": "Trefis",
+     "tag": "neutral"
+    },
     {
      "title": "Apple\u2019s iPhone sales and AI prospects keep Yorkville at $400",
      "url": "https://www.proactiveinvestors.com/companies/news/1104032/apple-s-iphone-sales-and-ai-prospects-keep-yorkville-at-400-1104032.html",
      "source": "Proactive",
-     "tag": "neutral"
-    },
-    {
-     "title": "Analysis-Wearable devices move beyond step counts with push into women's health",
-     "url": "https://finance.yahoo.com/news/analysis-wearable-devices-move-beyond-131416134.html",
-     "source": "Reuters",
      "tag": "neutral"
     }
    ]
@@ -34,21 +34,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 458.76,
-   "chg": 1.46,
-   "pts": 21.1,
+   "price": 457.29,
+   "chg": -0.32,
+   "pts": -4.6,
    "news": [
     {
-     "title": "What's The One Risk Amazon Stock Investors Should Know?",
-     "url": "https://www.trefis.com/stock/amzn/articles/637917/what-s-the-one-risk-amazon-stock-investors-should-know/2026-12-23",
-     "source": "Trefis",
+     "title": "Token Prices Are \u201cGoing to Go Way Up,\u201d Says IBM\u2019s CEO. That Would Rescue Microsoft and Amazon\u2019s AI Payback",
+     "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7",
+     "source": "TIKR",
      "tag": "neutral"
     },
     {
-     "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
-     "source": "Investing.com",
-     "tag": "bullish"
+     "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/heavy-ai-capex-squeeze-amazons-132600120.html",
+     "source": "Zacks",
+     "tag": "neutral"
     }
    ]
   },
@@ -56,19 +56,19 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 4.97,
-   "price": 141.44,
-   "chg": 0.16,
-   "pts": 2.2,
+   "price": 134.57,
+   "chg": -4.86,
+   "pts": -67.2,
    "news": [
     {
-     "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-     "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
-     "source": "Yahoo Finance",
+     "title": "The US-China battle for AI dominance - beyond the chips",
+     "url": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral"
     },
     {
-     "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
-     "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+     "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+     "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
      "source": "Yahoo Finance",
      "tag": "neutral"
     }
@@ -78,9 +78,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.5,
-   "price": 269.62,
-   "chg": 1.98,
-   "pts": 24.8,
+   "price": 271.95,
+   "chg": 0.86,
+   "pts": 10.8,
    "news": [
     {
      "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
@@ -89,9 +89,9 @@
      "tag": "neutral"
     },
     {
-     "title": "Amazon vs. Walmart holiday margins: AMZN leads on valuation and e-commerce growth",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-margins-133915496.html",
-     "source": "Investing.com",
+     "title": "Musk Says SpaceX Launches About 90% of \u201cTotal Earth Payload to Orbit.\u201d Rocket Lab Is Fighting for the Rest",
+     "url": "https://www.tikr.com/blog/musk-says-spacex-launches-about-90-of-total-earth-payload-to-orbit-rocket-lab-is-fighting-for-the-rest?ref=yahoofinance&tlnk=yf-261223-rv6m9qr2",
+     "source": "TIKR",
      "tag": "neutral"
     }
    ]
@@ -100,20 +100,20 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.24,
-   "price": 399.79,
-   "chg": 2.24,
-   "pts": 26.4,
+   "price": 389.79,
+   "chg": -2.5,
+   "pts": -29.5,
    "news": [
     {
-     "title": "Meta\u2019s Muse Is \u201cRate Limited Literally on Cost to Serve.\u201d Cheaper Chips Would Speed Meta\u2019s Payoff",
-     "url": "https://www.tikr.com/blog/metas-muse-is-rate-limited-literally-on-cost-to-serve-cheaper-chips-would-speed-metas-payoff?ref=yahoofinance&tlnk=yf-261223-42pv2jrh",
-     "source": "TIKR",
+     "title": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
+     "url": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     },
     {
-     "title": "Why Did Coherent Stock Move On Tuesday?",
-     "url": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23",
-     "source": "Trefis",
+     "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
+     "url": "https://247wallst.com/investing/2026/12/23/after-selling-amazon-stock-this-congressman-bought-anthropic-and-spacex/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -122,9 +122,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.69,
-   "price": 722.49,
-   "chg": 1.41,
-   "pts": 14.5,
+   "price": 729.72,
+   "chg": 1.0,
+   "pts": 10.3,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -133,8 +133,8 @@
      "tag": "bullish"
     },
     {
-     "title": "Meta\u2019s Muse Is \u201cRate Limited Literally on Cost to Serve.\u201d Cheaper Chips Would Speed Meta\u2019s Payoff",
-     "url": "https://www.tikr.com/blog/metas-muse-is-rate-limited-literally-on-cost-to-serve-cheaper-chips-would-speed-metas-payoff?ref=yahoofinance&tlnk=yf-261223-42pv2jrh",
+     "title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
+     "url": "https://www.tikr.com/blog/meta-is-near-its-high-keybanc-sees-another-22?ref=yahoofinance&tlnk=yf-261223-fjr67c3m",
      "source": "TIKR",
      "tag": "neutral"
     }
@@ -144,19 +144,19 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.58,
-   "price": 800.0,
-   "chg": -0.79,
-   "pts": -7.9,
+   "price": 765.0,
+   "chg": -4.37,
+   "pts": -43.6,
    "news": [
     {
-     "title": "Navitas Semiconductor Just Gained 18% in a Month: Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/navitas-semiconductor-just-gained-18-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-pg8238cx",
-     "source": "TIKR",
+     "title": "Why Is Sandisk Stock Falling?",
+     "url": "https://www.trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23",
+     "source": "Trefis",
      "tag": "neutral"
     },
     {
-     "title": "Micron\u2019s Chinese Rival Is Worth $376 Billion, Even Nearly 40% Below Its High",
-     "url": "https://247wallst.com/investing/2026/12/23/microns-chinese-rival-is-worth-376-billion-even-nearly-40-below-its-high/",
+     "title": "\u2018I\u2019d Still Rather Own Micron,\u2019 Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027",
+     "url": "https://247wallst.com/investing/2026/12/23/id-still-rather-own-micron-says-jim-cramer-mu-stock-has-soared-168-this-year-and-its-ai-memory-is-already-sold-out-for-2027/",
      "source": "24/7 Wall St.",
      "tag": "neutral"
     }
@@ -166,9 +166,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.53,
-   "price": 391.54,
-   "chg": -0.46,
-   "pts": -4.5,
+   "price": 386.35,
+   "chg": -1.33,
+   "pts": -13.0,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -177,9 +177,9 @@
      "tag": "bullish"
     },
     {
-     "title": "Tesla Has Never Delivered 500,000 Cars in a Quarter. Is That About to Change?",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64399707/tesla-q4-deliveries-500000?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
+     "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
+     "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
