@@ -1,32 +1,40 @@
 {
- "updated_et": "2026-12-23 16:01",
+ "updated_et": "2026-12-23 16:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28074.5,
- "total_pts": -1.5,
- "up": 5,
- "down": 3,
- "agree": "Mixed",
+ "mnq_price": 28132.25,
+ "mnq_source": "quote last",
+ "total_pts": 83.2,
+ "up": 6,
+ "down": 2,
+ "agree": "Mostly up",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.57,
    "price": 342.43,
-   "chg": 0.12,
-   "pts": 2.6,
+   "chg": 0.3,
+   "pts": 6.3,
+   "prev": 341.42,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
      "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
      "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
      "source": "GuruFocus.com",
-     "tag": "neutral"
+     "tag": "neutral",
+     "published": "Wed 3:55 PM ET",
+     "ts": 1798059315.0
     },
     {
-     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-     "source": "Reuters",
-     "tag": "neutral"
+     "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Wed 1:31 PM ET",
+     "ts": 1798050660.0
     }
    ]
   },
@@ -35,20 +43,27 @@
    "name": "Microsoft Corp",
    "weight": 5.2,
    "price": 460.21,
-   "chg": 0.32,
-   "pts": 4.6,
+   "chg": 0.29,
+   "pts": 4.2,
+   "prev": 458.9,
+   "price_source": "quote last",
+   "prev_source": "intraday close on 2026-12-22",
    "news": [
     {
-     "title": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-339-upside-203853657.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral"
+     "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
+     "tag": "neutral",
+     "published": "Wed 2:00 PM ET",
+     "ts": 1798052411.0
     },
     {
-     "title": "Leaving Nvidia? What To Decide About Your Company Stock",
-     "url": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23",
-     "source": "Trefis",
-     "tag": "neutral"
+     "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Wed 1:19 PM ET",
+     "ts": 1798049947.0
     }
    ]
   },
@@ -57,20 +72,27 @@
    "name": "NVIDIA Corp",
    "weight": 4.97,
    "price": 140.81,
-   "chg": -0.45,
-   "pts": -6.2,
+   "chg": 3.61,
+   "pts": 50.5,
+   "prev": 135.9,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
-     "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
-     "url": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral"
+     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+     "source": "Reuters",
+     "tag": "neutral",
+     "published": "Wed 4:00 PM ET",
+     "ts": 1798059628.0
     },
     {
-     "title": "Which cheap chip stocks are winning out",
-     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
      "source": "Yahoo Finance Video",
-     "tag": "neutral"
+     "tag": "neutral",
+     "published": "Wed 10:07 AM ET",
+     "ts": 1798038453.0
     }
    ]
   },
@@ -79,20 +101,27 @@
    "name": "Amazon.com Inc",
    "weight": 4.5,
    "price": 273.24,
-   "chg": 1.34,
-   "pts": 17.0,
+   "chg": 0.01,
+   "pts": 0.2,
+   "prev": 273.2,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
      "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
      "url": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html",
      "source": "Yahoo Finance",
-     "tag": "neutral"
+     "tag": "neutral",
+     "published": "Wed 12:27 PM ET",
+     "ts": 1798046864.0
     },
     {
      "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
      "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
      "source": "Yahoo Finance",
-     "tag": "neutral"
+     "tag": "neutral",
+     "published": "Wed 11:39 AM ET",
+     "ts": 1798043978.0
     }
    ]
   },
@@ -101,20 +130,27 @@
    "name": "Broadcom Inc",
    "weight": 4.24,
    "price": 399.65,
-   "chg": -0.04,
-   "pts": -0.4,
+   "chg": 2.4,
+   "pts": 28.7,
+   "prev": 390.27,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Which cheap chip stocks are winning out",
-     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral"
+     "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
+     "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html",
+     "source": "GuruFocus.com",
+     "tag": "bullish",
+     "published": "Wed 3:22 PM ET",
+     "ts": 1798057373.0
     },
     {
-     "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
-     "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral"
+     "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno",
+     "source": "TheStreet",
+     "tag": "bullish",
+     "published": "Wed 2:47 PM ET",
+     "ts": 1798055220.0
     }
    ]
   },
@@ -123,20 +159,27 @@
    "name": "Meta Platforms Inc",
    "weight": 3.69,
    "price": 730.22,
-   "chg": 1.07,
-   "pts": 11.1,
+   "chg": -0.06,
+   "pts": -0.6,
+   "prev": 730.66,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-     "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral"
+     "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 3:27 PM ET",
+     "ts": 1798057631.0
     },
     {
-     "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-     "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
-     "source": "Yahoo Finance",
-     "tag": "bullish"
+     "title": "VOX ETF: Almost Half Is Meta and Alphabet",
+     "url": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Wed 3:20 PM ET",
+     "ts": 1798057206.0
     }
    ]
   },
@@ -145,20 +188,27 @@
    "name": "Micron Technology Inc",
    "weight": 3.58,
    "price": 771.03,
-   "chg": -3.62,
-   "pts": -36.4,
+   "chg": -0.75,
+   "pts": -7.5,
+   "prev": 776.83,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Which cheap chip stocks are winning out",
-     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral"
-    },
     {
      "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
      "url": "https://www.fool.com/investing/2026/12/23/prediction-this-is-what-a-usd1-000-investment-in-micron-stock-will-be-worth-by-2028/",
      "source": "Motley Fool",
-     "tag": "neutral"
+     "tag": "neutral",
+     "published": "Wed 3:35 PM ET",
+     "ts": 1798058102.0
+    },
+    {
+     "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-rebounds-market-200607727.html",
+     "source": "Simply Wall St.",
+     "tag": "bullish",
+     "published": "Wed 3:06 PM ET",
+     "ts": 1798056367.0
     }
    ]
   },
@@ -167,20 +217,27 @@
    "name": "Tesla Inc",
    "weight": 3.53,
    "price": 394.02,
-   "chg": 0.63,
-   "pts": 6.3,
+   "chg": 0.16,
+   "pts": 1.6,
+   "prev": 393.4,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Tesla delivers first Cybercab to private individual",
-     "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral"
+     "title": "Tesla delivers first Cybercab to private buyer",
+     "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Wed 3:47 PM ET",
+     "ts": 1798058834.0
     },
     {
-     "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-     "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
-     "source": "Yahoo Finance",
-     "tag": "bullish"
+     "title": "Musk: Tesla\u2019s First Customer Cybercab \u201cDelivered Itself, Naturally.\u201d Now Tesla Has to Sell Thousands More",
+     "url": "https://www.tikr.com/blog/musk-teslas-first-customer-cybercab-delivered-itself-naturally-now-tesla-has-to-sell-thousands-more?ref=yahoofinance&tlnk=yf-261223-v3cwwfx7",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 3:02 PM ET",
+     "ts": 1798056172.0
     }
    ]
   }

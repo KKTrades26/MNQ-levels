@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 16:01",
+ "updated_et": "2026-12-23 16:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,15 +44,22 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 48 pts (28,054 to 28,102), net +43 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 94 pts (28,054 to 28,148), net +74 pts.",
    "live": true,
    "open": 28057.75,
-   "high": 28102.0,
+   "high": 28148.25,
    "low": 28053.75,
-   "close": 28100.75
+   "close": 28132.25
   }
  ],
  "headlines": [
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "ts": 1798059722.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks",
    "source": "MarketWatch",
@@ -72,14 +79,7 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "ts": 1798051601.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "ts": 1798049280.0,
-   "sentiment": "bullish"
+   "sentiment": "bearish"
   },
   {
    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -87,13 +87,6 @@
    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
    "ts": 1798048477.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "ts": 1798048093.0,
-   "sentiment": "bearish"
   },
   {
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -121,6 +114,13 @@
    "source": "CNBC Economy",
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "ts": 1798038966.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "ts": 1798038198.0,
    "sentiment": "neutral"
   }
  ],
@@ -132,27 +132,21 @@
    "sentiment": "neutral"
   },
   {
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833618767282021View imageQuoted Donald J. TrumpView video",
-   "link": "https://www.trumpstruth.org/statuses/44066",
-   "ts": 1797998353.0,
+   "text": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and ",
+   "link": "https://www.trumpstruth.org/statuses/44041",
+   "ts": 1797996374.0,
    "sentiment": "neutral"
   },
   {
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833607252740816View imageQuoted Donald J. TrumpView video",
-   "link": "https://www.trumpstruth.org/statuses/44064",
-   "ts": 1797998172.0,
+   "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
+   "link": "https://www.trumpstruth.org/statuses/44038",
+   "ts": 1797957879.0,
    "sentiment": "neutral"
   },
   {
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833581294866598View imageQuoted Donald J. TrumpView video",
-   "link": "https://www.trumpstruth.org/statuses/44062",
-   "ts": 1797997771.0,
-   "sentiment": "neutral"
-  },
-  {
-   "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833542336820840View imageQuoted Donald J. TrumpView video",
-   "link": "https://www.trumpstruth.org/statuses/44048",
-   "ts": 1797997178.0,
+   "text": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https://justthenews.com/accountability/watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
+   "link": "https://www.trumpstruth.org/statuses/44037",
+   "ts": 1797945790.0,
    "sentiment": "neutral"
   }
  ],
@@ -167,5 +161,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 15:51"
+ "last_bar_et": "2026-12-23 15:55"
 }

@@ -1,15 +1,17 @@
 {
  "generated_et": "2026-12-23 15:53",
- "price": 28074.5,
+ "price": 28132.25,
+ "price_source": "quote last",
+ "levels_price": 28074.5,
  "bias": "Bullish",
  "expected_day": "Range",
  "confidence": "High",
  "score": 4,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 373 pts below price, and it decides which way this leans. Options expect about \u00b1166 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 431 pts below price, and it decides which way this leans. Options expect about \u00b1166 pts today.",
  "why": [
-  "Gamma is positive and price is 373 pts above the gamma flip.",
-  "Last 5 sessions: +7.1%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 15.9 (-6.6% on the day), falling, which is calm."
+  "Gamma is positive and price is 431 pts above the gamma flip.",
+  "Last 5 sessions: +7.2%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 15.9 (-8.5% on the day), falling, which is calm."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: bullish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -31,13 +33,13 @@
   "net_gex_billion": 3.11,
   "vix": {
    "level": 15.9,
-   "change_pct": -6.6
+   "change_pct": -8.5
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Trending up",
-  "ch5_pct": 7.1,
-  "from_ath_pct": -11.2,
+  "ch5_pct": 7.2,
+  "from_ath_pct": -11.0,
   "expected_move": 166
  },
  "trend": {
@@ -54,7 +56,35 @@
  },
  "news": {
   "ok": true,
-  "items": [],
+  "items": [
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "High",
+    "title": "Core PCE Price Index m/m",
+    "line": "The Fed's favorite inflation number.",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "released": true
+   },
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "High",
+    "title": "Final GDP q/q",
+    "line": "Size of the economy. Moves price if far from forecast.",
+    "forecast": "4.3%",
+    "previous": "4.3%",
+    "released": true
+   },
+   {
+    "time": "Wed 8:30 AM",
+    "impact": "Medium",
+    "title": "Final GDP Price Index q/q",
+    "line": "Size of the economy. Moves price if far from forecast.",
+    "forecast": "1.9%",
+    "previous": "1.9%",
+    "released": true
+   }
+  ],
   "error": null
  }
 }
