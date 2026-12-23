@@ -1,9 +1,9 @@
 {
- "updated_et": "2026-12-23 06:57",
+ "updated_et": "2026-12-23 07:53",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-21",
+ "weights_date": "2026-12-22",
  "mnq_price": 27822.5,
- "total_pts": 90.8,
+ "total_pts": 103.1,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -11,21 +11,43 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.49,
+   "weight": 7.57,
    "price": 342.01,
    "chg": 1.26,
-   "pts": 26.2,
+   "pts": 26.5,
    "news": [
+    {
+     "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2.",
+     "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2/",
+     "source": "Motley Fool",
+     "tag": "neutral"
+    },
     {
      "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-names-5-favorite-111825875.html",
      "source": "GuruFocus.com",
      "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp",
+   "weight": 5.2,
+   "price": 458.76,
+   "chg": 1.46,
+   "pts": 21.1,
+   "news": [
+    {
+     "title": "Microsoft CEO warns AI\u2019s advances risk a \u2018permanent tax\u2019 on businesses as they try to keep up with cybersecurity threats",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-ai-advances-123000642.html",
+     "source": "Moneywise",
+     "tag": "bearish"
     },
     {
-     "title": "Prediction: A $10,000 Investment in Apple Made Now Will Be Worth This Much by 2030",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-a-usd10-000-investment-in-apple-made-now-will-be-worth-this-much-by-2030/",
-     "source": "Motley Fool",
+     "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
+     "url": "https://247wallst.com/investing/2026/12/23/intel-is-down-22-from-highs-why-2027-changes-the-math/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -33,7 +55,7 @@
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.15,
+   "weight": 4.97,
    "price": 141.44,
    "chg": 0.16,
    "pts": 2.2,
@@ -53,34 +75,12 @@
    ]
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft Corp",
-   "weight": 5.13,
-   "price": 458.76,
-   "chg": 1.46,
-   "pts": 20.9,
-   "news": [
-    {
-     "title": "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
-     "url": "https://247wallst.com/personal-finance/2026/12/23/how-much-tax-does-a-65-year-old-couple-owe-converting-250000-of-microsoft-shares-to-a-roth-before-december-31-about-37300-and-only-the-last-3200-is-taxed-at-24/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral"
-    },
-    {
-     "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-names-5-favorite-111825875.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral"
-    }
-   ]
-  },
-  {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.39,
+   "weight": 4.5,
    "price": 269.62,
    "chg": 1.98,
-   "pts": 24.2,
+   "pts": 24.8,
    "news": [
     {
      "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
@@ -89,9 +89,9 @@
      "tag": "neutral"
     },
     {
-     "title": "AI Agents Now Use 79% of OpenRouter\u2019s Tokens. So Where Does That Leave Alphabet and Anthropic?",
-     "url": "https://www.tikr.com/blog/ai-agents-now-use-79-of-openrouters-tokens-so-where-does-that-leave-alphabet-and-anthropic?ref=yahoofinance&tlnk=yf-261223-2jjxpm74",
-     "source": "TIKR",
+     "title": "Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year",
+     "url": "https://247wallst.com/investing/2026/12/23/vistra-is-down-8-in-2026-bank-of-america-predicts-45-returns-in-the-next-year/",
+     "source": "24/7 Wall St.",
      "tag": "neutral"
     }
    ]
@@ -99,10 +99,10 @@
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.31,
+   "weight": 4.24,
    "price": 399.79,
    "chg": 2.24,
-   "pts": 26.8,
+   "pts": 26.4,
    "news": [
     {
      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
@@ -111,64 +111,20 @@
      "tag": "bearish"
     },
     {
-     "title": "This Week In AI Chips - Diamond Tech Revolutionizes AI Chip Cooling Solutions",
-     "url": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-diamond-tech-113735344.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral"
-    }
-   ]
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology Inc",
-   "weight": 3.66,
-   "price": 800.0,
-   "chg": -0.79,
-   "pts": -8.0,
-   "news": [
-    {
-     "title": "This Week In AI Chips - Diamond Tech Revolutionizes AI Chip Cooling Solutions",
-     "url": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-diamond-tech-113735344.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral"
-    },
-    {
-     "title": "Why Are Investors Ignoring Sandisk Stock's Cash Yield?",
-     "url": "https://www.trefis.com/stock/sndk/articles/637884/why-are-investors-ignoring-sandisk-stock-s-cash-yield/2026-12-23",
-     "source": "Trefis",
-     "tag": "neutral"
-    }
-   ]
-  },
-  {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices Inc",
-   "weight": 3.64,
-   "price": 504.94,
-   "chg": -1.54,
-   "pts": -15.6,
-   "news": [
-    {
-     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-     "source": "Yahoo Finance",
-     "tag": "bearish"
-    },
-    {
-     "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113539674.html",
-     "source": "MT Newswires",
-     "tag": "neutral"
+     "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
+     "source": "Investing.com",
+     "tag": "bullish"
     }
    ]
   },
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.61,
+   "weight": 3.69,
    "price": 722.49,
    "chg": 1.41,
-   "pts": 14.1,
+   "pts": 14.5,
    "news": [
     {
      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
@@ -180,6 +136,50 @@
      "title": "Oracle Targets $30 Billion in Cash Flow as Stock Trades at Discount",
      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-targets-30-billion-cash-112021070.html",
      "source": "GuruFocus.com",
+     "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc",
+   "weight": 3.58,
+   "price": 800.0,
+   "chg": -0.79,
+   "pts": -7.9,
+   "news": [
+    {
+     "title": "AI chip stocks shed up to half their value since October, study shows",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-shed-half-123526555.html",
+     "source": "Investing.com",
+     "tag": "neutral"
+    },
+    {
+     "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)?",
+     "url": "https://www.fool.com/investing/2026/12/23/nvidia-vs-micron-what-is-the-ai-stock-you-want-to-own-in-2027-and-beyond/",
+     "source": "Motley Fool",
+     "tag": "neutral"
+    }
+   ]
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla Inc",
+   "weight": 3.53,
+   "price": 391.54,
+   "chg": -0.46,
+   "pts": -4.5,
+   "news": [
+    {
+     "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+     "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
+     "source": "Yahoo Finance",
+     "tag": "bullish"
+    },
+    {
+     "title": "Electric Vehicles Update - AI Technologies Driving Innovations in Autonomous Driving and Robotics",
+     "url": "https://finance.yahoo.com/technology/ai/articles/electric-vehicles-ai-technologies-driving-123729382.html",
+     "source": "Simply Wall St.",
      "tag": "neutral"
     }
    ]

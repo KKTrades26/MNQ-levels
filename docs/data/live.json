@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 06:57",
+ "updated_et": "2026-12-23 07:53",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,43 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -29 pts. Reached Call Wall, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -36 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.75,
    "high": 27861.75,
    "low": 27767.25,
-   "close": 27831.5
+   "close": 27824.5
   }
  ],
  "headlines": [
+  {
+   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "ts": 1798029060.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Elon Musk\u2019s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn\u2019t celebrating yet.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+   "ts": 1798028400.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The S&P 500 winning streak was snapped. Here\u2019s why 309 stocks tell a different story.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+   "ts": 1798027500.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "ts": 1798027201.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
    "source": "MarketWatch",
@@ -63,34 +91,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "ts": 1798020364.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "ts": 1798015575.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "ts": 1797995467.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "ts": 1797983811.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "ts": 1797981872.0,
    "sentiment": "neutral"
   }
  ],
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 06:47"
+ "last_bar_et": "2026-12-23 07:43"
 }
