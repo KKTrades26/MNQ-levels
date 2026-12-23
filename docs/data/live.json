@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 03:40",
+ "updated_et": "2026-12-23 04:32",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 68 pts (27,794 to 27,862), net -54 pts. Reached Call Wall.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 94 pts (27,767 to 27,862), net -14 pts. Reached Call Wall, G-Flip.",
    "live": true,
    "open": 27860.25,
    "high": 27861.75,
-   "low": 27793.75,
-   "close": 27805.75
+   "low": 27767.25,
+   "close": 27846.5
   }
  ],
  "headlines": [
@@ -27,7 +27,7 @@
    "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "ts": 1798005601.0,
+   "ts": 1798015575.0,
    "sentiment": "neutral"
   },
   {
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 03:30"
+ "last_bar_et": "2026-12-23 04:22"
 }

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 03:40",
+ "updated_et": "2026-12-23 04:32",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -23,8 +23,8 @@
      "tag": "neutral"
     },
     {
-     "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-     "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
+     "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral"
     }
@@ -83,15 +83,15 @@
    "pts": 24.2,
    "news": [
     {
-     "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-     "url": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral"
-    },
-    {
      "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
      "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html",
      "source": "Simply Wall St.",
+     "tag": "neutral"
+    },
+    {
+     "title": "McDermott completes expanded subsea campaign in Brazil",
+     "url": "https://www.offshore-technology.com/news/mcdermott-subsea-campaign-brazil/",
+     "source": "Offshore Technology",
      "tag": "neutral"
     }
    ]
@@ -127,16 +127,16 @@
    "pts": -8.0,
    "news": [
     {
-     "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate",
-     "url": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec",
-     "source": "Stocktwits",
+     "title": "Micron Has Said It Will \u201cDistribute 100% of Free Cash Flow,\u201d per Jim Lebenthal. So Why Call Its Buyback Opportunistic?",
+     "url": "https://www.tikr.com/blog/micron-has-said-it-will-distribute-100-of-free-cash-flow-per-jim-lebenthal-so-why-call-its-buyback-opportunistic?ref=yahoofinance&tlnk=yf-261223-j25rc3vr",
+     "source": "TIKR",
      "tag": "neutral"
     },
     {
-     "title": "Is Micron Stock a Buy Right Now?",
-     "url": "https://www.fool.com/investing/2026/12/23/is-micron-stock-a-buy-right-now/",
+     "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
+     "url": "https://www.fool.com/investing/2026/12/23/3-numbers-from-micron-s-earnings-that-are-a-major-warning-for-investors-that-the-stock-may-have-already-peaked/",
      "source": "Motley Fool",
-     "tag": "neutral"
+     "tag": "bearish"
     }
    ]
   },
@@ -171,15 +171,15 @@
    "pts": 14.1,
    "news": [
     {
+     "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+     "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
+     "source": "Yahoo Finance",
+     "tag": "bullish"
+    },
+    {
      "title": "Could AI spending peak earlier than investors expect by 2028?",
      "url": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html",
      "source": "Yahoo Finance Video",
-     "tag": "neutral"
-    },
-    {
-     "title": "What Makes Meta Platforms (META) One of the World\u2019s 10 Most Valuable Companies?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html",
-     "source": "Insider Monkey",
      "tag": "neutral"
     }
    ]
