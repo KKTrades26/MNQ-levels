@@ -1,5 +1,5 @@
 """
-Light update that runs every 30 minutes (no options download).
+Light update that runs every 5 minutes (no options download).
 Writes docs/data/live.json:
   - session notes (Asia, London, US open, midday, close) built from MNQ 1-minute prices
   - market headlines (free news feeds, filtered for what moves NQ)

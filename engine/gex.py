@@ -37,7 +37,11 @@ def load_yahoo():
         print("Then run the script again.")
         sys.exit(1)
     t = yf.Ticker("QQQ")
-    spot = float(t.history(period="5d")["Close"].iloc[-1])
+    closes = t.history(period="5d")["Close"].dropna()
+    if closes.empty:
+        print("QQQ price not available from Yahoo right now. Keeping the old levels.")
+        sys.exit(0)
+    spot = float(closes.iloc[-1])
     today = date.today()
     out = []
     for exp in t.options:

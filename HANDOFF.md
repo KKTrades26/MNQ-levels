@@ -30,7 +30,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 
 ## Current known issues / next up
 
-- **NaN QQQ spot crashes the daily levels job.** `gex.load_yahoo()` does `float(t.history(period="5d")["Close"].iloc[-1])` with no check for a missing or NaN close. `engine/update_levels.py` then calls `build()`, which hits `centre = round(spot / 5) * 5` and raises `ValueError: cannot convert float NaN to integer`. This already failed **Update levels** on 2026-12-22 (manual run) and 2026-12-23 12:03 UTC (scheduled). Next step: reject a bad QQQ spot, keep the previous `docs/data/levels.json`, and exit cleanly.
+- **(FIXED 2026-12-23 by Claude) NaN QQQ spot crashed the daily levels job.** `gex.load_yahoo()` does `float(t.history(period="5d")["Close"].iloc[-1])` with no check for a missing or NaN close. `engine/update_levels.py` then calls `build()`, which hits `centre = round(spot / 5) * 5` and raises `ValueError: cannot convert float NaN to integer`. This already failed **Update levels** on 2026-12-22 (manual run) and 2026-12-23 12:03 UTC (scheduled). Next step: reject a bad QQQ spot, keep the previous `docs/data/levels.json`, and exit cleanly.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The later weekday runs at 22:00 and 22:30 UTC can still refresh it if Yahoo returns a real close.
 - `grok/x-notes.md` has no entries yet.
 
@@ -44,6 +44,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-23 — Claude
+- Changed: Fixed the NaN QQQ spot crash. `gex.load_yahoo()` now drops empty closes; if none, it keeps the old levels and exits cleanly. Merged PR #1. Fixed "every 30 minutes" wording in two docstrings.
+- Files: `engine/gex.py`, `engine/live.py`, `engine/refresh_live.py`, `HANDOFF.md`
+- Still open: Next levels run (22:00 UTC) must confirm the fix. Planned: real "Tonight" page (balance zones VAH/POC/VAL from MNQ volume + GEX confluence), waiting for Keyaan's go-ahead.
 
 ### 2026-12-23 — Grok Bot
 - Changed: Grok Bot connected to repo and created HANDOFF.md.
