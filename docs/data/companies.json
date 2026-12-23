@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 01:35",
+ "updated_et": "2026-12-23 02:48",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-21",
  "mnq_price": 27822.5,
@@ -89,10 +89,10 @@
      "tag": "neutral"
     },
     {
-     "title": "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-still-060934692.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish"
+     "title": "McDermott completes expanded subsea campaign in Brazil",
+     "url": "https://www.offshore-technology.com/news/mcdermott-subsea-campaign-brazil/",
+     "source": "Offshore Technology",
+     "tag": "neutral"
     }
    ]
   },
@@ -127,16 +127,16 @@
    "pts": -8.0,
    "news": [
     {
+     "title": "Is Micron Stock a Buy Right Now?",
+     "url": "https://www.fool.com/investing/2026/12/23/is-micron-stock-a-buy-right-now/",
+     "source": "Motley Fool",
+     "tag": "neutral"
+    },
+    {
      "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
      "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx",
      "source": "Stocktwits",
      "tag": "bullish"
-    },
-    {
-     "title": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
-     "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/",
-     "source": "Motley Fool",
-     "tag": "bearish"
     }
    ]
   },
