@@ -48,7 +48,7 @@ Newest first. Copy this shape for each new entry:
 ### 2026-12-23 — Claude (mockups)
 - Changed: Added `mockups/` with PNG pictures of the design ideas (see `mockups/README.md`). `tonight.png` is the new AMT + GEX page idea, not built yet.
 - Files: `mockups/*`
-- Still open: Waiting on Keyaan to approve Tonight before building it.
+- Still open: Keyaan said NOT to build the Tonight page. Do not build it. Waiting for his new direction.
 
 ### 2026-12-23 — Claude
 - Changed: Fixed the NaN QQQ spot crash. `gex.load_yahoo()` now drops empty closes; if none, it keeps the old levels and exits cleanly. Merged PR #1. Fixed "every 30 minutes" wording in two docstrings.
