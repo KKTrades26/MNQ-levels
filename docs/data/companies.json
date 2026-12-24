@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-24 00:15",
+ "updated_et": "2026-12-24 01:07",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28152.75,
+ "mnq_price": 28188.0,
  "mnq_source": "quote last",
- "total_pts": 84.4,
+ "total_pts": 84.5,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A \u2018Toll Collector\u2019 On The \u2018AI Highway\u2019, Sees 17% Upside",
+     "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Thu 12:22 AM ET",
+     "ts": 1798089767.0
+    },
+    {
      "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
      "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 3:55 PM ET",
      "ts": 1798059315.0
-    },
-    {
-     "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Wed 1:31 PM ET",
-     "ts": 1798050660.0
     }
    ]
   },
@@ -73,19 +73,11 @@
    "weight": 4.97,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 50.5,
+   "pts": 50.6,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75%",
-     "url": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Wed 11:14 PM ET",
-     "ts": 1798085673.0
-    },
     {
      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
      "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
@@ -93,6 +85,14 @@
      "tag": "neutral",
      "published": "Wed 10:07 AM ET",
      "ts": 1798038453.0
+    },
+    {
+     "title": "S&P's credit downgrade of Nvidia should not be ignored",
+     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish",
+     "published": "Wed 9:53 AM ET",
+     "ts": 1798037596.0
     }
    ]
   },
