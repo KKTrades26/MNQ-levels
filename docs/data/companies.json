@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-24 07:05",
+ "updated_et": "2026-12-24 07:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28232.5,
+ "mnq_price": 28217.0,
  "mnq_source": "quote last",
  "total_pts": 106.2,
  "up": 6,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple tipped to become first $6 trillion company by late August",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104076/apple-tipped-to-become-first-6-trillion-company-by-late-august-1104076.html",
+     "source": "Proactive",
+     "tag": "neutral",
+     "published": "Thu 6:58 AM ET",
+     "ts": 1798113480.0
+    },
+    {
      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A \u2018Toll Collector\u2019 On The \u2018AI Highway\u2019, Sees 17% Upside",
      "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70",
      "source": "Stocktwits",
      "tag": "bullish",
      "published": "Thu 12:22 AM ET",
      "ts": 1798089767.0
-    },
-    {
-     "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 3:55 PM ET",
-     "ts": 1798059315.0
     }
    ]
   },
@@ -58,12 +58,12 @@
      "ts": 1798064220.0
     },
     {
-     "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
-     "url": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/",
-     "source": "Motley Fool",
+     "title": "The 10 biggest AI moments of 2026, ranked",
+     "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Thu 6:12 AM ET",
-     "ts": 1798110722.0
+     "published": "Thu 7:00 AM ET",
+     "ts": 1798113600.0
     }
    ]
   },
@@ -73,11 +73,19 @@
    "weight": 5.11,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 52.2,
+   "pts": 52.1,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+     "url": "https://www.fool.com/investing/2026/12/24/heres-the-price-at-which-nvidia-stock-becomes-a-screaming-buy-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 7:20 AM ET",
+     "ts": 1798114802.0
+    },
     {
      "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html",
@@ -85,14 +93,6 @@
      "tag": "neutral",
      "published": "Thu 6:40 AM ET",
      "ts": 1798112459.0
-    },
-    {
-     "title": "Good News For Nvidia Stock Investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-nvidia-stock-investors-113956022.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 6:39 AM ET",
-     "ts": 1798112396.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Faces $10.7 Million Penalty Risk Over Smart Glasses",
+     "url": "https://finance.yahoo.com/technology/articles/meta-faces-10-7-million-121747137.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 7:17 AM ET",
+     "ts": 1798114667.0
+    },
+    {
      "title": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
      "url": "https://finance.yahoo.com/technology/ai/articles/meta-ordered-halt-sales-smart-114811438.html",
      "source": "MT Newswires",
      "tag": "neutral",
      "published": "Thu 6:48 AM ET",
      "ts": 1798112891.0
-    },
-    {
-     "title": "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
-     "url": "https://finance.yahoo.com/technology/ai/articles/people-spy-one-another-meta-062447325.html",
-     "source": "Benzinga",
-     "tag": "bearish",
-     "published": "Thu 1:24 AM ET",
-     "ts": 1798093487.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.55,
    "price": 154.91,
    "chg": 2.12,
-   "pts": 21.3,
+   "pts": 21.2,
    "prev": 151.69,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798107919.0
     },
     {
-     "title": "Space Exploration Technologies (SPCX) Air Permit Debate Meets An Undervalued Narrative",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-air-042136160.html",
-     "source": "Simply Wall St.",
+     "title": "Stifel Raises SpaceX Stock Target to $225 After Starship Success",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-raises-spacex-stock-target-122057560.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 11:21 PM ET",
-     "ts": 1798086096.0
+     "published": "Thu 7:20 AM ET",
+     "ts": 1798114857.0
     }
    ]
   },

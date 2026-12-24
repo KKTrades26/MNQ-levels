@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-24 07:05",
+ "updated_et": "2026-12-24 07:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Call Wall.",
    "live": true,
-   "open": 28218.0,
+   "open": 28216.25,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -14,11 +14,11 @@
  ],
  "headlines": [
   {
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "ts": 1798099380.0,
-   "sentiment": "neutral"
+   "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+   "ts": 1798113960.0,
+   "sentiment": "bullish"
   },
   {
    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -118,7 +118,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "points": 153.8,
   "possible": []
  },
  "ok": {
