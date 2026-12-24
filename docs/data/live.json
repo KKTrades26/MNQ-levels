@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-24 15:37",
+ "updated_et": "2026-12-24 16:16",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall.",
    "live": false,
-   "open": 28216.25,
+   "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -14,9 +14,9 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +129 pts. Reached Call Wall.",
+   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +130 pts. Reached Call Wall.",
    "live": false,
-   "open": 28206.75,
+   "open": 28205.5,
    "high": 28390.25,
    "low": 28185.0,
    "close": 28335.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 142 pts (28,220 to 28,362), net -59 pts. Reached Call Wall.",
    "live": true,
-   "open": 28335.75,
+   "open": 28336.0,
    "high": 28361.5,
    "low": 28219.5,
    "close": 28277.0
@@ -46,13 +46,6 @@
    "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
    "ts": 1798135680.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-   "ts": 1798135140.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
@@ -102,6 +95,13 @@
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "ts": 1798059722.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "ts": 1798045838.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -138,7 +138,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {

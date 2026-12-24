@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 15:37",
+ "updated_et": "2026-12-24 16:17",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -174,12 +174,12 @@
      "ts": 1798133860.0
     },
     {
-     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
-     "source": "Insider Monkey",
+     "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+     "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 11:47 AM ET",
-     "ts": 1798130837.0
+     "published": "Thu 4:02 PM ET",
+     "ts": 1798146164.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-backs-spacex-stock-191738115.html",
-     "source": "GuruFocus.com",
+     "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+     "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 2:17 PM ET",
-     "ts": 1798139858.0
+     "published": "Thu 4:05 PM ET",
+     "ts": 1798146302.0
     },
     {
-     "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
-     "source": "Stocktwits",
+     "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
+     "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 12:57 PM ET",
-     "ts": 1798135048.0
+     "published": "Thu 3:36 PM ET",
+     "ts": 1798144587.0
     }
    ]
   },
