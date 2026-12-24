@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-23 23:18",
+ "updated_et": "2026-12-24 00:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -71 pts. Reached Call Wall, King.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall, King.",
    "live": true,
    "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
-   "close": 28146.75
+   "close": 28152.0
   }
  ],
  "headlines": [
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-23 23:08"
+ "last_bar_et": "2026-12-23 23:58"
 }

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-23 23:18",
+ "updated_et": "2026-12-24 00:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28146.75,
+ "mnq_price": 28152.75,
  "mnq_source": "quote last",
  "total_pts": 84.4,
  "up": 6,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia stumbled in China; now Intel wants its spot",
-     "url": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot",
-     "source": "TheStreet",
+     "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75%",
+     "url": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Wed 9:37 PM ET",
-     "ts": 1798079820.0
+     "published": "Wed 11:14 PM ET",
+     "ts": 1798085673.0
     },
     {
-     "title": "Here's Where Nvidia Will Be by 2030",
-     "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
-     "source": "Motley Fool",
+     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Wed 9:35 PM ET",
-     "ts": 1798079701.0
+     "published": "Wed 10:07 AM ET",
+     "ts": 1798038453.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know",
+     "url": "https://www.fool.com/investing/2026/12/23/amazon-stock-vs-new-york-city-s-new-delivery-law-what-investors-need-to-know/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 11:20 PM ET",
+     "ts": 1798086003.0
+    },
+    {
      "title": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
      "url": "https://247wallst.com/investing/2026/12/23/mark-cuban-compared-a-stock-with-no-dividend-to-a-baseball-card-then-called-amazon-his-biggest-holding-a-66-year-old-living-on-1-million-of-it-has-sold-shares-every-quarter-since-2022-to-get-paid/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Wed 9:47 PM ET",
      "ts": 1798080420.0
-    },
-    {
-     "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 8:20 PM ET",
-     "ts": 1798075202.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+     "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 11:29 PM ET",
+     "ts": 1798086549.0
+    },
+    {
      "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 4:51 PM ET",
      "ts": 1798062698.0
-    },
-    {
-     "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
-     "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html",
-     "source": "GuruFocus.com",
-     "tag": "bullish",
-     "published": "Wed 3:22 PM ET",
-     "ts": 1798057373.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+     "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 11:29 PM ET",
+     "ts": 1798086549.0
+    },
+    {
      "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
      "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks",
      "source": "TheStreet",
      "tag": "neutral",
      "published": "Wed 8:03 PM ET",
      "ts": 1798074180.0
-    },
-    {
-     "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-here-s-the-micron-stock-price-i-expect-at-the-end-of-2028/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 7:43 PM ET",
-     "ts": 1798072982.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Elon Musk May be Pulling the Plug on Tesla\u2019s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
+     "source": "Benzinga",
+     "tag": "neutral",
+     "published": "Wed 10:30 PM ET",
+     "ts": 1798083006.0
+    },
+    {
      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
      "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 6:39 PM ET",
      "ts": 1798069160.0
-    },
-    {
-     "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Wed 6:21 PM ET",
-     "ts": 1798068080.0
     }
    ]
   }
