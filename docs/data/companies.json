@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-23 21:26",
+ "updated_et": "2026-12-23 22:21",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28130.75,
+ "mnq_price": 28133.5,
  "mnq_source": "quote last",
  "total_pts": 84.3,
  "up": 6,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler\u2019s Craig Johnson \u2014 What NVDA, CSCO Reveal On Next Market Rotation",
-     "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I",
-     "source": "Stocktwits",
-     "tag": "bearish",
-     "published": "Wed 9:11 PM ET",
-     "ts": 1798078271.0
+     "title": "Nvidia stumbled in China; now Intel wants its spot",
+     "url": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Wed 9:37 PM ET",
+     "ts": 1798079820.0
     },
     {
-     "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
-     "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
-     "source": "BeInCrypto",
+     "title": "Here's Where Nvidia Will Be by 2030",
+     "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 7:31 PM ET",
-     "ts": 1798072293.0
+     "published": "Wed 9:35 PM ET",
+     "ts": 1798079701.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+     "url": "https://247wallst.com/investing/2026/12/23/mark-cuban-compared-a-stock-with-no-dividend-to-a-baseball-card-then-called-amazon-his-biggest-holding-a-66-year-old-living-on-1-million-of-it-has-sold-shares-every-quarter-since-2022-to-get-paid/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 9:47 PM ET",
+     "ts": 1798080420.0
+    },
+    {
      "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
      "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 8:20 PM ET",
      "ts": 1798075202.0
-    },
-    {
-     "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-heres-what-a-1000-investment-in-amazon-could-be-worth-by-2036/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 4:20 PM ET",
-     "ts": 1798060802.0
     }
    ]
   },
