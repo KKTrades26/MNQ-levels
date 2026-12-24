@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 02:12",
+ "updated_et": "2026-12-24 03:24",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,6 +13,13 @@
   }
  ],
  "headlines": [
+  {
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "ts": 1798099380.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "source": "CNBC",
@@ -39,13 +46,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
    "ts": 1798063969.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "ts": 1798063380.0,
    "sentiment": "neutral"
   },
   {
