@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 11:11",
+ "updated_et": "2026-12-24 11:59",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,30 @@
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 196 pts (28,185 to 28,382), net +136 pts. Reached Call Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 205 pts (28,185 to 28,390), net +116 pts. Reached Call Wall.",
    "live": true,
    "open": 28205.5,
-   "high": 28381.5,
+   "high": 28390.25,
    "low": 28185.0,
-   "close": 28341.75
+   "close": 28321.5
   }
  ],
  "headlines": [
+  {
+   "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "ts": 1798130644.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "ts": 1798128719.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "source": "CNBC",
@@ -78,20 +92,6 @@
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "ts": 1798038966.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "ts": 1798038198.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-   "ts": 1798027201.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-24 11:01"
+ "last_bar_et": "2026-12-24 11:49"
 }

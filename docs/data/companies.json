@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-24 11:11",
+ "updated_et": "2026-12-24 11:59",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28341.75,
+ "mnq_price": 28321.5,
  "mnq_source": "quote last",
- "total_pts": 70.9,
+ "total_pts": 57.1,
  "up": 7,
  "down": 1,
  "agree": "Mostly up",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.5,
-   "price": 344.52,
-   "chg": 0.56,
-   "pts": 12.0,
+   "price": 344.61,
+   "chg": 0.59,
+   "pts": 12.5,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,28 +42,28 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.15,
-   "price": 463.78,
-   "chg": 0.54,
-   "pts": 7.8,
+   "price": 464.31,
+   "chg": 0.65,
+   "pts": 9.5,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/",
-     "source": "Motley Fool",
+     "title": "Microsoft Has More Demand Than It Can Supply",
+     "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Thu 10:24 AM ET",
-     "ts": 1798125842.0
+     "published": "Thu 11:35 AM ET",
+     "ts": 1798130128.0
     },
     {
-     "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-rents-us-data-151019820.html",
-     "source": "Simply Wall St.",
+     "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Thu 10:10 AM ET",
-     "ts": 1798125019.0
+     "published": "Thu 11:08 AM ET",
+     "ts": 1798128490.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 142.79,
-   "chg": 1.36,
-   "pts": 19.7,
+   "price": 142.47,
+   "chg": 1.13,
+   "pts": 16.4,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -88,7 +88,7 @@
     },
     {
      "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-     "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html",
+     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Thu 10:00 AM ET",
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 274.25,
-   "chg": 0.31,
-   "pts": 3.9,
+   "price": 273.83,
+   "chg": 0.16,
+   "pts": 2.0,
    "prev": 273.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Thu 11:47 AM ET",
+     "ts": 1798130837.0
+    },
     {
      "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
      "url": "https://247wallst.com/investing/2026/12/24/10000-in-amazon-stock-vs-10000-in-meli-which-could-be-worth-more-by-2030/",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Thu 10:33 AM ET",
      "ts": 1798126417.0
-    },
-    {
-     "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It\u2019s One of the Cheapest Stocks in the Market",
-     "url": "https://247wallst.com/investing/2026/12/24/amazon-is-up-nearly-18-this-year-and-jim-cramer-still-thinks-its-one-of-the-cheapest-stocks-in-the-market/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Thu 9:47 AM ET",
-     "ts": 1798123628.0
     }
    ]
   },
@@ -129,28 +129,28 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 399.62,
-   "chg": -0.09,
-   "pts": -1.1,
+   "price": 398.87,
+   "chg": -0.28,
+   "pts": -3.4,
    "prev": 400.0,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "What Is Broadcom No Longer Telling You?",
-     "url": "https://www.trefis.com/stock/avgo/articles/638289/what-is-broadcom-no-longer-telling-you/2026-12-24",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Thu 9:41 AM ET",
-     "ts": 1798123300.0
+     "title": "Broadcom's Latest Upgrade Reveals an Overlooked Strength",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-latest-upgrade-reveals-overlooked-164821112.html",
+     "source": "GuruFocus.com",
+     "tag": "bullish",
+     "published": "Thu 11:48 AM ET",
+     "ts": 1798130901.0
     },
     {
-     "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-     "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/",
-     "source": "24/7 Wall St.",
+     "title": "Not Nvidia. Not Broadcom. Here\u2019s My Top AI Chip Stock to Buy Ahead of 2027",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 9:37 AM ET",
-     "ts": 1798123070.0
+     "published": "Thu 11:20 AM ET",
+     "ts": 1798129202.0
     }
    ]
   },
@@ -158,28 +158,28 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.64,
-   "price": 739.18,
-   "chg": 1.31,
-   "pts": 13.6,
+   "price": 737.2,
+   "chg": 1.04,
+   "pts": 10.7,
    "prev": 729.6,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Rapid Consumer Adoption of Muse AI Assistant Eases Meta Platforms\u2019 (META) Profitability Concerns",
-     "url": "https://finance.yahoo.com/technology/ai/articles/rapid-consumer-adoption-muse-ai-144006947.html",
+     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
      "source": "Insider Monkey",
-     "tag": "bullish",
-     "published": "Thu 9:40 AM ET",
-     "ts": 1798123206.0
+     "tag": "neutral",
+     "published": "Thu 11:47 AM ET",
+     "ts": 1798130837.0
     },
     {
-     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-     "url": "https://uk.finance.yahoo.com/news/dutch-court-orders-meta-halt-111537980.html",
-     "source": "Reuters",
+     "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Thu 9:29 AM ET",
-     "ts": 1798122589.0
+     "published": "Thu 11:29 AM ET",
+     "ts": 1798129745.0
     }
    ]
   },
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 156.33,
-   "chg": 0.57,
-   "pts": 5.8,
+   "price": 156.46,
+   "chg": 0.66,
+   "pts": 6.6,
    "prev": 155.44,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
-     "url": "https://www.fool.com/investing/2026/12/24/spacex-stock-spcx-could-it-be-the-next-nvidia-a-top-sequoia-investor-thinks-so/",
-     "source": "Motley Fool",
+     "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-plans-250-billion-160756850.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Thu 10:24 AM ET",
-     "ts": 1798125842.0
+     "published": "Thu 11:07 AM ET",
+     "ts": 1798128476.0
     },
     {
-     "title": "Space Exploration Technologies Corp. (SPCX) Detracted in Q3 Despite Strong Late Quarter Execution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-corp-spcx-144859022.html",
-     "source": "Insider Monkey",
-     "tag": "bullish",
-     "published": "Thu 9:48 AM ET",
-     "ts": 1798123739.0
+     "title": "Is Karman Stock Overvalued?",
+     "url": "https://www.trefis.com/stock/krmn/articles/638272/is-karman-stock-overvalued/2026-12-24",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Thu 11:41 AM ET",
+     "ts": 1798130509.0
     }
    ]
   },
@@ -216,28 +216,28 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.53,
-   "price": 774.6,
-   "chg": 0.93,
-   "pts": 9.3,
+   "price": 769.65,
+   "chg": 0.28,
+   "pts": 2.8,
    "prev": 767.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Micron Can \u201cHave People Deal With More Problems Rather Than Have More People,\u201d Says Its CFO. Profits Should Outrun Headcount",
-     "url": "https://www.tikr.com/blog/micron-can-have-people-deal-with-more-problems-rather-than-have-more-people-says-its-cfo-profits-should-outrun-headcount?ref=yahoofinance&tlnk=yf-261224-jrpxwwpg",
-     "source": "TIKR",
+     "title": "Micron Quietly Targets One of AI's Biggest Bottlenecks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/micron-quietly-targets-one-ais-163013079.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Thu 10:06 AM ET",
-     "ts": 1798124801.0
+     "published": "Thu 11:30 AM ET",
+     "ts": 1798129813.0
     },
     {
-     "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
-     "url": "https://finance.yahoo.com/technology/articles/micron-sandisk-sk-hynix-stocks-145702617.html",
-     "source": "GuruFocus.com",
+     "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
+     "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/",
+     "source": "24/7 Wall St.",
      "tag": "bearish",
-     "published": "Thu 9:57 AM ET",
-     "ts": 1798124222.0
+     "published": "Thu 10:56 AM ET",
+     "ts": 1798127762.0
     }
    ]
   }
