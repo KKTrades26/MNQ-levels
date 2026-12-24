@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-24 12:42",
+ "updated_et": "2026-12-24 13:19",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28292.75,
+ "mnq_price": 28237.5,
  "mnq_source": "quote last",
- "total_pts": 23.6,
- "up": 4,
- "down": 4,
+ "total_pts": 43.3,
+ "up": 5,
+ "down": 3,
  "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.5,
-   "price": 344.59,
-   "chg": 0.58,
-   "pts": 12.4,
+   "price": 345.67,
+   "chg": 0.9,
+   "pts": 19.0,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.15,
-   "price": 463.92,
-   "chg": 0.57,
-   "pts": 8.3,
+   "price": 466.63,
+   "chg": 1.16,
+   "pts": 16.8,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 141.5,
-   "chg": 0.44,
-   "pts": 6.4,
+   "price": 141.83,
+   "chg": 0.67,
+   "pts": 9.7,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -88,7 +88,7 @@
     },
     {
      "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-     "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html",
+     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Thu 10:00 AM ET",
@@ -100,28 +100,28 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 273.19,
-   "chg": -0.08,
-   "pts": -1.0,
+   "price": 274.21,
+   "chg": 0.29,
+   "pts": 3.7,
    "prev": 273.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Thu 11:47 AM ET",
-     "ts": 1798130837.0
+     "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+     "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html",
+     "source": "GuruFocus.com",
+     "tag": "bullish",
+     "published": "Thu 12:38 PM ET",
+     "ts": 1798133921.0
     },
     {
-     "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
-     "url": "https://247wallst.com/investing/2026/12/24/10000-in-amazon-stock-vs-10000-in-meli-which-could-be-worth-more-by-2030/",
-     "source": "24/7 Wall St.",
+     "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+     "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Thu 10:33 AM ET",
-     "ts": 1798126417.0
+     "published": "Thu 12:35 PM ET",
+     "ts": 1798133704.0
     }
    ]
   },
@@ -129,28 +129,28 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 397.89,
-   "chg": -0.53,
-   "pts": -6.4,
+   "price": 398.38,
+   "chg": -0.4,
+   "pts": -4.9,
    "prev": 400.0,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Broadcom's Latest Upgrade Reveals an Overlooked Strength",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-latest-upgrade-reveals-overlooked-164821112.html",
+     "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html",
      "source": "GuruFocus.com",
-     "tag": "bullish",
-     "published": "Thu 11:48 AM ET",
-     "ts": 1798130901.0
+     "tag": "neutral",
+     "published": "Thu 12:38 PM ET",
+     "ts": 1798133927.0
     },
     {
-     "title": "Not Nvidia. Not Broadcom. Here\u2019s My Top AI Chip Stock to Buy Ahead of 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/",
-     "source": "Motley Fool",
+     "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Thu 11:20 AM ET",
-     "ts": 1798129202.0
+     "published": "Thu 12:37 PM ET",
+     "ts": 1798133820.0
     }
    ]
   },
@@ -158,13 +158,21 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.64,
-   "price": 735.26,
-   "chg": 0.78,
-   "pts": 8.0,
+   "price": 736.89,
+   "chg": 1.0,
+   "pts": 10.3,
    "prev": 729.6,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Worrying News For Meta Stock Fans",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 12:37 PM ET",
+     "ts": 1798133860.0
+    },
     {
      "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
@@ -172,14 +180,6 @@
      "tag": "neutral",
      "published": "Thu 11:47 AM ET",
      "ts": 1798130837.0
-    },
-    {
-     "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Thu 11:29 AM ET",
-     "ts": 1798129745.0
     }
    ]
   },
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 155.24,
-   "chg": -0.13,
-   "pts": -1.3,
+   "price": 155.15,
+   "chg": -0.19,
+   "pts": -1.9,
    "prev": 155.44,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "How to claim SpaceX shares in your Trump Account and who gets them",
-     "url": "https://www.usatoday.com/story/news/politics/2026/12/24/trump-accounts-eligibilty-spacex-how-to/93370756007/",
-     "source": "USA TODAY",
+     "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Thu 12:18 PM ET",
-     "ts": 1798132731.0
+     "published": "Thu 12:57 PM ET",
+     "ts": 1798135048.0
     },
     {
-     "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
-     "url": "https://www.trefis.com/stock/lmt/articles/638318/own-rocket-lab-it-doesn-t-trade-like-lockheed/2026-12-24",
-     "source": "Trefis",
+     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+     "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 12:05 PM ET",
-     "ts": 1798131906.0
+     "published": "Thu 12:43 PM ET",
+     "ts": 1798134219.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.53,
-   "price": 765.38,
-   "chg": -0.27,
-   "pts": -2.7,
+   "price": 760.19,
+   "chg": -0.95,
+   "pts": -9.5,
    "prev": 767.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
