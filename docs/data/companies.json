@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 16:17",
+ "updated_et": "2026-12-24 16:56",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Apple Stock Forecast: Top Analyst Calls AAPL the \u2018Toll Collector on the AI Highway,\u2019 Sees 17% Upside Ahead",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
-     "source": "TipRanks",
-     "tag": "neutral",
-     "published": "Thu 3:04 PM ET",
-     "ts": 1798142686.0
+     "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+     "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
+     "source": "Motley Fool",
+     "tag": "bullish",
+     "published": "Thu 4:20 PM ET",
+     "ts": 1798147202.0
     },
     {
-     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
-     "source": "Yahoo Finance Video",
+     "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Thu 1:24 PM ET",
-     "ts": 1798136683.0
+     "published": "Thu 4:10 PM ET",
+     "ts": 1798146623.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 4:20 PM ET",
+     "ts": 1798147202.0
+    },
+    {
      "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Thu 12:38 PM ET",
      "ts": 1798133927.0
-    },
-    {
-     "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 12:37 PM ET",
-     "ts": 1798133820.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-tied-digital-resilience-211058382.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Thu 4:10 PM ET",
+     "ts": 1798146658.0
+    },
+    {
      "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
      "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 4:05 PM ET",
      "ts": 1798146302.0
-    },
-    {
-     "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
-     "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Thu 3:36 PM ET",
-     "ts": 1798144587.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
+     "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 4:20 PM ET",
+     "ts": 1798147202.0
+    },
+    {
      "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
      "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 3:11 PM ET",
      "ts": 1798143061.0
-    },
-    {
-     "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-takes-9-6-wolfspeed-191757249.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 2:17 PM ET",
-     "ts": 1798139877.0
     }
    ]
   }
