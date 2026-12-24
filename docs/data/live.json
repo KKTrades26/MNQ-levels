@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-24 06:47",
+ "updated_et": "2026-12-24 07:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall, King.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall.",
    "live": true,
    "open": 28218.0,
    "high": 28258.25,
@@ -49,6 +49,13 @@
    "sentiment": "neutral"
   },
   {
+   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798060257.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
@@ -74,13 +81,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
    "ts": 1798038198.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-   "ts": 1798027201.0,
    "sentiment": "neutral"
   }
  ],

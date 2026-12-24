@@ -332,8 +332,8 @@
   },
   {
    "start": "2026-12-23 18:07",
-   "end": "2026-12-23 23:58",
-   "closed": false,
+   "end": "2026-12-24 07:05",
+   "closed": true,
    "levels": [
     {
      "name": "Call Wall",

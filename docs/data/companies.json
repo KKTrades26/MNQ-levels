@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-24 06:47",
+ "updated_et": "2026-12-24 07:05",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-22",
- "mnq_price": 28233.75,
+ "weights_date": "2026-12-23",
+ "mnq_price": 28232.5,
  "mnq_source": "quote last",
- "total_pts": 84.6,
+ "total_pts": 106.2,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -12,7 +12,7 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.57,
+   "weight": 7.5,
    "price": 342.43,
    "chg": 0.3,
    "pts": 6.3,
@@ -41,10 +41,10 @@
   {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 5.2,
+   "weight": 5.15,
    "price": 460.21,
    "chg": 0.36,
-   "pts": 5.3,
+   "pts": 5.2,
    "prev": 458.56,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -70,14 +70,22 @@
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 4.97,
+   "weight": 5.11,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 50.7,
+   "pts": 52.2,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 6:40 AM ET",
+     "ts": 1798112459.0
+    },
     {
      "title": "Good News For Nvidia Stock Investors",
      "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-nvidia-stock-investors-113956022.html",
@@ -85,21 +93,13 @@
      "tag": "neutral",
      "published": "Thu 6:39 AM ET",
      "ts": 1798112396.0
-    },
-    {
-     "title": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
-     "url": "https://stocktwits.com/news-articles/markets/equity/singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/cNdkAXjRaJE",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 6:08 AM ET",
-     "ts": 1798110532.0
     }
    ]
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.5,
+   "weight": 4.45,
    "price": 273.24,
    "chg": 0.01,
    "pts": 0.2,
@@ -108,34 +108,42 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018I bought a \u00a31,000 MacBook from Amazon but all I got was an A4 notepad\u2019",
+     "url": "https://uk.finance.yahoo.com/news/bought-1-000-macbook-amazon-120000064.html",
+     "source": "The Telegraph",
+     "tag": "neutral",
+     "published": "Thu 7:00 AM ET",
+     "ts": 1798113600.0
+    },
+    {
      "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
      "url": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 5:50 AM ET",
      "ts": 1798109402.0
-    },
-    {
-     "title": "Market Chatter: Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
-     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-declines-release-100248606.html",
-     "source": "MT Newswires",
-     "tag": "neutral",
-     "published": "Thu 5:02 AM ET",
-     "ts": 1798106568.0
     }
    ]
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.24,
+   "weight": 4.3,
    "price": 399.65,
    "chg": 2.4,
-   "pts": 28.8,
+   "pts": 29.2,
    "prev": 390.27,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 6:40 AM ET",
+     "ts": 1798112459.0
+    },
     {
      "title": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html",
@@ -143,21 +151,13 @@
      "tag": "neutral",
      "published": "Thu 6:27 AM ET",
      "ts": 1798111630.0
-    },
-    {
-     "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
-     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 5:25 AM ET",
-     "ts": 1798107919.0
     }
    ]
   },
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.69,
+   "weight": 3.64,
    "price": 730.22,
    "chg": -0.06,
    "pts": -0.6,
@@ -166,30 +166,59 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-ordered-halt-sales-smart-114811438.html",
+     "source": "MT Newswires",
+     "tag": "neutral",
+     "published": "Thu 6:48 AM ET",
+     "ts": 1798112891.0
+    },
+    {
      "title": "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
      "url": "https://finance.yahoo.com/technology/ai/articles/people-spy-one-another-meta-062447325.html",
      "source": "Benzinga",
      "tag": "bearish",
      "published": "Thu 1:24 AM ET",
      "ts": 1798093487.0
+    }
+   ]
+  },
+  {
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies Corp",
+   "weight": 3.55,
+   "price": 154.91,
+   "chg": 2.12,
+   "pts": 21.3,
+   "prev": 151.69,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Thu 5:25 AM ET",
+     "ts": 1798107919.0
     },
     {
-     "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
-     "url": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/",
-     "source": "Motley Fool",
+     "title": "Space Exploration Technologies (SPCX) Air Permit Debate Meets An Undervalued Narrative",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-air-042136160.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Wed 5:20 PM ET",
-     "ts": 1798064403.0
+     "published": "Wed 11:21 PM ET",
+     "ts": 1798086096.0
     }
    ]
   },
   {
    "ticker": "MU",
    "name": "Micron Technology Inc",
-   "weight": 3.58,
+   "weight": 3.53,
    "price": 771.03,
    "chg": -0.75,
-   "pts": -7.6,
+   "pts": -7.4,
    "prev": 776.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -209,35 +238,6 @@
      "tag": "neutral",
      "published": "Wed 11:29 PM ET",
      "ts": 1798086549.0
-    }
-   ]
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla Inc",
-   "weight": 3.53,
-   "price": 394.02,
-   "chg": 0.16,
-   "pts": 1.6,
-   "prev": 393.4,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Elon Musk May be Pulling the Plug on Tesla\u2019s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Wed 10:30 PM ET",
-     "ts": 1798083006.0
-    },
-    {
-     "title": "SpaceX Will Raise Tesla\u2019s Lifetime Capital \u201cEvery Three Months,\u201d per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
-     "url": "https://www.tikr.com/blog/spacex-will-raise-teslas-lifetime-capital-every-three-months-per-jim-chanos-its-reported-250-billion-nvidia-bill-is-why?ref=yahoofinance&tlnk=yf-261224-rw6cwxfv",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 10:27 PM ET",
-     "ts": 1798082847.0
     }
    ]
   }
