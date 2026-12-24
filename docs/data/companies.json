@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 14:14",
+ "updated_et": "2026-12-24 14:57",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-backs-spacex-stock-191738115.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 2:17 PM ET",
+     "ts": 1798139858.0
+    },
+    {
      "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Thu 12:57 PM ET",
      "ts": 1798135048.0
-    },
-    {
-     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
-     "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Thu 12:43 PM ET",
-     "ts": 1798134219.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-takes-9-6-wolfspeed-191757249.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 2:17 PM ET",
+     "ts": 1798139877.0
+    },
+    {
      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 2:05 PM ET",
      "ts": 1798139102.0
-    },
-    {
-     "title": "Micron Stock Rises After Completing $200 Million Wolfspeed Investment",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-completing-200-173744764.html",
-     "source": "GuruFocus.com",
-     "tag": "bullish",
-     "published": "Thu 12:37 PM ET",
-     "ts": 1798133864.0
     }
    ]
   }
