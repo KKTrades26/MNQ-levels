@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-24 05:10",
+ "updated_et": "2026-12-24 06:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28213.25,
+ "mnq_price": 28210.5,
  "mnq_source": "quote last",
  "total_pts": 84.6,
  "up": 6,
@@ -58,12 +58,12 @@
      "ts": 1798064220.0
     },
     {
-     "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
-     "url": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html",
-     "source": "MT Newswires",
-     "tag": "neutral",
-     "published": "Thu 4:04 AM ET",
-     "ts": 1798103064.0
+     "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+     "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
+     "source": "Motley Fool",
+     "tag": "bearish",
+     "published": "Thu 5:05 AM ET",
+     "ts": 1798106701.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
+     "url": "https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 5:26 AM ET",
+     "ts": 1798107961.0
+    },
+    {
      "title": "Nvidia\u2019s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
      "url": "https://www.fool.com/investing/2026/12/24/nvidia-s-next-big-catalyst-has-arrived-making-the-stock-a-no-brainer-buy-right-now/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 4:26 AM ET",
      "ts": 1798104361.0
-    },
-    {
-     "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
-     "url": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 4:17 AM ET",
-     "ts": 1798103870.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 5:50 AM ET",
+     "ts": 1798109402.0
+    },
+    {
      "title": "Market Chatter: Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-declines-release-100248606.html",
      "source": "MT Newswires",
      "tag": "neutral",
      "published": "Thu 5:02 AM ET",
      "ts": 1798106568.0
-    },
-    {
-     "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
-     "url": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 4:17 AM ET",
-     "ts": 1798103870.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Thu 5:25 AM ET",
+     "ts": 1798107919.0
+    },
+    {
      "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
      "url": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Thu 4:17 AM ET",
      "ts": 1798103870.0
-    },
-    {
-     "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
-     "url": "https://www.fool.com/investing/2026/12/24/here-s-the-broadcom-stock-price-i-expect-in-2-years/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 4:02 AM ET",
-     "ts": 1798102921.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Opinion: Fundamentals Are \u201cStrong Even in Tech,\u201d per Tom Lee. Micron\u2019s Bears May Have Crowded In Too Late",
+     "url": "https://www.tikr.com/blog/opinion-fundamentals-are-strong-even-in-tech-per-tom-lee-microns-bears-may-have-crowded-in-too-late?ref=yahoofinance&tlnk=yf-261224-jhx2phq8",
+     "source": "TIKR",
+     "tag": "bullish",
+     "published": "Thu 5:11 AM ET",
+     "ts": 1798107091.0
+    },
+    {
      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
      "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 11:29 PM ET",
      "ts": 1798086549.0
-    },
-    {
-     "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
-     "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Wed 8:03 PM ET",
-     "ts": 1798074180.0
     }
    ]
   },
@@ -232,12 +232,12 @@
      "ts": 1798083006.0
     },
     {
-     "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-     "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
-     "source": "Stocktwits",
+     "title": "SpaceX Will Raise Tesla\u2019s Lifetime Capital \u201cEvery Three Months,\u201d per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
+     "url": "https://www.tikr.com/blog/spacex-will-raise-teslas-lifetime-capital-every-three-months-per-jim-chanos-its-reported-250-billion-nvidia-bill-is-why?ref=yahoofinance&tlnk=yf-261224-rw6cwxfv",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Wed 6:39 PM ET",
-     "ts": 1798069160.0
+     "published": "Wed 10:27 PM ET",
+     "ts": 1798082847.0
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 05:10",
+ "updated_et": "2026-12-24 06:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -70,18 +70,18 @@
    "sentiment": "bearish"
   },
   {
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "ts": 1798045838.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
    "ts": 1798044033.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "ts": 1798038966.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
