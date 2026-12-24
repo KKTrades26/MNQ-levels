@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-23 20:32",
+ "updated_et": "2026-12-23 21:26",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28117.25,
+ "mnq_price": 28130.75,
  "mnq_source": "quote last",
  "total_pts": 84.3,
  "up": 6,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler\u2019s Craig Johnson \u2014 What NVDA, CSCO Reveal On Next Market Rotation",
+     "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I",
+     "source": "Stocktwits",
+     "tag": "bearish",
+     "published": "Wed 9:11 PM ET",
+     "ts": 1798078271.0
+    },
+    {
      "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
      "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
      "source": "BeInCrypto",
      "tag": "neutral",
      "published": "Wed 7:31 PM ET",
      "ts": 1798072293.0
-    },
-    {
-     "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
-     "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
-     "source": "Stocktwits",
-     "tag": "bearish",
-     "published": "Wed 7:03 PM ET",
-     "ts": 1798070599.0
     }
    ]
   },
