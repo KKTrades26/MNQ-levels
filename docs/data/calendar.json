@@ -1,41 +1,7 @@
 {
- "updated_et": "2026-12-24 07:30",
+ "updated_et": "2026-12-24 08:37",
  "source": "TradingView calendar feed",
  "events": [
-  {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "day": "Wed Dec 16",
-   "time": "8:30 AM",
-   "title": "Retail Sales Ex Autos MoM",
-   "impact": "Medium",
-   "why": "How much people spent. Shows if the economy is strong.",
-   "actual": "0%",
-   "forecast": "-0.1%",
-   "previous": "0.6%",
-   "result": "better",
-   "last": [],
-   "last_n": 0,
-   "same_minute_count": 2,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
-  },
-  {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "day": "Wed Dec 16",
-   "time": "8:30 AM",
-   "title": "Retail Sales MoM",
-   "impact": "High",
-   "why": "How much people spent. Shows if the economy is strong.",
-   "actual": "0%",
-   "forecast": "0%",
-   "previous": "0.3%",
-   "result": "inline",
-   "last": [],
-   "last_n": 0,
-   "same_minute_count": 2,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
-  },
   {
    "iso": "2026-12-17T08:30:00-05:00",
    "day": "Thu Dec 17",
