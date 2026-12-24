@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 06:00",
+ "updated_et": "2026-12-24 06:47",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -35,13 +35,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "ts": 1798063980.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
@@ -54,13 +47,6 @@
    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
    "ts": 1798061832.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798060257.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -82,6 +68,20 @@
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "ts": 1798038966.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "ts": 1798038198.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "ts": 1798027201.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
