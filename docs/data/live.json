@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-24 01:07",
+ "updated_et": "2026-12-24 02:12",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall, King.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Call Wall, King.",
    "live": true,
-   "open": 28218.0,
+   "open": 28216.25,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
   }
  ],
  "headlines": [
+  {
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "ts": 1798092463.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "source": "CNBC",
@@ -47,13 +54,6 @@
    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
    "ts": 1798061832.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "ts": 1798060257.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -118,7 +118,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "points": 153.8,
   "possible": []
  },
  "ok": {
