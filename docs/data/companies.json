@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-24 03:24",
+ "updated_et": "2026-12-24 04:17",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28156.75,
+ "mnq_price": 28168.75,
  "mnq_source": "quote last",
  "total_pts": 84.4,
  "up": 6,
@@ -58,12 +58,12 @@
      "ts": 1798064220.0
     },
     {
-     "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
+     "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html",
+     "source": "MT Newswires",
      "tag": "neutral",
-     "published": "Wed 2:00 PM ET",
-     "ts": 1798052411.0
+     "published": "Thu 4:04 AM ET",
+     "ts": 1798103064.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018Excited To Join Them And Support 10 Times More Open Source AI\u2019 \u2014 Hugging Face CEO Says Nvidia Buyout On Track",
+     "url": "https://stocktwits.com/news-articles/markets/equity/excited-to-join-them-and-support-10-times-more-open-source-ai-hugging-face-ceo-says-nvidia-buyout-on-track/cNdknZWRa7D",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Thu 3:48 AM ET",
+     "ts": 1798102084.0
+    },
+    {
      "title": "Could Nvidia Stock Really Fall to $62 a Share?",
      "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/",
      "source": "Motley Fool",
      "tag": "bearish",
      "published": "Thu 2:37 AM ET",
      "ts": 1798097821.0
-    },
-    {
-     "title": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-     "url": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication",
-     "source": "BeInCrypto",
-     "tag": "neutral",
-     "published": "Thu 1:42 AM ET",
-     "ts": 1798094564.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
+     "url": "https://www.fool.com/investing/2026/12/24/here-s-the-broadcom-stock-price-i-expect-in-2-years/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 4:02 AM ET",
+     "ts": 1798102921.0
+    },
+    {
      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
      "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 11:29 PM ET",
      "ts": 1798086549.0
-    },
-    {
-     "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
-     "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Wed 4:51 PM ET",
-     "ts": 1798062698.0
     }
    ]
   },
