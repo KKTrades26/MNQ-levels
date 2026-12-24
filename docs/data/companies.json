@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-23 19:20",
+ "updated_et": "2026-12-23 20:32",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28176.75,
+ "mnq_price": 28117.25,
  "mnq_source": "quote last",
- "total_pts": 83.4,
+ "total_pts": 84.3,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -43,11 +43,11 @@
    "name": "Microsoft Corp",
    "weight": 5.2,
    "price": 460.21,
-   "chg": 0.29,
-   "pts": 4.2,
-   "prev": 458.9,
+   "chg": 0.36,
+   "pts": 5.3,
+   "prev": 458.56,
    "price_source": "quote last",
-   "prev_source": "intraday close on 2026-12-22",
+   "prev_source": "quote previous close",
    "news": [
     {
      "title": "Microsoft CEO flags a costly new threat facing businesses",
@@ -73,11 +73,19 @@
    "weight": 4.97,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 50.6,
+   "pts": 50.5,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+     "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
+     "tag": "neutral",
+     "published": "Wed 7:31 PM ET",
+     "ts": 1798072293.0
+    },
     {
      "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
      "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
@@ -85,14 +93,6 @@
      "tag": "bearish",
      "published": "Wed 7:03 PM ET",
      "ts": 1798070599.0
-    },
-    {
-     "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Wed 6:55 PM ET",
-     "ts": 1798070138.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 8:20 PM ET",
+     "ts": 1798075202.0
+    },
+    {
      "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
      "url": "https://www.fool.com/investing/2026/12/23/prediction-heres-what-a-1000-investment-in-amazon-could-be-worth-by-2036/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 4:20 PM ET",
      "ts": 1798060802.0
-    },
-    {
-     "title": "Is Now a Good Time to Buy Amazon Stock?",
-     "url": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 4:04 PM ET",
-     "ts": 1798059841.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
-     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/",
-     "source": "Motley Fool",
+     "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
+     "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks",
+     "source": "TheStreet",
      "tag": "neutral",
-     "published": "Wed 6:40 PM ET",
-     "ts": 1798069202.0
+     "published": "Wed 8:03 PM ET",
+     "ts": 1798074180.0
     },
     {
-     "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html",
-     "source": "Investing.com",
+     "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-here-s-the-micron-stock-price-i-expect-at-the-end-of-2028/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 6:10 PM ET",
-     "ts": 1798067443.0
+     "published": "Wed 7:43 PM ET",
+     "ts": 1798072982.0
     }
    ]
   },
