@@ -21,10 +21,14 @@
   <nav class="nav" aria-label="Pages">
     <a class="on" href="./">GEX levels</a>
     <a href="bias.html">Daily bias</a>
-    <a href="surfaces.html">3D views</a>
     <a href="calendar.html">Calendar</a>
-    <a href="companies.html">Company news</a><a href="research.html">Research</a>
+    <a href="companies.html">Company news</a>
+    <a href="research.html">Research</a>
+    <a href="surfaces.html">3D views</a>
   </nav>
+
+  <div class="rednews calm" id="rednews" hidden>Checking red news…</div>
+  <div class="donow" id="donow" hidden></div>
 
   <div class="top">
     <div>
@@ -80,13 +84,13 @@
     <div class="card" style="flex:1 1 340px;padding:24px">
       <div class="stack">
         <h2>Gamma map</h2>
-        <div><div class="lbl">WHAT IT IS</div><div class="txt">Shows where options traders have bet the most. A brighter square means a bigger bet. Left to right is time until expiry. Top to bottom is price.</div></div>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">Where options bets are biggest. Brighter square = bigger bet. Left to right is time to expiry. Top to bottom is price.</div></div>
         <div><div class="lbl">WHAT TO EXPECT</div><div class="txt" id="expect"></div></div>
         <div><div class="lbl">WHAT TO DO</div>
           <div class="txt" style="display:flex;flex-direction:column;gap:12px">
-            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--green);margin-top:7px;width:8px;height:8px"></span><span><strong>Price reaches a bright green level:</strong> expect a pause or a turn. Do not chase. Look to take profit.</span></div>
-            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--purple);margin-top:7px;width:8px;height:8px"></span><span><strong>Price breaks a bright purple level and holds:</strong> expect faster moves. Do not fade it.</span></div>
-            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--orange);margin-top:7px;width:8px;height:8px"></span><span><strong>Price sits between them:</strong> expect chop. Trade smaller.</span></div>
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--green);margin-top:7px;width:8px;height:8px"></span><span><strong>Bright green:</strong> expect a pause. Do not chase.</span></div>
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--purple);margin-top:7px;width:8px;height:8px"></span><span><strong>Break of bright purple:</strong> moves can speed up. Do not fade it.</span></div>
+            <div style="display:flex;gap:12px"><span class="dot" style="background:var(--orange);margin-top:7px;width:8px;height:8px"></span><span><strong>Between them:</strong> chop. Trade smaller.</span></div>
           </div>
         </div>
         <div class="note">These are leans, not promises. Let your own orderflow confirm.</div>
@@ -121,9 +125,9 @@
     <div class="card" style="flex:1 1 340px;padding:24px">
       <div class="stack">
         <h2>Volatility by expiry</h2>
-        <div><div class="lbl">WHAT IT IS</div><div class="txt">How much movement options traders expect for each expiry date. Taller bar = bigger move expected.</div></div>
-        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">A tall bar for tomorrow means a bumpy day. A bump in one later date usually means a known event, like the Fed or CPI.</div></div>
-        <div><div class="lbl">WHAT TO DO</div><div class="txt">Tall near bar: keep size small and targets wide. Flat bars: expect a calmer day. Never hold through the event itself.</div></div>
+        <div><div class="lbl">WHAT IT IS</div><div class="txt">How much move options expect for each expiry. Taller bar = bigger move.</div></div>
+        <div><div class="lbl">WHAT TO EXPECT</div><div class="txt">A tall near bar means a bumpy day. A bump later often means a known event.</div></div>
+        <div><div class="lbl">WHAT TO DO</div><div class="txt">Tall near bar: smaller size, wider targets. Never hold through the event.</div></div>
       </div>
     </div>
   </div>
@@ -245,7 +249,7 @@
     });
 
     /* expect text */
-    $('expect').textContent='Price tends to slow down or turn around near bright green squares. It tends to move faster if it breaks through bright purple ones. Right now the green peak is MNQ '+(cw?fmt(cw.mnq,0):'\u2014')+' and the purple peak is MNQ '+(pw?fmt(pw.mnq,0):'\u2014')+'.';
+    $('expect').textContent='Price often slows near bright green squares and can speed up through bright purple ones. Green peak now: MNQ '+(cw?fmt(cw.mnq,0):'\u2014')+'. Purple peak: MNQ '+(pw?fmt(pw.mnq,0):'\u2014')+'.';
 
     /* heatmap */
     var H=d.heatmap,hm=1;
@@ -302,7 +306,9 @@
   }
 })();
 </script>
+<script src="trade-utils.js"></script>
 <script src="livebar.js"></script>
+<script src="nowbar.js"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>

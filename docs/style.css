@@ -84,8 +84,32 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
 .lv{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .lv:last-child{border-bottom:0}
 .lv b{font-size:15px}.lv span{font-variant-numeric:tabular-nums;font-size:15px}
-.ev{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ev{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
+.ev > *{min-width:0;overflow-wrap:anywhere}
 .ev:last-child{border-bottom:0}
 .ev .tm{flex:0 0 96px;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
 .imp{font-size:11px;font-weight:600;border-radius:999px;padding:2px 8px;border:1px solid;margin-left:8px}
 .imp.High{color:#ff6b6b;border-color:#6b2a2a}.imp.Medium{color:var(--amber);border-color:#5c4515}
+.rednews[hidden],.donow[hidden],.biascall[hidden]{display:none!important}
+.rednews,.donow,.biascall{border-radius:14px;padding:14px 18px;line-height:1.4}
+.rednews{font-size:15px;font-weight:700}
+.rednews.calm{background:#0f1a15;border:1px solid #1d5a38;color:var(--green)}
+.rednews.soon{background:#2a2111;border:1px solid #5c4515;color:var(--amber)}
+.rednews.alert,.rednews.live{background:#2a1414;border:1px solid #6b2a2a;color:#ff6b6b}
+.donow{background:#151a24;border:1px solid #3a4358;display:flex;flex-direction:column;gap:6px}
+.donow .k,.biascall .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--mute)}
+.donow .t{font-size:16px;font-weight:600;color:var(--text)}
+.donow.balance{border-color:#5c4515}
+.donow.bullish{border-color:#0b4d27}
+.donow.bearish{border-color:#4a2a70}
+.biascall{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.biascall .v{font-size:36px;font-weight:700;letter-spacing:-.02em}
+.biascall .t{font-size:16px;color:var(--soft)}
+.biascall .s{font-size:14px;color:var(--mute)}
+.biascall.balance .v{color:var(--amber)}
+.biascall.bullish .v{color:var(--green)}
+.biascall.bearish .v{color:var(--purple)}
+@media (max-width:640px){
+  .donow .t,.rednews{font-size:14px}
+  .biascall .v{font-size:30px}
+}
