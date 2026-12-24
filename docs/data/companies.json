@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 14:57",
+ "updated_et": "2026-12-24 15:37",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple Stock Forecast: Top Analyst Calls AAPL the \u2018Toll Collector on the AI Highway,\u2019 Sees 17% Upside Ahead",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
+     "source": "TipRanks",
+     "tag": "neutral",
+     "published": "Thu 3:04 PM ET",
+     "ts": 1798142686.0
+    },
+    {
      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
      "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Thu 1:24 PM ET",
      "ts": 1798136683.0
-    },
-    {
-     "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-     "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 12:28 PM ET",
-     "ts": 1798133287.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 3:11 PM ET",
+     "ts": 1798143061.0
+    },
+    {
      "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-takes-9-6-wolfspeed-191757249.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Thu 2:17 PM ET",
      "ts": 1798139877.0
-    },
-    {
-     "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
-     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 2:05 PM ET",
-     "ts": 1798139102.0
     }
    ]
   }
