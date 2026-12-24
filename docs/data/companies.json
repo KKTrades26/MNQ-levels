@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-24 11:59",
+ "updated_et": "2026-12-24 12:42",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28321.5,
+ "mnq_price": 28292.75,
  "mnq_source": "quote last",
- "total_pts": 57.1,
- "up": 7,
- "down": 1,
- "agree": "Mostly up",
+ "total_pts": 23.6,
+ "up": 4,
+ "down": 4,
+ "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.5,
-   "price": 344.61,
-   "chg": 0.59,
-   "pts": 12.5,
+   "price": 344.59,
+   "chg": 0.58,
+   "pts": 12.4,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
+     "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Thu 12:28 PM ET",
+     "ts": 1798133287.0
+    },
     {
      "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
      "url": "https://247wallst.com/investing/2026/12/24/nvidia-made-94-billion-more-than-apple-and-is-worth-1-6-trillion-less/",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Thu 10:37 AM ET",
      "ts": 1798126649.0
-    },
-    {
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 9:45 AM ET",
-     "ts": 1798123500.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.15,
-   "price": 464.31,
-   "chg": 0.65,
-   "pts": 9.5,
+   "price": 463.92,
+   "chg": 0.57,
+   "pts": 8.3,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 142.47,
-   "chg": 1.13,
-   "pts": 16.4,
+   "price": 141.5,
+   "chg": 0.44,
+   "pts": 6.4,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -88,7 +88,7 @@
     },
     {
      "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html",
+     "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Thu 10:00 AM ET",
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 273.83,
-   "chg": 0.16,
-   "pts": 2.0,
+   "price": 273.19,
+   "chg": -0.08,
+   "pts": -1.0,
    "prev": 273.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 398.87,
-   "chg": -0.28,
-   "pts": -3.4,
+   "price": 397.89,
+   "chg": -0.53,
+   "pts": -6.4,
    "prev": 400.0,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.64,
-   "price": 737.2,
-   "chg": 1.04,
-   "pts": 10.7,
+   "price": 735.26,
+   "chg": 0.78,
+   "pts": 8.0,
    "prev": 729.6,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 156.46,
-   "chg": 0.66,
-   "pts": 6.6,
+   "price": 155.24,
+   "chg": -0.13,
+   "pts": -1.3,
    "prev": 155.44,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
-     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-plans-250-billion-160756850.html",
-     "source": "Simply Wall St.",
+     "title": "How to claim SpaceX shares in your Trump Account and who gets them",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/24/trump-accounts-eligibilty-spacex-how-to/93370756007/",
+     "source": "USA TODAY",
      "tag": "neutral",
-     "published": "Thu 11:07 AM ET",
-     "ts": 1798128476.0
+     "published": "Thu 12:18 PM ET",
+     "ts": 1798132731.0
     },
     {
-     "title": "Is Karman Stock Overvalued?",
-     "url": "https://www.trefis.com/stock/krmn/articles/638272/is-karman-stock-overvalued/2026-12-24",
+     "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
+     "url": "https://www.trefis.com/stock/lmt/articles/638318/own-rocket-lab-it-doesn-t-trade-like-lockheed/2026-12-24",
      "source": "Trefis",
      "tag": "neutral",
-     "published": "Thu 11:41 AM ET",
-     "ts": 1798130509.0
+     "published": "Thu 12:05 PM ET",
+     "ts": 1798131906.0
     }
    ]
   },
@@ -216,13 +216,21 @@
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "weight": 3.53,
-   "price": 769.65,
-   "chg": 0.28,
-   "pts": 2.8,
+   "price": 765.38,
+   "chg": -0.27,
+   "pts": -2.7,
    "prev": 767.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Micron Stock Rises After Completing $200 Million Wolfspeed Investment",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-completing-200-173744764.html",
+     "source": "GuruFocus.com",
+     "tag": "bullish",
+     "published": "Thu 12:37 PM ET",
+     "ts": 1798133864.0
+    },
     {
      "title": "Micron Quietly Targets One of AI's Biggest Bottlenecks",
      "url": "https://finance.yahoo.com/technology/ai/articles/micron-quietly-targets-one-ais-163013079.html",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Thu 11:30 AM ET",
      "ts": 1798129813.0
-    },
-    {
-     "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-     "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/",
-     "source": "24/7 Wall St.",
-     "tag": "bearish",
-     "published": "Thu 10:56 AM ET",
-     "ts": 1798127762.0
     }
    ]
   }
