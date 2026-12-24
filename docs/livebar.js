@@ -7,7 +7,7 @@
   bar.innerHTML='<span style="font-size:12px;font-weight:600;letter-spacing:.06em;color:#8b93a7">MNQ LIVE</span><span id="lbp" style="font-size:24px;font-weight:700">…</span><span id="lbc" style="font-size:15px;font-weight:600"></span><span id="lbn" style="font-size:13px;color:#aab2c5;flex:1 1 260px"></span><span id="lbt" style="font-size:12px;color:#8b93a7"></span>';
   nav.parentNode.insertBefore(bar,nav.nextSibling);
   var $=function(i){return document.getElementById(i)},lv=null,fx=function(n){return Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
-  fetch('data/levels.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){lv=d;tick()}).catch(function(){});
+  fetch('data/levels.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){lv=d;window.MNQ_LIVE=window.MNQ_LIVE||{};window.MNQ_LIVE.levels=d;tick()}).catch(function(){});
   function etClock(d){
     return d.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit',second:'2-digit'})+' ET';
   }
@@ -33,6 +33,8 @@
       var stamp='updated '+etClock(new Date());
       if(isDelayed(q))stamp+=' · ~10m delayed';
       $('lbt').textContent=stamp;
+      window.MNQ_LIVE={price:q.price,levels:lv,delayed:isDelayed(q)};
+      try{window.dispatchEvent(new CustomEvent('mnq-live',{detail:window.MNQ_LIVE}))}catch(e){}
     }).catch(function(){$('lbt').textContent='live price unavailable'});
   }
   tick();setInterval(tick,10000);document.addEventListener('visibilitychange',tick);

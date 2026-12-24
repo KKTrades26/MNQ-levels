@@ -21,10 +21,14 @@
   <nav class="nav" aria-label="Pages">
     <a href="./">GEX levels</a>
     <a class="on" href="bias.html">Daily bias</a>
-    <a href="surfaces.html">3D views</a>
     <a href="calendar.html">Calendar</a>
-    <a href="companies.html">Company news</a><a href="research.html">Research</a>
+    <a href="companies.html">Company news</a>
+    <a href="research.html">Research</a>
+    <a href="surfaces.html">3D views</a>
   </nav>
+
+  <div class="rednews calm" id="rednews" hidden>Checking red news…</div>
+  <div class="biascall" id="biascall" hidden></div>
 
   <div class="top">
     <div>
@@ -47,6 +51,7 @@
 </div>
 
 <script src="quotes.js"></script>
+<script src="trade-utils.js"></script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -73,8 +78,6 @@
     $('main').innerHTML='<div class="card"><div class="txt">Today\u2019s brief has not been built yet. It is made by the same daily job as the levels, and shows up after the next run.</div></div>';
   });
 
-  function col(b){return b==='Bullish'?GREEN:b==='Bearish'?PURPLE:AMBER}
-
   function render(b){
     var t=b.tiles;
     $('chips').innerHTML='<span class="chip">Built from data as of '+esc(label(b.generated_et))+'</span>';
@@ -82,9 +85,9 @@
     var read='<div class="card" style="padding:24px"><div class="stack" style="gap:20px">'+
       '<h2>Today\u2019s read</h2>'+
       '<div class="tiles" style="gap:12px">'+
-        mini('Bias',b.bias,col(b.bias))+mini('Expected day',b.expected_day,'')+mini('Confidence',b.confidence,'')+
+        mini('Confidence',b.confidence,'')+
       '</div>'+
-      '<div><div class="lbl">WHAT TO EXPECT TODAY</div><div class="txt">'+esc(b.expect)+'</div></div>'+
+      '<div><div class="lbl">WHAT TO EXPECT TODAY</div><div class="txt">'+(t.regime==='Positive gamma'?'Positive gamma: price often chops unless a wall breaks.':'Negative gamma: moves can speed up once a wall breaks.')+' Options expect about \u00b1'+t.expected_move+' pts today.</div></div>'+
       '<div><div class="lbl">WHY</div><div class="ul">'+b.why.map(function(w){return '<div class="li txt"><span class="dot" style="background:var(--soft)"></span><span>'+esc(w)+'</span></div>'}).join('')+'</div></div>'+
       '<div class="note">A lean, not a prediction. Your order flow decides.</div>'+
     '</div></div>';
@@ -110,16 +113,7 @@
       tile('Expected move today','\u00b1'+t.expected_move+' pts','','The range options say is normal')+
     '</div>';
 
-    var tr=b.trend,zone=function(z){return z?fmt(z[0])+' \u2013 '+fmt(z[1]):'\u2014'};
-    var trend='<div class="card" style="padding:24px"><div class="stack" style="gap:16px"><h2>If it trends</h2>'+
-      '<div class="tiles" style="gap:12px">'+
-      (b.bias!=='Bearish'?mini('Up: likely target zone',zone(tr.up),GREEN,true):'')+
-      (b.bias!=='Bullish'?mini('Down: likely target zone',zone(tr.down),PURPLE,true):'')+
-      (b.bias!=='Bearish'&&tr.fail_if_below?mini('Up idea fails if price closes below',fmt(tr.fail_if_below),'',true):'')+
-      (b.bias!=='Bullish'&&tr.fail_if_above?mini('Down idea fails if price closes above',fmt(tr.fail_if_above),'',true):'')+
-      '</div><div class="note">Zones are the nearest gamma walls in that direction. They are places to expect a reaction, not targets to hold for.</div></div></div>';
-
-    var why='<div class="card" style="padding:24px"><div class="stack" style="gap:12px"><h2>Why this read</h2><div class="txt">'+esc(b.why_read)+'</div>'+
+    var why='<div class="card" style="padding:24px"><div class="stack" style="gap:12px"><h2>Why this read</h2><div class="txt">The call above uses live price versus the Put Wall, Call Wall, and gamma regime. Supporting notes stay below.</div>'+
       '<div class="note">Built from the last few days of price, the VIX and the gamma levels. The numbers behind it stay out of sight.</div></div></div>';
 
     var dev='<div id="live"></div>';
@@ -127,8 +121,8 @@
     $('main').innerHTML='<div style="display:flex;flex-direction:column;gap:24px">'+
       '<div class="row" style="align-items:stretch"><div style="flex:999 1 520px;min-width:0">'+read+'</div><div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:24px">'+watch+news+'</div></div>'+
       tiles+
-      '<div class="row" style="align-items:stretch"><div style="flex:1 1 360px;min-width:0">'+trend+'</div><div style="flex:1 1 360px;min-width:0">'+why+'</div></div>'+dev+
-      '<div class="note">Bias is a simple scoring of the gamma flip, the last 5 sessions, the last session\u2019s direction and the VIX. It describes the setup. It is not financial advice.</div></div>';
+      why+dev+
+      '<div class="note">The call is BALANCE, BULLISH, or BEARISH from live price versus the walls. It is not financial advice.</div></div>';
     loadLive();
   }
   function sent(x){var m={bullish:['Bullish','#00c853','#0f2a1b','#1d5a38'],bearish:['Bearish','#ff6b6b','#2a1414','#6b2a2a'],neutral:['Neutral','#8b93a7','#151a24','#2a3243']}[x||'neutral'];return '<span style="display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;margin-right:8px;color:'+m[1]+';background:'+m[2]+';border:1px solid '+m[3]+'">'+m[0]+'</span>'}
@@ -158,6 +152,7 @@
 })();
 </script>
 <script src="livebar.js"></script>
+<script src="nowbar.js"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
