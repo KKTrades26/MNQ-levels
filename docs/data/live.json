@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 04:17",
+ "updated_et": "2026-12-24 05:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -56,6 +56,13 @@
    "sentiment": "neutral"
   },
   {
+   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "ts": 1798060257.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
@@ -75,13 +82,6 @@
    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
    "ts": 1798044033.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "ts": 1798041856.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
