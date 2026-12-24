@@ -59,6 +59,9 @@ Newest first. Copy this shape for each new entry:
 - Files: `engine/quotes.py`, `engine/companies.py`, `engine/bias.py`, `engine/live.py`, `engine/econ.py`, `worker/worker.js`, `docs/research.html`, `docs/research-utils.js`, `docs/livebar.js`, `docs/companies.html`, `docs/bias.html`, `docs/surfaces.html`, `docs/calendar.html`, `docs/sw.js`, `tests/test_site_fixes.py`, `tests/test_research_utils.js`, `HANDOFF.md`
 - Still open: Redeploy the Cloudflare Worker. Next live job will rewrite `docs/data/*.json`. Claude mockup for the X feed is not built yet. Tonight page stays unbuilt.
 
+### 2026-12-24 — Claude (Tonight deleted)
+- Tonight page mockup and picture deleted at Keyaan's request. Never built. Do not recreate it.
+
 ### 2026-12-23 — Claude (X feed CANCELLED)
 - Keyaan does NOT want the X feed page. It is cancelled and deleted. Do not build it, do not write `docs/data/x_feed.json`, do not propose it again. Also cancelled: the Tonight page.
 
