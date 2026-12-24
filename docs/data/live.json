@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-24 08:37",
+ "updated_et": "2026-12-24 09:28",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall.",
    "live": true,
-   "open": 28216.25,
+   "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -118,7 +118,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-24 08:37",
+ "updated_et": "2026-12-24 09:28",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28233.0,
+ "mnq_price": 28232.25,
  "mnq_source": "quote last",
  "total_pts": 106.2,
  "up": 6,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Jim Cramer: Lower DRAM Prices \u201cWould Really Help\u201d Apple. Micron Owners Are Rooting for the Opposite",
+     "url": "https://www.tikr.com/blog/jim-cramer-lower-dram-prices-would-really-help-apple-micron-owners-are-rooting-for-the-opposite?ref=yahoofinance&tlnk=yf-261224-gc65ppcg",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Thu 8:50 AM ET",
+     "ts": 1798120251.0
+    },
+    {
      "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands \u2014 Gene Munster Sees \u2018Little To No Impact\u2019 On Meta, Apple",
      "url": "https://stocktwits.com/news-articles/markets/equity/meta-ordered-to-halt-smart-glasses-sales-in-netherlands-gene-munster-sees-little-to-no-impact-on-meta-apple/cNdkHTMRaJJ",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Thu 8:27 AM ET",
      "ts": 1798118876.0
-    },
-    {
-     "title": "Apple tipped to become first $6 trillion company by late August",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104076/apple-tipped-to-become-first-6-trillion-company-by-late-august-1104076.html",
-     "source": "Proactive",
-     "tag": "neutral",
-     "published": "Thu 6:58 AM ET",
-     "ts": 1798113480.0
     }
    ]
   },
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
-     "url": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/",
-     "source": "24/7 Wall St.",
+     "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
+     "url": "https://www.fool.com/investing/2026/12/24/billionaire-bill-ackman-has-usd4-2-billion-invested-in-these-2-dirt-cheap-artificial-intelligence-ai-stocks/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 8:13 AM ET",
-     "ts": 1798117998.0
+     "published": "Thu 9:20 AM ET",
+     "ts": 1798122002.0
     },
     {
-     "title": "The 10 biggest AI moments of 2026, ranked",
-     "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Thu 7:00 AM ET",
-     "ts": 1798113600.0
+     "title": "Will The Santa Claus Rally Save 2027?",
+     "url": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24",
+     "source": "Trefis",
+     "tag": "bullish",
+     "published": "Thu 8:36 AM ET",
+     "ts": 1798119364.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-     "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html",
+     "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+     "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
      "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Thu 8:32 AM ET",
-     "ts": 1798119173.0
+     "published": "Thu 9:10 AM ET",
+     "ts": 1798121400.0
     },
     {
-     "title": "China Curbs Are \u201cEconomically Irrelevant for Nvidia at Worst,\u201d per Gavin Baker. It Will Sell Every Rubin It Can Make",
-     "url": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j",
-     "source": "TIKR",
-     "tag": "bearish",
-     "published": "Thu 8:01 AM ET",
-     "ts": 1798117269.0
+     "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
+     "url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Thu 9:08 AM ET",
+     "ts": 1798121285.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Thu 8:08 AM ET",
-     "ts": 1798117696.0
+     "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+     "url": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bearish",
+     "published": "Thu 9:27 AM ET",
+     "ts": 1798122476.0
     },
     {
-     "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime \u201cDark Patterns\u201d",
-     "url": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
+     "title": "What Could Amazon\u2019s AWS Business Be Worth by 2027?",
+     "url": "https://247wallst.com/investing/2026/12/24/what-could-amazons-aws-business-be-worth-by-2027/",
      "source": "24/7 Wall St.",
-     "tag": "bearish",
-     "published": "Thu 7:37 AM ET",
-     "ts": 1798115828.0
+     "tag": "neutral",
+     "published": "Thu 8:47 AM ET",
+     "ts": 1798120069.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
+     "url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Thu 9:08 AM ET",
+     "ts": 1798121285.0
+    },
+    {
      "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Thu 6:40 AM ET",
      "ts": 1798112459.0
-    },
-    {
-     "title": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 6:27 AM ET",
-     "ts": 1798111630.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center \u2014 now they're being sued",
-     "url": "https://finance.yahoo.com/energy/articles/louisiana-family-rejected-entergys-2k-133000878.html",
-     "source": "Moneywise",
-     "tag": "neutral",
-     "published": "Thu 8:30 AM ET",
-     "ts": 1798119000.0
+     "title": "Dutch court bans Meta smart glasses sales over privacy and AI data concerns",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dutch-court-bans-meta-smart-140654495.html",
+     "source": "Investing.com",
+     "tag": "bearish",
+     "published": "Thu 9:06 AM ET",
+     "ts": 1798121214.0
     },
     {
-     "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands \u2014 Gene Munster Sees \u2018Little To No Impact\u2019 On Meta, Apple",
-     "url": "https://stocktwits.com/news-articles/markets/equity/meta-ordered-to-halt-smart-glasses-sales-in-netherlands-gene-munster-sees-little-to-no-impact-on-meta-apple/cNdkHTMRaJJ",
-     "source": "Stocktwits",
+     "title": "What Is Options Market Telling Us About Meta Stock?",
+     "url": "https://www.trefis.com/stock/meta/articles/638270/what-is-options-market-telling-us-about-meta-stock/2026-12-24",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Thu 8:27 AM ET",
-     "ts": 1798118876.0
+     "published": "Thu 8:40 AM ET",
+     "ts": 1798119605.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
-     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
-     "source": "Stocktwits",
+     "title": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
+     "url": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Thu 5:25 AM ET",
-     "ts": 1798107919.0
+     "published": "Thu 9:01 AM ET",
+     "ts": 1798120901.0
     },
     {
-     "title": "The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-anthropic-and-bending-spoons-how-2026-s-biggest-ip-os-are-performing-on-stocktwits/cNdkupoRaJ7",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 8:14 AM ET",
-     "ts": 1798118086.0
+     "title": "Will The Santa Claus Rally Save 2027?",
+     "url": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24",
+     "source": "Trefis",
+     "tag": "bullish",
+     "published": "Thu 8:36 AM ET",
+     "ts": 1798119364.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd Buy for 2027.",
-     "url": "https://www.fool.com/investing/2026/12/24/micron-sandisk-sk-hynix-memory-chip-stock-buy-2027/",
-     "source": "Motley Fool",
+     "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+     "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Thu 7:51 AM ET",
-     "ts": 1798116662.0
+     "published": "Thu 9:10 AM ET",
+     "ts": 1798121400.0
     },
     {
-     "title": "Can Rising HBM Demand Strengthen Micron's Growth Outlook?",
-     "url": "https://finance.yahoo.com/technology/articles/rising-hbm-demand-strengthen-microns-122700924.html",
-     "source": "Zacks",
+     "title": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+     "url": "https://247wallst.com/investing/2026/12/24/memory-buyers-are-reportedly-signing-7-year-deals-and-micron-stock-is-still-36-off-its-high/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 7:27 AM ET",
-     "ts": 1798115220.0
+     "published": "Thu 9:07 AM ET",
+     "ts": 1798121232.0
     }
    ]
   }
