@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-24 10:21",
+ "updated_et": "2026-12-24 11:11",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Call Wall.",
    "live": false,
-   "open": 28216.25,
+   "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -14,22 +14,15 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 178 pts (28,185 to 28,363), net +145 pts. Reached Call Wall.",
+   "text": "Buyers pushed price up and kept it there. Range 196 pts (28,185 to 28,382), net +136 pts. Reached Call Wall.",
    "live": true,
-   "open": 28206.75,
-   "high": 28363.25,
+   "open": 28205.5,
+   "high": 28381.5,
    "low": 28185.0,
-   "close": 28351.75
+   "close": 28341.75
   }
  ],
  "headlines": [
-  {
-   "title": "How Nvidia tumbled from its perch as the world\u2019s most valuable company \u2014 in one chart",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-   "ts": 1798116900.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "source": "CNBC",
@@ -92,6 +85,13 @@
    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
    "ts": 1798038198.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "ts": 1798027201.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -128,7 +128,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
@@ -137,5 +137,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-24 10:11"
+ "last_bar_et": "2026-12-24 11:01"
 }
