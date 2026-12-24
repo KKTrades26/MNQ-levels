@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-23 18:42",
+ "updated_et": "2026-12-23 19:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-22",
- "mnq_price": 28226.5,
+ "mnq_price": 28176.75,
  "mnq_source": "quote last",
- "total_pts": 83.5,
+ "total_pts": 83.4,
  "up": 6,
  "down": 2,
  "agree": "Mostly up",
@@ -73,26 +73,26 @@
    "weight": 4.97,
    "price": 140.81,
    "chg": 3.61,
-   "pts": 50.7,
+   "pts": 50.6,
    "prev": 135.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-     "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256",
-     "source": "International Business Times",
-     "tag": "neutral",
-     "published": "Wed 6:35 PM ET",
-     "ts": 1798068901.0
+     "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
+     "source": "Stocktwits",
+     "tag": "bearish",
+     "published": "Wed 7:03 PM ET",
+     "ts": 1798070599.0
     },
     {
-     "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-     "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce",
-     "source": "InvestorsHub",
+     "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75",
+     "source": "Stocktwits",
      "tag": "bullish",
-     "published": "Wed 6:10 PM ET",
-     "ts": 1798067432.0
+     "published": "Wed 6:55 PM ET",
+     "ts": 1798070138.0
     }
    ]
   },
@@ -131,13 +131,13 @@
    "weight": 4.24,
    "price": 399.65,
    "chg": 2.4,
-   "pts": 28.8,
+   "pts": 28.7,
    "prev": 390.27,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+     "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
      "source": "Stocktwits",
      "tag": "neutral",
@@ -189,11 +189,19 @@
    "weight": 3.58,
    "price": 771.03,
    "chg": -0.75,
-   "pts": -7.6,
+   "pts": -7.5,
    "prev": 776.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
+     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 6:40 PM ET",
+     "ts": 1798069202.0
+    },
     {
      "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Wed 6:10 PM ET",
      "ts": 1798067443.0
-    },
-    {
-     "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/2026-outperformer-micron-technology-mu-212358618.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Wed 4:23 PM ET",
-     "ts": 1798061038.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+     "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 6:39 PM ET",
+     "ts": 1798069160.0
+    },
+    {
      "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
      "source": "Insider Monkey",
      "tag": "neutral",
      "published": "Wed 6:21 PM ET",
      "ts": 1798068080.0
-    },
-    {
-     "title": "Tesla buyers face surprising shift in year-end deals",
-     "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Wed 6:17 PM ET",
-     "ts": 1798067820.0
     }
    ]
   }
