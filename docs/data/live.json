@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-24 17:36",
+ "updated_et": "2026-12-24 18:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Put Wall, King.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Put Wall, King.",
    "live": false,
-   "open": 28216.25,
+   "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -14,9 +14,9 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +129 pts. Reached Put Wall, King.",
+   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +130 pts. Reached Put Wall, King.",
    "live": false,
-   "open": 28206.75,
+   "open": 28205.5,
    "high": 28390.25,
    "low": 28185.0,
    "close": 28335.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 142 pts (28,220 to 28,362), net -59 pts. Reached Put Wall, King.",
    "live": true,
-   "open": 28335.75,
+   "open": 28336.0,
    "high": 28361.5,
    "low": 28219.5,
    "close": 28277.0
@@ -37,7 +37,7 @@
    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "ts": 1798151551.0,
+   "ts": 1798153762.0,
    "sentiment": "neutral"
   },
   {
@@ -138,7 +138,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
