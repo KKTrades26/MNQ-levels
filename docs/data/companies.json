@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 16:56",
+ "updated_et": "2026-12-24 17:29",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 4:57 PM ET",
+     "ts": 1798149422.0
+    },
+    {
      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
      "source": "Motley Fool",
      "tag": "bullish",
      "published": "Thu 4:20 PM ET",
      "ts": 1798147202.0
-    },
-    {
-     "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Thu 4:10 PM ET",
-     "ts": 1798146623.0
     }
    ]
   },
