@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-24 13:19",
+ "updated_et": "2026-12-24 14:14",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
- "mnq_price": 28237.5,
+ "mnq_price": 28272.5,
  "mnq_source": "quote last",
  "total_pts": 43.3,
  "up": 5,
@@ -15,11 +15,19 @@
    "weight": 7.5,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.0,
+   "pts": 19.1,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+     "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Thu 1:24 PM ET",
+     "ts": 1798136683.0
+    },
     {
      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
      "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Thu 12:28 PM ET",
      "ts": 1798133287.0
-    },
-    {
-     "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
-     "url": "https://247wallst.com/investing/2026/12/24/nvidia-made-94-billion-more-than-apple-and-is-worth-1-6-trillion-less/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Thu 10:37 AM ET",
-     "ts": 1798126649.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
-     "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 11:00 AM ET",
-     "ts": 1798128000.0
-    },
-    {
-     "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html",
+     "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+     "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Thu 10:00 AM ET",
-     "ts": 1798124400.0
+     "published": "Thu 1:37 PM ET",
+     "ts": 1798137447.0
+    },
+    {
+     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Thu 1:35 PM ET",
+     "ts": 1798137340.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+     "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 1:39 PM ET",
+     "ts": 1798137542.0
+    },
+    {
      "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
      "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html",
      "source": "GuruFocus.com",
      "tag": "bullish",
      "published": "Thu 12:38 PM ET",
      "ts": 1798133921.0
-    },
-    {
-     "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
-     "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Thu 12:35 PM ET",
-     "ts": 1798133704.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 2:05 PM ET",
+     "ts": 1798139102.0
+    },
+    {
      "title": "Micron Stock Rises After Completing $200 Million Wolfspeed Investment",
      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-completing-200-173744764.html",
      "source": "GuruFocus.com",
      "tag": "bullish",
      "published": "Thu 12:37 PM ET",
      "ts": 1798133864.0
-    },
-    {
-     "title": "Micron Quietly Targets One of AI's Biggest Bottlenecks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/micron-quietly-targets-one-ais-163013079.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 11:30 AM ET",
-     "ts": 1798129813.0
     }
    ]
   }

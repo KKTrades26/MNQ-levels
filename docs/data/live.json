@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-24 13:19",
+ "updated_et": "2026-12-24 14:14",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,6 +33,13 @@
   }
  ],
  "headlines": [
+  {
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014 and these stocks could benefit",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "ts": 1798139280.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "How Nvidia tumbled from its perch as the world\u2019s most valuable company \u2014 in one chart",
    "source": "MarketWatch",
@@ -95,13 +102,6 @@
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "ts": 1798059722.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "ts": 1798045838.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
