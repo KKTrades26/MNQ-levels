@@ -55,7 +55,7 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
 .txt{font-size:15px;line-height:1.55}
 .stack{display:flex;flex-direction:column;gap:20px}
 .note{font-size:13px;color:var(--mute)}
-.heat{display:grid;grid-template-columns:44px repeat(6,minmax(0,1fr)) 84px;gap:4px;align-items:center}
+.heat{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr)) 84px;gap:4px;align-items:center}
 .heat .c{height:26px;border-radius:4px}
 .heat .h{font-size:13px;color:var(--mute);text-align:center}
 .heat .y{font-size:13px;font-variant-numeric:tabular-nums;color:var(--mute);text-align:right;padding-right:6px}
@@ -70,7 +70,7 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
   h1{font-size:30px}
   .gr{grid-template-columns:40px minmax(0,1fr) 96px}
   .gr .tg{font-size:11px}
-  .heat{grid-template-columns:36px repeat(6,minmax(0,1fr)) 62px;gap:3px}
+  .heat{grid-template-columns:36px repeat(7,minmax(0,1fr)) 62px;gap:3px}
   .heat .t{font-size:11px;padding-left:3px}
   .card{padding:18px 12px 16px}
   th,td{padding:12px 4px;font-size:13px}

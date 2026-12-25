@@ -83,13 +83,20 @@ def build(spot, opts, mnq, source):
 
     # heat map: net GEX by strike bucket (step 5) x expiry bucket
     # 0d is 0DTE only; 1d is next-day expiry. Mixing them hid expired 0DTE in "1d".
-    buckets = [("0d", 0, 0), ("1d", 1, 1), ("2d", 2, 2), ("3d", 3, 3), ("1w", 4, 7), ("2w", 8, 14), ("1m", 15, 45)]
+    # Empty weekend/holiday buckets are omitted. A Friday weekly pushed to day 15/16
+    # by a holiday (New Year, Christmas) still lands in 2w when 8-14 is vacant.
+    present, omitted = gex.heatmap_buckets(opts)
     centre = round(spot / 5) * 5
     rows = [centre + 5 * s for s in range(8, -9, -1)]
-    heat = {"expiries": [b[0] for b in buckets], "rows": []}
+    heat = {
+        "expiries": [b[0] for b in present],
+        "listed_days": gex.listed_days(opts),
+        "omitted": omitted,
+        "rows": [],
+    }
     for k in rows:
         vals = []
-        for _, lo, hi in buckets:
+        for _, lo, hi, _hit in present:
             v = sum(gex.gex_of(o, spot) for o in opts
                     if lo <= max(o["days"], 0) <= hi and k - 2.5 <= o["strike"] < k + 2.5)
             vals.append(round(v / 1e6, 1))
@@ -101,24 +108,39 @@ def build(spot, opts, mnq, source):
         by_days.setdefault(o["days"], []).append(o)
     iv_exp, surface = [], {"strikes": [], "expiries": [], "iv": []}
     days_list = sorted(d for d in by_days if d >= 0)
-    pick = days_list[:: max(1, len(days_list) // 8)][:9]
+    usable_days = [d for d in days_list if not gex.iv_group_is_placeholder(by_days[d], spot=spot)]
+    pick_src = usable_days or days_list
+    pick = pick_src[:: max(1, len(pick_src) // 8)][:9] if pick_src else []
     spots_grid = [round(spot * (0.92 + 0.01 * i), 2) for i in range(17)]
     surface["strikes"] = spots_grid
+    skipped_iv = []
     for d in days_list:
         grp = by_days[d]
+        if gex.iv_group_is_placeholder(grp, spot=spot):
+            skipped_iv.append(d)
+            continue
         ks = sorted({o["strike"] for o in grp})
         k0 = min(ks, key=lambda x: abs(x - spot))
         ivs = [o["iv"] for o in grp if o["strike"] == k0]
         iv_exp.append({"days": d, "iv": round(100 * sum(ivs) / len(ivs), 1)})
     for d in pick:
         grp = by_days[d]
+        if gex.iv_group_is_placeholder(grp, spot=spot):
+            continue
         row = []
         for s in spots_grid:
             near_k = min({o["strike"] for o in grp}, key=lambda x: abs(x - s))
             v = [o["iv"] for o in grp if o["strike"] == near_k]
-            row.append(round(100 * sum(v) / len(v), 1))
+            # Drop leftover 25% wing stubs so they cannot flatten or spike the surface.
+            clean = [x for x in v if not gex.is_yahoo_placeholder_iv(x)]
+            use = clean or v
+            row.append(round(100 * sum(use) / len(use), 1))
         surface["expiries"].append(d)
         surface["iv"].append(row)
+    zdte = gex.zero_dte_status(opts, spot=spot, now=et_now())
+    if skipped_iv:
+        zdte = dict(zdte)
+        zdte["skipped_iv_days"] = skipped_iv
 
     em_q = L["em"]
     now = et_now()
@@ -132,7 +154,33 @@ def build(spot, opts, mnq, source):
         "levels": levels, "paste_line": paste,
         "gamma_by_strike": by_strike, "heatmap": heat,
         "iv_by_expiry": iv_exp, "iv_surface": surface,
+        "zero_dte": zdte,
+        "greek_matrix": gex.greek_matrix(spot, opts),
+        "bs_atm": _round_bs(gex.atm_bs_sample(spot, opts)),
+        "top_gex": _top_gex(by_strike),
     }
+
+
+def _round_bs(sample):
+    if not sample:
+        return None
+    out = dict(sample)
+    for key in ("T", "sigma", "d1", "d2", "gamma"):
+        if key in out and out[key] is not None:
+            out[key] = float(f"{out[key]:.8g}")
+    return out
+
+
+def _top_gex(by_strike, n=5):
+    ranked = sorted(by_strike, key=lambda r: abs(r["call"] + r["put"]), reverse=True)
+    out = []
+    for r in ranked[:n]:
+        out.append({
+            "strike": r["strike"], "mnq": r["mnq"],
+            "call": r["call"], "put": r["put"],
+            "net": round(r["call"] + r["put"], 1),
+        })
+    return out
 
 
 def keep_previous(reason):

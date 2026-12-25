@@ -60,10 +60,20 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-25 — Grok Bot (merge main into A5 shadow test)
+- Changed: Merged `origin/main` into `cursor/a5-shadow-test-d4ac` so PR #7 is conflict-free after PR #8. Kept all 3D views v2 / per-expiry Greeks / heatmap fixes and the isolated A5 shadow hook at the end of `engine/update_levels.py`.
+- Files: `HANDOFF.md`, `engine/update_levels.py`
+- Still open: PR #7 is ready to merge. Live formula stays unchanged unless the 60-day test passes and Keyaan approves.
+
 ### 2026-12-25 — Grok Bot (A5 shadow test review fixes)
 - Changed: Replaced the A5 git SHA with a SHA-256 content hash so shallow GitHub Actions clones cannot false-flag a mid-test formula change. Cash-session 9:30–16:00 ET stays the pass-rule window; full-day OHLC is logged beside it. Documented that the first 5pm snapshot counts. Report now prints `days_missed`. Snapshots store `contract_count` and `iv_filtered_count`. Added an import-isolation test so `gex.py` and `formula_a5.py` stay decoupled.
 - Files: `engine/shadow_a5.py`, `scripts/shadow_report.py`, `docs/data/shadow/README.md`, `tests/test_shadow_a5.py`, `HANDOFF.md`
 - Still open: Claude re-reviews PR #7. Live formula stays unchanged unless the 60-day test passes and Keyaan approves.
+
+### 2026-12-25 — Grok Bot (3D views v2, heatmap buckets, per-expiry Greeks)
+- Changed: Upgraded `docs/surfaces.html` with a one-line Right now summary, You-are-here pin, Gamma Flip line, and expected-move zone on both 3D surfaces (still drag/zoom, never auto-rotating). Added dealer hedging heat strip, clickable strike table, price scenario slider, skew/term charts, data-health badge, Black-Scholes/GEX readout, Top 5 GEX strikes, and Dealer Greek Matrix. Engine now writes `greek_matrix`, `bs_atm`, `top_gex`, and `zero_dte`. Heatmap empty columns were calendar gaps (Christmas, weekend, New Year) plus a 2w/1m holiday spill: Jan 8 was 15 days from Dec 24, so 2w was blank. Empty buckets are omitted and a holiday-shifted weekly on day 15/16 folds into 2w. Yahoo 25% IV stubs are treated as missing; flat 0DTE 25% rows are left off the volatility surface with a closed/omitted note.
+- Files: `docs/surfaces.html`, `docs/surfaces-utils.js`, `docs/index.html`, `docs/style.css`, `docs/sw.js`, `docs/data/levels.json`, `engine/gex.py`, `engine/update_levels.py`, `tests/test_surfaces_engine.py`, `tests/test_surfaces_utils.js`, `HANDOFF.md`
+- Still open: Next scheduled levels job will rewrite `docs/data/levels.json`. Localhost cannot call the live quote worker because of CORS; GitHub Pages still can.
 
 ### 2026-12-25 — Grok Bot (A5 60-day shadow test)
 - Changed: Added an isolated Formula A5 shadow test at the end of the levels job. Live `docs/data/levels.json` is unchanged if the shadow code fails. Snapshots and scores write only under `docs/data/shadow/`. No site pages read those files. Scoring uses the MNQ 1-minute bars the levels job already fetches. Pass rule is locked in `docs/data/shadow/README.md`. On-demand report: `python3 scripts/shadow_report.py`.

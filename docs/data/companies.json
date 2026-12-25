@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-24 22:31",
+ "updated_et": "2026-12-25 15:32",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-23",
+ "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
  "mnq_source": "quote last",
- "total_pts": 43.3,
+ "total_pts": 52.2,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,7 +12,7 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.5,
+   "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
    "pts": 19.1,
@@ -21,78 +21,78 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
-     "source": "Motley Fool",
+     "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+     "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 4:57 PM ET",
-     "ts": 1798149422.0
+     "published": "Fri 7:07 AM ET",
+     "ts": 1798200425.0
     },
     {
-     "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
-     "source": "Motley Fool",
-     "tag": "bullish",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
+     "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
+     "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 7:06 AM ET",
+     "ts": 1798200378.0
     }
    ]
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 5.15,
+   "weight": 5.2,
    "price": 466.63,
    "chg": 1.16,
-   "pts": 16.8,
+   "pts": 17.0,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
-     "source": "Zacks",
+     "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Thu 4:45 PM ET",
-     "ts": 1798148703.0
+     "published": "Fri 2:07 PM ET",
+     "ts": 1798225660.0
     },
     {
-     "title": "Microsoft Has More Demand Than It Can Supply",
-     "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
-     "source": "Trefis",
+     "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+     "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 11:35 AM ET",
-     "ts": 1798130128.0
+     "published": "Fri 11:07 AM ET",
+     "ts": 1798214877.0
     }
    ]
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.11,
+   "weight": 5.12,
    "price": 141.83,
    "chg": 0.67,
-   "pts": 9.7,
+   "pts": 9.8,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-     "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-     "source": "Yahoo Finance Video",
+     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Thu 1:37 PM ET",
-     "ts": 1798137447.0
+     "published": "Fri 3:09 PM ET",
+     "ts": 1798229385.0
     },
     {
-     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-     "source": "Yahoo Finance Video",
+     "title": "Protecting Yourself From Financial Scams This Holiday Season",
+     "url": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 1:35 PM ET",
-     "ts": 1798137340.0
+     "published": "Fri 3:05 PM ET",
+     "ts": 1798229138.0
     }
    ]
   },
@@ -108,27 +108,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-     "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-     "source": "TheStreet",
-     "tag": "bearish",
-     "published": "Thu 7:00 PM ET",
-     "ts": 1798156800.0
-    },
-    {
-     "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
-     "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+     "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+     "url": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 1:39 PM ET",
-     "ts": 1798137542.0
+     "published": "Fri 3:11 PM ET",
+     "ts": 1798229461.0
+    },
+    {
+     "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+     "url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 9:26 AM ET",
+     "ts": 1798208761.0
     }
    ]
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.3,
+   "weight": 4.27,
    "price": 398.38,
    "chg": -0.4,
    "pts": -4.9,
@@ -137,27 +137,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-     "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-     "source": "Stocktwits",
+     "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+     "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 5:36 PM ET",
-     "ts": 1798151782.0
+     "published": "Fri 12:29 PM ET",
+     "ts": 1798219758.0
     },
     {
-     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-     "source": "Motley Fool",
+     "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
+     "published": "Fri 11:21 AM ET",
+     "ts": 1798215666.0
     }
    ]
   },
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.64,
+   "weight": 3.66,
    "price": 736.89,
    "chg": 1.0,
    "pts": 10.3,
@@ -166,27 +166,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Worrying News For Meta Stock Fans",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Thu 12:37 PM ET",
-     "ts": 1798133860.0
-    },
-    {
-     "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-     "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+     "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+     "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 4:02 PM ET",
-     "ts": 1798146164.0
+     "published": "Fri 9:03 AM ET",
+     "ts": 1798207427.0
+    },
+    {
+     "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
+     "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 7:36 AM ET",
+     "ts": 1798202181.0
     }
    ]
   },
   {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
-   "weight": 3.55,
+   "weight": 3.54,
    "price": 155.15,
    "chg": -0.19,
    "pts": -1.9,
@@ -195,49 +195,49 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Thu 6:48 PM ET",
-     "ts": 1798156081.0
+     "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+     "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 12:17 PM ET",
+     "ts": 1798219063.0
     },
     {
-     "title": "3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-tied-digital-resilience-211058382.html",
-     "source": "Simply Wall St.",
+     "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+     "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 4:10 PM ET",
-     "ts": 1798146658.0
+     "published": "Fri 12:05 PM ET",
+     "ts": 1798218318.0
     }
    ]
   },
   {
-   "ticker": "MU",
-   "name": "Micron Technology Inc",
-   "weight": 3.53,
-   "price": 760.19,
-   "chg": -0.95,
-   "pts": -9.5,
-   "prev": 767.49,
+   "ticker": "TSLA",
+   "name": "Tesla Inc",
+   "weight": 3.49,
+   "price": 393.52,
+   "chg": -0.1,
+   "pts": -1.0,
+   "prev": 393.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-     "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/",
-     "source": "Motley Fool",
+     "title": "Tesla's new $29,990 car comes with an expensive catch",
+     "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions",
+     "source": "TheStreet",
      "tag": "neutral",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
+     "published": "Fri 2:03 PM ET",
+     "ts": 1798225380.0
     },
     {
-     "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
-     "source": "Motley Fool",
+     "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+     "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Thu 3:11 PM ET",
-     "ts": 1798143061.0
+     "published": "Fri 12:07 PM ET",
+     "ts": 1798218437.0
     }
    ]
   }

@@ -254,7 +254,8 @@
     /* heatmap */
     var H=d.heatmap,hm=1;
     H.rows.forEach(function(r){r.values.forEach(function(v){hm=Math.max(hm,Math.abs(v))})});
-    var hh='<div class="heat"><div></div>'+H.expiries.map(function(e){return '<div class="h">'+e+'</div>'}).join('')+'<div></div>';
+    var heatCols=Math.max((H.expiries||[]).length,1);
+    var hh='<div class="heat" style="grid-template-columns:44px repeat('+heatCols+',minmax(0,1fr)) 84px"><div></div>'+H.expiries.map(function(e){return '<div class="h">'+e+'</div>'}).join('')+'<div></div>';
     H.rows.forEach(function(r){
       hh+='<div class="y">'+r.strike+'</div>';
       r.values.forEach(function(v){
@@ -265,11 +266,11 @@
       L.forEach(function(l){if(Math.abs(l.qqq-r.strike)<2.5&&!t){if(/^(Call Wall|Put Wall|G-Flip)$/.test(l.name)){t=l.name;c=colorOf(l.name)}}});
       hh+='<div class="t" style="color:'+c+'">'+t+'</div>';
     });
-    hh+='</div><div class="note" style="padding:8px 0 0 48px">'+(H.expiries.indexOf('0d')>-1?'0d = expires today, ':'')+'d = days, w = weeks, m = month until the options expire. Colour is net GEX.</div>';
+    hh+='</div><div class="note" style="padding:8px 0 0 48px">'+(H.expiries.indexOf('0d')>-1?'0d = expires today, ':'')+'d = days, w = weeks, m = month until the options expire. Colour is net GEX.'+(H.omitted&&H.omitted.length?' Empty weekend/holiday buckets are left off.':'')+'</div>';
     $('heat').innerHTML=hh;
 
     /* volatility by expiry bars */
-    var iv=d.iv_by_expiry;if(window.innerWidth<640){var keep=[0,1,3,7,10,18,32,39];iv=iv.filter(function(x){return keep.indexOf(x.days)>-1})}
+    var iv=d.iv_by_expiry;if(window.innerWidth<640){var keep=[0,1,3,7,10,18,32,39];var filtered=iv.filter(function(x){return keep.indexOf(x.days)>-1});if(filtered.length)iv=filtered}
     var ivmax=Math.max.apply(null,iv.map(function(x){return x.iv})),ivmin=Math.min.apply(null,iv.map(function(x){return x.iv}));
     var W=window.innerWidth<640?400:680;$('iv').setAttribute('viewBox','0 0 '+W+' 280');var x0=30,bw=Math.min(44,(W-x0-10)/iv.length-10),gap=((W-x0-10)-bw*iv.length)/iv.length,svg='<line x1="30" y1="235" x2="'+(W-10)+'" y2="235" stroke="#2a3243"></line>';
     var top=0;iv.forEach(function(x,i){if(x.iv>iv[top].iv)top=i});

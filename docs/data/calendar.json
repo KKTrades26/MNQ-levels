@@ -1,65 +1,7 @@
 {
- "updated_et": "2026-12-24 22:31",
+ "updated_et": "2026-12-25 15:32",
  "source": "TradingView calendar feed",
  "events": [
-  {
-   "iso": "2026-12-17T08:30:00-05:00",
-   "day": "Thu Dec 17",
-   "time": "8:30 AM",
-   "title": "Housing Starts",
-   "impact": "High",
-   "why": "US economic report. It can move price at the release.",
-   "actual": "1.191M",
-   "forecast": "1.254M",
-   "previous": "1.282M",
-   "result": "worse",
-   "last": [
-    -52.0
-   ],
-   "last_n": 1,
-   "same_minute_count": 3,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
-  },
-  {
-   "iso": "2026-12-17T08:30:00-05:00",
-   "day": "Thu Dec 17",
-   "time": "8:30 AM",
-   "title": "Philadelphia Fed Manufacturing Index",
-   "impact": "Medium",
-   "why": "US economic report. It can move price at the release.",
-   "actual": "2.3",
-   "forecast": "12",
-   "previous": "6.3",
-   "result": "worse",
-   "last": [
-    -52.0
-   ],
-   "last_n": 1,
-   "same_minute_count": 3,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
-  },
-  {
-   "iso": "2026-12-17T08:30:00-05:00",
-   "day": "Thu Dec 17",
-   "time": "8:30 AM",
-   "title": "Initial Jobless Claims",
-   "impact": "Medium",
-   "why": "Weekly jobs number. Small unless it surprises.",
-   "actual": "181K",
-   "forecast": "195K",
-   "previous": "195K",
-   "result": "better",
-   "last": [
-    -52.0,
-    -42.0
-   ],
-   "last_n": 2,
-   "same_minute_count": 3,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
-  },
   {
    "iso": "2026-12-18T10:00:00-05:00",
    "day": "Fri Dec 18",
