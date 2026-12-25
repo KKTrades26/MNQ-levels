@@ -37,12 +37,17 @@
 
   var BS_RATE = 0.04;
   var BS_CONTRACT = 100;
+  var INV_SQRT_2PI = 1 / Math.sqrt(2 * Math.PI);
 
   function chainReady(chain) {
-    return !!(chain && chain.contracts && chain.contracts.length && num(chain.ratio) > 0);
+    if (!chain || !(num(chain.ratio) > 0)) return false;
+    if (chain._parsed && chain._parsed.n) return true;
+    return !!(chain.contracts && chain.contracts.length);
   }
 
   function chainContracts(chain) {
+    var parsed = chain && chain._parsed;
+    if (parsed && parsed.rows) return parsed.rows;
     var out = [];
     ((chain && chain.contracts) || []).forEach(function (c) {
       if (!c || c.length < 6) return;
@@ -61,6 +66,80 @@
     return out;
   }
 
+  function prepareChain(chain) {
+    if (!chain) return null;
+    var srcLen = (chain.contracts && chain.contracts.length) || 0;
+    if (chain._parsed && chain._parsed.srcLen === srcLen && chain._parsed.n) return chain._parsed;
+    var rows = [];
+    ((chain && chain.contracts) || []).forEach(function (c) {
+      if (!c || c.length < 6) return;
+      var strike = num(c[0]), T = num(c[1]), iv = num(c[2]), oi = num(c[3]);
+      if (strike == null || T == null || iv == null || oi == null) return;
+      if (!(strike > 0) || !(T > 0) || !(iv > 0) || !(oi > 0)) return;
+      rows.push({
+        strike: strike,
+        T: T,
+        iv: iv,
+        oi: oi,
+        call: !!c[4],
+        bucket: c[5] == null ? 0 : Number(c[5]),
+      });
+    });
+    var n = rows.length;
+    var rate = chain.r != null ? Number(chain.r) : BS_RATE;
+    var strike = new Float64Array(n);
+    var T = new Float64Array(n);
+    var iv = new Float64Array(n);
+    var oi = new Float64Array(n);
+    var call = new Uint8Array(n);
+    var bucket = new Int16Array(n);
+    var logK = new Float64Array(n);
+    var volSqrtT = new Float64Array(n);
+    var drift = new Float64Array(n);
+    var signedOi = new Float64Array(n);
+    for (var i = 0; i < n; i++) {
+      strike[i] = rows[i].strike;
+      T[i] = rows[i].T;
+      iv[i] = rows[i].iv;
+      oi[i] = rows[i].oi;
+      call[i] = rows[i].call ? 1 : 0;
+      bucket[i] = rows[i].bucket;
+      logK[i] = Math.log(rows[i].strike);
+      volSqrtT[i] = rows[i].iv * Math.sqrt(rows[i].T);
+      drift[i] = (rate + 0.5 * rows[i].iv * rows[i].iv) * rows[i].T;
+      signedOi[i] = rows[i].call ? rows[i].oi : -rows[i].oi;
+    }
+    var parsed = {
+      n: n,
+      rows: rows,
+      strike: strike,
+      T: T,
+      iv: iv,
+      oi: oi,
+      call: call,
+      bucket: bucket,
+      logK: logK,
+      volSqrtT: volSqrtT,
+      drift: drift,
+      signedOi: signedOi,
+      r: rate,
+      ratio: num(chain.ratio) || 1,
+      buckets: (chain.expiry_buckets || []).slice(),
+      srcLen: srcLen,
+    };
+    try {
+      Object.defineProperty(chain, "_parsed", {
+        value: parsed,
+        writable: true,
+        enumerable: false,
+        configurable: true,
+      });
+    } catch (e) {
+      chain._parsed = parsed;
+    }
+    return parsed;
+  }
+
   function bsGamma(S, K, T, iv, r) {
     r = r == null ? BS_RATE : r;
     if (!(T > 0) || !(iv > 0) || !(S > 0) || !(K > 0)) return 0;
@@ -75,17 +154,37 @@
     return c.call ? g : -g;
   }
 
+  function parsedGex(parsed, i, S) {
+    var vol = parsed.volSqrtT[i];
+    if (!(S > 0) || !(vol > 0)) return 0;
+    var d1 = (Math.log(S) - parsed.logK[i] + parsed.drift[i]) / vol;
+    var phi = Math.exp(-0.5 * d1 * d1) * INV_SQRT_2PI;
+    return parsed.signedOi[i] * S * phi / vol;
+  }
+
   function netGex(chain, S) {
-    var rows = chainContracts(chain);
-    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
+    var parsed = prepareChain(chain);
+    if (!parsed || !(S > 0)) return 0;
+    var logS = Math.log(S);
     var sum = 0;
-    for (var i = 0; i < rows.length; i++) sum += contractGex(rows[i], S, r);
+    var n = parsed.n;
+    var logK = parsed.logK;
+    var drift = parsed.drift;
+    var volSqrtT = parsed.volSqrtT;
+    var signedOi = parsed.signedOi;
+    for (var i = 0; i < n; i++) {
+      var vol = volSqrtT[i];
+      var d1 = (logS - logK[i] + drift[i]) / vol;
+      var phi = Math.exp(-0.5 * d1 * d1) * INV_SQRT_2PI;
+      sum += signedOi[i] * S * phi / vol;
+    }
     return sum;
   }
 
   function gammaFlip(chain, spot) {
     var px = num(spot);
     if (!chainReady(chain) || px == null) return null;
+    prepareChain(chain);
     var pts = [];
     var steps = 80;
     for (var i = 0; i <= steps; i++) {
@@ -107,53 +206,73 @@
     return flip;
   }
 
+  function alignHeatmapBuckets(heatmap) {
+    return heatmapForSurface(heatmap);
+  }
+
+  function expiryTicks(expiries) {
+    var list = expiries || [];
+    var yden = Math.max(list.length - 1, 1);
+    return list.map(function (e, j) {
+      return { at: list.length < 2 ? 0 : j / yden, s: e };
+    });
+  }
+
   function liveHeatmap(chain, levels, spotQ) {
     var H = levels && levels.heatmap;
-    var buckets = (chain && chain.expiry_buckets && chain.expiry_buckets.length)
-      ? chain.expiry_buckets.slice()
-      : ((H && H.expiries) || []).slice();
+    var parsed = prepareChain(chain);
+    var buckets = (parsed && parsed.buckets && parsed.buckets.length)
+      ? parsed.buckets.slice()
+      : ((chain && chain.expiry_buckets && chain.expiry_buckets.length)
+        ? chain.expiry_buckets.slice()
+        : ((H && H.expiries) || []).slice());
     var rowsSrc = (H && H.rows) || [];
-    var contracts = chainContracts(chain);
-    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
-    var ratio = (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
+    var ratio = (parsed && parsed.ratio) || (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
+    var nB = buckets.length;
     var rows = rowsSrc.map(function (row) {
       var k = row.strike;
-      var values = buckets.map(function (_name, j) {
-        var v = 0;
-        for (var i = 0; i < contracts.length; i++) {
-          var c = contracts[i];
-          if (c.bucket !== j) continue;
-          if (c.strike >= k - 2.5 && c.strike < k + 2.5) v += contractGex(c, spotQ, r);
+      var values = [];
+      var j;
+      for (j = 0; j < nB; j++) values.push(0);
+      if (parsed) {
+        for (var i = 0; i < parsed.n; i++) {
+          if (parsed.strike[i] >= k - 2.5 && parsed.strike[i] < k + 2.5) {
+            var b = parsed.bucket[i];
+            if (b >= 0 && b < nB) values[b] += parsedGex(parsed, i, spotQ);
+          }
         }
-        return Math.round(v / 1e6 * 10) / 10;
-      });
+      }
+      for (j = 0; j < nB; j++) values[j] = Math.round(values[j] / 1e6 * 10) / 10;
       return {
         strike: k,
         mnq: row.mnq != null ? row.mnq : Math.round(k * ratio * 100) / 100,
         values: values,
       };
     });
-    return {
+    var heat = {
       expiries: buckets,
       rows: rows,
       listed_days: H && H.listed_days,
       omitted: H && H.omitted,
     };
+    return alignHeatmapBuckets(heat) || heat;
   }
 
   function liveStrikeRows(chain, levels, priceMnq) {
-    var ratio = (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
+    var parsed = prepareChain(chain);
+    var ratio = (parsed && parsed.ratio) || (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
     var px = num(priceMnq);
     var spotQ = px != null ? px / ratio : (chain && chain.qqq_spot);
-    var contracts = chainContracts(chain);
-    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
     var by = {};
-    contracts.forEach(function (c) {
-      var slot = by[c.strike] || (by[c.strike] = { call: 0, put: 0 });
-      var g = contractGex(c, spotQ, r);
-      if (c.call) slot.call += g;
-      else slot.put += g;
-    });
+    if (parsed) {
+      for (var i = 0; i < parsed.n; i++) {
+        var k0 = parsed.strike[i];
+        var slot = by[k0] || (by[k0] = { call: 0, put: 0 });
+        var g = parsedGex(parsed, i, spotQ);
+        if (parsed.call[i]) slot.call += g;
+        else slot.put += g;
+      }
+    }
     var near = Object.keys(by).map(Number).filter(function (k) {
       return spotQ != null && Math.abs(k - spotQ) <= 0.06 * spotQ;
     }).sort(function (a, b) { return a - b; });
@@ -216,6 +335,7 @@
 
   function recomputeLive(chain, levels, priceMnq) {
     if (!chainReady(chain) || !levels) return null;
+    prepareChain(chain);
     var px = num(priceMnq);
     if (px == null) px = num(levels.mnq_price);
     if (px == null) return null;
@@ -284,10 +404,11 @@
     return rows;
   }
 
-  function scenario(d, hypoMnq, chain) {
+  function scenario(d, hypoMnq, chain, live) {
     var px = num(hypoMnq);
     if (!d || px == null) return null;
-    var live = chainReady(chain) ? recomputeLive(chain, d, px) : null;
+    var liveResult = live && live.levels ? live : (chainReady(chain) ? recomputeLive(chain, d, px) : null);
+    live = liveResult;
     var src = live ? live.levels : d;
     var flip = levelByName(src.levels, "G-Flip");
     var cw = nearestWall(src.levels, px, "call");
@@ -525,6 +646,7 @@
   root.MNQSurfaces = {
     chainReady: chainReady,
     chainContracts: chainContracts,
+    prepareChain: prepareChain,
     bsGamma: bsGamma,
     contractGex: contractGex,
     netGex: netGex,
@@ -532,6 +654,8 @@
     liveHeatmap: liveHeatmap,
     liveStrikeRows: liveStrikeRows,
     landscapeFromHeatmap: landscapeFromHeatmap,
+    alignHeatmapBuckets: alignHeatmapBuckets,
+    expiryTicks: expiryTicks,
     withLiveFlip: withLiveFlip,
     recomputeLive: recomputeLive,
     rightNowLine: rightNowLine,

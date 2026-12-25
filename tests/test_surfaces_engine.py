@@ -116,6 +116,9 @@ class TestHeatmapBuckets(unittest.TestCase):
         self.assertNotIn(0, data["iv_surface"]["expiries"])
         self.assertTrue(all(row["days"] != 0 for row in data["iv_by_expiry"]))
         self.assertEqual(data["zero_dte"]["status"], "placeholder")
+        self.assertNotIn("0d", data["heatmap"]["expiries"])
+        for row in data["heatmap"]["rows"]:
+            self.assertEqual(len(row["values"]), len(data["heatmap"]["expiries"]))
         for row in data["iv_surface"]["iv"]:
             self.assertFalse(all(abs(v - 25.0) < 0.06 for v in row))
 

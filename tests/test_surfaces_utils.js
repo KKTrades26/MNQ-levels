@@ -266,9 +266,176 @@ async function runPollerTests() {
   assert.ok(livebar.indexOf("127.0.0.1:8765/price") > -1);
   assert.ok(livebar.indexOf("LIVE · MotiveWave") > -1);
   assert.ok(livebar.indexOf("Yahoo (~10m delay)") > -1);
+  assert.ok(livebar.indexOf("source === \"motivewave\" || source === \"yahoo\"") === -1);
+  assert.ok(html.indexOf("paintScenario(+this.value,LIVE)") > -1);
+  assert.ok(html.indexOf("U.prepareChain(CHAIN)") > -1);
+  assert.ok(html.indexOf("U.expiryTicks") > -1);
 }
 
-runPollerTests().then(function () {
+async function runCooldownTests() {
+  const gate = Live.createMotiveGate(Live.MOTIVE_RECHECK_MS);
+  const t0 = 1_000_000;
+  assert.strictEqual(gate.shouldProbe("yahoo", t0, true), true);
+  gate.noteProbe(false, t0);
+  assert.strictEqual(Live.shouldProbeMotive("yahoo", t0, t0 + 10000), false);
+  assert.strictEqual(gate.shouldProbe("yahoo", t0 + 10000, false), false);
+  assert.strictEqual(gate.shouldProbe("yahoo", t0 + 14999, false), false);
+  assert.strictEqual(gate.shouldProbe("yahoo", t0 + 15000, false), true);
+  assert.strictEqual(gate.shouldProbe("motivewave", t0 + 2000, false), true);
+
+  let motiveHits = 0;
+  const closedFetch = function (url) {
+    if (String(url).indexOf("127.0.0.1:8765/price") > -1) {
+      motiveHits += 1;
+      return Promise.reject(new Error("ECONNREFUSED"));
+    }
+    return jsonResponse({ "MNQ=F": { price: 28020, prev: 27910, time: Date.now() / 1000 - 700, delayed: true } });
+  };
+
+  const first = await Live.resolveLivePrice(closedFetch, t0, gate.shouldProbe("yahoo", t0, true));
+  gate.noteProbe(first && first.source === "motivewave", t0);
+  assert.strictEqual(first.source, "yahoo");
+  assert.strictEqual(motiveHits, 1);
+
+  const yahooTickPrefer = gate.shouldProbe("yahoo", t0 + 10000, false);
+  assert.strictEqual(yahooTickPrefer, false);
+  const yahooTick = await Live.resolveLivePrice(closedFetch, t0 + 10000, yahooTickPrefer);
+  assert.strictEqual(yahooTick.source, "yahoo");
+  assert.strictEqual(motiveHits, 1, "Yahoo 10s tick must not re-probe MotiveWave during the 15s cooldown");
+
+  const recheckPrefer = gate.shouldProbe("yahoo", t0 + 15000, false);
+  assert.strictEqual(recheckPrefer, true);
+  await Live.resolveLivePrice(closedFetch, t0 + 15000, recheckPrefer);
+  assert.strictEqual(motiveHits, 2);
+}
+
+function labelsMatchLandscape(live) {
+  assert.ok(live && live.landscape);
+  const expiries = live.landscape.heatmap.expiries;
+  assert.strictEqual(live.landscape.z.length, expiries.length);
+  assert.deepStrictEqual(live.heatmap.expiries, expiries);
+  const ticks = U.expiryTicks(expiries);
+  assert.strictEqual(ticks.length, live.landscape.z.length);
+  ticks.forEach(function (tick, i) {
+    assert.strictEqual(tick.s, expiries[i]);
+  });
+}
+
+function runPlaceholderExpiryTests() {
+  const placeholderLevels = JSON.parse(JSON.stringify(levels));
+  placeholderLevels.heatmap = {
+    expiries: ["0d", "1d", "1w"],
+    rows: [
+      { strike: 680, mnq: 28242, values: [12.4, 40.1, 18.2] },
+      { strike: 660, mnq: 27411, values: [-8.1, -11.0, -6.4] },
+    ],
+  };
+  const staleCompact = {
+    ratio: 41.5,
+    r: 0.04,
+    qqq_spot: 670,
+    expiry_buckets: ["0d", "1d", "1w"],
+    contracts: [
+      [680, 1 / 365, 0.16, 400, 1, 1],
+      [660, 1 / 365, 0.17, 900, 0, 1],
+      [680, 7 / 365, 0.18, 300, 1, 2],
+      [660, 7 / 365, 0.19, 350, 0, 2],
+    ],
+  };
+  const live = U.recomputeLive(staleCompact, placeholderLevels, 28277);
+  labelsMatchLandscape(live);
+  assert.deepStrictEqual(Array.from(live.landscape.heatmap.expiries), ["1d", "1w"]);
+  assert.ok(live.landscape.heatmap.expiries.indexOf("0d") === -1);
+
+  const alignedCompact = {
+    ratio: 41.5,
+    r: 0.04,
+    qqq_spot: 670,
+    expiry_buckets: ["1d", "1w"],
+    contracts: [
+      [680, 1 / 365, 0.16, 400, 1, 0],
+      [660, 1 / 365, 0.17, 900, 0, 0],
+      [680, 7 / 365, 0.18, 300, 1, 1],
+      [660, 7 / 365, 0.19, 350, 0, 1],
+    ],
+  };
+  const alignedLevels = JSON.parse(JSON.stringify(levels));
+  alignedLevels.heatmap = {
+    expiries: ["1d", "1w"],
+    rows: [
+      { strike: 680, mnq: 28242, values: [40.1, 18.2] },
+      { strike: 660, mnq: 27411, values: [-11.0, -6.4] },
+    ],
+  };
+  const aligned = U.recomputeLive(alignedCompact, alignedLevels, 28277);
+  labelsMatchLandscape(aligned);
+  assert.deepStrictEqual(Array.from(aligned.landscape.heatmap.expiries), ["1d", "1w"]);
+}
+
+function makeBigChain(n) {
+  const contracts = [];
+  const buckets = ["1d", "1w", "2w", "1m"];
+  for (let i = 0; i < n; i++) {
+    const strike = 620 + (i % 80);
+    const bucket = i % buckets.length;
+    const T = (1 + bucket * 7) / 365;
+    const iv = 0.14 + (i % 9) * 0.005;
+    const oi = 50 + (i % 40);
+    const call = i % 2;
+    contracts.push([strike, T, iv, oi, call, bucket]);
+  }
+  return {
+    ratio: 41.5,
+    r: 0.04,
+    qqq_spot: 670,
+    expiry_buckets: buckets,
+    contracts: contracts,
+  };
+}
+
+function naiveNetGex(chain, S) {
+  const rows = [];
+  (chain.contracts || []).forEach(function (c) {
+    rows.push({ strike: c[0], T: c[1], iv: c[2], oi: c[3], call: !!c[4] });
+  });
+  let sum = 0;
+  rows.forEach(function (c) { sum += U.contractGex(c, S, chain.r); });
+  return sum;
+}
+
+function runPerfTests() {
+  const big = makeBigChain(2600);
+  const heatLevels = JSON.parse(JSON.stringify(levels));
+  heatLevels.heatmap = {
+    expiries: ["1d", "1w", "2w", "1m"],
+    rows: [],
+  };
+  for (let k = 640; k <= 700; k += 5) {
+    heatLevels.heatmap.rows.push({ strike: k, mnq: Math.round(k * 41.5), values: [1, 1, 1, 1] });
+  }
+  const parsed = U.prepareChain(big);
+  assert.strictEqual(parsed.n, 2600);
+  assert.ok(big._parsed);
+  const jsNet = U.netGex(big, 670);
+  const refNet = naiveNetGex(big, 670);
+  assert.ok(Math.abs(jsNet - refNet) / Math.max(1, Math.abs(refNet)) < 1e-12, "parsed net GEX drifted");
+
+  const t0 = Date.now();
+  const liveA = U.recomputeLive(big, heatLevels, 28277);
+  const liveB = U.recomputeLive(big, heatLevels, 28310);
+  const elapsed = Date.now() - t0;
+  assert.ok(liveA && liveB);
+  labelsMatchLandscape(liveA);
+  assert.ok(Math.abs(liveA.netGex - U.netGex(big, liveA.spotQ)) < 1e-6);
+  const scen = U.scenario(heatLevels, 28310, big, liveB);
+  assert.ok(scen.live);
+  assert.strictEqual(scen.netGex, liveB.netGex);
+  assert.ok(elapsed < 250, "two live recomputes on 2600 contracts took " + elapsed + "ms");
+}
+
+runPlaceholderExpiryTests();
+runPerfTests();
+runPollerTests().then(runCooldownTests).then(function () {
   console.log("surfaces-utils tests passed");
 }).catch(function (err) {
   console.error(err);
