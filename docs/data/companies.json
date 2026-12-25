@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 09:15",
+ "updated_et": "2026-12-25 09:59",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Fri 9:50 AM ET",
+     "ts": 1798210245.0
+    },
+    {
      "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
      "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 7:36 AM ET",
      "ts": 1798202183.0
-    },
-    {
-     "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-     "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 7:18 AM ET",
-     "ts": 1798201108.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "url": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 9:20 AM ET",
+     "ts": 1798208402.0
+    },
+    {
      "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
      "url": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Fri 8:52 AM ET",
      "ts": 1798206738.0
-    },
-    {
-     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
-     "url": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 8:18 AM ET",
-     "ts": 1798204716.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+     "url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 9:26 AM ET",
+     "ts": 1798208761.0
+    },
+    {
      "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
      "url": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 7:07 AM ET",
      "ts": 1798200472.0
-    },
-    {
-     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
-     "source": "International Business Times",
-     "tag": "neutral",
-     "published": "Fri 7:32 AM ET",
-     "ts": 1798201921.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Thu 6:48 PM ET",
-     "ts": 1798156081.0
+     "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+     "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
+     "source": "International Business Times",
+     "tag": "neutral",
+     "published": "Fri 9:34 AM ET",
+     "ts": 1798209241.0
     },
     {
-     "title": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money?",
-     "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-vs-spacex-3-57b-order-book-vs-launch-monopoly-which-orbit-bet-punishes-late-money/",
-     "source": "24/7 Wall St.",
+     "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
+     "url": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Fri 8:38 AM ET",
-     "ts": 1798205924.0
+     "published": "Fri 9:26 AM ET",
+     "ts": 1798208761.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
+     "url": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 9:07 AM ET",
+     "ts": 1798207653.0
+    },
+    {
      "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
      "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 4:55 AM ET",
      "ts": 1798192506.0
-    },
-    {
-     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-     "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 10:05 PM ET",
-     "ts": 1798167901.0
     }
    ]
   }
