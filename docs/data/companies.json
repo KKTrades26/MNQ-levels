@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 09:59",
+ "updated_et": "2026-12-25 10:42",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -116,12 +116,12 @@
      "ts": 1798208761.0
     },
     {
-     "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
-     "url": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
-     "source": "TIKR",
+     "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
+     "url": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+     "source": "Fortune",
      "tag": "neutral",
-     "published": "Fri 7:07 AM ET",
-     "ts": 1798200472.0
+     "published": "Fri 7:28 AM ET",
+     "ts": 1798201680.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
+     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Fri 10:07 AM ET",
+     "ts": 1798211220.0
+    },
+    {
      "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
      "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
      "source": "International Business Times",
      "tag": "neutral",
      "published": "Fri 9:34 AM ET",
      "ts": 1798209241.0
-    },
-    {
-     "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
-     "url": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Fri 9:26 AM ET",
-     "ts": 1798208761.0
     }
    ]
   },
