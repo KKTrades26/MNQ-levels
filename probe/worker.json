@@ -8,25 +8,25 @@
  "search": {
   "status": 200,
   "cors": "https://kktrades26.github.io",
-  "len": 2056,
-  "head": "{\"explains\":[],\"count\":7,\"quotes\":[{\"exchange\":\"NMS\",\"shortname\":\"Anthropic, PBC\",\"quoteType\":\"EQUITY\",\"symbol\":\"ANT\",\"index\":\"quotes\",\"score\":1117688.0,\"typeDisp\":\"Equity\",\"longname\":\"Anthropic, PBC\",\"exchDisp\":\"NASDAQ\",\"sector\":\"Technology\",\"sectorDisp\":\"Technology\",\"industry\":\"Software\u2014Applicatio"
+  "len": 2159,
+  "head": "{\"explains\":[],\"count\":7,\"quotes\":[{\"exchange\":\"NMS\",\"shortname\":\"Anthropic, PBC\",\"quoteType\":\"EQUITY\",\"symbol\":\"ANT\",\"index\":\"quotes\",\"score\":1130184.0,\"typeDisp\":\"Equity\",\"longname\":\"Anthropic, PBC\",\"exchDisp\":\"NASDAQ\",\"sector\":\"Technology\",\"industry\":\"Software\u2014Application\",\"dispSecIndFlag\":true,\""
  },
  "quote": {
   "status": 200,
   "cors": "https://kktrades26.github.io",
-  "len": 170,
-  "head": "{\"ANT\":{\"price\":152.91,\"prev\":137.85,\"time\":1798059601},\"TTWO\":{\"price\":211.3,\"prev\":212.19,\"time\":1798059600},\"NQ=F\":{\"price\":28121.75,\"prev\":27814.5,\"time\":1798059271}}"
+  "len": 337,
+  "head": "{\"NQ=F\":{\"price\":28272.5,\"prev\":28142.5,\"change\":130,\"changePct\":0.46193478,\"time\":1798136099,\"delayed\":true},\"TTWO\":{\"price\":211.25,\"prev\":211.3,\"change\":-0.05000305,\"changePct\":-0.023664482,\"time\":1798135200,\"delayed\":true},\"ANT\":{\"price\":157.05,\"prev\":152.91,\"change\":4.1399994,\"changePct\":2.70747"
  },
  "chart": {
   "status": 200,
   "cors": "https://kktrades26.github.io",
-  "len": 37125,
-  "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"ANT\",\"exchangeName\":\"NMS\",\"isCMEFuture\":false,\"fullExchangeName\":\"NasdaqGS\",\"instrumentType\":\"EQUITY\",\"firstTradeDate\":1795098600,\"regularMarketTime\":1798059601,\"hasPrePostMarketData\":true,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneNa"
+  "len": 33881,
+  "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"ANT\",\"exchangeName\":\"NMS\",\"isCMEFuture\":false,\"fullExchangeName\":\"NasdaqGS\",\"instrumentType\":\"EQUITY\",\"firstTradeDate\":1795098600,\"regularMarketTime\":1798135201,\"hasPrePostMarketData\":true,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneNa"
  },
  "summary": {
   "status": 200,
   "cors": "https://kktrades26.github.io",
-  "len": 19717,
+  "len": 19724,
   "head": "{\"quoteSummary\":{\"result\":[{\"assetProfile\":{\"address1\":\"110 West 44th Street\",\"city\":\"New York\",\"state\":\"NY\",\"zip\":\"10036\",\"country\":\"United States\",\"phone\":\"646 536 2842\",\"website\":\"https://www.take2games.com\",\"industry\":\"Electronic Gaming & Multimedia\",\"industryKey\":\"electronic-gaming-multimedia\","
  },
  "news": {

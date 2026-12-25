@@ -29,7 +29,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 
 | Path | What it is |
 | --- | --- |
-| `docs/` | Static GitHub Pages site and PWA. Pages: `index.html` (GEX levels), `bias.html`, `surfaces.html`, `calendar.html`, `companies.html`, `research.html`. Also `style.css`, `quotes.js`, `livebar.js`, `sw.js`, `manifest.webmanifest`, icons. |
+| `docs/` | Static GitHub Pages site and PWA. Pages: `index.html` (GEX levels), `bias.html`, `calendar.html`, `companies.html`, `research.html`, `surfaces.html`. Also `style.css`, `quotes.js`, `chart-utils.js`, `trade-utils.js`, `livebar.js`, `nowbar.js`, `sw.js`, `manifest.webmanifest`, icons. Nav order on every page: GEX levels, Daily bias, Calendar, Company news, Research, 3D views. |
 | `docs/data/` | JSON the site reads: `levels.json`, `history.json`, `live.json`, `bias.json`, `calendar.json`, `companies.json`, `score.json`, `reactions.json`. |
 | `engine/` | Python scripts. `update_levels.py` builds daily levels. `gex.py` does the gamma math and Yahoo options pull. `refresh_live.py` updates live notes, bias, calendar, and companies. `live.py`, `bias.py`, `econ.py`, `companies.py`, `score.py` do those pieces. `probe.py`, `probe_worker.py`, and `sample_ttwo.py` are source checks. |
 | `.github/workflows/` | `update.yml` runs `engine/update_levels.py` on weekdays (11:30, 22:00, 22:30 UTC). `live.yml` runs `engine/refresh_live.py` every 5 minutes. `probe.yml` runs the probe scripts. All three commit results back to `main`. |
@@ -64,6 +64,14 @@ Newest first. Copy this shape for each new entry:
 - Changed: Added `grok/gex-backtest/` with the Formula A5 (QQQ-only) backtest scripts, 7-year report, formula registry, duel results, and a README with the spec, stats, and free data reproduction steps, so Claude can verify and re-run it. Removed the leftover line saying the X feed mockup was not built yet (the X feed is cancelled).
 - Files: `grok/gex-backtest/*`, `HANDOFF.md`
 - Still open: Claude to verify / re-run the A5 backtest. No live formula change until Keyaan approves.
+
+### 2026-12-24 — Grok Bot (nav reorder, do-now callout, single bias, red-news timer)
+- Changed: Reordered the top nav on all 6 pages. Added a live one-line "What to do now" callout on GEX levels that follows the live MNQ price (Balance / Bullish / Bearish, with the stall wall). Daily bias now shows one call only: BALANCE, BULLISH, or BEARISH. Positive gamma between Put Wall 1 and Call Wall 1 is always BALANCE, so the page cannot say Bullish and Balanced together. Added a live red-news countdown on GEX levels and Daily bias from `calendar.json` high-impact US events in America/New_York. Existing `bias.json` fields stay compatible; the page computes the new call in JS.
+- Files: `docs/index.html`, `docs/bias.html`, `docs/calendar.html`, `docs/companies.html`, `docs/research.html`, `docs/surfaces.html`, `docs/style.css`, `docs/livebar.js`, `docs/trade-utils.js`, `docs/nowbar.js`, `docs/sw.js`, `tests/test_trade_utils.js`, `HANDOFF.md`
+- Still open: Next live job will keep rewriting `docs/data/*.json`. Localhost preview cannot call the live quote worker because of CORS; GitHub Pages still can.
+
+### 2026-12-24 — Claude (Tonight deleted)
+- Tonight page mockup and picture deleted at Keyaan's request. Never built. Do not recreate it.
 
 ### 2026-12-23 — Grok Bot (site-wide bug fixes + X feed spec)
 - Changed: Fixed company-news daily % after skipped Yahoo bars, live MNQ points, and off-ticker headlines. Research page now uses today's quote/1d previous close, shows a retry note when `/summary` fails, and falls back ETF yield fields. Bias uses live MNQ, true VIX day change, same-day morning reports, tighter headlines, and 5-minute wording. 3D Right now boxes name what they measure. Calendar shows US holidays/early closes and combined same-minute moves. Live bar shows ET and delay on all 6 tabs. Added the X/Walter Bloomberg mockup spec.
