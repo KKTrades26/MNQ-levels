@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 06:00",
+ "updated_et": "2026-12-25 06:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
+     "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 5:02 AM ET",
+     "ts": 1798192970.0
+    },
+    {
      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
      "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 4:57 PM ET",
      "ts": 1798149422.0
-    },
-    {
-     "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
-     "source": "Motley Fool",
-     "tag": "bullish",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Is Nvidia Stock a Buy Right Now?",
+     "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 6:20 AM ET",
+     "ts": 1798197603.0
+    },
+    {
      "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
      "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
      "source": "Motley Fool",
      "tag": "bullish",
      "published": "Fri 5:29 AM ET",
      "ts": 1798194542.0
-    },
-    {
-     "title": "Alphabet\u2019s TPU Chips \u201cCould Be the New AWS.\u201d That\u2019s Bad News for Nvidia\u2019s Pricing Power",
-     "url": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 5:12 AM ET",
-     "ts": 1798193559.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798156081.0
     },
     {
-     "title": "Warning for Anthropic at $2.1 Trillion: It\u2019s \u201cProducing Risk Faster Than We Can Assess It,\u201d per David Sacks",
-     "url": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj",
-     "source": "TIKR",
-     "tag": "bearish",
-     "published": "Fri 4:50 AM ET",
-     "ts": 1798192245.0
+     "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+     "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 6:03 AM ET",
+     "ts": 1798196581.0
     }
    ]
   },

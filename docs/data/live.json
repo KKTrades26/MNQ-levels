@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 06:00",
+ "updated_et": "2026-12-25 06:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -71,6 +71,12 @@
  ],
  "trump": [
   {
+   "text": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=dhtwitter&amp;utm_content=null&amp;id=138966597",
+   "link": "https://www.trumpstruth.org/statuses/44077",
+   "ts": 1798196420.0,
+   "sentiment": "neutral"
+  },
+  {
    "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44076",
    "ts": 1798157253.0,
@@ -92,12 +98,6 @@
    "text": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
    "link": "https://www.trumpstruth.org/statuses/44070",
    "ts": 1798064827.0,
-   "sentiment": "neutral"
-  },
-  {
-   "text": "Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies. He had a style that was unique \u2014 The coolest of them all! I watched Clint from many different angles, including Politics, where he was one of the few that had the Courage in Holl",
-   "link": "https://www.trumpstruth.org/statuses/44069",
-   "ts": 1798035880.0,
    "sentiment": "neutral"
   }
  ],
