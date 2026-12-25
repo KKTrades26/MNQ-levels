@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 07:21",
+ "updated_et": "2026-12-25 08:22",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-     "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+     "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+     "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
      "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 5:02 AM ET",
-     "ts": 1798192970.0
+     "published": "Fri 7:07 AM ET",
+     "ts": 1798200425.0
     },
     {
-     "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
-     "source": "Motley Fool",
+     "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
+     "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 4:57 PM ET",
-     "ts": 1798149422.0
+     "published": "Fri 7:06 AM ET",
+     "ts": 1798200378.0
     }
    ]
   },
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-     "url": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/",
-     "source": "24/7 Wall St.",
+     "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
+     "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 4:12 AM ET",
-     "ts": 1798189937.0
+     "published": "Fri 7:36 AM ET",
+     "ts": 1798202183.0
     },
     {
-     "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
-     "source": "Benzinga",
-     "tag": "bearish",
-     "published": "Thu 11:42 PM ET",
-     "ts": 1798173760.0
+     "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+     "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 7:18 AM ET",
+     "ts": 1798201108.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
-     "source": "Simply Wall St.",
+     "title": "Opinion: A Capex Slowdown Is \u201cEnough to Send the Stocks Down Another 25%.\u201d Nvidia Holders Need Hyperscalers to Keep Spending",
+     "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-is-enough-to-send-the-stocks-down-another-25-nvidia-holders-need-hyperscalers-to-keep-spending?ref=yahoofinance&tlnk=yf-261225-jc345c79",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 6:37 AM ET",
-     "ts": 1798198635.0
+     "published": "Fri 7:50 AM ET",
+     "ts": 1798203025.0
     },
     {
-     "title": "Is Nvidia Stock a Buy Right Now?",
-     "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/",
+     "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+     "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Fri 6:20 AM ET",
-     "ts": 1798197603.0
+     "published": "Fri 7:37 AM ET",
+     "ts": 1798202221.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-     "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-     "source": "TheStreet",
-     "tag": "bearish",
-     "published": "Thu 7:00 PM ET",
-     "ts": 1798156800.0
+     "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
+     "url": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 7:07 AM ET",
+     "ts": 1798200472.0
     },
     {
-     "title": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html",
-     "source": "Insider Monkey",
-     "tag": "bullish",
-     "published": "Fri 6:52 AM ET",
-     "ts": 1798199522.0
+     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
+     "source": "International Business Times",
+     "tag": "neutral",
+     "published": "Fri 7:32 AM ET",
+     "ts": 1798201921.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Worrying News For Meta Stock Fans",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html",
-     "source": "GuruFocus.com",
+     "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
+     "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Thu 12:37 PM ET",
-     "ts": 1798133860.0
+     "published": "Fri 7:36 AM ET",
+     "ts": 1798202181.0
     },
     {
-     "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-     "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
-     "source": "Motley Fool",
+     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
+     "source": "International Business Times",
      "tag": "neutral",
-     "published": "Fri 4:30 AM ET",
-     "ts": 1798191002.0
+     "published": "Fri 7:32 AM ET",
+     "ts": 1798201921.0
     }
    ]
   },
