@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-25 06:59",
+ "updated_et": "2026-12-25 07:21",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-23",
+ "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
  "mnq_source": "quote last",
- "total_pts": 43.3,
+ "total_pts": 52.2,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,7 +12,7 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.5,
+   "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
    "pts": 19.1,
@@ -41,10 +41,10 @@
   {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 5.15,
+   "weight": 5.2,
    "price": 466.63,
    "chg": 1.16,
-   "pts": 16.8,
+   "pts": 17.0,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -70,10 +70,10 @@
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.11,
+   "weight": 5.12,
    "price": 141.83,
    "chg": 0.67,
-   "pts": 9.7,
+   "pts": 9.8,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -116,19 +116,19 @@
      "ts": 1798156800.0
     },
     {
-     "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
-     "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 1:39 PM ET",
-     "ts": 1798137542.0
+     "title": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html",
+     "source": "Insider Monkey",
+     "tag": "bullish",
+     "published": "Fri 6:52 AM ET",
+     "ts": 1798199522.0
     }
    ]
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.3,
+   "weight": 4.27,
    "price": 398.38,
    "chg": -0.4,
    "pts": -4.9,
@@ -157,7 +157,7 @@
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.64,
+   "weight": 3.66,
    "price": 736.89,
    "chg": 1.0,
    "pts": 10.3,
@@ -186,7 +186,7 @@
   {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
-   "weight": 3.55,
+   "weight": 3.54,
    "price": 155.15,
    "chg": -0.19,
    "pts": -1.9,
@@ -213,31 +213,31 @@
    ]
   },
   {
-   "ticker": "MU",
-   "name": "Micron Technology Inc",
-   "weight": 3.53,
-   "price": 760.19,
-   "chg": -0.95,
-   "pts": -9.5,
-   "prev": 767.49,
+   "ticker": "TSLA",
+   "name": "Tesla Inc",
+   "weight": 3.49,
+   "price": 393.52,
+   "chg": -0.1,
+   "pts": -1.0,
+   "prev": 393.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
-     "source": "Motley Fool",
-     "tag": "bullish",
-     "published": "Fri 5:29 AM ET",
-     "ts": 1798194542.0
-    },
-    {
-     "title": "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger",
-     "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
+     "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+     "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
      "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 5:20 AM ET",
-     "ts": 1798194025.0
+     "published": "Fri 4:55 AM ET",
+     "ts": 1798192506.0
+    },
+    {
+     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+     "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Thu 10:05 PM ET",
+     "ts": 1798167901.0
     }
    ]
   }
