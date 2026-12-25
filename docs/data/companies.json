@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 05:14",
+ "updated_et": "2026-12-25 06:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Fri 4:11 AM ET",
-     "ts": 1798189890.0
+     "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
+     "source": "Motley Fool",
+     "tag": "bullish",
+     "published": "Fri 5:29 AM ET",
+     "ts": 1798194542.0
     },
     {
-     "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/export-curbs-require-action-nvidia-091122771.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish",
-     "published": "Fri 4:11 AM ET",
-     "ts": 1798189882.0
+     "title": "Alphabet\u2019s TPU Chips \u201cCould Be the New AWS.\u201d That\u2019s Bad News for Nvidia\u2019s Pricing Power",
+     "url": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 5:12 AM ET",
+     "ts": 1798193559.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798156081.0
     },
     {
-     "title": "\u2018Fair and Non-Discriminatory\u2019: India Defends Satellite Rules as Elon Musk\u2019s SpaceX Awaits Starlink Launch Clearance",
-     "url": "https://finance.yahoo.com/technology/articles/fair-non-discriminatory-india-defends-083730002.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Fri 3:37 AM ET",
-     "ts": 1798187850.0
+     "title": "Warning for Anthropic at $2.1 Trillion: It\u2019s \u201cProducing Risk Faster Than We Can Assess It,\u201d per David Sacks",
+     "url": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj",
+     "source": "TIKR",
+     "tag": "bearish",
+     "published": "Fri 4:50 AM ET",
+     "ts": 1798192245.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Falling P/Es Mean Stocks \u201cTend to Miss or Disappoint,\u201d per Michael Batnick. Micron\u2019s Shrinking Multiple Is a Warning",
-     "url": "https://www.tikr.com/blog/falling-p-es-mean-stocks-tend-to-miss-or-disappoint-per-michael-batnick-microns-shrinking-multiple-is-a-warning?ref=yahoofinance&tlnk=yf-261225-cxc6x2j7",
-     "source": "TIKR",
-     "tag": "bearish",
-     "published": "Fri 2:22 AM ET",
-     "ts": 1798183361.0
+     "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
+     "source": "Motley Fool",
+     "tag": "bullish",
+     "published": "Fri 5:29 AM ET",
+     "ts": 1798194542.0
     },
     {
-     "title": "Do Longer Contracts Make Micron Stock a Buy?",
-     "url": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/",
-     "source": "Motley Fool",
+     "title": "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger",
+     "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 12:37 AM ET",
-     "ts": 1798177021.0
+     "published": "Fri 5:20 AM ET",
+     "ts": 1798194025.0
     }
    ]
   }

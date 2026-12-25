@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 05:14",
+ "updated_et": "2026-12-25 06:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -66,13 +66,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
    "ts": 1798092463.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "ts": 1798064393.0,
    "sentiment": "neutral"
   }
  ],
