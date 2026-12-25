@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 17:29",
+ "updated_et": "2026-12-25 17:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Fri 5:07 PM ET",
+     "ts": 1798236469.0
+    },
+    {
      "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
      "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Fri 12:29 PM ET",
      "ts": 1798219758.0
-    },
-    {
-     "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 11:21 AM ET",
-     "ts": 1798215666.0
     }
    ]
   },

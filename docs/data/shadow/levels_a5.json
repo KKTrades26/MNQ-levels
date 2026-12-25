@@ -1,0 +1,42 @@
+{
+ "type": "snapshot",
+ "timestamp_utc": "2026-12-25T22:30:54Z",
+ "timestamp_et": "2026-12-25T17:30:54-0500",
+ "date": "2026-12-25",
+ "run_type": "5pm",
+ "spot_qqq": 680.77,
+ "spot_mnq": 28274.0808,
+ "ratio": 41.5325,
+ "live_version": "gex-v2.0",
+ "a5_version": "A5",
+ "a5_code_sha": "sha256:7dc8f2adea02fd3f69bae58e87cbae57e65f2da35796aaccbc279991179df9e4",
+ "eligible_for_scoring": false,
+ "scored": false,
+ "live": {
+  "cw1": 29072.75,
+  "pw1": 28242.1,
+  "king": 28242.1,
+  "flip": 27707.63,
+  "charm": 27826.77,
+  "vex": 29072.75,
+  "em": 148
+ },
+ "a5": {
+  "cw1": 28449.76,
+  "cw2": 28300.0,
+  "pw1": 27992.9,
+  "pw2": 28200.0,
+  "king": 28242.1,
+  "charm": 28408.23,
+  "vex": 28242.1,
+  "flip": 27755.1,
+  "em": 148.08,
+  "atm_iv": 0.083139,
+  "min_dte": 1
+ },
+ "options_used": 2322,
+ "contract_count": 2322,
+ "iv_filtered_count": 2321,
+ "min_dte": 1,
+ "skip_reason": "holiday"
+}

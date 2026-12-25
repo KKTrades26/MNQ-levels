@@ -1,15 +1,15 @@
 {
- "generated_et": "2026-12-25 06:59",
+ "generated_et": "2026-12-25 17:30",
  "price": 28272.5,
  "price_source": "quote last",
- "levels_price": 28277.0,
+ "levels_price": 28274.08,
  "bias": "Bullish",
  "expected_day": "Balanced",
  "confidence": "High",
  "score": 4,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 557 pts below price, and it decides which way this leans. Options expect about \u00b1148 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 565 pts below price, and it decides which way this leans. Options expect about \u00b1148 pts today.",
  "why": [
-  "Gamma is positive and price is 557 pts above the gamma flip.",
+  "Gamma is positive and price is 565 pts above the gamma flip.",
   "Last 5 sessions: +3.2%. The last session closed outside the one before it, so one side has been in control.",
   "VIX is 14.8 (-5.5% on the day), falling, which is calm."
  ],
@@ -17,20 +17,20 @@
  "watch": [
   {
    "name": "Call Wall",
-   "mnq": 29072.76
+   "mnq": 29072.75
   },
   {
    "name": "G-Flip",
-   "mnq": 27715.39
+   "mnq": 27707.63
   },
   {
    "name": "Put Wall",
-   "mnq": 28242.11
+   "mnq": 28242.1
   }
  ],
  "tiles": {
   "regime": "Positive gamma",
-  "net_gex_billion": 2.69,
+  "net_gex_billion": 2.72,
   "vix": {
    "level": 14.8,
    "change_pct": -5.5
@@ -44,15 +44,15 @@
  },
  "trend": {
   "up": [
-   28449.77,
-   28657.44
+   28449.76,
+   28657.42
   ],
   "down": [
-   28034.45,
-   28242.11
+   28034.44,
+   28242.1
   ],
-  "fail_if_below": 28242.11,
-  "fail_if_above": 28449.77
+  "fail_if_below": 28242.1,
+  "fail_if_above": 28449.76
  },
  "news": {
   "ok": true,
