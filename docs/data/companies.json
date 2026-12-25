@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 14:55",
+ "updated_et": "2026-12-25 15:32",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-     "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh",
-     "source": "TIKR",
+     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Fri 1:36 PM ET",
-     "ts": 1798223791.0
+     "published": "Fri 3:09 PM ET",
+     "ts": 1798229385.0
     },
     {
-     "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-     "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
-     "source": "TIKR",
+     "title": "Protecting Yourself From Financial Scams This Holiday Season",
+     "url": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Fri 1:20 PM ET",
-     "ts": 1798222832.0
+     "published": "Fri 3:05 PM ET",
+     "ts": 1798229138.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+     "url": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 3:11 PM ET",
+     "ts": 1798229461.0
+    },
+    {
      "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
      "url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Fri 9:26 AM ET",
      "ts": 1798208761.0
-    },
-    {
-     "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
-     "url": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
-     "source": "Fortune",
-     "tag": "neutral",
-     "published": "Fri 7:28 AM ET",
-     "ts": 1798201680.0
     }
    ]
   },
