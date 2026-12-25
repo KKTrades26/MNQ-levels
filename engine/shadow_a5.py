@@ -12,7 +12,6 @@ import hashlib
 import json
 import math
 import os
-import subprocess
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -98,31 +97,40 @@ def is_roll_seam(ratio, next_ratio):
 
 
 def a5_code_sha():
-    """Git SHA of the A5 source files, so a mid-test formula edit is visible.
+    """SHA-256 of the A5 source file contents.
 
-    Uses the last commit that touched those files, not HEAD, because the
-    levels-bot commits data on every run.
+    GitHub Actions checks out with fetch-depth 1, so `git log -- <file>` would
+    return HEAD on every bot commit. Hashing the files is independent of clone
+    depth and changes only when the A5 code itself changes.
     """
-    try:
-        out = subprocess.check_output(
-            ["git", "log", "-1", "--format=%H", "--"] + list(A5_SOURCE_FILES),
-            cwd=ROOT,
-            stderr=subprocess.DEVNULL,
-        )
-        sha = out.decode().strip()
-        if sha:
-            return sha
-    except Exception:
-        pass
     h = hashlib.sha256()
     for rel in A5_SOURCE_FILES:
         path = os.path.join(ROOT, rel)
+        h.update(rel.encode("utf-8"))
+        h.update(b"\0")
         try:
             with open(path, "rb") as f:
                 h.update(f.read())
         except Exception:
-            h.update(rel.encode())
+            h.update(b"missing")
+        h.update(b"\0")
     return "sha256:" + h.hexdigest()
+
+
+def chain_quality_counts(opts):
+    """Total chain rows vs rows kept after the A5 IV/OI filters."""
+    contract_count = len(opts or [])
+    iv_filtered_count = 0
+    for o in opts or []:
+        try:
+            iv = float(o["iv"])
+            oi = float(o["oi"])
+            strike = float(o["strike"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if 0.05 < iv < 3.0 and oi > 0 and strike > 0:
+            iv_filtered_count += 1
+    return contract_count, iv_filtered_count
 
 
 def live_levels_from_payload(live_data):
@@ -206,12 +214,7 @@ def score_king(levels, ohlc, spot_mnq):
     }
 
 
-def session_ohlc_from_bars(bars, session_date):
-    """Aggregate the MNQ 1-minute bars already fetched by the levels job.
-
-    Uses the cash session 09:30-16:00 ET. Close prefers the 15:59 bar, matching
-    the live job's 3:59 PM MNQ print. Falls back to all bars on that date.
-    """
+def _bars_frame(bars):
     if bars is None:
         return None
     try:
@@ -227,27 +230,24 @@ def session_ohlc_from_bars(bars, session_date):
             df.index = idx.tz_convert(ET)
     except Exception:
         pass
+    return df
 
-    def _slice(frame):
-        rows = []
-        for ts, row in frame.iterrows():
-            try:
-                d = ts.date() if hasattr(ts, "date") else None
-            except Exception:
-                d = None
-            if d == session_date:
-                rows.append((ts, row))
-        return rows
 
-    day_rows = _slice(df)
-    if not day_rows:
+def _day_rows(df, session_date):
+    rows = []
+    for ts, row in df.iterrows():
+        try:
+            d = ts.date() if hasattr(ts, "date") else None
+        except Exception:
+            d = None
+        if d == session_date:
+            rows.append((ts, row))
+    return rows
+
+
+def _ohlc_from_rows(rows, session_date, window, prefer_1559=False):
+    if not rows:
         return None
-    rth = []
-    for ts, row in day_rows:
-        mins = ts.hour * 60 + ts.minute
-        if 9 * 60 + 30 <= mins < 16 * 60:
-            rth.append((ts, row))
-    use = rth or day_rows
 
     def col(row, name, fallback="Close"):
         try:
@@ -262,7 +262,7 @@ def session_ohlc_from_bars(bars, session_date):
 
     highs, lows, opens, closes = [], [], [], []
     close_1559 = None
-    for ts, row in use:
+    for ts, row in rows:
         h, l, o, c = col(row, "High"), col(row, "Low"), col(row, "Open"), col(row, "Close")
         if h is not None:
             highs.append(h)
@@ -272,19 +272,49 @@ def session_ohlc_from_bars(bars, session_date):
             opens.append(o)
         if c is not None:
             closes.append(c)
-        if ts.hour == 15 and ts.minute == 59 and c is not None:
+        if prefer_1559 and ts.hour == 15 and ts.minute == 59 and c is not None:
             close_1559 = c
     if not highs or not lows or not closes:
         return None
     return {
         "date": session_date.isoformat(),
+        "window": window,
         "open": round(opens[0], 2) if opens else round(closes[0], 2),
         "high": round(max(highs), 2),
         "low": round(min(lows), 2),
         "close": round(close_1559 if close_1559 is not None else closes[-1], 2),
         "source": "MNQ=F 1m bars already fetched by the levels job",
-        "bars": len(use),
+        "bars": len(rows),
     }
+
+
+def session_ohlc_from_bars(bars, session_date):
+    """Cash-session OHLC (09:30-16:00 ET) from bars the levels job already fetched.
+
+    Close prefers the 15:59 bar, matching the live job's 3:59 PM MNQ print.
+    This is the primary scoring window for the pass rule.
+    """
+    df = _bars_frame(bars)
+    if df is None:
+        return None
+    rth = []
+    for ts, row in _day_rows(df, session_date):
+        mins = ts.hour * 60 + ts.minute
+        if 9 * 60 + 30 <= mins < 16 * 60:
+            rth.append((ts, row))
+    return _ohlc_from_rows(rth, session_date, "cash_0930_1600_et", prefer_1559=True)
+
+
+def full_day_ohlc_from_bars(bars, session_date):
+    """Full calendar-day OHLC from the same already-fetched 1-minute bars.
+
+    Logged next to the cash-session OHLC so the pass rule can be sanity-checked
+    against a Globex-style day. Not used for the locked pass rule.
+    """
+    df = _bars_frame(bars)
+    if df is None:
+        return None
+    return _ohlc_from_rows(_day_rows(df, session_date), session_date, "full_day_et", prefer_1559=False)
 
 
 def session_complete(session_date, now=None):
@@ -367,6 +397,7 @@ def build_snapshot(spot, opts, mnq, live_data, now=None, a5_sha=None):
     live = live_levels_from_payload(live_data)
     eligible = bool(run_type == "5pm" and trading and a5 and a5.get("cw1") is not None and a5.get("pw1") is not None)
     utc = now.astimezone(timezone.utc)
+    contract_count, iv_filtered_count = chain_quality_counts(opts)
     snap = {
         "type": "snapshot",
         "timestamp_utc": utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -384,6 +415,8 @@ def build_snapshot(spot, opts, mnq, live_data, now=None, a5_sha=None):
         "live": live,
         "a5": a5,
         "options_used": len(opts or []),
+        "contract_count": contract_count,
+        "iv_filtered_count": iv_filtered_count,
         "min_dte": min_dte,
     }
     if not trading:
@@ -394,18 +427,21 @@ def build_snapshot(spot, opts, mnq, live_data, now=None, a5_sha=None):
     return snap
 
 
-def _score_one(snap, ohlc, next_ratio, scored_session):
+def _score_one(snap, ohlc, next_ratio, scored_session, ohlc_full_day=None):
     live_25 = score_walls(snap.get("live"), ohlc, TOUCH_PRIMARY)
     a5_25 = score_walls(snap.get("a5"), ohlc, TOUCH_PRIMARY)
     live_10 = score_walls(snap.get("live"), ohlc, TOUCH_SECONDARY)
     a5_10 = score_walls(snap.get("a5"), ohlc, TOUCH_SECONDARY)
-    return {
+    rec = {
         "type": "score",
         "snapshot_date": snap["date"],
         "run_type": snap.get("run_type", "5pm"),
         "scored_session": scored_session,
+        "scoring_window": "cash_0930_1600_et",
         "a5_code_sha": snap.get("a5_code_sha"),
         "ohlc": ohlc,
+        "ohlc_cash": ohlc,
+        "ohlc_full_day": ohlc_full_day,
         "ratio": snap.get("ratio"),
         "next_ratio": next_ratio,
         "live_25": live_25,
@@ -417,6 +453,12 @@ def _score_one(snap, ohlc, next_ratio, scored_session):
         "counts_toward_60": True,
         "scored": True,
     }
+    if ohlc_full_day:
+        rec["live_25_full_day"] = score_walls(snap.get("live"), ohlc_full_day, TOUCH_PRIMARY)
+        rec["a5_25_full_day"] = score_walls(snap.get("a5"), ohlc_full_day, TOUCH_PRIMARY)
+        rec["live_10_full_day"] = score_walls(snap.get("live"), ohlc_full_day, TOUCH_SECONDARY)
+        rec["a5_10_full_day"] = score_walls(snap.get("a5"), ohlc_full_day, TOUCH_SECONDARY)
+    return rec
 
 
 def score_pending(records, bars, now=None, current_ratio=None):
@@ -454,6 +496,7 @@ def score_pending(records, bars, now=None, current_ratio=None):
         ohlc = session_ohlc_from_bars(bars, nxt)
         if ohlc is None:
             continue
+        ohlc_full_day = full_day_ohlc_from_bars(bars, nxt)
         nxt_ratio = ratio_on_date(records + new_records, nxt, current_ratio=current_ratio, current_date=now.date())
         if is_roll_seam(snap.get("ratio"), nxt_ratio):
             rec = {
@@ -465,13 +508,15 @@ def score_pending(records, bars, now=None, current_ratio=None):
                 "ratio": snap.get("ratio"),
                 "next_ratio": nxt_ratio,
                 "ohlc": ohlc,
+                "ohlc_cash": ohlc,
+                "ohlc_full_day": ohlc_full_day,
                 "counts_toward_60": False,
                 "scored": False,
             }
             new_records.append(rec)
             done.add(key)
             continue
-        rec = _score_one(snap, ohlc, nxt_ratio, nxt.isoformat())
+        rec = _score_one(snap, ohlc, nxt_ratio, nxt.isoformat(), ohlc_full_day=ohlc_full_day)
         new_records.append(rec)
         done.add(key)
     return new_records
@@ -509,6 +554,6 @@ def run_after_levels(spot, opts, mnq, live_data, mnq_bars=None, now=None, shadow
         "| scored this run:",
         len(scored),
         "| sha:",
-        (snap.get("a5_code_sha") or "")[:12],
+        (snap.get("a5_code_sha") or "")[:19],
     )
     return snap

@@ -1,4 +1,5 @@
 """Unit tests for the Formula A5 shadow test."""
+import ast
 import json
 import os
 import sys
@@ -53,22 +54,39 @@ def live_payload(spot_mnq=20500.0):
     }
 
 
-def bars_for(session_date, high, low, close, open_=None):
+def bars_for(session_date, high, low, close, open_=None, overnight_high=None, overnight_low=None):
     open_ = close if open_ is None else open_
-    idx = pd.to_datetime([
-        f"{session_date} 09:30",
-        f"{session_date} 12:00",
-        f"{session_date} 15:59",
-    ]).tz_localize(ET)
+    stamps = [f"{session_date} 09:30", f"{session_date} 12:00", f"{session_date} 15:59"]
+    opens = [open_, high, close]
+    highs = [open_, high, close]
+    lows = [open_, low, close]
+    closes = [open_, (high + low) / 2.0, close]
+    if overnight_high is not None or overnight_low is not None:
+        stamps = [f"{session_date} 08:00"] + stamps + [f"{session_date} 17:00"]
+        oh = overnight_high if overnight_high is not None else high
+        ol = overnight_low if overnight_low is not None else low
+        opens = [open_, *opens, close]
+        highs = [oh, *highs, close]
+        lows = [ol, *lows, close]
+        closes = [open_, *closes, close]
+    idx = pd.to_datetime(stamps).tz_localize(ET)
     return pd.DataFrame(
-        {
-            "Open": [open_, high, close],
-            "High": [open_, high, close],
-            "Low": [open_, low, close],
-            "Close": [open_, (high + low) / 2.0, close],
-        },
+        {"Open": opens, "High": highs, "Low": lows, "Close": closes},
         index=idx,
     )
+
+
+def imported_modules(path):
+    with open(path) as f:
+        tree = ast.parse(f.read(), filename=path)
+    names = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                names.add(alias.name.split(".")[0])
+        elif isinstance(node, ast.ImportFrom) and node.module:
+            names.add(node.module.split(".")[0])
+    return names
 
 
 class TestA5FromFixture(unittest.TestCase):
@@ -133,6 +151,19 @@ class TestRunTypeAndFilters(unittest.TestCase):
         self.assertEqual(snap["live_version"], formula_a5.LIVE_VERSION)
         self.assertEqual(snap["a5_version"], "A5")
         self.assertEqual(snap["a5_code_sha"], "abc")
+        self.assertEqual(snap["contract_count"], len(fixture_opts()))
+        self.assertEqual(snap["iv_filtered_count"], len(fixture_opts()))
+
+    def test_content_hash_is_sha256_of_a5_files(self):
+        h1 = shadow_a5.a5_code_sha()
+        h2 = shadow_a5.a5_code_sha()
+        self.assertTrue(h1.startswith("sha256:"))
+        self.assertEqual(h1, h2)
+        self.assertEqual(h1, shadow_report.current_a5_content_hash())
+        snap = shadow_a5.build_snapshot(
+            500.0, fixture_opts(), 20500.0, live_payload(), now=et(2026, 12, 24, 17, 5),
+        )
+        self.assertEqual(snap["a5_code_sha"], h1)
 
     def test_weekend_and_holiday_are_skipped(self):
         self.assertTrue(shadow_a5.is_weekend(datetime(2026, 12, 26).date()))
@@ -182,6 +213,20 @@ class TestHitHoldScoring(unittest.TestCase):
         self.assertEqual(ohlc["high"], 20600.0)
         self.assertEqual(ohlc["low"], 20300.0)
         self.assertEqual(ohlc["close"], 20510.0)
+        self.assertEqual(ohlc["window"], "cash_0930_1600_et")
+
+    def test_full_day_ohlc_logged_beside_cash_session(self):
+        bars = bars_for(
+            "2026-12-28", high=20600.0, low=20300.0, close=20510.0, open_=20480.0,
+            overnight_high=20850.0, overnight_low=20100.0,
+        )
+        cash = shadow_a5.session_ohlc_from_bars(bars, datetime(2026, 12, 28).date())
+        full = shadow_a5.full_day_ohlc_from_bars(bars, datetime(2026, 12, 28).date())
+        self.assertEqual(cash["high"], 20600.0)
+        self.assertEqual(cash["low"], 20300.0)
+        self.assertEqual(full["high"], 20850.0)
+        self.assertEqual(full["low"], 20100.0)
+        self.assertEqual(full["window"], "full_day_et")
 
 
 class TestIsolationAndLog(unittest.TestCase):
@@ -258,6 +303,10 @@ class TestIsolationAndLog(unittest.TestCase):
             self.assertIn("live_25", score)
             self.assertIn("a5_10", score)
             self.assertIn("a5_king", score)
+            self.assertIn("ohlc_cash", score)
+            self.assertIn("ohlc_full_day", score)
+            self.assertEqual(score["scoring_window"], "cash_0930_1600_et")
+            self.assertEqual(score["ohlc"]["window"], "cash_0930_1600_et")
 
         with tempfile.TemporaryDirectory() as td:
             live = live_payload()
@@ -327,6 +376,41 @@ class TestReportAndPermutation(unittest.TestCase):
                     f.write(json.dumps(r) + "\n")
             rc = shadow_report.main(["--log", path])
             self.assertEqual(rc, 0)
+
+    def test_days_missed_counts_trading_gaps_not_weekends_or_holidays(self):
+        rows = [
+            {"type": "snapshot", "date": "2026-12-23", "run_type": "5pm", "eligible_for_scoring": True},
+            {"type": "snapshot", "date": "2026-12-28", "run_type": "5pm", "eligible_for_scoring": True},
+            {"type": "score", "snapshot_date": "2026-12-23", "counts_toward_60": True,
+             "live_25": {"n": 1, "held": 1}, "a5_25": {"n": 1, "held": 1},
+             "live_10": {"n": 1, "held": 1}, "a5_10": {"n": 1, "held": 1}},
+        ]
+        # 2026-12-24 is a trading day with no 5pm snapshot. 12-25 holiday, 12-26/27 weekend.
+        missed = shadow_report.days_missed(rows)
+        self.assertEqual(missed["days_missed"], 1)
+        self.assertEqual(missed["missed_dates"], ["2026-12-24"])
+        self.assertEqual(missed["expected_trading_days"], 3)  # 23, 24, 28
+        rep = shadow_report.build_report(rows)
+        self.assertEqual(rep["days_missed"], 1)
+        self.assertEqual(rep["days_scored"], 1)
+        self.assertEqual(rep["target_days"], 60)
+
+
+class TestChainQualityAndImports(unittest.TestCase):
+    def test_iv_filter_count_drops_junk_rows(self):
+        opts = fixture_opts()
+        opts.append({"call": True, "strike": 500.0, "T": 0.1, "days": 7, "iv": 0.01, "oi": 100.0})
+        opts.append({"call": False, "strike": 500.0, "T": 0.1, "days": 7, "iv": 0.20, "oi": 0.0})
+        n, kept = shadow_a5.chain_quality_counts(opts)
+        self.assertEqual(n, len(opts))
+        self.assertEqual(kept, len(fixture_opts()))
+
+    def test_a5_stays_decoupled_from_live_gex(self):
+        gex_imports = imported_modules(os.path.join(ROOT, "engine", "gex.py"))
+        a5_imports = imported_modules(os.path.join(ROOT, "engine", "formula_a5.py"))
+        self.assertNotIn("formula_a5", gex_imports)
+        self.assertNotIn("shadow_a5", gex_imports)
+        self.assertNotIn("gex", a5_imports)
 
 
 if __name__ == "__main__":

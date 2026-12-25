@@ -14,6 +14,7 @@ import math
 import os
 import random
 import sys
+from datetime import date, timedelta
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DEFAULT_LOG = os.path.join(ROOT, "docs", "data", "shadow", "score_log.jsonl")
@@ -21,6 +22,42 @@ TARGET_DAYS = 60
 PERM_N = 5000
 PERM_SEED = 12345
 MIN_DAYS_FOR_P = 5
+A5_SOURCE_FILES = (
+    os.path.join("engine", "formula_a5.py"),
+    os.path.join("engine", "shadow_a5.py"),
+)
+
+
+def current_a5_content_hash():
+    import hashlib
+    h = hashlib.sha256()
+    for rel in A5_SOURCE_FILES:
+        path = os.path.join(ROOT, rel)
+        h.update(rel.encode("utf-8"))
+        h.update(b"\0")
+        try:
+            with open(path, "rb") as f:
+                h.update(f.read())
+        except Exception:
+            h.update(b"missing")
+        h.update(b"\0")
+    return "sha256:" + h.hexdigest()
+
+
+def _closed_holidays(year):
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "engine"))
+        import econ
+        return {h["date"] for h in econ.us_market_holidays(year) if h.get("kind") == "closed"}
+    except Exception:
+        return set()
+
+
+def is_trading_day(d):
+    if d.weekday() >= 5:
+        return False
+    holidays = _closed_holidays(d.year) | _closed_holidays(d.year - 1) | _closed_holidays(d.year + 1)
+    return d not in holidays
 
 
 def load_log(path):
@@ -112,8 +149,57 @@ def sha_check(rows):
     for s in shas:
         if s not in uniq:
             uniq.append(s)
+    current = current_a5_content_hash()
+    not_content_hash = [s for s in uniq if not str(s).startswith("sha256:")]
     changed = len(uniq) > 1
-    return {"shas": uniq, "changed": changed, "first": uniq[0] if uniq else None}
+    matches_current = (not uniq) or (len(uniq) == 1 and uniq[0] == current)
+    return {
+        "shas": uniq,
+        "changed": changed,
+        "first": uniq[0] if uniq else None,
+        "current": current,
+        "not_content_hash": not_content_hash,
+        "matches_current": matches_current,
+    }
+
+
+def days_missed(rows):
+    """Expected trading days from first to latest snapshot, minus logged/scored days.
+
+    Weekends and NYSE full-close holidays are excluded. The 60-day target stays
+    60 scored days; this counter only reports coverage gaps.
+    """
+    snap_dates = []
+    logged = set()
+    for rec in rows:
+        if rec.get("type") == "snapshot" and rec.get("date"):
+            snap_dates.append(rec["date"])
+            if rec.get("run_type") == "5pm":
+                try:
+                    d = date.fromisoformat(rec["date"])
+                except Exception:
+                    continue
+                if is_trading_day(d):
+                    logged.add(rec["date"])
+        if rec.get("type") == "score" and rec.get("counts_toward_60") and rec.get("snapshot_date"):
+            logged.add(rec["snapshot_date"])
+    if not snap_dates:
+        return {"days_missed": 0, "expected_trading_days": 0, "logged_trading_days": 0, "missed_dates": []}
+    first = date.fromisoformat(min(snap_dates))
+    last = date.fromisoformat(max(snap_dates))
+    expected = []
+    d = first
+    while d <= last:
+        if is_trading_day(d):
+            expected.append(d.isoformat())
+        d += timedelta(days=1)
+    missed = [x for x in expected if x not in logged]
+    return {
+        "days_missed": len(missed),
+        "expected_trading_days": len(expected),
+        "logged_trading_days": len([x for x in expected if x in logged]),
+        "missed_dates": missed,
+    }
 
 
 def fmt_pct(rate):
@@ -138,18 +224,25 @@ def build_report(rows):
     if len(scores) >= MIN_DAYS_FOR_P:
         p25 = paired_signflip_pvalue(live25["per_day"], a525["per_day"])
     sha = sha_check(rows)
+    missed = days_missed(rows)
     gap25 = None if live25["rate"] is None or a525["rate"] is None else a525["rate"] - live25["rate"]
     gap10 = None if live10["rate"] is None or a510["rate"] is None else a510["rate"] - live10["rate"]
     passed = None
     if len(scores) >= TARGET_DAYS and p25 is not None and gap25 is not None and gap10 is not None:
         passed = bool(gap25 > 0 and p25 < 0.05 and gap10 > 0)
+    live25_fd = pooled(scores, "live_25_full_day")
+    a525_fd = pooled(scores, "a5_25_full_day")
     return {
         "days_scored": len(scores),
         "target_days": TARGET_DAYS,
+        "days_missed": missed["days_missed"],
+        "missed": missed,
         "live_25": live25,
         "a5_25": a525,
         "live_10": live10,
         "a5_10": a510,
+        "live_25_full_day": live25_fd,
+        "a5_25_full_day": a525_fd,
         "gap_25": gap25,
         "gap_10": gap10,
         "p_signflip_25": p25,
@@ -157,13 +250,16 @@ def build_report(rows):
         "passed": passed,
         "skips": sum(1 for r in rows if r.get("type") == "skip"),
         "snapshots": sum(1 for r in rows if r.get("type") == "snapshot"),
+        "scoring_window": "cash_0930_1600_et",
     }
 
 
 def print_report(rep):
     print("Formula A5 shadow test — running report")
     print(f"Days scored: {rep['days_scored']} / {rep['target_days']}")
+    print(f"Days missed: {rep['days_missed']}   (expected trading days minus logged/scored 5pm days)")
     print(f"Snapshots logged: {rep['snapshots']}   skipped (holiday/roll/weekend): {rep['skips']}")
+    print("Primary scoring window: 9:30-16:00 ET cash session")
     print()
     print(f"{'Score':<16}{'Live':>10}{'A5':>10}{'Gap A5-Live':>14}{'Live n':>10}{'A5 n':>8}")
     print(
@@ -176,18 +272,29 @@ def print_report(rep):
         f"{fmt_gap(rep['a5_10']['rate'], rep['live_10']['rate']):>14}"
         f"{rep['live_10']['n']:>10}{rep['a5_10']['n']:>8}"
     )
+    if rep["a5_25_full_day"]["n"]:
+        print(
+            f"{'Full-day 25-pt':<16}{fmt_pct(rep['live_25_full_day']['rate']):>10}{fmt_pct(rep['a5_25_full_day']['rate']):>10}"
+            f"{fmt_gap(rep['a5_25_full_day']['rate'], rep['live_25_full_day']['rate']):>14}"
+            f"{rep['live_25_full_day']['n']:>10}{rep['a5_25_full_day']['n']:>8}"
+        )
+        print("Full-day rates are a sanity check only and are not part of the pass rule.")
     print()
     if rep["p_signflip_25"] is None:
         print(f"Paired day sign-flip p-value (25-pt): n/a (need at least {MIN_DAYS_FOR_P} scored days)")
     else:
         print(f"Paired day sign-flip p-value (25-pt): {rep['p_signflip_25']:.4f}")
     sha = rep["sha"]
+    if sha["not_content_hash"]:
+        print("FORMULA HASH IS NOT A CONTENT SHA-256:", ", ".join(sha["not_content_hash"]))
     if sha["changed"]:
         print("FORMULA SHA CHANGED MID-TEST:", ", ".join(sha["shas"]))
     elif sha["first"]:
-        print("A5 formula commit SHA:", sha["first"], "(unchanged)")
+        extra = "matches current files" if sha["matches_current"] else "does not match current files"
+        print("A5 formula content hash:", sha["first"], f"(unchanged, {extra})")
     else:
-        print("A5 formula commit SHA: n/a")
+        print("A5 formula content hash: n/a")
+        print("Current A5 content hash:", sha["current"])
     print()
     if rep["days_scored"] < TARGET_DAYS:
         print("Pass rule is evaluated only after 60 scored trading days. No mid-test decision.")
@@ -207,7 +314,7 @@ def main(argv=None):
     rep = build_report(rows)
     if args.json:
         slim = dict(rep)
-        for k in ("live_25", "a5_25", "live_10", "a5_10"):
+        for k in ("live_25", "a5_25", "live_10", "a5_10", "live_25_full_day", "a5_25_full_day"):
             slim[k] = {kk: vv for kk, vv in rep[k].items() if kk != "per_day"}
         json.dump(slim, sys.stdout, indent=1)
         sys.stdout.write("\n")

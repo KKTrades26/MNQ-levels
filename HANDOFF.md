@@ -60,6 +60,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-25 — Grok Bot (A5 shadow test review fixes)
+- Changed: Replaced the A5 git SHA with a SHA-256 content hash so shallow GitHub Actions clones cannot false-flag a mid-test formula change. Cash-session 9:30–16:00 ET stays the pass-rule window; full-day OHLC is logged beside it. Documented that the first 5pm snapshot counts. Report now prints `days_missed`. Snapshots store `contract_count` and `iv_filtered_count`. Added an import-isolation test so `gex.py` and `formula_a5.py` stay decoupled.
+- Files: `engine/shadow_a5.py`, `scripts/shadow_report.py`, `docs/data/shadow/README.md`, `tests/test_shadow_a5.py`, `HANDOFF.md`
+- Still open: Claude re-reviews PR #7. Live formula stays unchanged unless the 60-day test passes and Keyaan approves.
+
 ### 2026-12-25 — Grok Bot (A5 60-day shadow test)
 - Changed: Added an isolated Formula A5 shadow test at the end of the levels job. Live `docs/data/levels.json` is unchanged if the shadow code fails. Snapshots and scores write only under `docs/data/shadow/`. No site pages read those files. Scoring uses the MNQ 1-minute bars the levels job already fetches. Pass rule is locked in `docs/data/shadow/README.md`. On-demand report: `python3 scripts/shadow_report.py`.
 - Files: `engine/formula_a5.py`, `engine/shadow_a5.py`, `engine/update_levels.py`, `scripts/shadow_report.py`, `docs/data/shadow/README.md`, `tests/test_shadow_a5.py`, `HANDOFF.md`
