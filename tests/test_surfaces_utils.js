@@ -2,6 +2,7 @@ const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const { execFileSync } = require("child_process");
 
 const src = fs.readFileSync(path.join(__dirname, "..", "docs", "surfaces-utils.js"), "utf8");
 const ctx = { console, Math };
@@ -10,6 +11,23 @@ ctx.window = ctx;
 vm.createContext(ctx);
 vm.runInContext(src, ctx);
 const U = ctx.MNQSurfaces;
+
+const liveSrc = fs.readFileSync(path.join(__dirname, "..", "docs", "livebar.js"), "utf8");
+const liveCtx = {
+  console,
+  Math,
+  Date,
+  Promise,
+  AbortController,
+  setTimeout,
+  clearTimeout,
+  fetch: function () { return Promise.reject(new Error("no fetch")); },
+};
+liveCtx.global = liveCtx;
+liveCtx.window = liveCtx;
+vm.createContext(liveCtx);
+vm.runInContext(liveSrc, liveCtx);
+const Live = liveCtx.MNQLivePrice;
 
 const levels = {
   ratio: 41.5,
@@ -119,4 +137,140 @@ assert.ok(ov.priceAt != null);
 assert.ok(ov.flipAt != null);
 assert.ok(ov.emLo != null && ov.emHi != null);
 
-console.log("surfaces-utils tests passed");
+function pyJson(code) {
+  const out = execFileSync("python3", ["-c", code], {
+    cwd: path.join(__dirname, ".."),
+    encoding: "utf8",
+  });
+  return JSON.parse(out);
+}
+
+const py = pyJson(`
+import json, sys
+sys.path.insert(0, "engine")
+import gex
+S, K, T, iv = 670.0, 675.0, 7/365.0, 0.18
+call = {"call": True, "strike": K, "T": T, "iv": iv, "oi": 250.0}
+put = {"call": False, "strike": K, "T": T, "iv": iv, "oi": 180.0}
+print(json.dumps({
+  "gamma": gex.gamma(S, K, T, iv),
+  "call_gex": gex.gex_of(call, S),
+  "put_gex": gex.gex_of(put, S),
+  "rate": gex.RATE,
+}))
+`);
+
+const jsGamma = U.bsGamma(670, 675, 7 / 365, 0.18, py.rate);
+assert.ok(Math.abs(jsGamma - py.gamma) < 1e-10, "JS gamma " + jsGamma + " vs py " + py.gamma);
+const jsCall = U.contractGex({ strike: 675, T: 7 / 365, iv: 0.18, oi: 250, call: true }, 670, py.rate);
+const jsPut = U.contractGex({ strike: 675, T: 7 / 365, iv: 0.18, oi: 180, call: false }, 670, py.rate);
+assert.ok(Math.abs(jsCall - py.call_gex) / Math.max(1, Math.abs(py.call_gex)) < 1e-9);
+assert.ok(Math.abs(jsPut - py.put_gex) / Math.max(1, Math.abs(py.put_gex)) < 1e-9);
+assert.ok(jsCall > 0);
+assert.ok(jsPut < 0);
+
+const compact = {
+  ratio: 41.5,
+  r: 0.04,
+  qqq_spot: 670,
+  expiry_buckets: ["1d", "1w"],
+  contracts: [
+    [670, 1 / 365, 0.16, 400, 1, 0],
+    [670, 1 / 365, 0.17, 900, 0, 0],
+    [680, 7 / 365, 0.18, 300, 1, 1],
+    [660, 7 / 365, 0.19, 350, 0, 1],
+    [690, 7 / 365, 0.20, 200, 1, 1],
+    [650, 7 / 365, 0.21, 220, 0, 1],
+  ],
+};
+const pyNet = pyJson(`
+import json, sys
+sys.path.insert(0, "engine")
+import gex
+rows = [
+  {"call": True, "strike": 670.0, "T": 1/365.0, "iv": 0.16, "oi": 400.0},
+  {"call": False, "strike": 670.0, "T": 1/365.0, "iv": 0.17, "oi": 900.0},
+  {"call": True, "strike": 680.0, "T": 7/365.0, "iv": 0.18, "oi": 300.0},
+  {"call": False, "strike": 660.0, "T": 7/365.0, "iv": 0.19, "oi": 350.0},
+  {"call": True, "strike": 690.0, "T": 7/365.0, "iv": 0.20, "oi": 200.0},
+  {"call": False, "strike": 650.0, "T": 7/365.0, "iv": 0.21, "oi": 220.0},
+]
+print(json.dumps({"net": sum(gex.gex_of(o, 670.0) for o in rows), "flip_spot": 670.0}))
+`);
+const jsNet = U.netGex(compact, 670);
+assert.ok(Math.abs(jsNet - pyNet.net) / Math.max(1, Math.abs(pyNet.net)) < 1e-8, "net GEX mismatch");
+
+const live = U.recomputeLive(compact, levels, 28277);
+assert.ok(live);
+assert.ok(live.landscape);
+assert.ok(live.hedge.length);
+assert.ok(U.chainReady(compact));
+assert.ok(!U.chainReady(null));
+const liveScen = U.scenario(levels, 28300, compact);
+assert.ok(liveScen.live);
+assert.ok(liveScen.note.indexOf("IV & OI") > -1);
+const ovLive = U.overlaySpec(levels, 28350, [650, 680, 710], 668.2);
+assert.ok(ovLive.priceAt != null);
+assert.ok(ovLive.flipAt != null);
+
+function jsonResponse(body, ok) {
+  return Promise.resolve({
+    ok: ok !== false,
+    json: function () { return Promise.resolve(body); },
+  });
+}
+
+async function runPollerTests() {
+  const now = Date.now();
+  const fresh = Live.parseMotiveQuote({ price: 28111.25, ts: now / 1000 }, now);
+  assert.ok(fresh);
+  assert.strictEqual(fresh.source, "motivewave");
+  assert.strictEqual(Live.parseMotiveQuote({ price: 28111.25, ts: now / 1000 - 400 }, now), null);
+  assert.strictEqual(Live.parseMotiveQuote({ price: -1, ts: now / 1000 }, now), null);
+
+  const motiveFetch = function (url) {
+    if (String(url).indexOf("127.0.0.1:8765/price") > -1) {
+      return jsonResponse({ price: 28150.5, ts: Date.now() / 1000 });
+    }
+    return jsonResponse({ "MNQ=F": { price: 28000, prev: 27900, time: Date.now() / 1000, delayed: true } });
+  };
+  const prefer = await Live.resolveLivePrice(motiveFetch, Date.now(), true);
+  assert.strictEqual(prefer.source, "motivewave");
+  assert.strictEqual(prefer.price, 28150.5);
+
+  const staleFetch = function (url) {
+    if (String(url).indexOf("127.0.0.1:8765/price") > -1) {
+      return jsonResponse({ price: 28150.5, ts: Date.now() / 1000 - 600 });
+    }
+    return jsonResponse({ "MNQ=F": { price: 28010, prev: 27900, time: Date.now() / 1000 - 700, delayed: true } });
+  };
+  const stale = await Live.resolveLivePrice(staleFetch, Date.now(), true);
+  assert.strictEqual(stale.source, "yahoo");
+  assert.strictEqual(stale.price, 28010);
+
+  const downFetch = function (url) {
+    if (String(url).indexOf("127.0.0.1:8765/price") > -1) {
+      return Promise.reject(new Error("ECONNREFUSED"));
+    }
+    return jsonResponse({ "MNQ=F": { price: 28020, prev: 27910, time: Date.now() / 1000 - 700, delayed: true } });
+  };
+  const down = await Live.resolveLivePrice(downFetch, Date.now(), true);
+  assert.strictEqual(down.source, "yahoo");
+  assert.strictEqual(down.price, 28020);
+
+  const html = fs.readFileSync(path.join(__dirname, "..", "docs", "surfaces.html"), "utf8");
+  assert.ok(html.indexOf("Live price re-prices today's options chain in real time (IV &amp; OI from last snapshot).") > -1);
+  assert.ok(html.indexOf("Reset to Live") > -1);
+  assert.ok(html.indexOf("chain_compact.json") > -1);
+  const livebar = fs.readFileSync(path.join(__dirname, "..", "docs", "livebar.js"), "utf8");
+  assert.ok(livebar.indexOf("127.0.0.1:8765/price") > -1);
+  assert.ok(livebar.indexOf("LIVE · MotiveWave") > -1);
+  assert.ok(livebar.indexOf("Yahoo (~10m delay)") > -1);
+}
+
+runPollerTests().then(function () {
+  console.log("surfaces-utils tests passed");
+}).catch(function (err) {
+  console.error(err);
+  process.exit(1);
+});

@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import gex
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "levels.json")
+COMPACT_OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "chain_compact.json")
 LAST_MNQ_BARS = None
 
 
@@ -183,6 +184,83 @@ def _top_gex(by_strike, n=5):
     return out
 
 
+def _bucket_index(days, present):
+    d = max(int(days), 0)
+    for i, (_name, lo, hi, _hit) in enumerate(present):
+        if lo <= d <= hi:
+            return i
+    return None
+
+
+def compact_contracts(spot, opts):
+    """Keep only contracts the browser needs to reprice live BS gamma.
+
+    Filtering matches engine/gex.py: drop zero/negative OI, IV outside
+    (IV_MIN, IV_MAX), and placeholder 25% 0DTE rows.
+    """
+    present, _omitted = gex.heatmap_buckets(opts)
+    zdte = [o for o in opts if int(o.get("days", -1)) == 0]
+    skip_zdte = bool(zdte) and gex.iv_group_is_placeholder(zdte, spot=spot)
+    rows = []
+    for o in opts:
+        days = int(o.get("days", 0) or 0)
+        if skip_zdte and days == 0:
+            continue
+        oi = gex.finite_number(o.get("oi")) or 0.0
+        if not (oi > 0):
+            continue
+        iv = gex.finite_number(o.get("iv"))
+        if iv is None or not (gex.IV_MIN < iv < gex.IV_MAX):
+            continue
+        if days == 0 and gex.is_yahoo_placeholder_iv(iv):
+            continue
+        strike = gex.finite_price(o.get("strike"))
+        T = gex.finite_number(o.get("T"))
+        if strike is None or T is None or T <= 0:
+            continue
+        idx = _bucket_index(days, present)
+        if idx is None:
+            continue
+        rows.append([
+            round(strike, 4),
+            float(f"{T:.8g}"),
+            float(f"{iv:.6g}"),
+            int(round(oi)),
+            1 if o.get("call") else 0,
+            idx,
+        ])
+    return present, rows
+
+
+def build_chain_compact(spot, opts, mnq, now=None):
+    """Compact chain for in-browser live Black-Scholes Gamma / Gamma Flip."""
+    from datetime import timezone
+    now = now or et_now()
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=gex.ET)
+    present, contracts = compact_contracts(spot, opts)
+    ratio = mnq / spot
+    return {
+        "updated_et": now.strftime("%Y-%m-%d %H:%M"),
+        "updated_utc": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "qqq_spot": round(float(spot), 4),
+        "mnq_spot": round(float(mnq), 2),
+        "ratio": round(float(ratio), 6),
+        "r": gex.RATE,
+        "expiry_buckets": [b[0] for b in present],
+        "contracts": contracts,
+    }
+
+
+def write_chain_compact(spot, opts, mnq, path=None):
+    path = path or COMPACT_OUT
+    payload = build_chain_compact(spot, opts, mnq)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(payload, f, separators=(",", ":"))
+    return payload
+
+
 def keep_previous(reason):
     print(reason, "- keeping the previous levels.json. The next run will retry.")
     return
@@ -234,6 +312,11 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(data, f, indent=1)
+    try:
+        compact = write_chain_compact(spot, opts, mnq)
+        print("Wrote", os.path.abspath(COMPACT_OUT), "contracts", len(compact["contracts"]))
+    except Exception as e:
+        print("Compact chain skipped:", e)
     # keep a daily history for the Scorecard
     hist_path = os.path.join(os.path.dirname(OUT), "history.json")
     try:
