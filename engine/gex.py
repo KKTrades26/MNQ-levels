@@ -32,6 +32,9 @@ MIN_T_SECONDS = 60     # keep Black-Scholes defined in the last minute
 IV_MIN = 0.01          # 1% floor: 0DTE ATM IV is often below the old 5% cut
 IV_MAX = 3.0
 SECONDS_PER_YEAR = 365.0 * 24.0 * 3600.0
+# Yahoo often prints impliedVolatility=0.25 when it has no real quote.
+YAHOO_PLACEHOLDER_IV = 0.25
+YAHOO_PLACEHOLDER_TOL = 0.0015
 
 
 class SpotUnavailable(Exception):
@@ -358,12 +361,28 @@ def implied_vol(price, S, K, T, call=True):
     return None
 
 
+def is_yahoo_placeholder_iv(raw):
+    """True when Yahoo stuffed the default 25% IV instead of a real quote."""
+    iv = finite_number(raw)
+    if iv is None:
+        return False
+    # Chains store IV as a fraction (0.25). Surface JSON stores percent (25.0).
+    if abs(iv - YAHOO_PLACEHOLDER_IV) <= YAHOO_PLACEHOLDER_TOL:
+        return True
+    if abs(iv - 25.0) <= 0.05:
+        return True
+    return False
+
+
 def _usable_yahoo_iv(raw):
     iv = finite_number(raw)
     if iv is None:
         return None
     # Yahoo placeholder / missing IV is ~0 or a tiny number, not a real quote.
     if iv <= 0.001:
+        return None
+    # Default 25% is not a quote. Leave it missing so mid / peer / ATM can fill.
+    if is_yahoo_placeholder_iv(iv):
         return None
     if IV_MIN < iv < IV_MAX:
         return iv
@@ -616,9 +635,26 @@ def parse(raw, now=None):
     return spot, out
 
 
+def bs_terms(S, K, T, iv):
+    """Black-Scholes d1, d2, and gamma. Returns None if inputs cannot support the formula."""
+    if T is None or iv is None or S is None or K is None:
+        return None
+    if T <= 0 or iv <= 0 or S <= 0 or K <= 0:
+        return None
+    sq = iv * math.sqrt(T)
+    d1 = (math.log(S / K) + (RATE + 0.5 * iv * iv) * T) / sq
+    d2 = d1 - sq
+    phi = math.exp(-0.5 * d1 * d1) / math.sqrt(2.0 * math.pi)
+    gamma_v = phi / (S * iv * math.sqrt(T))
+    return {"d1": d1, "d2": d2, "gamma": gamma_v, "phi": phi}
+
+
 def gamma(S, K, T, iv):
-    d1 = (math.log(S / K) + (RATE + 0.5 * iv * iv) * T) / (iv * math.sqrt(T))
-    return math.exp(-0.5 * d1 * d1) / math.sqrt(2 * math.pi) / (S * iv * math.sqrt(T))
+    terms = bs_terms(S, K, T, iv)
+    if terms is None:
+        d1 = (math.log(S / K) + (RATE + 0.5 * iv * iv) * T) / (iv * math.sqrt(T))
+        return math.exp(-0.5 * d1 * d1) / math.sqrt(2 * math.pi) / (S * iv * math.sqrt(T))
+    return terms["gamma"]
 
 
 def gex_of(o, S):
@@ -637,6 +673,200 @@ def greeks(S, K, T, iv):
     vanna = -phi * d2 / iv
     charm = -phi * (2 * RATE * T - d2 * iv * sq) / (2 * T * iv * sq) / 365.0
     return vanna, charm
+
+
+def charm_vanna_of(o, S):
+    """Dealer charm and vanna notionals. Same sign convention as GEX: calls +, puts -."""
+    van, ch = greeks(S, o["strike"], o["T"], o["iv"])
+    sign = 1.0 if o["call"] else -1.0
+    charm = sign * ch * o["oi"] * CONTRACT * S
+    vanna = sign * van * o["oi"] * CONTRACT * S * 0.01
+    return charm, vanna
+
+
+HEAT_BUCKETS = (
+    ("0d", 0, 0),
+    ("1d", 1, 1),
+    ("2d", 2, 2),
+    ("3d", 3, 3),
+    ("1w", 4, 7),
+    ("2w", 8, 14),
+    ("1m", 15, 45),
+)
+
+GREEK_BUCKETS = (
+    ("0DTE", 0, 0),
+    ("1-7D", 1, 7),
+    ("8-14D", 8, 14),
+    ("15-45D", 15, 45),
+)
+
+
+def listed_days(opts):
+    return sorted({max(int(o.get("days", 0)), 0) for o in opts})
+
+
+def heatmap_buckets(opts):
+    """Calendar buckets, with a holiday-week fold so a Friday weekly shifted
+    onto day 15/16 still lands in 2w when 8-14 has no listed expiry.
+
+    Empty buckets (weekend, holiday, expired 0DTE) are dropped so the heatmap
+    only shows expiries that actually exist in this snapshot.
+    """
+    days = set(listed_days(opts))
+    buckets = list(HEAT_BUCKETS)
+    two_week_empty = not any(8 <= d <= 14 for d in days)
+    shifted_weekly = any(d in (15, 16) for d in days)
+    if two_week_empty and shifted_weekly:
+        buckets = [
+            ("0d", 0, 0),
+            ("1d", 1, 1),
+            ("2d", 2, 2),
+            ("3d", 3, 3),
+            ("1w", 4, 7),
+            ("2w", 8, 16),
+            ("1m", 17, 45),
+        ]
+    present = []
+    omitted = []
+    for name, lo, hi in buckets:
+        hit = sorted(d for d in days if lo <= d <= hi)
+        if hit:
+            present.append((name, lo, hi, hit))
+        else:
+            omitted.append({"bucket": name, "lo": lo, "hi": hi})
+    if not present:
+        present = [(name, lo, hi, []) for name, lo, hi in buckets]
+    return present, omitted
+
+
+def iv_group_is_placeholder(grp, spot=None):
+    """True when an expiry's IV row is a flat Yahoo 25% stub, not a smile."""
+    if not grp:
+        return True
+    ivs = [o["iv"] for o in grp if finite_number(o.get("iv")) is not None]
+    if len(ivs) < 3:
+        return True
+    share25 = sum(1 for v in ivs if is_yahoo_placeholder_iv(v)) / len(ivs)
+    mean = sum(ivs) / len(ivs)
+    std = math.sqrt(sum((x - mean) ** 2 for x in ivs) / len(ivs))
+    if share25 >= 0.80 and std < 0.012:
+        return True
+    days = grp[0].get("days", 0)
+    if days == 0 and share25 >= 0.30:
+        atm = None
+        if spot is not None:
+            ks = [o["strike"] for o in grp]
+            k0 = min(ks, key=lambda x: abs(x - spot))
+            atm_ivs = [o["iv"] for o in grp if o["strike"] == k0]
+            if atm_ivs:
+                atm = sum(atm_ivs) / len(atm_ivs)
+        if atm is None or abs(atm - YAHOO_PLACEHOLDER_IV) > 0.03:
+            return True
+        if std < 0.008:
+            return True
+    return False
+
+
+def zero_dte_status(opts, spot=None, now=None):
+    """Describe whether 0DTE is live, closed, missing, or a placeholder IV row."""
+    now = now_et(now)
+    grp = [o for o in opts if int(o.get("days", -1)) == 0]
+    after_close = now.hour > OPTION_CLOSE_HOUR or (
+        now.hour == OPTION_CLOSE_HOUR and now.minute >= OPTION_CLOSE_MINUTE
+    )
+    weekend = now.weekday() >= 5
+    if grp:
+        if iv_group_is_placeholder(grp, spot=spot):
+            return {
+                "status": "placeholder",
+                "note": "0DTE implied volatility was a flat 25% placeholder, so that row is omitted from the volatility surface.",
+            }
+        return {"status": "live", "note": "0DTE options are in this snapshot."}
+    if after_close or weekend:
+        return {
+            "status": "closed",
+            "note": "0DTE is omitted because today's options have already expired or the cash market is closed.",
+        }
+    return {
+        "status": "missing",
+        "note": "0DTE is omitted because no same-day QQQ expiry is listed (weekend or holiday).",
+    }
+
+
+def greek_buckets(opts):
+    """Same holiday-week fold as the heatmap so a shifted Friday weekly is not blank."""
+    days = set(listed_days(opts))
+    buckets = list(GREEK_BUCKETS)
+    if not any(8 <= d <= 14 for d in days) and any(d in (15, 16) for d in days):
+        buckets = (
+            ("0DTE", 0, 0),
+            ("1-7D", 1, 7),
+            ("8-14D", 8, 16),
+            ("15-45D", 17, 45),
+        )
+    return buckets
+
+
+def greek_matrix(spot, opts):
+    """Net GEX / Charm / Vanna by expiry bucket. Charm and Vanna stay experimental."""
+    rows = []
+    for name, lo, hi in greek_buckets(opts):
+        gex_v = charm_v = vanna_v = 0.0
+        n = 0
+        days_hit = set()
+        for o in opts:
+            d = max(int(o.get("days", 0)), 0)
+            if lo <= d <= hi:
+                gex_v += gex_of(o, spot)
+                ch, van = charm_vanna_of(o, spot)
+                charm_v += ch
+                vanna_v += van
+                n += 1
+                days_hit.add(d)
+        rows.append({
+            "bucket": name,
+            "gex": round(gex_v / 1e6, 2),
+            "charm": round(charm_v / 1e6, 2),
+            "vanna": round(vanna_v / 1e6, 2),
+            "contracts": n,
+            "days": sorted(days_hit),
+            "experimental": ["charm", "vanna"],
+        })
+    return rows
+
+
+def atm_bs_sample(spot, opts):
+    """ATM Black-Scholes inputs from the nearest listed expiry with usable IV."""
+    if not opts:
+        return None
+    usable = [o for o in opts if not is_yahoo_placeholder_iv(o.get("iv"))]
+    pool = usable or list(opts)
+    days = min(o["days"] for o in pool)
+    near = [o for o in pool if o["days"] == days]
+    k0 = min({o["strike"] for o in near}, key=lambda x: abs(x - spot))
+    at = [o for o in near if o["strike"] == k0]
+    iv = sum(o["iv"] for o in at) / len(at)
+    T = at[0]["T"]
+    terms = bs_terms(spot, k0, T, iv)
+    if terms is None:
+        return None
+    call_oi = sum(o["oi"] for o in at if o["call"])
+    put_oi = sum(o["oi"] for o in at if not o["call"])
+    return {
+        "S": round(spot, 4),
+        "K": k0,
+        "T": T,
+        "sigma": iv,
+        "d1": terms["d1"],
+        "d2": terms["d2"],
+        "gamma": terms["gamma"],
+        "oi": call_oi + put_oi,
+        "call_oi": call_oi,
+        "put_oi": put_oi,
+        "days": days,
+        "rate": RATE,
+    }
 
 
 def pick_walls(scores, biggest_first=True):
