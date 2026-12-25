@@ -60,6 +60,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-25 — Grok Bot (3D views v2, heatmap buckets, per-expiry Greeks)
+- Changed: Upgraded `docs/surfaces.html` with a one-line Right now summary, You-are-here pin, Gamma Flip line, and expected-move zone on both 3D surfaces (still drag/zoom, never auto-rotating). Added dealer hedging heat strip, clickable strike table, price scenario slider, skew/term charts, data-health badge, Black-Scholes/GEX readout, Top 5 GEX strikes, and Dealer Greek Matrix. Engine now writes `greek_matrix`, `bs_atm`, `top_gex`, and `zero_dte`. Heatmap empty columns were calendar gaps (Christmas, weekend, New Year) plus a 2w/1m holiday spill: Jan 8 was 15 days from Dec 24, so 2w was blank. Empty buckets are omitted and a holiday-shifted weekly on day 15/16 folds into 2w. Yahoo 25% IV stubs are treated as missing; flat 0DTE 25% rows are left off the volatility surface with a closed/omitted note.
+- Files: `docs/surfaces.html`, `docs/surfaces-utils.js`, `docs/index.html`, `docs/style.css`, `docs/sw.js`, `docs/data/levels.json`, `engine/gex.py`, `engine/update_levels.py`, `tests/test_surfaces_engine.py`, `tests/test_surfaces_utils.js`, `HANDOFF.md`
+- Still open: Next scheduled levels job will rewrite `docs/data/levels.json`. Localhost cannot call the live quote worker because of CORS; GitHub Pages still can.
+
 ### 2026-12-24 — Grok Bot (GEX Formula A5 backtest for Claude)
 - Changed: Added `grok/gex-backtest/` with the Formula A5 (QQQ-only) backtest scripts, 7-year report, formula registry, duel results, and a README with the spec, stats, and free data reproduction steps, so Claude can verify and re-run it. Removed the leftover line saying the X feed mockup was not built yet (the X feed is cancelled).
 - Files: `grok/gex-backtest/*`, `HANDOFF.md`
