@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 08:22",
+ "updated_et": "2026-12-25 09:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Opinion: A Capex Slowdown Is \u201cEnough to Send the Stocks Down Another 25%.\u201d Nvidia Holders Need Hyperscalers to Keep Spending",
-     "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-is-enough-to-send-the-stocks-down-another-25-nvidia-holders-need-hyperscalers-to-keep-spending?ref=yahoofinance&tlnk=yf-261225-jc345c79",
-     "source": "TIKR",
+     "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
+     "url": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Fri 7:50 AM ET",
-     "ts": 1798203025.0
+     "published": "Fri 8:52 AM ET",
+     "ts": 1798206738.0
     },
     {
-     "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-     "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/",
-     "source": "Motley Fool",
+     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+     "url": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Fri 7:37 AM ET",
-     "ts": 1798202221.0
+     "published": "Fri 8:18 AM ET",
+     "ts": 1798204716.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+     "url": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 8:49 AM ET",
+     "ts": 1798206571.0
+    },
+    {
      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
      "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Fri 1:31 AM ET",
      "ts": 1798180262.0
-    },
-    {
-     "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-     "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Thu 5:36 PM ET",
-     "ts": 1798151782.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+     "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 9:03 AM ET",
+     "ts": 1798207427.0
+    },
+    {
      "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
      "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 7:36 AM ET",
      "ts": 1798202181.0
-    },
-    {
-     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
-     "source": "International Business Times",
-     "tag": "neutral",
-     "published": "Fri 7:32 AM ET",
-     "ts": 1798201921.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798156081.0
     },
     {
-     "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-     "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
-     "source": "Motley Fool",
+     "title": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money?",
+     "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-vs-spacex-3-57b-order-book-vs-launch-monopoly-which-orbit-bet-punishes-late-money/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Fri 6:03 AM ET",
-     "ts": 1798196581.0
+     "published": "Fri 8:38 AM ET",
+     "ts": 1798205924.0
     }
    ]
   },
