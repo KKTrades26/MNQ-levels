@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-25 12:46",
- "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-24",
+ "updated_et": "2026-12-25 13:24",
+ "weights_source": "Yahoo top-10 list (backup)",
+ "weights_date": "",
  "mnq_price": 28272.5,
  "mnq_source": "quote last",
- "total_pts": 52.2,
+ "total_pts": 44.8,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -12,10 +12,10 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.53,
+   "weight": 8.8,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.1,
+   "pts": 22.4,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -39,41 +39,12 @@
    ]
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft Corp",
-   "weight": 5.2,
-   "price": 466.63,
-   "chg": 1.16,
-   "pts": 17.0,
-   "prev": 461.3,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
-     "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 11:07 AM ET",
-     "ts": 1798214877.0
-    },
-    {
-     "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
-     "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 11:07 AM ET",
-     "ts": 1798214830.0
-    }
-   ]
-  },
-  {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.12,
+   "weight": 6.26,
    "price": 141.83,
    "chg": 0.67,
-   "pts": 9.8,
+   "pts": 11.9,
    "prev": 140.88,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -97,12 +68,41 @@
    ]
   },
   {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp",
+   "weight": 6.16,
+   "price": 466.63,
+   "chg": 1.16,
+   "pts": 20.1,
+   "prev": 461.3,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+     "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 11:07 AM ET",
+     "ts": 1798214877.0
+    },
+    {
+     "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
+     "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 11:07 AM ET",
+     "ts": 1798214830.0
+    }
+   ]
+  },
+  {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.45,
+   "weight": 4.76,
    "price": 274.21,
    "chg": 0.29,
-   "pts": 3.7,
+   "pts": 4.0,
    "prev": 273.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -126,41 +126,99 @@
    ]
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc",
-   "weight": 4.27,
-   "price": 398.38,
-   "chg": -0.4,
-   "pts": -4.9,
-   "prev": 400.0,
+   "ticker": "TSLA",
+   "name": "Tesla Inc",
+   "weight": 3.7,
+   "price": 393.52,
+   "chg": -0.1,
+   "pts": -1.1,
+   "prev": 393.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
-     "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/",
+     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+     "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
      "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 12:29 PM ET",
-     "ts": 1798219758.0
+     "tag": "bullish",
+     "published": "Fri 11:42 AM ET",
+     "ts": 1798216966.0
     },
     {
-     "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-     "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+     "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
+     "url": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 9:07 AM ET",
+     "ts": 1798207653.0
+    }
+   ]
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology Inc",
+   "weight": 3.67,
+   "price": 760.19,
+   "chg": -0.95,
+   "pts": -9.9,
+   "prev": 767.49,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
+     "url": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23",
      "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 11:21 AM ET",
-     "ts": 1798215666.0
+     "published": "Fri 9:37 AM ET",
+     "ts": 1798209434.0
+    },
+    {
+     "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
+     "url": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 9:37 AM ET",
+     "ts": 1798209429.0
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices Inc",
+   "weight": 3.29,
+   "price": 481.1,
+   "chg": -1.27,
+   "pts": -11.8,
+   "prev": 487.27,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+     "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 12:47 PM ET",
+     "ts": 1798220871.0
+    },
+    {
+     "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+     "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 10:57 AM ET",
+     "ts": 1798214258.0
     }
    ]
   },
   {
    "ticker": "META",
-   "name": "Meta Platforms Inc",
-   "weight": 3.66,
+   "name": "Meta Platforms Inc Class A",
+   "weight": 3.21,
    "price": 736.89,
    "chg": 1.0,
-   "pts": 10.3,
+   "pts": 9.1,
    "prev": 729.6,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -180,64 +238,6 @@
      "tag": "neutral",
      "published": "Fri 7:36 AM ET",
      "ts": 1798202181.0
-    }
-   ]
-  },
-  {
-   "ticker": "SPCX",
-   "name": "Space Exploration Technologies Corp",
-   "weight": 3.54,
-   "price": 155.15,
-   "chg": -0.19,
-   "pts": -1.9,
-   "prev": 155.44,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
-     "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 12:17 PM ET",
-     "ts": 1798219063.0
-    },
-    {
-     "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
-     "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 12:05 PM ET",
-     "ts": 1798218318.0
-    }
-   ]
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla Inc",
-   "weight": 3.49,
-   "price": 393.52,
-   "chg": -0.1,
-   "pts": -1.0,
-   "prev": 393.92,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-     "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 12:07 PM ET",
-     "ts": 1798218437.0
-    },
-    {
-     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-     "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
-     "source": "24/7 Wall St.",
-     "tag": "bullish",
-     "published": "Fri 11:42 AM ET",
-     "ts": 1798216966.0
     }
    ]
   }

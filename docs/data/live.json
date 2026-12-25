@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 12:46",
+ "updated_et": "2026-12-25 13:24",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -59,13 +59,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
    "ts": 1798128719.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "ts": 1798092463.0,
    "sentiment": "neutral"
   }
  ],
