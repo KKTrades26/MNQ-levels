@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 11:25",
+ "updated_et": "2026-12-25 12:09",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 11:21 AM ET",
+     "ts": 1798215666.0
+    },
+    {
      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
      "url": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Fri 8:49 AM ET",
      "ts": 1798206571.0
-    },
-    {
-     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Fri 1:31 AM ET",
-     "ts": 1798180262.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
+     "url": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 11:35 AM ET",
+     "ts": 1798216501.0
+    },
+    {
      "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
      "url": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 10:36 AM ET",
      "ts": 1798212997.0
-    },
-    {
-     "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
-     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Fri 10:07 AM ET",
-     "ts": 1798211220.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+     "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+     "source": "24/7 Wall St.",
+     "tag": "bullish",
+     "published": "Fri 11:42 AM ET",
+     "ts": 1798216966.0
+    },
+    {
      "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
      "url": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Fri 9:07 AM ET",
      "ts": 1798207653.0
-    },
-    {
-     "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-     "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 4:55 AM ET",
-     "ts": 1798192506.0
     }
    ]
   }
