@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 15:32",
+ "updated_et": "2026-12-25 16:13",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+     "url": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 3:28 PM ET",
+     "ts": 1798230482.0
+    },
+    {
      "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Fri 3:09 PM ET",
      "ts": 1798229385.0
-    },
-    {
-     "title": "Protecting Yourself From Financial Scams This Holiday Season",
-     "url": "https://www.fool.com/retirement/2026/12/25/protecting-yourself-from-financial-scams-this-holiday-season/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Fri 3:05 PM ET",
-     "ts": 1798229138.0
     }
    ]
   },
