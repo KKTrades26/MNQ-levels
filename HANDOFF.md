@@ -60,6 +60,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-25 — Grok Bot (A5 60-day shadow test)
+- Changed: Added an isolated Formula A5 shadow test at the end of the levels job. Live `docs/data/levels.json` is unchanged if the shadow code fails. Snapshots and scores write only under `docs/data/shadow/`. No site pages read those files. Scoring uses the MNQ 1-minute bars the levels job already fetches. Pass rule is locked in `docs/data/shadow/README.md`. On-demand report: `python3 scripts/shadow_report.py`.
+- Files: `engine/formula_a5.py`, `engine/shadow_a5.py`, `engine/update_levels.py`, `scripts/shadow_report.py`, `docs/data/shadow/README.md`, `tests/test_shadow_a5.py`, `HANDOFF.md`
+- Still open: Claude reviews the PR. Live formula stays unchanged unless the 60-day test passes and Keyaan approves.
+
 ### 2026-12-24 — Grok Bot (GEX Formula A5 backtest for Claude)
 - Changed: Added `grok/gex-backtest/` with the Formula A5 (QQQ-only) backtest scripts, 7-year report, formula registry, duel results, and a README with the spec, stats, and free data reproduction steps, so Claude can verify and re-run it. Removed the leftover line saying the X feed mockup was not built yet (the X feed is cancelled).
 - Files: `grok/gex-backtest/*`, `HANDOFF.md`
