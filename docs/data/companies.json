@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 16:13",
+ "updated_et": "2026-12-25 16:52",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+     "url": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
+     "tag": "bullish",
+     "published": "Fri 4:04 PM ET",
+     "ts": 1798232677.0
+    },
+    {
      "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
      "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Fri 12:17 PM ET",
      "ts": 1798219063.0
-    },
-    {
-     "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
-     "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Fri 12:05 PM ET",
-     "ts": 1798218318.0
     }
    ]
   },
