@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 04:24",
+ "updated_et": "2026-12-25 05:14",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+     "url": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 4:12 AM ET",
+     "ts": 1798189937.0
+    },
+    {
      "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
      "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
      "source": "Benzinga",
      "tag": "bearish",
      "published": "Thu 11:42 PM ET",
      "ts": 1798173760.0
-    },
-    {
-     "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Thu 4:45 PM ET",
-     "ts": 1798148703.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
-     "source": "Motley Fool",
+     "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Fri 1:31 AM ET",
-     "ts": 1798180262.0
+     "published": "Fri 4:11 AM ET",
+     "ts": 1798189890.0
     },
     {
-     "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Fri 1:18 AM ET",
-     "ts": 1798179505.0
+     "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/export-curbs-require-action-nvidia-091122771.html",
+     "source": "Simply Wall St.",
+     "tag": "bearish",
+     "published": "Fri 4:11 AM ET",
+     "ts": 1798189882.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798133860.0
     },
     {
-     "title": "Bull of the Day: Marvell Technology (MRVL)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
-     "source": "Zacks",
+     "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+     "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Fri 3:00 AM ET",
-     "ts": 1798185600.0
+     "published": "Fri 4:30 AM ET",
+     "ts": 1798191002.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798156081.0
     },
     {
-     "title": "3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-tied-digital-resilience-211058382.html",
-     "source": "Simply Wall St.",
+     "title": "\u2018Fair and Non-Discriminatory\u2019: India Defends Satellite Rules as Elon Musk\u2019s SpaceX Awaits Starlink Launch Clearance",
+     "url": "https://finance.yahoo.com/technology/articles/fair-non-discriminatory-india-defends-083730002.html",
+     "source": "Benzinga",
      "tag": "neutral",
-     "published": "Thu 4:10 PM ET",
-     "ts": 1798146658.0
+     "published": "Fri 3:37 AM ET",
+     "ts": 1798187850.0
     }
    ]
   },
