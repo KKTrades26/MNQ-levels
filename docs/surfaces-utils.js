@@ -35,6 +35,214 @@
     return best;
   }
 
+  var BS_RATE = 0.04;
+  var BS_CONTRACT = 100;
+
+  function chainReady(chain) {
+    return !!(chain && chain.contracts && chain.contracts.length && num(chain.ratio) > 0);
+  }
+
+  function chainContracts(chain) {
+    var out = [];
+    ((chain && chain.contracts) || []).forEach(function (c) {
+      if (!c || c.length < 6) return;
+      var strike = num(c[0]), T = num(c[1]), iv = num(c[2]), oi = num(c[3]);
+      if (strike == null || T == null || iv == null || oi == null) return;
+      if (!(strike > 0) || !(T > 0) || !(iv > 0) || !(oi > 0)) return;
+      out.push({
+        strike: strike,
+        T: T,
+        iv: iv,
+        oi: oi,
+        call: !!c[4],
+        bucket: c[5] == null ? 0 : Number(c[5]),
+      });
+    });
+    return out;
+  }
+
+  function bsGamma(S, K, T, iv, r) {
+    r = r == null ? BS_RATE : r;
+    if (!(T > 0) || !(iv > 0) || !(S > 0) || !(K > 0)) return 0;
+    var sq = iv * Math.sqrt(T);
+    var d1 = (Math.log(S / K) + (r + 0.5 * iv * iv) * T) / sq;
+    var phi = Math.exp(-0.5 * d1 * d1) / Math.sqrt(2 * Math.PI);
+    return phi / (S * iv * Math.sqrt(T));
+  }
+
+  function contractGex(c, S, r) {
+    var g = bsGamma(S, c.strike, c.T, c.iv, r) * c.oi * BS_CONTRACT * S * S * 0.01;
+    return c.call ? g : -g;
+  }
+
+  function netGex(chain, S) {
+    var rows = chainContracts(chain);
+    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
+    var sum = 0;
+    for (var i = 0; i < rows.length; i++) sum += contractGex(rows[i], S, r);
+    return sum;
+  }
+
+  function gammaFlip(chain, spot) {
+    var px = num(spot);
+    if (!chainReady(chain) || px == null) return null;
+    var pts = [];
+    var steps = 80;
+    for (var i = 0; i <= steps; i++) {
+      var S = px * (0.92 + 0.16 * i / steps);
+      pts.push([S, netGex(chain, S)]);
+    }
+    var flip = null, best = null;
+    for (var j = 0; j < pts.length - 1; j++) {
+      var s1 = pts[j][0], g1 = pts[j][1], s2 = pts[j + 1][0], g2 = pts[j + 1][1];
+      if (g1 === 0 || (g1 < 0) !== (g2 < 0)) {
+        var x = g1 === g2 ? s1 : s1 + (s2 - s1) * (0 - g1) / (g2 - g1);
+        var dist = Math.abs(x - px);
+        if (best == null || dist < best) {
+          best = dist;
+          flip = x;
+        }
+      }
+    }
+    return flip;
+  }
+
+  function liveHeatmap(chain, levels, spotQ) {
+    var H = levels && levels.heatmap;
+    var buckets = (chain && chain.expiry_buckets && chain.expiry_buckets.length)
+      ? chain.expiry_buckets.slice()
+      : ((H && H.expiries) || []).slice();
+    var rowsSrc = (H && H.rows) || [];
+    var contracts = chainContracts(chain);
+    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
+    var ratio = (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
+    var rows = rowsSrc.map(function (row) {
+      var k = row.strike;
+      var values = buckets.map(function (_name, j) {
+        var v = 0;
+        for (var i = 0; i < contracts.length; i++) {
+          var c = contracts[i];
+          if (c.bucket !== j) continue;
+          if (c.strike >= k - 2.5 && c.strike < k + 2.5) v += contractGex(c, spotQ, r);
+        }
+        return Math.round(v / 1e6 * 10) / 10;
+      });
+      return {
+        strike: k,
+        mnq: row.mnq != null ? row.mnq : Math.round(k * ratio * 100) / 100,
+        values: values,
+      };
+    });
+    return {
+      expiries: buckets,
+      rows: rows,
+      listed_days: H && H.listed_days,
+      omitted: H && H.omitted,
+    };
+  }
+
+  function liveStrikeRows(chain, levels, priceMnq) {
+    var ratio = (chain && num(chain.ratio)) || (levels && num(levels.ratio)) || 1;
+    var px = num(priceMnq);
+    var spotQ = px != null ? px / ratio : (chain && chain.qqq_spot);
+    var contracts = chainContracts(chain);
+    var r = chain && chain.r != null ? Number(chain.r) : BS_RATE;
+    var by = {};
+    contracts.forEach(function (c) {
+      var slot = by[c.strike] || (by[c.strike] = { call: 0, put: 0 });
+      var g = contractGex(c, spotQ, r);
+      if (c.call) slot.call += g;
+      else slot.put += g;
+    });
+    var near = Object.keys(by).map(Number).filter(function (k) {
+      return spotQ != null && Math.abs(k - spotQ) <= 0.06 * spotQ;
+    }).sort(function (a, b) { return a - b; });
+    return near.map(function (k) {
+      var call = Math.round(by[k].call / 1e6 * 10) / 10;
+      var put = Math.round(by[k].put / 1e6 * 10) / 10;
+      var mnq = Math.round(k * ratio * 100) / 100;
+      return {
+        strike: k,
+        mnq: mnq,
+        call: call,
+        put: put,
+        net: Math.round((call + put) * 10) / 10,
+        dist: px != null ? Math.round(mnq - px) : null,
+      };
+    }).sort(function (a, b) { return b.strike - a.strike; });
+  }
+
+  function landscapeFromHeatmap(heatmap) {
+    var H = heatmapForSurface(heatmap);
+    if (!H || !H.rows || !H.rows.length || !H.expiries || !H.expiries.length) return null;
+    var rows = H.rows.slice().reverse();
+    var z = H.expiries.map(function (_e, j) {
+      return rows.map(function (r) {
+        var v = r.values[j] || 0;
+        return (v < 0 ? -1 : 1) * Math.sqrt(Math.abs(v));
+      });
+    });
+    var mn = Infinity, mx = -Infinity;
+    z.forEach(function (r) { r.forEach(function (v) { mn = Math.min(mn, v); mx = Math.max(mx, v); }); });
+    var m = Math.max(Math.abs(mn), Math.abs(mx), 0.01);
+    return {
+      heatmap: H,
+      rows: rows,
+      strikes: rows.map(function (r) { return r.strike; }),
+      z: z,
+      zmin: -m,
+      zmax: m,
+    };
+  }
+
+  function withLiveFlip(d, flipQ, ratio) {
+    if (!d) return d;
+    var copy = {};
+    Object.keys(d).forEach(function (k) { copy[k] = d[k]; });
+    var levels = (d.levels || []).slice();
+    var mnq = flipQ != null && ratio ? Math.round(flipQ * ratio * 100) / 100 : null;
+    var found = false;
+    levels = levels.map(function (l) {
+      if (l && l.name === "G-Flip" && flipQ != null) {
+        found = true;
+        return { name: "G-Flip", qqq: Math.round(flipQ * 100) / 100, mnq: mnq };
+      }
+      return l;
+    });
+    if (!found && flipQ != null) levels.push({ name: "G-Flip", qqq: Math.round(flipQ * 100) / 100, mnq: mnq });
+    copy.levels = levels;
+    return copy;
+  }
+
+  function recomputeLive(chain, levels, priceMnq) {
+    if (!chainReady(chain) || !levels) return null;
+    var px = num(priceMnq);
+    if (px == null) px = num(levels.mnq_price);
+    if (px == null) return null;
+    var ratio = num(chain.ratio) || num(levels.ratio) || 1;
+    var spotQ = px / ratio;
+    var flipQ = gammaFlip(chain, spotQ);
+    var heat = liveHeatmap(chain, levels, spotQ);
+    var land = landscapeFromHeatmap(heat);
+    var liveLevels = withLiveFlip(levels, flipQ, ratio);
+    liveLevels.heatmap = heat;
+    var net = netGex(chain, spotQ);
+    return {
+      priceMnq: px,
+      spotQ: spotQ,
+      ratio: ratio,
+      flipQ: flipQ,
+      flipMnq: flipQ != null ? flipQ * ratio : null,
+      netGex: net,
+      regime: net > 0 ? "positive" : "negative",
+      heatmap: heat,
+      landscape: land,
+      hedge: hedgeStrip({ heatmap: heat }),
+      strikes: liveStrikeRows(chain, levels, px),
+      levels: liveLevels,
+    };
+  }
+
   function rightNowLine(d, price) {
     if (!d) return "Waiting for the latest levels snapshot.";
     var px = num(price) != null ? num(price) : num(d.mnq_price);
@@ -76,15 +284,22 @@
     return rows;
   }
 
-  function scenario(d, hypoMnq) {
+  function scenario(d, hypoMnq, chain) {
     var px = num(hypoMnq);
     if (!d || px == null) return null;
-    var flip = levelByName(d.levels, "G-Flip");
-    var cw = nearestWall(d.levels, px, "call");
-    var pw = nearestWall(d.levels, px, "put");
+    var live = chainReady(chain) ? recomputeLive(chain, d, px) : null;
+    var src = live ? live.levels : d;
+    var flip = levelByName(src.levels, "G-Flip");
+    var cw = nearestWall(src.levels, px, "call");
+    var pw = nearestWall(src.levels, px, "put");
     var side = !flip ? "unknown" : px >= flip.mnq ? "above Gamma Flip" : "below Gamma Flip";
-    var zone = !flip ? (d.regime === "positive" ? "positive net GEX" : "negative net GEX")
-      : px >= flip.mnq ? "positive net GEX (moves tend to slow)" : "negative net GEX (moves tend to speed up)";
+    var zone;
+    if (live) {
+      zone = live.netGex >= 0 ? "positive net GEX (moves tend to slow)" : "negative net GEX (moves tend to speed up)";
+    } else {
+      zone = !flip ? (d.regime === "positive" ? "positive net GEX" : "negative net GEX")
+        : px >= flip.mnq ? "positive net GEX (moves tend to slow)" : "negative net GEX (moves tend to speed up)";
+    }
     return {
       price: px,
       side: side,
@@ -93,7 +308,11 @@
       flipDist: flip ? Math.round(px - flip.mnq) : null,
       callWall: cw,
       putWall: pw,
-      note: "Uses today's strikes and walls from this snapshot, not a live reprice.",
+      netGex: live ? live.netGex : null,
+      live: !!live,
+      note: live
+        ? "Re-prices today's options chain at this MNQ price (IV & OI from last snapshot)."
+        : "Uses today's strikes and walls from this snapshot, not a live reprice.",
     };
   }
 
@@ -285,16 +504,17 @@
     return 0.5;
   }
 
-  function overlaySpec(d, priceMnq, strikes) {
+  function overlaySpec(d, priceMnq, strikes, liveFlipQ) {
     var ratio = d && d.ratio ? d.ratio : 1;
     var pxMnq = num(priceMnq) != null ? num(priceMnq) : num(d && d.mnq_price);
     var pxQ = pxMnq != null ? pxMnq / ratio : d.qqq_price;
     var flip = levelByName(d.levels, "G-Flip");
+    var flipQ = liveFlipQ != null ? liveFlipQ : (flip ? flip.qqq : null);
     var emQ = d.expected_move_mnq != null ? d.expected_move_mnq / ratio : null;
     var spotQ = d.qqq_price;
     return {
       priceAt: strikeToAt(strikes, pxQ),
-      flipAt: flip ? strikeToAt(strikes, flip.qqq) : null,
+      flipAt: flipQ != null ? strikeToAt(strikes, flipQ) : null,
       emLo: emQ != null ? strikeToAt(strikes, spotQ - emQ) : null,
       emHi: emQ != null ? strikeToAt(strikes, spotQ + emQ) : null,
       priceLabel: "You are here",
@@ -303,6 +523,17 @@
   }
 
   root.MNQSurfaces = {
+    chainReady: chainReady,
+    chainContracts: chainContracts,
+    bsGamma: bsGamma,
+    contractGex: contractGex,
+    netGex: netGex,
+    gammaFlip: gammaFlip,
+    liveHeatmap: liveHeatmap,
+    liveStrikeRows: liveStrikeRows,
+    landscapeFromHeatmap: landscapeFromHeatmap,
+    withLiveFlip: withLiveFlip,
+    recomputeLive: recomputeLive,
     rightNowLine: rightNowLine,
     strikeRows: strikeRows,
     scenario: scenario,

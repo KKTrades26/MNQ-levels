@@ -30,7 +30,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 | Path | What it is |
 | --- | --- |
 | `docs/` | Static GitHub Pages site and PWA. Pages: `index.html` (GEX levels), `bias.html`, `calendar.html`, `companies.html`, `research.html`, `surfaces.html`. Also `style.css`, `quotes.js`, `chart-utils.js`, `trade-utils.js`, `livebar.js`, `nowbar.js`, `sw.js`, `manifest.webmanifest`, icons. Nav order on every page: GEX levels, Daily bias, Calendar, Company news, Research, 3D views. |
-| `docs/data/` | JSON the site reads: `levels.json`, `history.json`, `live.json`, `bias.json`, `calendar.json`, `companies.json`, `score.json`, `reactions.json`. |
+| `docs/data/` | JSON the site reads: `levels.json`, `chain_compact.json`, `history.json`, `live.json`, `bias.json`, `calendar.json`, `companies.json`, `score.json`, `reactions.json`. |
 | `engine/` | Python scripts. `update_levels.py` builds daily levels. `gex.py` does the gamma math and Yahoo options pull. `refresh_live.py` updates live notes, bias, calendar, and companies. `live.py`, `bias.py`, `econ.py`, `companies.py`, `score.py` do those pieces. `probe.py`, `probe_worker.py`, and `sample_ttwo.py` are source checks. |
 | `.github/workflows/` | `update.yml` runs `engine/update_levels.py` on weekdays (11:30, 22:00, 22:30 UTC). `live.yml` runs `engine/refresh_live.py` every 5 minutes. `probe.yml` runs the probe scripts. All three commit results back to `main`. |
 | `worker/worker.js` | Cloudflare Worker that fetches Yahoo data for the site (quotes, charts, search, news). Used by `docs/livebar.js` and `docs/research.html`. |
@@ -59,6 +59,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-25 — Grok Bot (MotiveWave live bridge + live 3D gamma)
+- Changed: The levels job now writes `docs/data/chain_compact.json` beside `levels.json` so the browser can reprice Black-Scholes gamma and Gamma Flip. `docs/livebar.js` checks `http://127.0.0.1:8765/price` first (600ms timeout, 5-minute freshness) and silently falls back to the Yahoo Cloudflare feed. `docs/surfaces.html` recomputes the 3D gamma landscape, You-are-here pin, Gamma Flip, hedge strip, and Right now bar from the compact chain when a live price arrives, without resetting camera rotation. Missing compact chain falls back to the static snapshot.
+- Files: `engine/update_levels.py`, `docs/livebar.js`, `docs/surfaces-utils.js`, `docs/surfaces.html`, `docs/sw.js`, `tests/test_chain_compact.py`, `tests/test_surfaces_utils.js`, `HANDOFF.md`
+- Still open: Next scheduled levels job will write the real `chain_compact.json`. MotiveWave must serve CORS on `127.0.0.1:8765`. Do not merge this PR until Claude reviews it.
 
 ### 2026-12-25 — Grok Bot (merge main into A5 shadow test)
 - Changed: Merged `origin/main` into `cursor/a5-shadow-test-d4ac` so PR #7 is conflict-free after PR #8. Kept all 3D views v2 / per-expiry Greeks / heatmap fixes and the isolated A5 shadow hook at the end of `engine/update_levels.py`.
