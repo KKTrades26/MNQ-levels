@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 00:29",
+ "updated_et": "2026-12-25 01:23",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
+     "source": "Benzinga",
+     "tag": "bearish",
+     "published": "Thu 11:42 PM ET",
+     "ts": 1798173760.0
+    },
+    {
      "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
      "source": "Zacks",
      "tag": "neutral",
      "published": "Thu 4:45 PM ET",
      "ts": 1798148703.0
-    },
-    {
-     "title": "Microsoft Has More Demand Than It Can Supply",
-     "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Thu 11:35 AM ET",
-     "ts": 1798130128.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Do Longer Contracts Make Micron Stock a Buy?",
+     "url": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 12:37 AM ET",
+     "ts": 1798177021.0
+    },
+    {
      "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
      "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Thu 4:20 PM ET",
      "ts": 1798147202.0
-    },
-    {
-     "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
-     "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 3:11 PM ET",
-     "ts": 1798143061.0
     }
    ]
   }
