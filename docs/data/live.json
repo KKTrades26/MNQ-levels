@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 12:09",
+ "updated_et": "2026-12-25 12:46",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -71,6 +71,12 @@
  ],
  "trump": [
   {
+   "text": "Fed\u2019s Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "link": "https://www.trumpstruth.org/statuses/44081",
+   "ts": 1798218567.0,
+   "sentiment": "neutral"
+  },
+  {
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, whe",
    "link": "https://www.trumpstruth.org/statuses/44079",
    "ts": 1798212325.0,
@@ -92,12 +98,6 @@
    "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44076",
    "ts": 1798157253.0,
-   "sentiment": "bearish"
-  },
-  {
-   "text": "The Biggest Problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
-   "link": "https://www.trumpstruth.org/statuses/44072",
-   "ts": 1798068959.0,
    "sentiment": "bearish"
   }
  ],
