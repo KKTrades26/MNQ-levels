@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 01:23",
+ "updated_et": "2026-12-25 02:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-     "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-     "source": "Yahoo Finance Video",
+     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Thu 1:37 PM ET",
-     "ts": 1798137447.0
+     "published": "Fri 1:31 AM ET",
+     "ts": 1798180262.0
     },
     {
-     "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-     "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-     "source": "Yahoo Finance Video",
+     "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html",
+     "source": "Benzinga",
      "tag": "neutral",
-     "published": "Thu 1:35 PM ET",
-     "ts": 1798137340.0
+     "published": "Fri 1:18 AM ET",
+     "ts": 1798179505.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Fri 1:31 AM ET",
+     "ts": 1798180262.0
+    },
+    {
      "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
      "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Thu 5:36 PM ET",
      "ts": 1798151782.0
-    },
-    {
-     "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-     "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798133860.0
     },
     {
-     "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-     "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
-     "source": "24/7 Wall St.",
+     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Thu 4:02 PM ET",
-     "ts": 1798146164.0
+     "published": "Thu 11:47 AM ET",
+     "ts": 1798130837.0
     }
    ]
   },
