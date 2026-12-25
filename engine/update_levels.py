@@ -86,7 +86,8 @@ def build(spot, opts, mnq, source):
     # 0d is 0DTE only; 1d is next-day expiry. Mixing them hid expired 0DTE in "1d".
     # Empty weekend/holiday buckets are omitted. A Friday weekly pushed to day 15/16
     # by a holiday (New Year, Christmas) still lands in 2w when 8-14 is vacant.
-    present, omitted = gex.heatmap_buckets(opts)
+    present, omitted = heatmap_present(spot, opts)
+    skip_zdte = placeholder_zdte(spot, opts)
     centre = round(spot / 5) * 5
     rows = [centre + 5 * s for s in range(8, -9, -1)]
     heat = {
@@ -98,8 +99,12 @@ def build(spot, opts, mnq, source):
     for k in rows:
         vals = []
         for _, lo, hi, _hit in present:
-            v = sum(gex.gex_of(o, spot) for o in opts
-                    if lo <= max(o["days"], 0) <= hi and k - 2.5 <= o["strike"] < k + 2.5)
+            v = sum(
+                gex.gex_of(o, spot) for o in opts
+                if not (skip_zdte and int(o.get("days", 0) or 0) == 0)
+                and lo <= max(o["days"], 0) <= hi
+                and k - 2.5 <= o["strike"] < k + 2.5
+            )
             vals.append(round(v / 1e6, 1))
         heat["rows"].append({"strike": k, "mnq": cv(k), "values": vals})
 
@@ -192,15 +197,40 @@ def _bucket_index(days, present):
     return None
 
 
+def placeholder_zdte(spot, opts):
+    """True when same-day contracts exist but Yahoo served a flat 25% IV stub."""
+    zdte = [o for o in opts if int(o.get("days", -1)) == 0]
+    return bool(zdte) and gex.iv_group_is_placeholder(zdte, spot=spot)
+
+
+def heatmap_present(spot, opts):
+    """Heatmap buckets for this snapshot, dropping placeholder 0DTE so labels stay aligned."""
+    present, omitted = gex.heatmap_buckets(opts)
+    omitted = list(omitted)
+    if placeholder_zdte(spot, opts):
+        kept = []
+        dropped = False
+        for bucket in present:
+            if bucket[0] == "0d":
+                dropped = True
+                omitted.append({"bucket": "0d", "lo": 0, "hi": 0, "reason": "placeholder_iv"})
+            else:
+                kept.append(bucket)
+        if dropped:
+            present = kept
+    return present, omitted
+
+
 def compact_contracts(spot, opts):
     """Keep only contracts the browser needs to reprice live BS gamma.
 
     Filtering matches engine/gex.py: drop zero/negative OI, IV outside
-    (IV_MIN, IV_MAX), and placeholder 25% 0DTE rows.
+    (IV_MIN, IV_MAX), and placeholder 25% 0DTE rows. When 0DTE is a
+    placeholder, the 0d bucket is omitted and remaining bucket_idx values
+    are packed so they stay 1-to-1 with expiry_buckets.
     """
-    present, _omitted = gex.heatmap_buckets(opts)
-    zdte = [o for o in opts if int(o.get("days", -1)) == 0]
-    skip_zdte = bool(zdte) and gex.iv_group_is_placeholder(zdte, spot=spot)
+    present, _omitted = heatmap_present(spot, opts)
+    skip_zdte = placeholder_zdte(spot, opts)
     rows = []
     for o in opts:
         days = int(o.get("days", 0) or 0)
@@ -240,6 +270,7 @@ def build_chain_compact(spot, opts, mnq, now=None):
         now = now.replace(tzinfo=gex.ET)
     present, contracts = compact_contracts(spot, opts)
     ratio = mnq / spot
+    buckets = [b[0] for b in present]
     return {
         "updated_et": now.strftime("%Y-%m-%d %H:%M"),
         "updated_utc": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -247,7 +278,7 @@ def build_chain_compact(spot, opts, mnq, now=None):
         "mnq_spot": round(float(mnq), 2),
         "ratio": round(float(ratio), 6),
         "r": gex.RATE,
-        "expiry_buckets": [b[0] for b in present],
+        "expiry_buckets": buckets,
         "contracts": contracts,
     }
 

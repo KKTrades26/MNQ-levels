@@ -60,6 +60,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-25 — Grok Bot (PR #9 review fixes: MotiveWave cooldown, 0DTE labels, live gamma speed)
+- Changed: Yahoo fallback ticks no longer ping MotiveWave; a failed/stale probe waits the full 15s cooldown before the next `/price` check. Placeholder 0DTE is omitted from both `levels.json` heatmap buckets and `chain_compact.json` `expiry_buckets`/`bucket_idx`, and the 3D Gamma Y-axis labels are rewritten whenever the live grid is replaced so expiry names stay 1-to-1 with surface rows. Compact contracts are parsed once into typed arrays, and the Price Scenario slider recomputes live Gamma once per input event.
+- Files: `docs/livebar.js`, `docs/surfaces-utils.js`, `docs/surfaces.html`, `docs/sw.js`, `engine/update_levels.py`, `tests/test_chain_compact.py`, `tests/test_surfaces_engine.py`, `tests/test_surfaces_utils.js`, `HANDOFF.md`
+- Still open: Next scheduled levels job will rewrite `docs/data/levels.json` and `docs/data/chain_compact.json`. Do not merge until Claude reviews.
+
 ### 2026-12-25 — Grok Bot (MotiveWave live bridge + live 3D gamma)
 - Changed: The levels job now writes `docs/data/chain_compact.json` beside `levels.json` so the browser can reprice Black-Scholes gamma and Gamma Flip. `docs/livebar.js` checks `http://127.0.0.1:8765/price` first (600ms timeout, 5-minute freshness) and silently falls back to the Yahoo Cloudflare feed. `docs/surfaces.html` recomputes the 3D gamma landscape, You-are-here pin, Gamma Flip, hedge strip, and Right now bar from the compact chain when a live price arrives, without resetting camera rotation. Missing compact chain falls back to the static snapshot.
 - Files: `engine/update_levels.py`, `docs/livebar.js`, `docs/surfaces-utils.js`, `docs/surfaces.html`, `docs/sw.js`, `tests/test_chain_compact.py`, `tests/test_surfaces_utils.js`, `HANDOFF.md`

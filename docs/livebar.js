@@ -114,6 +114,37 @@
     });
   }
 
+  function shouldProbeMotive(source, lastFailAt, nowMs, recheckMs) {
+    recheckMs = recheckMs == null ? MOTIVE_RECHECK_MS : recheckMs;
+    if (source === "motivewave") return true;
+    if (lastFailAt == null) return true;
+    nowMs = nowMs == null ? Date.now() : nowMs;
+    return nowMs - lastFailAt >= recheckMs;
+  }
+
+  function createMotiveGate(recheckMs) {
+    recheckMs = recheckMs == null ? MOTIVE_RECHECK_MS : recheckMs;
+    var lastFailAt = null;
+    var probedOnce = false;
+    return {
+      recheckMs: recheckMs,
+      lastFailAt: function () { return lastFailAt; },
+      probedOnce: function () { return probedOnce; },
+      shouldProbe: function (source, nowMs, force) {
+        nowMs = nowMs == null ? Date.now() : nowMs;
+        if (force) return true;
+        if (source === "motivewave") return true;
+        if (!probedOnce) return true;
+        return shouldProbeMotive(source, lastFailAt, nowMs, recheckMs);
+      },
+      noteProbe: function (ok, nowMs) {
+        probedOnce = true;
+        nowMs = nowMs == null ? Date.now() : nowMs;
+        lastFailAt = ok ? null : nowMs;
+      },
+    };
+  }
+
   root.MNQLivePrice = {
     YAHOO_API: YAHOO_API,
     MOTIVE_URL: MOTIVE_URL,
@@ -127,6 +158,8 @@
     fetchMotive: fetchMotive,
     fetchYahoo: fetchYahoo,
     resolveLivePrice: resolveLivePrice,
+    shouldProbeMotive: shouldProbeMotive,
+    createMotiveGate: createMotiveGate,
   };
 
   if (typeof document === "undefined") return;
@@ -145,6 +178,8 @@
   var pollTimer = null;
   var probeTimer = null;
   var lastPrev = null;
+  var motiveGate = createMotiveGate();
+  var initialTick = true;
 
   fetch("data/levels.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
     lv = d;
@@ -217,17 +252,27 @@
 
   function probeMotive() {
     if (document.hidden) return;
+    var now = Date.now();
+    if (!motiveGate.shouldProbe(source, now, false)) return;
     fetchMotive().then(function (q) {
+      motiveGate.noteProbe(!!q, Date.now());
       if (!q) return;
       applyQuote(q);
       schedule();
     });
   }
 
-  function tick() {
+  function tick(opts) {
     if (document.hidden) return;
-    var preferMotive = source === "motivewave" || source === "yahoo";
-    resolveLivePrice(null, Date.now(), preferMotive).then(function (q) {
+    opts = opts || {};
+    var now = Date.now();
+    var preferMotive = source === "motivewave" || !!opts.preferMotive || initialTick;
+    initialTick = false;
+    if (preferMotive && source !== "motivewave" && !motiveGate.shouldProbe(source, now, !!opts.preferMotive)) {
+      preferMotive = false;
+    }
+    resolveLivePrice(null, now, preferMotive).then(function (q) {
+      if (preferMotive) motiveGate.noteProbe(!!(q && q.source === "motivewave"), Date.now());
       if (!q) {
         $("lbt").textContent = "live price unavailable";
         return;
@@ -236,11 +281,12 @@
       applyQuote(q);
       if (changed || !pollTimer) schedule();
     }).catch(function () {
+      if (preferMotive) motiveGate.noteProbe(false, Date.now());
       $("lbt").textContent = "live price unavailable";
     });
   }
 
-  tick();
+  tick({ preferMotive: true });
   schedule();
-  document.addEventListener("visibilitychange", tick);
+  document.addEventListener("visibilitychange", function () { tick(); });
 })(typeof window !== "undefined" ? window : global);

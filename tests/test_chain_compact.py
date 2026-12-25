@@ -72,6 +72,27 @@ class TestChainCompact(unittest.TestCase):
         self.assertNotIn(701.0, kept_strikes)
         self.assertNotIn(702.0, kept_strikes)
 
+    def test_placeholder_0dte_keeps_heatmap_and_compact_buckets_aligned(self):
+        opts = chain_for_days([1, 7], spot=670.0)
+        opts += [opt(0, 650 + i, 0.25, 80, True) for i in range(20)]
+        opts += [opt(0, 650 + i, 0.25, 80, False) for i in range(20)]
+        data = update_levels.build(670.0, opts, 27800.0, "test")
+        payload = update_levels.build_chain_compact(670.0, opts, 27800.0)
+        present, rows = update_levels.compact_contracts(670.0, opts)
+        self.assertEqual(data["zero_dte"]["status"], "placeholder")
+        self.assertNotIn("0d", data["heatmap"]["expiries"])
+        self.assertNotIn("0d", payload["expiry_buckets"])
+        self.assertEqual(payload["expiry_buckets"], data["heatmap"]["expiries"])
+        self.assertEqual(payload["expiry_buckets"], [b[0] for b in present])
+        self.assertTrue(rows)
+        for row in data["heatmap"]["rows"]:
+            self.assertEqual(len(row["values"]), len(data["heatmap"]["expiries"]))
+        for _strike, _T, _iv, _oi, _is_call, bucket in rows:
+            self.assertGreaterEqual(bucket, 0)
+            self.assertLess(bucket, len(payload["expiry_buckets"]))
+        omitted = [o["bucket"] for o in data["heatmap"]["omitted"]]
+        self.assertIn("0d", omitted)
+
     def test_levels_json_keys_stay_backward_compatible(self):
         opts = chain_for_days([1, 5, 12, 20], spot=670.0)
         data = update_levels.build(670.0, opts, 27800.0, "test")

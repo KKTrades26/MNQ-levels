@@ -312,10 +312,11 @@ canvas.s3:active{cursor:grabbing}
     this.setTilt=function(deg){st.pitch=deg*Math.PI/180;draw()};
     this.reset=function(){st.yaw=-0.7;st.pitch=0.78;st.zoom=1;draw()};
     this.setOverlays=function(ov){o.overlays=ov;draw()};
-    this.setGrid=function(nz,nzmin,nzmax){
+    this.setGrid=function(nz,nzmin,nzmax,nyt){
       if(!nz||!nz.length||!nz[0]||!nz[0].length)return;
       z=nz;ny=z.length;nx=z[0].length;
       if(nzmin!=null)zmin=nzmin;if(nzmax!=null)zmax=nzmax;
+      if(nyt&&nyt.length)o.yt=nyt;
       draw();
     };
     this.getState=function(){return {yaw:st.yaw,pitch:st.pitch,zoom:st.zoom}};
@@ -373,7 +374,8 @@ canvas.s3:active{cursor:grabbing}
         view=LIVE.levels;
         flipQ=LIVE.flipQ;
         if(LIVE.landscape&&s2&&upsampleGamma){
-          s2.setGrid(upsampleGamma(LIVE.landscape.z),LIVE.landscape.zmin,LIVE.landscape.zmax);
+          var yLabels=U.expiryTicks((LIVE.landscape.heatmap&&LIVE.landscape.heatmap.expiries)||[]);
+          s2.setGrid(upsampleGamma(LIVE.landscape.z),LIVE.landscape.zmin,LIVE.landscape.zmax,yLabels);
         }
         paintHedge(LIVE.hedge);
       }
@@ -384,7 +386,7 @@ canvas.s3:active{cursor:grabbing}
     paintStrikeTable(px,LIVE&&LIVE.strikes,true);
     if(!fromSlider&&!scenarioHold&&$('pxslide')&&px!=null){
       $('pxslide').value=Math.round(px);
-      paintScenario(Math.round(px));
+      paintScenario(Math.round(px),LIVE);
     }
     window.__MNQ_SURFACES={
       camera:s2?s2.getState():null,
@@ -453,8 +455,8 @@ canvas.s3:active{cursor:grabbing}
     }
   }
 
-  function paintScenario(v){
-    var sc=U.scenario(DATA,v,CHAIN);
+  function paintScenario(v, live){
+    var sc=U.scenario(DATA,v,CHAIN,live||(LIVE&&LIVE.priceMnq===v?LIVE:null));
     if(!sc)return;
     $('pxval').textContent=Math.round(sc.price).toLocaleString('en-US');
     var html='<span class="pill">'+sc.side+'</span><span class="pill">'+sc.zone+'</span>';
@@ -497,11 +499,10 @@ canvas.s3:active{cursor:grabbing}
     var z2=H.expiries.map(function(_,j){return rows.map(function(r){var v=r.values[j];return (v<0?-1:1)*Math.sqrt(Math.abs(v))})});
     var mn=Infinity,mx=-Infinity;z2.forEach(function(r){r.forEach(function(v){mn=Math.min(mn,v);mx=Math.max(mx,v)})});
     var m=Math.max(Math.abs(mn),Math.abs(mx),0.01);
-    var yden=Math.max(H.expiries.length-1,1);
     upsampleGamma=function(z){return upsample(z,5,3)};
     s2=new Surface($('c2'),{z:upsample(z2,5,3),zmin:-m,zmax:m,xl:'Strike price: QQQ (grey) and MNQ (purple)',yl:'Time to expiry',
       xt:[0,Math.floor(rows.length/4),Math.floor(rows.length/2),Math.floor(3*rows.length/4),rows.length-1].map(function(i){return {at:i/(rows.length-1),s:[String(rows[i].strike),mq(rows[i].strike)]}}),
-      yt:H.expiries.map(function(e,j){return {at:j/yden,s:e}}),
+      yt:U.expiryTicks(H.expiries),
       overlays:U.overlaySpec(d,priceNow(),gStrikes),
       onTilt:function(p){$('t2').value=Math.round(p*180/Math.PI)}});
     $('l2a').textContent='Negative net GEX (valleys)';$('l2b').textContent='Positive net GEX (hills)';
@@ -543,14 +544,13 @@ canvas.s3:active{cursor:grabbing}
     paintScenario(+$('pxslide').value);
     $('pxslide').addEventListener('input',function(){
       scenarioHold=true;
-      paintScenario(+this.value);
       applyLivePrice(+this.value,true);
+      paintScenario(+this.value,LIVE);
     });
     $('pxreset').addEventListener('click',function(){
       scenarioHold=false;
       var px=priceNow()||d.mnq_price;
       $('pxslide').value=Math.round(px);
-      paintScenario(Math.round(px));
       applyLivePrice(px,false);
     });
 
@@ -596,6 +596,7 @@ canvas.s3:active{cursor:grabbing}
     }).then(function(c){
       if(!U.chainReady(c))throw new Error('empty chain');
       CHAIN=c;
+      U.prepareChain(CHAIN);
       $('livenote').hidden=false;
       $('scenhint').textContent='Drag a hypothetical MNQ price. Black-Scholes gamma and Gamma Flip are recomputed from the compact chain.';
       paintLiveBits();
