@@ -35,13 +35,31 @@ FORMULA_A3_CFG = dict(
 )
 
 
-def load_7yr_mnq_data(years=(2019, 2020, 2021, 2022, 2023, 2024, 2025), max_dte_keep=45):
-    mnq = load_yf_json("/workspace/quant-backtest/data/mnq_f_2018_2025.json")
-    nq = load_yf_json("/workspace/quant-backtest/data/nq_f_2018_2025.json")
+def resolve_data_dir(data_dir=None):
+    """Data folder resolution: explicit arg > $MNQ_DATA_DIR > ./data (cwd) > <this folder>/data."""
+    import os
+    if data_dir:
+        return str(data_dir)
+    env = os.environ.get("MNQ_DATA_DIR")
+    if env:
+        return env
+    if os.path.isdir(os.path.join(os.getcwd(), "data")):
+        return os.path.join(os.getcwd(), "data")
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+
+
+def load_7yr_mnq_data(years=(2019, 2020, 2021, 2022, 2023, 2024, 2025), max_dte_keep=45, data_dir=None, chain_shift=0):
+    """chain_shift=0: levels for row T use the option chain dated T (EOD T) and are scored on session T+1.
+    chain_shift=k>0: row T uses the chain dated k trading rows earlier (staleness test).
+    chain_shift=-1: row T uses the chain dated T+1 (DELIBERATE look-ahead, diagnostic only)."""
+    import os
+    dd = resolve_data_dir(data_dir)
+    mnq = load_yf_json(os.path.join(dd, "mnq_f_2018_2025.json"))
+    nq = load_yf_json(os.path.join(dd, "nq_f_2018_2025.json"))
     # MNQ launched May 2019; NQ=F has identical index price and fills Jan-May 2019 + any missing MNQ dates
     fut = mnq.set_index("date").combine_first(nq.set_index("date")).reset_index().sort_values("date")
 
-    und = pd.read_parquet("/workspace/quant-backtest/data/qqq_underlying.parquet")
+    und = pd.read_parquet(os.path.join(dd, "qqq_underlying.parquet"))
     und["date"] = pd.to_datetime(und["date"]).dt.normalize()
     y0, y1 = min(years), max(years)
     und = und[(und["date"] >= f"{y0}-01-01") & (und["date"] <= f"{y1}-12-31")].sort_values("date").reset_index(drop=True)
@@ -66,7 +84,7 @@ def load_7yr_mnq_data(years=(2019, 2020, 2021, 2022, 2023, 2024, 2025), max_dte_
     total_rows = 0
     for yr in years:
         opt = pd.read_parquet(
-            f"/workspace/quant-backtest/data/qqq_options_{yr}.parquet",
+            os.path.join(dd, f"qqq_options_{yr}.parquet"),
             columns=["date", "expiration", "strike", "type", "implied_volatility", "open_interest", "mark"],
         )
         total_rows += len(opt)
@@ -88,6 +106,21 @@ def load_7yr_mnq_data(years=(2019, 2020, 2021, 2022, 2023, 2024, 2025), max_dte_
                 "oi": g["open_interest"].to_numpy(dtype=np.float64),
                 "mark": g["mark"].to_numpy(dtype=np.float64),
             }
+
+    if chain_shift != 0:
+        all_dates = df["date"].to_list()
+        shifted = {}
+        for i, dt in enumerate(all_dates):
+            j = i - chain_shift
+            if 0 <= j < len(all_dates) and all_dates[j] in by_date:
+                src = all_dates[j]
+                ch = dict(by_date[src])
+                # DTE must be measured from the row date T, as a live user would on date T
+                import numpy as _np
+                delta = (dt - src).days
+                ch["dte"] = (ch["dte"] - delta).astype(_np.int32)
+                shifted[dt] = ch
+        by_date = shifted
 
     return df, by_date, total_rows
 

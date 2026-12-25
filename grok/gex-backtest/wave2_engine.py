@@ -54,12 +54,15 @@ def is_third_friday_opex(exp_series):
     return (std | gf).astype(np.int8)
 
 
-def load_3yr_mnq_data_wave2():
-    mnq = load_yf_json("/workspace/quant-backtest/data/mnq_f_2023_2025.json")
-    nq = load_yf_json("/workspace/quant-backtest/data/nq_f_2023_2025.json")
+def load_3yr_mnq_data_wave2(data_dir=None):
+    import os
+    from multiyear_engine import resolve_data_dir
+    dd = resolve_data_dir(data_dir)
+    mnq = load_yf_json(os.path.join(dd, "mnq_f_2023_2025.json"))
+    nq = load_yf_json(os.path.join(dd, "nq_f_2023_2025.json"))
     fut = mnq.set_index("date").combine_first(nq.set_index("date")).reset_index().sort_values("date")
 
-    und = pd.read_parquet("/workspace/quant-backtest/data/qqq_underlying.parquet")
+    und = pd.read_parquet(os.path.join(dd, "qqq_underlying.parquet"))
     und["date"] = pd.to_datetime(und["date"]).dt.normalize()
     und = und[(und["date"] >= "2023-01-01") & (und["date"] <= "2025-12-31")].sort_values("date").reset_index(drop=True)
 
@@ -83,7 +86,7 @@ def load_3yr_mnq_data_wave2():
     dfs = []
     for yr in [2023, 2024, 2025]:
         opt = pd.read_parquet(
-            f"/workspace/quant-backtest/data/qqq_options_{yr}.parquet",
+            os.path.join(dd, f"qqq_options_{yr}.parquet"),
             columns=["date", "expiration", "strike", "type", "implied_volatility", "open_interest", "volume", "mark"],
         )
         dfs.append(opt)

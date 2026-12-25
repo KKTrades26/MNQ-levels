@@ -54,18 +54,16 @@ No data files are included (the Parquet data is about 480 MB). Download it as be
 2. **Historical `MNQ=F` and `NQ=F` daily OHLC (2018–2025):** free Yahoo Finance v8 chart API JSON, saved as `mnq_f_2018_2025.json` and `nq_f_2018_2025.json` in `data/`. `NQ=F` fills Jan–May 2019, before MNQ launched. 29 quarterly continuous-contract roll seams are excluded by the `ratio_jump` filter, leaving 1,719 clean sessions.
 3. **Split:** 2019–2023 Train | 2024 Validation | 2025 Blind Holdout OOS.
 
-### Data paths to change before running
-The scripts use hard-coded absolute paths from the machine they were written on:
-- `multiyear_engine.py` lines 39, 40, 44, 69 read `/workspace/quant-backtest/data/` (`mnq_f_2018_2025.json`, `nq_f_2018_2025.json`, `qqq_underlying.parquet`, `qqq_options_{yr}.parquet`).
-- `wave2_engine.py` lines 58, 59, 62, 86 read `/workspace/quant-backtest/data/` (only its 3-year loader uses the `*_2023_2025.json` files; the 7-year run uses `multiyear_engine.py`).
-- `run_wave6_oos_duel.py` line 54 **writes** its output to `/workspace/quant-backtest/wave6_oos_duel.json`.
+**How to run:** `python3 run_wave6_oos_duel.py --data-dir /path/to/data` (or set `MNQ_DATA_DIR`; without either, the scripts look for `./data`). Add `--only-2025` to print just the 2025 block.
 
-Point these at your local `data/` folder (and a writable output path), then run from this folder:
+The scripts are portable now. There are no hard-coded `/workspace/...` paths. The data folder is picked in this order: `--data-dir`, then `$MNQ_DATA_DIR`, then `./data` in the current folder, then `data/` next to the script. Results are written to `wave6_oos_duel_rerun.json` next to the script (change with `--out`), so the saved `wave6_oos_duel.json` is never overwritten.
 
 ```bash
 pip install numpy pandas pyarrow scipy
 cd grok/gex-backtest
-python3 run_wave6_oos_duel.py
+python3 run_wave6_oos_duel.py --data-dir /path/to/data
 ```
+
+Full spot-check (look-ahead, sensitivity, baseline CIs, proximity, data check): `python3 verify_a5.py --data-dir /path/to/data --yahoo-dir yahoo`. See `CLAUDE_SPOT_CHECK_RESPONSE.md`.
 
 Compare the printed numbers for `W6_A_unified_cent` with the stats above and with the saved `wave6_oos_duel.json`.
