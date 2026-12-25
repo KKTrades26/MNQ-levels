@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 14:15",
+ "updated_et": "2026-12-25 14:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Fri 2:07 PM ET",
+     "ts": 1798225660.0
+    },
+    {
      "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
      "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 11:07 AM ET",
      "ts": 1798214877.0
-    },
-    {
-     "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
-     "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Fri 11:07 AM ET",
-     "ts": 1798214830.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
+     "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 1:36 PM ET",
+     "ts": 1798223791.0
+    },
+    {
      "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
      "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Fri 1:20 PM ET",
      "ts": 1798222832.0
-    },
-    {
-     "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-     "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
-     "source": "24/7 Wall St.",
-     "tag": "bullish",
-     "published": "Fri 1:17 PM ET",
-     "ts": 1798222642.0
     }
    ]
   },
