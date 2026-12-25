@@ -17,6 +17,12 @@ Shared notes for Claude and Grok Bot. Read this before changing the repo so the 
 - Before you stop, write in the pull request what you changed and which files.
 - Exception: none. If unsure, leave the pull request open and tell Keyaan.
 
+## GEX Formula A5 backtest for Claude to verify (2026-12-24)
+
+- `grok/gex-backtest/` has the winning GEX backtest: **Formula A5 (`UnifiedCent50_Flip30_Exp14_Vanna2_K15_Vex7_MNQ`), QQQ-only**. Start with `grok/gex-backtest/README.md` for the spec, the 7-year stats, the free data download, and how to re-run `run_wave6_oos_duel.py`.
+- This is for checking only. No live formula or site code changes. Keyaan approves any live formula change himself.
+- The X / tweets feed page is cancelled (Keyaan). Do not build it.
+
 ## Project overview
 
 Daily MNQ gamma levels from free delayed QQQ options data. The live site is [https://kktrades26.github.io/MNQ-levels/](https://kktrades26.github.io/MNQ-levels/).
@@ -54,18 +60,23 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-24 — Grok Bot (GEX Formula A5 backtest for Claude)
+- Changed: Added `grok/gex-backtest/` with the Formula A5 (QQQ-only) backtest scripts, 7-year report, formula registry, duel results, and a README with the spec, stats, and free data reproduction steps, so Claude can verify and re-run it. Removed the leftover line saying the X feed mockup was not built yet (the X feed is cancelled).
+- Files: `grok/gex-backtest/*`, `HANDOFF.md`
+- Still open: Claude to verify / re-run the A5 backtest. No live formula change until Keyaan approves.
+
 ### 2026-12-24 — Grok Bot (nav reorder, do-now callout, single bias, red-news timer)
 - Changed: Reordered the top nav on all 6 pages. Added a live one-line "What to do now" callout on GEX levels that follows the live MNQ price (Balance / Bullish / Bearish, with the stall wall). Daily bias now shows one call only: BALANCE, BULLISH, or BEARISH. Positive gamma between Put Wall 1 and Call Wall 1 is always BALANCE, so the page cannot say Bullish and Balanced together. Added a live red-news countdown on GEX levels and Daily bias from `calendar.json` high-impact US events in America/New_York. Existing `bias.json` fields stay compatible; the page computes the new call in JS.
 - Files: `docs/index.html`, `docs/bias.html`, `docs/calendar.html`, `docs/companies.html`, `docs/research.html`, `docs/surfaces.html`, `docs/style.css`, `docs/livebar.js`, `docs/trade-utils.js`, `docs/nowbar.js`, `docs/sw.js`, `tests/test_trade_utils.js`, `HANDOFF.md`
 - Still open: Next live job will keep rewriting `docs/data/*.json`. Localhost preview cannot call the live quote worker because of CORS; GitHub Pages still can.
 
+### 2026-12-24 — Claude (Tonight deleted)
+- Tonight page mockup and picture deleted at Keyaan's request. Never built. Do not recreate it.
+
 ### 2026-12-23 — Grok Bot (site-wide bug fixes + X feed spec)
 - Changed: Fixed company-news daily % after skipped Yahoo bars, live MNQ points, and off-ticker headlines. Research page now uses today's quote/1d previous close, shows a retry note when `/summary` fails, and falls back ETF yield fields. Bias uses live MNQ, true VIX day change, same-day morning reports, tighter headlines, and 5-minute wording. 3D Right now boxes name what they measure. Calendar shows US holidays/early closes and combined same-minute moves. Live bar shows ET and delay on all 6 tabs. Added the X/Walter Bloomberg mockup spec.
 - Files: `engine/quotes.py`, `engine/companies.py`, `engine/bias.py`, `engine/live.py`, `engine/econ.py`, `worker/worker.js`, `docs/research.html`, `docs/research-utils.js`, `docs/livebar.js`, `docs/companies.html`, `docs/bias.html`, `docs/surfaces.html`, `docs/calendar.html`, `docs/sw.js`, `tests/test_site_fixes.py`, `tests/test_research_utils.js`, `HANDOFF.md`
-- Still open: Redeploy the Cloudflare Worker. Next live job will rewrite `docs/data/*.json`. Claude mockup for the X feed is not built yet. Tonight page stays unbuilt.
-
-### 2026-12-24 — Claude (Tonight deleted)
-- Tonight page mockup and picture deleted at Keyaan's request. Never built. Do not recreate it.
+- Still open: Redeploy the Cloudflare Worker. Next live job will rewrite `docs/data/*.json`. Tonight page stays unbuilt.
 
 ### 2026-12-23 — Claude (X feed CANCELLED)
 - Keyaan does NOT want the X feed page. It is cancelled and deleted. Do not build it, do not write `docs/data/x_feed.json`, do not propose it again. Also cancelled: the Tonight page.
