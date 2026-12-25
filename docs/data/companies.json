@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 03:34",
+ "updated_et": "2026-12-25 04:24",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-23",
  "mnq_price": 28272.5,
@@ -174,12 +174,12 @@
      "ts": 1798133860.0
     },
     {
-     "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
-     "source": "Insider Monkey",
+     "title": "Bull of the Day: Marvell Technology (MRVL)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Thu 11:47 AM ET",
-     "ts": 1798130837.0
+     "published": "Fri 3:00 AM ET",
+     "ts": 1798185600.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Falling P/Es Mean Stocks \u201cTend to Miss or Disappoint,\u201d per Michael Batnick. Micron\u2019s Shrinking Multiple Is a Warning",
+     "url": "https://www.tikr.com/blog/falling-p-es-mean-stocks-tend-to-miss-or-disappoint-per-michael-batnick-microns-shrinking-multiple-is-a-warning?ref=yahoofinance&tlnk=yf-261225-cxc6x2j7",
+     "source": "TIKR",
+     "tag": "bearish",
+     "published": "Fri 2:22 AM ET",
+     "ts": 1798183361.0
+    },
+    {
      "title": "Do Longer Contracts Make Micron Stock a Buy?",
      "url": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Fri 12:37 AM ET",
      "ts": 1798177021.0
-    },
-    {
-     "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
-     "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Thu 4:20 PM ET",
-     "ts": 1798147202.0
     }
    ]
   }
