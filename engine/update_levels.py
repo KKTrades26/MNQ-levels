@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import gex
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "levels.json")
+LAST_MNQ_BARS = None
 
 
 def et_now():
@@ -20,6 +21,8 @@ def et_now():
 def get_mnq():
     """MNQ price that matches the moment of the QQQ price: the 3:59 PM ET candle close if the
     stock market is closed, the latest price if it is open. Returns (price, source) or (None, why)."""
+    global LAST_MNQ_BARS
+    LAST_MNQ_BARS = None
     try:
         import yfinance as yf
         df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
@@ -28,6 +31,7 @@ def get_mnq():
             return None, "no MNQ data"
         idx = df.index.tz_convert("America/New_York") if df.index.tz is not None else df.index
         df = df.copy(); df.index = idx
+        LAST_MNQ_BARS = df
         is_open, day = gex.market_state()
         if is_open:
             px = gex.finite_price(df["Close"].iloc[-1])
@@ -263,6 +267,19 @@ def main():
     print("Wrote", os.path.abspath(OUT))
     print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
     print(data["paste_line"])
+    run_shadow_isolated(spot, opts, mnq, data)
+
+
+def run_shadow_isolated(spot, opts, mnq, live_data, mnq_bars=None, now=None, shadow_dir=None):
+    """A5 shadow test. Any failure is logged and ignored so live levels stay intact."""
+    try:
+        import shadow_a5
+        bars = LAST_MNQ_BARS if mnq_bars is None else mnq_bars
+        shadow_a5.run_after_levels(
+            spot, opts, mnq, live_data, mnq_bars=bars, now=now, shadow_dir=shadow_dir,
+        )
+    except Exception as e:
+        print("WARNING: A5 shadow test skipped:", e)
 
 
 if __name__ == "__main__":
