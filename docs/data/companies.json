@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 10:42",
+ "updated_et": "2026-12-25 11:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Fri 9:50 AM ET",
-     "ts": 1798210245.0
-    },
-    {
-     "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-     "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
+     "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+     "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
      "source": "TIKR",
      "tag": "neutral",
-     "published": "Fri 7:36 AM ET",
-     "ts": 1798202183.0
+     "published": "Fri 11:07 AM ET",
+     "ts": 1798214877.0
+    },
+    {
+     "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
+     "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 11:07 AM ET",
+     "ts": 1798214830.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-     "url": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Fri 9:20 AM ET",
-     "ts": 1798208402.0
-    },
-    {
-     "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
-     "url": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
+     "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+     "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Fri 8:52 AM ET",
-     "ts": 1798206738.0
+     "published": "Fri 11:05 AM ET",
+     "ts": 1798214712.0
+    },
+    {
+     "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+     "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Fri 10:57 AM ET",
+     "ts": 1798214258.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
+     "url": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Fri 10:36 AM ET",
+     "ts": 1798212997.0
+    },
+    {
      "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
      "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
      "source": "TheStreet",
      "tag": "neutral",
      "published": "Fri 10:07 AM ET",
      "ts": 1798211220.0
-    },
-    {
-     "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-     "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
-     "source": "International Business Times",
-     "tag": "neutral",
-     "published": "Fri 9:34 AM ET",
-     "ts": 1798209241.0
     }
    ]
   },
