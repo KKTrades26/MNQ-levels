@@ -55,11 +55,24 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
 .txt{font-size:15px;line-height:1.55}
 .stack{display:flex;flex-direction:column;gap:20px}
 .note{font-size:13px;color:var(--mute)}
-.heat{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr)) 84px;gap:4px;align-items:center}
-.heat .c{height:26px;border-radius:4px}
-.heat .h{font-size:13px;color:var(--mute);text-align:center}
-.heat .y{font-size:13px;font-variant-numeric:tabular-nums;color:var(--mute);text-align:right;padding-right:6px}
-.heat .t{font-size:13px;font-weight:600;white-space:nowrap;padding-left:6px}
+.heat{display:grid;grid-template-columns:minmax(118px,max-content) repeat(var(--heat-cols,4),minmax(28px,1fr)) minmax(78px,max-content);gap:4px 6px;align-items:center}
+.heat .c{height:28px;border-radius:4px}
+.heat .h{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--mute);text-align:center;padding-bottom:2px}
+.heat .h.px{display:flex;justify-content:flex-end;align-items:baseline;gap:10px;padding-right:2px}
+.heat .h.px span:first-child{min-width:52px;text-align:right;color:var(--soft)}
+.heat .h.px span:last-child{min-width:28px;text-align:right}
+.heat .h.tg{text-align:left;padding-left:4px}
+.heat .y{display:flex;justify-content:flex-end;align-items:baseline;gap:8px;font-variant-numeric:tabular-nums;padding:3px 2px 3px 6px;border-radius:4px 0 0 4px}
+.heat .y .mnq{font-size:13px;font-weight:700;color:var(--text);min-width:52px;text-align:right}
+.heat .y .qqq{font-size:12px;font-weight:500;color:var(--mute);min-width:28px;text-align:right}
+.heat .t{font-size:12px;font-weight:600;white-space:nowrap;padding:2px 4px 2px 4px;display:flex;flex-direction:column;justify-content:center;gap:1px;line-height:1.15;min-height:28px}
+.heat .nowtag{font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--orange)}
+.heat .y.now,.heat .t.now{background:#1a2030}
+.heat .c.now{box-shadow:inset 0 0 0 1px rgba(255,152,0,.55)}
+.heat .y.now{box-shadow:inset 3px 0 0 var(--orange)}
+.heat .y.now .mnq{color:var(--orange)}
+.heat .t.now{border-radius:0 4px 4px 0}
+.heatnote{padding:10px 0 0}
 .dotrow{display:flex;gap:8px;flex-wrap:wrap}
 .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--soft)}
 .paste{background:#0f131b;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--soft);word-break:break-all;line-height:1.5}
@@ -70,8 +83,17 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
   h1{font-size:30px}
   .gr{grid-template-columns:40px minmax(0,1fr) 96px}
   .gr .tg{font-size:11px}
-  .heat{grid-template-columns:36px repeat(7,minmax(0,1fr)) 62px;gap:3px}
-  .heat .t{font-size:11px;padding-left:3px}
+  .heat{grid-template-columns:minmax(98px,max-content) repeat(var(--heat-cols,4),minmax(0,1fr)) minmax(64px,max-content);gap:3px 4px}
+  .heat .c{height:26px}
+  .heat .h{font-size:11px}
+  .heat .h.px{gap:6px}
+  .heat .h.px span:first-child,.heat .y .mnq{min-width:46px}
+  .heat .h.px span:last-child,.heat .y .qqq{min-width:24px}
+  .heat .y{gap:5px;padding:2px 1px 2px 4px}
+  .heat .y .mnq{font-size:12px}
+  .heat .y .qqq{font-size:11px}
+  .heat .t{font-size:10px;padding:2px 2px 2px 3px;min-height:26px}
+  .heat .nowtag{font-size:9px}
   .card{padding:18px 12px 16px}
   th,td{padding:12px 4px;font-size:13px}
 }
