@@ -60,6 +60,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-26 — Grok Bot (Gamma map mobile layout after PR #11)
+- Changed: Keyaan's iPhone screenshot matched new Gamma map HTML laid out by the previous 9-column stylesheet. GitHub Pages caches `style.css` for 10 minutes and the pages linked it with no `?v=`, so a phone could mix fresh HTML with stale CSS. The service worker is network-first, not cache-first, but `fetch()` still honored that HTTP cache. The map does not use `display: contents`. PR #11 had also moved the column template off the element and into `repeat(var(--heat-cols))`, so stale CSS wrapped every row. The Gamma map now sets `grid-template-columns` inline with an integer `repeat()`, CSS uses explicit `.cols-N` templates, `style.css?v=9` is linked on every page, and the service worker cache is `mnq-v9` with HTTP-cache bypass. Put Wall / Call Wall / G-Flip and NOW stay on separate lines.
+- Files: `docs/index.html`, `docs/style.css`, `docs/sw.js`, `docs/bias.html`, `docs/calendar.html`, `docs/companies.html`, `docs/research.html`, `docs/surfaces.html`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Do not merge until Claude reviews.
+
 ### 2026-12-26 — Grok Bot (Gamma map readability)
 - Changed: The GEX heatmap card is now titled Gamma map with subtitle MNQ · QQQ by expiry, so it pairs with the explanation card. Every row shows the MNQ price next to the QQQ strike, with MNQ in bold. Column headers label MNQ, QQQ, each expiry, and Level. The row closest to current MNQ price is highlighted and tagged NOW. Service worker cache bumped so phones pick up the new layout.
 - Files: `docs/index.html`, `docs/style.css`, `docs/sw.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
