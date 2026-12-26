@@ -99,10 +99,10 @@
 
     <div class="card" style="flex:999 1 460px">
       <div class="head">
-        <h2>Strike by expiry <small>(QQQ)</small></h2>
+        <h2>Gamma map <small>MNQ · QQQ by expiry</small></h2>
         <div class="legend"><span><i style="background:var(--purple)"></i>Negative net GEX</span><span><i style="background:var(--green)"></i>Positive net GEX</span></div>
       </div>
-      <div id="heat" role="img" aria-label="Map of net gamma exposure by strike price and expiry, green for positive net GEX and purple for negative net GEX"></div>
+      <div id="heat" role="img" aria-label="Gamma map of net gamma exposure by MNQ price, QQQ strike, and expiry. Green is positive net GEX and purple is negative net GEX. The NOW row is closest to the current MNQ price."></div>
     </div>
   </div>
 
@@ -255,18 +255,27 @@
     var H=d.heatmap,hm=1;
     H.rows.forEach(function(r){r.values.forEach(function(v){hm=Math.max(hm,Math.abs(v))})});
     var heatCols=Math.max((H.expiries||[]).length,1);
-    var hh='<div class="heat" style="grid-template-columns:44px repeat('+heatCols+',minmax(0,1fr)) 84px"><div></div>'+H.expiries.map(function(e){return '<div class="h">'+e+'</div>'}).join('')+'<div></div>';
-    H.rows.forEach(function(r){
-      hh+='<div class="y">'+r.strike+'</div>';
+    var nowIdx=-1,nowDist=Infinity;
+    H.rows.forEach(function(r,i){
+      var mq=r.mnq!=null?Number(r.mnq):Number(r.strike)*(d.ratio||0);
+      var dist=Math.abs(mq-price);
+      if(isFinite(dist)&&dist<nowDist){nowDist=dist;nowIdx=i}
+    });
+    var hh='<div class="heat" style="--heat-cols:'+heatCols+'"><div class="h px"><span>MNQ</span><span>QQQ</span></div>'+H.expiries.map(function(e){return '<div class="h">'+esc(e)+'</div>'}).join('')+'<div class="h tg">Level</div>';
+    H.rows.forEach(function(r,i){
+      var isNow=i===nowIdx,nowCls=isNow?' now':'';
+      var mq=r.mnq!=null?Number(r.mnq):Number(r.strike)*(d.ratio||0);
+      hh+='<div class="y'+nowCls+'"><span class="mnq">'+fmt(Math.round(mq),0)+'</span><span class="qqq">'+esc(r.strike)+'</span></div>';
       r.values.forEach(function(v){
         var a=Math.min(0.1+Math.pow(Math.abs(v)/hm,0.55)*0.9,1).toFixed(2);
-        hh+='<div class="c" style="background:'+(v>=0?'rgba(0,200,83,':'rgba(178,102,255,')+a+')"></div>';
+        hh+='<div class="c'+nowCls+'" style="background:'+(v>=0?'rgba(0,200,83,':'rgba(178,102,255,')+a+')"></div>';
       });
       var t='',c='var(--mute)';
       L.forEach(function(l){if(Math.abs(l.qqq-r.strike)<2.5&&!t){if(/^(Call Wall|Put Wall|G-Flip)$/.test(l.name)){t=l.name;c=colorOf(l.name)}}});
-      hh+='<div class="t" style="color:'+c+'">'+t+'</div>';
+      if(isNow)hh+='<div class="t now">'+(t?'<span style="color:'+c+'">'+esc(t)+'</span>':'')+'<span class="nowtag">NOW</span></div>';
+      else hh+='<div class="t" style="color:'+c+'">'+esc(t)+'</div>';
     });
-    hh+='</div><div class="note" style="padding:8px 0 0 48px">'+(H.expiries.indexOf('0d')>-1?'0d = expires today, ':'')+'d = days, w = weeks, m = month until the options expire. Colour is net GEX.'+(H.omitted&&H.omitted.length?' Empty weekend/holiday buckets are left off.':'')+'</div>';
+    hh+='</div><div class="note heatnote">'+(H.expiries.indexOf('0d')>-1?'0d = expires today, ':'')+'d = days, w = weeks, m = month until the options expire. Each row shows MNQ then the QQQ strike. Colour is net GEX. NOW is the row closest to current MNQ price.'+(H.omitted&&H.omitted.length?' Empty weekend/holiday buckets are left off.':'')+'</div>';
     $('heat').innerHTML=hh;
 
     /* volatility by expiry bars */
