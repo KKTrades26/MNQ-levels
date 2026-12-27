@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 12:29",
+ "updated_et": "2026-12-27 13:01",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+     "url": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Sun 12:40 PM ET",
+     "ts": 1798393202.0
+    },
+    {
      "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
      "url": "https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 11:48 AM ET",
      "ts": 1798390081.0
-    },
-    {
-     "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 11:38 AM ET",
-     "ts": 1798389481.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798391207.0
     },
     {
-     "title": "Should You Bet Against Anthropic Stock At $157?",
-     "url": "https://www.trefis.com/stock/ant/articles/638657/should-you-bet-against-anthropic-stock-at-157/2026-12-27",
-     "source": "Trefis",
+     "title": "SpaceX\u2019s 13 GW Compute Plan Is Good News for Bloom Energy. Here\u2019s the Number That Matters",
+     "url": "https://www.tikr.com/blog/spacexs-13-gw-compute-plan-is-good-news-for-bloom-energy-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261227-vrxhhrff",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Sun 11:40 AM ET",
-     "ts": 1798389602.0
+     "published": "Sun 12:20 PM ET",
+     "ts": 1798392024.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
+     "url": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 12:20 PM ET",
+     "ts": 1798392031.0
+    },
+    {
      "title": "Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019s Good News for Tesla and GE Vernova",
      "url": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sun 8:10 AM ET",
      "ts": 1798377010.0
-    },
-    {
-     "title": "Waymo Pays a \u201cMassive 100%+ Tariff\u201d on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla\u2019s Cost Lead",
-     "url": "https://www.tikr.com/blog/waymo-pays-a-massive-100-tariff-on-its-chinese-built-cars-per-jason-calacanis-that-widens-teslas-cost-lead?ref=yahoofinance&tlnk=yf-261227-cfx6688w",
-     "source": "TIKR",
-     "tag": "bearish",
-     "published": "Sun 7:45 AM ET",
-     "ts": 1798375500.0
     }
    ]
   }
