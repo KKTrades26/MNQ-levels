@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 10:44",
+ "updated_et": "2026-12-27 11:19",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -50,12 +50,12 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-     "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/",
-     "source": "24/7 Wall St.",
+     "title": "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
+     "url": "https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html",
+     "source": "The Independent",
      "tag": "neutral",
-     "published": "Sat 10:38 AM ET",
-     "ts": 1798299520.0
+     "published": "Sun 10:44 AM ET",
+     "ts": 1798386267.0
     },
     {
      "title": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201cat a Premium\u201d?",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/27/warren-buffett-sold-airline-stocks-in-2020-berkshire-now-owns-more-than-10-of-one-of-them-and-it-could-keep-buying-in-2027/",
-     "source": "Motley Fool",
+     "title": "Prediction: Nvidia\u2019s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
+     "url": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Sun 10:35 AM ET",
-     "ts": 1798385702.0
+     "published": "Sun 11:04 AM ET",
+     "ts": 1798387497.0
     },
     {
-     "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
-     "url": "https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/",
-     "source": "Motley Fool",
+     "title": "Energy Stocks Are Up 43% And Still The Cheapest",
+     "url": "https://www.trefis.com/stock/xle/articles/638666/energy-stocks-are-up-43-and-still-the-cheapest/2026-12-27",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Sun 10:35 AM ET",
-     "ts": 1798385702.0
+     "published": "Sun 10:55 AM ET",
+     "ts": 1798386907.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "There\u2019s \u201cAbsolutely No Financing Topic for SpaceX in 2027,\u201d per New Street\u2019s Pierre Ferragu. Jim Chanos Disagrees. Who\u2019s Right?",
+     "url": "https://www.tikr.com/blog/theres-absolutely-no-financing-topic-for-spacex-in-2027-per-new-streets-pierre-ferragu-jim-chanos-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261227-2rf24g86",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 10:51 AM ET",
+     "ts": 1798386671.0
+    },
+    {
      "title": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201cat a Premium\u201d?",
      "url": "https://www.tikr.com/blog/anthropic-pays-spacex-up-to-3-6x-cloud-rates-per-citi-can-spacex-keep-selling-compute-at-a-premium?ref=yahoofinance&tlnk=yf-261227-8r9pp4g7",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sun 9:06 AM ET",
      "ts": 1798380397.0
-    },
-    {
-     "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
-     "url": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication",
-     "source": "BeInCrypto",
-     "tag": "neutral",
-     "published": "Sun 8:46 AM ET",
-     "ts": 1798379212.0
     }
    ]
   },
