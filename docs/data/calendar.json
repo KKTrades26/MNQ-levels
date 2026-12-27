@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-26 23:18",
+ "updated_et": "2026-12-27 00:10",
  "source": "TradingView calendar feed",
  "events": [
   {
@@ -365,14 +365,6 @@
   }
  ],
  "holidays": [
-  {
-   "iso": "2026-12-25",
-   "day": "Fri Dec 25",
-   "name": "Christmas Day",
-   "kind": "closed",
-   "note": "US cash market closed for Christmas Day.",
-   "time": "Closed"
-  },
   {
    "iso": "2027-01-01",
    "day": "Fri Jan 1",

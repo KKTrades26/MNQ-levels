@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-26 23:18",
+ "updated_et": "2026-12-27 00:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Trump Defends Backing Jensen Huang: \u201cI Don\u2019t Want to Preside Over a Depression.\u201d Is Nvidia Too Big to Fail?",
+     "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sat 11:53 PM ET",
+     "ts": 1798347220.0
+    },
+    {
      "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
      "url": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sat 9:52 PM ET",
      "ts": 1798339921.0
-    },
-    {
-     "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
-     "url": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/",
-     "source": "Motley Fool",
-     "tag": "bearish",
-     "published": "Sat 7:05 PM ET",
-     "ts": 1798329902.0
     }
    ]
   },
