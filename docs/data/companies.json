@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 04:52",
+ "updated_et": "2026-12-27 05:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
+     "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Sun 5:13 AM ET",
+     "ts": 1798366381.0
+    },
+    {
      "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
      "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 4:30 AM ET",
      "ts": 1798363802.0
-    },
-    {
-     "title": "SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out",
-     "url": "https://stocktwits.com/news-articles/markets/equity/spacex-shares-kids-elon-musk-promises-second-transfer-missed-out-trump-accounts/cNdAEV3RaBm",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Sun 2:17 AM ET",
-     "ts": 1798355821.0
     }
    ]
   },
