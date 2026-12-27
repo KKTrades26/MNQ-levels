@@ -1,12 +1,12 @@
 {
- "updated_et": "2026-12-27 11:57",
+ "updated_et": "2026-12-27 12:29",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -64 pts. Reached Put Wall, King.",
+   "text": "Two-sided trade, no side in control. Range 201 pts (28,057 to 28,258), net -66 pts. Reached Put Wall, King.",
    "live": false,
-   "open": 28216.25,
+   "open": 28218.0,
    "high": 28258.25,
    "low": 28057.25,
    "close": 28152.0
@@ -14,9 +14,9 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +129 pts. Reached Put Wall, King.",
+   "text": "Buyers pushed price up and kept it there. Range 205 pts (28,185 to 28,390), net +130 pts. Reached Put Wall, King.",
    "live": false,
-   "open": 28206.75,
+   "open": 28205.5,
    "high": 28390.25,
    "low": 28185.0,
    "close": 28335.75
@@ -26,7 +26,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 142 pts (28,220 to 28,362), net -59 pts. Reached Put Wall, King.",
    "live": true,
-   "open": 28335.75,
+   "open": 28336.0,
    "high": 28361.5,
    "low": 28219.5,
    "close": 28277.0
@@ -57,6 +57,12 @@
  ],
  "trump": [
   {
+   "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and r",
+   "link": "https://www.trumpstruth.org/statuses/44088",
+   "ts": 1798390945.0,
+   "sentiment": "bearish"
+  },
+  {
    "text": "New Yorkers cannot settle for a subway that\u2019s dirty, unsafe and frightening \u2014 not to mention expensive: https://nypost.com/2026/12/23/lifestyle/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
    "link": "https://www.trumpstruth.org/statuses/44086",
    "ts": 1798250010.0,
@@ -73,17 +79,11 @@
    "link": "https://www.trumpstruth.org/statuses/44082",
    "ts": 1798223364.0,
    "sentiment": "neutral"
-  },
-  {
-   "text": "Fed\u2019s Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "link": "https://www.trumpstruth.org/statuses/44081",
-   "ts": 1798218567.0,
-   "sentiment": "neutral"
   }
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {

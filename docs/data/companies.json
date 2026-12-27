@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 11:57",
+ "updated_et": "2026-12-27 12:29",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+     "url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 11:51 AM ET",
+     "ts": 1798390268.0
+    },
+    {
      "title": "Not Apple. Not Nvidia. This Could Be 2027\u2019s Biggest Stock Winner",
      "url": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Sun 11:33 AM ET",
      "ts": 1798389192.0
-    },
-    {
-     "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
-     "url": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 8:02 AM ET",
-     "ts": 1798376538.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Will Anthropic Stock Be Worth More Than Amazon?",
+     "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Sun 11:50 AM ET",
+     "ts": 1798390203.0
+    },
+    {
      "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
      "url": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 11:38 AM ET",
      "ts": 1798389481.0
-    },
-    {
-     "title": "AWS Is Growing 39% and Amazon Is Up 21.1% in 2026. Free Cash Flow Is Going the Other Way",
-     "url": "https://www.tikr.com/blog/aws-is-growing-39-and-amazon-is-up-21-1-in-2026-free-cash-flow-is-going-the-other-way?ref=yahoofinance&tlnk=yf-261227-wfwjx6cm",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 10:36 AM ET",
-     "ts": 1798385810.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Jim Cramer: \u201cThe Domestic Users of Semiconductors Are the Winners.\u201d That\u2019s Good News for Meta and Microsoft",
-     "url": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg",
-     "source": "TIKR",
+     "title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 11:07 AM ET",
-     "ts": 1798387643.0
+     "published": "Sun 11:58 AM ET",
+     "ts": 1798390739.0
     },
     {
-     "title": "Will Smart Glasses Ban Change Meta Stock Narrative",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/smart-glasses-ban-change-meta-160701336.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish",
-     "published": "Sun 11:07 AM ET",
-     "ts": 1798387621.0
+     "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030",
+     "url": "https://www.tikr.com/blog/meta-is-up-13-3-in-2026-on-muse-hype-evercore-sees-45-billion-a-year-from-it-by-2030?ref=yahoofinance&tlnk=yf-261227-8gpq4ch6",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 11:37 AM ET",
+     "ts": 1798389423.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
+     "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Sun 12:06 PM ET",
+     "ts": 1798391207.0
+    },
+    {
      "title": "Should You Bet Against Anthropic Stock At $157?",
      "url": "https://www.trefis.com/stock/ant/articles/638657/should-you-bet-against-anthropic-stock-at-157/2026-12-27",
      "source": "Trefis",
      "tag": "neutral",
      "published": "Sun 11:40 AM ET",
      "ts": 1798389602.0
-    },
-    {
-     "title": "There\u2019s \u201cAbsolutely No Financing Topic for SpaceX in 2027,\u201d per New Street\u2019s Pierre Ferragu. Jim Chanos Disagrees. Who\u2019s Right?",
-     "url": "https://www.tikr.com/blog/theres-absolutely-no-financing-topic-for-spacex-in-2027-per-new-streets-pierre-ferragu-jim-chanos-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261227-2rf24g86",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 10:51 AM ET",
-     "ts": 1798386671.0
     }
    ]
   },
