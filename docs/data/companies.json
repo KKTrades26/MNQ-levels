@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 04:10",
+ "updated_et": "2026-12-27 04:52",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
-     "url": "https://www.fool.com/investing/2026/12/27/nvidia-stock-is-closing-out-a-losing-year-here-s-where-i-think-it-will-be-in-3-years/",
+     "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+     "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 3:57 AM ET",
-     "ts": 1798361822.0
+     "published": "Sun 4:30 AM ET",
+     "ts": 1798363802.0
     },
     {
-     "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
-     "url": "https://www.fool.com/investing/2026/12/27/the-last-time-nvidia-was-this-far-below-its-high-it-took-6-months-to-recover-here-s-what-that-could-mean-for-2027/",
+     "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+     "url": "https://www.fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 2:29 AM ET",
-     "ts": 1798356541.0
+     "published": "Sun 4:26 AM ET",
+     "ts": 1798363562.0
     }
    ]
   },
@@ -195,12 +195,12 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "This Space Stock Could Turn $10,000 Into $100,000 -- if 1 Thing Goes Right",
-     "url": "https://www.fool.com/investing/2026/12/26/space-stock-turn-10000-into-100000-if-1-thing-goes-right-spacex/",
+     "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+     "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sat 1:50 PM ET",
-     "ts": 1798311002.0
+     "published": "Sun 4:30 AM ET",
+     "ts": 1798363802.0
     },
     {
      "title": "SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out",
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla, Uber And Lyft\u2019s Robotaxis Could Leave You Stuck In More Traffic \u2014 Why ARK Invest Sees Elon Musk\u2019s Tunnels Winning",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Sun 4:17 AM ET",
+     "ts": 1798363028.0
+    },
+    {
      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Sun 12:09 AM ET",
      "ts": 1798348194.0
-    },
-    {
-     "title": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Sat 4:30 PM ET",
-     "ts": 1798320605.0
     }
    ]
   }
