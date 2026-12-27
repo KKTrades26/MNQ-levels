@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 03:24",
+ "updated_et": "2026-12-27 04:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
+     "url": "https://www.fool.com/investing/2026/12/27/nvidia-stock-is-closing-out-a-losing-year-here-s-where-i-think-it-will-be-in-3-years/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Sun 3:57 AM ET",
+     "ts": 1798361822.0
+    },
+    {
      "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
      "url": "https://www.fool.com/investing/2026/12/27/the-last-time-nvidia-was-this-far-below-its-high-it-took-6-months-to-recover-here-s-what-that-could-mean-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 2:29 AM ET",
      "ts": 1798356541.0
-    },
-    {
-     "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
-     "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 12:20 AM ET",
-     "ts": 1798348802.0
     }
    ]
   },
