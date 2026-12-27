@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 08:15",
+ "updated_et": "2026-12-27 08:59",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
+     "url": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 8:02 AM ET",
+     "ts": 1798376538.0
+    },
+    {
      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
      "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sat 3:35 PM ET",
      "ts": 1798317302.0
-    },
-    {
-     "title": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-     "url": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Sat 12:33 PM ET",
-     "ts": 1798306395.0
     }
    ]
   },
@@ -58,12 +58,12 @@
      "ts": 1798299520.0
     },
     {
-     "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-     "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/",
-     "source": "Motley Fool",
+     "title": "He Leases His Permian Ranch for Wastewater Wells at 68 and Collects $200,000 a Year as Data Centers Eye the Water. The Payday Turns 85% of His Social Security Check Taxable",
+     "url": "https://247wallst.com/personal-finance/social-security/2026/12/27/he-leases-his-permian-ranch-for-wastewater-wells-at-68-and-collects-200000-a-year-as-data-centers-eye-the-water-the-payday-turns-85-of-his-social-security-check-taxable/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Sat 5:35 PM ET",
-     "ts": 1798324502.0
+     "published": "Sun 8:32 AM ET",
+     "ts": 1798378328.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+     "url": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Sun 8:22 AM ET",
+     "ts": 1798377721.0
+    },
+    {
      "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
      "url": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 7:41 AM ET",
      "ts": 1798375262.0
-    },
-    {
-     "title": "Should You Buy Nvidia Stock Right Now?",
-     "url": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 6:40 AM ET",
-     "ts": 1798371602.0
     }
    ]
   },
