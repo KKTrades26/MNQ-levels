@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 16:47",
+ "updated_et": "2026-12-27 17:19",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -87,12 +87,12 @@
      "ts": 1798403701.0
     },
     {
-     "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
-     "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html",
-     "source": "Benzinga",
+     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Sun 2:30 PM ET",
-     "ts": 1798399805.0
+     "published": "Sun 5:15 PM ET",
+     "ts": 1798409712.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
+     "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/",
+     "source": "Motley Fool",
+     "tag": "bearish",
+     "published": "Sun 5:13 PM ET",
+     "ts": 1798409581.0
+    },
+    {
      "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
      "url": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sun 12:20 PM ET",
      "ts": 1798392031.0
-    },
-    {
-     "title": "Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019s Good News for Tesla and GE Vernova",
-     "url": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 8:10 AM ET",
-     "ts": 1798377010.0
     }
    ]
   }
