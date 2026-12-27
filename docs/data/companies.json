@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 08:59",
+ "updated_et": "2026-12-27 09:34",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
-     "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/",
-     "source": "Motley Fool",
+     "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+     "url": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
      "tag": "neutral",
-     "published": "Sun 5:13 AM ET",
-     "ts": 1798366381.0
+     "published": "Sun 8:46 AM ET",
+     "ts": 1798379212.0
     },
     {
-     "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
-     "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/",
-     "source": "Motley Fool",
+     "title": "Musk: \u201cTruth Is the First Casualty in War.\u201d A Bill to Pause SpaceX\u2019s Federal Funds Is the Bigger Risk",
+     "url": "https://www.tikr.com/blog/musk-truth-is-the-first-casualty-in-war-a-bill-to-pause-spacexs-federal-funds-is-the-bigger-risk?ref=yahoofinance&tlnk=yf-261227-849729p7",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Sun 4:30 AM ET",
-     "ts": 1798363802.0
+     "published": "Sun 8:07 AM ET",
+     "ts": 1798376859.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019s Good News for Tesla and GE Vernova",
+     "url": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 8:10 AM ET",
+     "ts": 1798377010.0
+    },
+    {
      "title": "Waymo Pays a \u201cMassive 100%+ Tariff\u201d on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla\u2019s Cost Lead",
      "url": "https://www.tikr.com/blog/waymo-pays-a-massive-100-tariff-on-its-chinese-built-cars-per-jason-calacanis-that-widens-teslas-cost-lead?ref=yahoofinance&tlnk=yf-261227-cfx6688w",
      "source": "TIKR",
      "tag": "bearish",
      "published": "Sun 7:45 AM ET",
      "ts": 1798375500.0
-    },
-    {
-     "title": "Tesla, Uber And Lyft\u2019s Robotaxis Could Leave You Stuck In More Traffic \u2014 Why ARK Invest Sees Elon Musk\u2019s Tunnels Winning",
-     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Sun 4:17 AM ET",
-     "ts": 1798363028.0
     }
    ]
   }

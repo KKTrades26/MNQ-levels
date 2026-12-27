@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 08:59",
+ "updated_et": "2026-12-27 09:34",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,6 +33,20 @@
   }
  ],
  "headlines": [
+  {
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "ts": 1798381061.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "ts": 1798380000.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
    "source": "CNBC",
