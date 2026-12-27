@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 10:10",
+ "updated_et": "2026-12-27 10:44",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here\u2019s Why That Prediction Could Be Too Low.",
-     "url": "https://www.fool.com/investing/2026/12/27/wall-street-nvidia-worth-usd5-1-trillion-by-end-2027-why-prediction-too-low/",
+     "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/27/warren-buffett-sold-airline-stocks-in-2020-berkshire-now-owns-more-than-10-of-one-of-them-and-it-could-keep-buying-in-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 9:31 AM ET",
-     "ts": 1798381861.0
+     "published": "Sun 10:35 AM ET",
+     "ts": 1798385702.0
     },
     {
-     "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
-     "url": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/",
+     "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
+     "url": "https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 8:22 AM ET",
-     "ts": 1798377721.0
+     "published": "Sun 10:35 AM ET",
+     "ts": 1798385702.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Barclays Sees Anthropic\u2019s Growth Slowing. That\u2019s Bad News for Broadcom, Which Backstops Its Racks",
-     "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h",
-     "source": "TIKR",
+     "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Sun 7:20 AM ET",
-     "ts": 1798374019.0
+     "published": "Sun 10:08 AM ET",
+     "ts": 1798384117.0
     },
     {
-     "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-     "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/",
-     "source": "Motley Fool",
+     "title": "Burry Just Bought Broadcom, Calling It a \u201cNatural Winner.\u201d Its $43 Billion Backstop Is the Catch",
+     "url": "https://www.tikr.com/blog/burry-just-bought-broadcom-calling-it-a-natural-winner-its-43-billion-backstop-is-the-catch?ref=yahoofinance&tlnk=yf-261227-q8hj5vvj",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Sat 3:35 PM ET",
-     "ts": 1798317302.0
+     "published": "Sun 10:06 AM ET",
+     "ts": 1798384008.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798369834.0
     },
     {
-     "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-     "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/",
-     "source": "24/7 Wall St.",
+     "title": "Barclays Sees Anthropic\u2019s Quarterly Growth Slowing to About 14%: \u201cWe See 4Q as the Trough.\u201d Time to Buy?",
+     "url": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Sat 10:38 AM ET",
-     "ts": 1798299520.0
+     "published": "Sun 6:12 AM ET",
+     "ts": 1798369924.0
     }
    ]
   },
