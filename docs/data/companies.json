@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-27 00:10",
+ "updated_et": "2026-12-27 00:53",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28272.5,
+ "mnq_price": 28247.25,
  "mnq_source": "quote last",
- "total_pts": 52.2,
+ "total_pts": 52.1,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+     "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Sun 12:20 AM ET",
+     "ts": 1798348802.0
+    },
+    {
      "title": "Trump Defends Backing Jensen Huang: \u201cI Don\u2019t Want to Preside Over a Depression.\u201d Is Nvidia Too Big to Fail?",
      "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sat 11:53 PM ET",
      "ts": 1798347220.0
-    },
-    {
-     "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
-     "url": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sat 9:52 PM ET",
-     "ts": 1798339921.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Sun 12:09 AM ET",
+     "ts": 1798348194.0
+    },
+    {
      "title": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html",
      "source": "Benzinga",
      "tag": "neutral",
      "published": "Sat 4:30 PM ET",
      "ts": 1798320605.0
-    },
-    {
-     "title": "Truckers have been waiting for electric semis. Now Tesla\u2019s are ready to roll.",
-     "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
-     "source": "Washington Post",
-     "tag": "neutral",
-     "published": "Sat 4:04 PM ET",
-     "ts": 1798319045.0
     }
    ]
   }
