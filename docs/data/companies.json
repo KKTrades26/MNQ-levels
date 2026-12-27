@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-26 21:30",
+ "updated_et": "2026-12-26 22:22",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28272.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+     "url": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Sat 9:52 PM ET",
+     "ts": 1798339921.0
+    },
+    {
      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
      "url": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/",
      "source": "Motley Fool",
      "tag": "bearish",
      "published": "Sat 7:05 PM ET",
      "ts": 1798329902.0
-    },
-    {
-     "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He\u2019s Building a New Position in This AI Chip Stock Instead",
-     "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sat 3:50 PM ET",
-     "ts": 1798318202.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Jeff Bezos Paid $10,000 for His Amazon Founder\u2019s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
+     "url": "https://247wallst.com/investing/2026/12/26/jeff-bezos-paid-10000-for-his-amazon-founders-stock-mackenzie-scott-left-their-divorce-with-38-billion-of-it-untaxed-the-same-irs-rule-leaves-a-69-year-old-who-took-2000-shares-in-hers/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Sat 9:47 PM ET",
+     "ts": 1798339620.0
+    },
+    {
      "title": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Sat 12:08 PM ET",
      "ts": 1798304911.0
-    },
-    {
-     "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-     "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Sat 10:38 AM ET",
-     "ts": 1798299520.0
     }
    ]
   },
