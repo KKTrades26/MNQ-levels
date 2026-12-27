@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25 19:15",
+ "updated_et": "2026-12-26 19:42",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -32,30 +32,14 @@
    "close": 28277.0
   }
  ],
- "headlines": [
-  {
-   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "ts": 1798158145.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "ts": 1798130644.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "ts": 1798128719.0,
-   "sentiment": "neutral"
-  }
- ],
+ "headlines": [],
  "trump": [
+  {
+   "text": "New Yorkers cannot settle for a subway that\u2019s dirty, unsafe and frightening \u2014 not to mention expensive: https://nypost.com/2026/12/23/lifestyle/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
+   "link": "https://www.trumpstruth.org/statuses/44086",
+   "ts": 1798250010.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "RT @realDonaldTrumpMERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with re",
    "link": "https://www.trumpstruth.org/statuses/44083",
@@ -78,12 +62,6 @@
    "text": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, whe",
    "link": "https://www.trumpstruth.org/statuses/44079",
    "ts": 1798212325.0,
-   "sentiment": "neutral"
-  },
-  {
-   "text": "MERRY CHRISTMAS TO ALL! Have a great day \u2014 It will be an incredible year for America! President DONALD J. TRUMP",
-   "link": "https://www.trumpstruth.org/statuses/44078",
-   "ts": 1798207284.0,
    "sentiment": "neutral"
   }
  ],
