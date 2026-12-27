@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 17:19",
+ "updated_et": "2026-12-27 17:56",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It \u2018Doesn\u2019t Look Like the Craziest Thing I\u2019ve Ever Acquired.\u2019 The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+     "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Sun 5:23 PM ET",
+     "ts": 1798410180.0
+    },
+    {
      "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January\u2019s Report Must Show Capex Pays",
      "url": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sun 3:20 PM ET",
      "ts": 1798402833.0
-    },
-    {
-     "title": "Jim Cramer: \u201cThe Domestic Users of Semiconductors Are the Winners.\u201d That\u2019s Good News for Meta and Microsoft",
-     "url": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 11:07 AM ET",
-     "ts": 1798387643.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
-     "url": "https://www.fool.com/investing/2026/12/27/prediction-usd5-000-invested-in-nvidia-will-be-worth-this-much-by-2030/",
-     "source": "Motley Fool",
+     "title": "Anthony Scaramucci Says US Government Could \u2018Keep Pounding\u2019 Nvidia\u2019s Jensen Huang Until He Quits If China Chip Allegations Prove True",
+     "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html",
+     "source": "Benzinga",
      "tag": "neutral",
-     "published": "Sun 3:35 PM ET",
-     "ts": 1798403701.0
+     "published": "Sun 4:30 PM ET",
+     "ts": 1798407004.0
     },
     {
-     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
-     "source": "Yahoo Finance",
+     "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
+     "url": "https://www.fool.com/investing/2026/12/27/vertex-is-building-5-potential-billion-dollar-drug-franchises-heres-why-investors-should-pay-attention/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 5:15 PM ET",
-     "ts": 1798409712.0
+     "published": "Sun 5:36 PM ET",
+     "ts": 1798410962.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "OpenAI \u201cCan\u2019t Really Compete With Meta and Google\u201d in Agents or Ads, per Bradley Tusk. That\u2019s Great News for Meta",
+     "url": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 5:20 PM ET",
+     "ts": 1798410041.0
+    },
+    {
      "title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
      "url": "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 11:58 AM ET",
      "ts": 1798390739.0
-    },
-    {
-     "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030",
-     "url": "https://www.tikr.com/blog/meta-is-up-13-3-in-2026-on-muse-hype-evercore-sees-45-billion-a-year-from-it-by-2030?ref=yahoofinance&tlnk=yf-261227-8gpq4ch6",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 11:37 AM ET",
-     "ts": 1798389423.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad News for CoreWeave",
+     "url": "https://www.tikr.com/blog/musk-space-will-be-by-far-the-cheapest-place-to-put-ai-within-36-months-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-6m4xhwj2",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Sun 5:06 PM ET",
+     "ts": 1798409180.0
+    },
+    {
      "title": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
      "url": "https://www.fool.com/investing/2026/12/27/if-youd-invested-10000-in-each-of-these-5-space-stocks-at-the-start-of-2026-heres-how-much-youd-have-today/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 4:05 PM ET",
      "ts": 1798405501.0
-    },
-    {
-     "title": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
-     "url": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 4:35 PM ET",
-     "ts": 1798407302.0
     }
    ]
   },
