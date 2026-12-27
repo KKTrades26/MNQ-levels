@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-27 13:44",
+ "updated_et": "2026-12-27 14:24",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28247.25,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
+     "url": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Sun 1:50 PM ET",
+     "ts": 1798397405.0
+    },
+    {
      "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
      "url": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Sun 12:50 PM ET",
      "ts": 1798393802.0
-    },
-    {
-     "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
-     "url": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Sun 12:40 PM ET",
-     "ts": 1798393202.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798391207.0
     },
     {
-     "title": "Where Will SpaceX Stock Be in 5 Years?",
-     "url": "https://www.fool.com/investing/2026/12/27/where-will-spacex-stock-be-in-5-years/",
-     "source": "Motley Fool",
+     "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Sun 1:14 PM ET",
-     "ts": 1798395241.0
+     "published": "Sun 2:12 PM ET",
+     "ts": 1798398765.0
     }
    ]
   },
