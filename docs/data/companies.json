@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-27 20:07",
+ "updated_et": "2026-12-27 21:12",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28115.5,
+ "mnq_price": 28057.0,
  "mnq_source": "quote last",
- "total_pts": 51.9,
+ "total_pts": 51.8,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -44,7 +44,7 @@
    "weight": 5.2,
    "price": 466.63,
    "chg": 1.16,
-   "pts": 16.9,
+   "pts": 16.8,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+     "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Sun 8:52 PM ET",
+     "ts": 1798422740.0
+    },
+    {
      "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Sun 7:17 PM ET",
      "ts": 1798417047.0
-    },
-    {
-     "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
-     "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication",
-     "source": "BeInCrypto",
-     "tag": "bullish",
-     "published": "Sun 6:30 PM ET",
-     "ts": 1798414200.0
     }
    ]
   },
