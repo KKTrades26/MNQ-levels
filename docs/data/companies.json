@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-27 23:00",
+ "updated_et": "2026-12-28 00:08",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28134.5,
+ "mnq_price": 28090.5,
  "mnq_source": "quote last",
- "total_pts": 51.9,
+ "total_pts": 51.8,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -15,7 +15,7 @@
    "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.1,
+   "pts": 19.0,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People\u2019s Lives Better \u2013 Warns \u2018Golden Ages\u2019 Need Agency",
+     "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy",
+     "source": "Stocktwits",
+     "tag": "bearish",
+     "published": "Sun 10:52 PM ET",
+     "ts": 1798429971.0
+    },
+    {
      "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
      "url": "https://www.thestreet.com/investing/microsofts-360-ai-proposition-faces-an-uncomfortable-test",
      "source": "TheStreet",
      "tag": "neutral",
      "published": "Sun 9:47 PM ET",
      "ts": 1798426020.0
-    },
-    {
-     "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Sun 7:17 PM ET",
-     "ts": 1798417056.0
     }
    ]
   },

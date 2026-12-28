@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-27 23:00",
+ "updated_et": "2026-12-28 00:08",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 293 pts (27,996 to 28,289), net -96 pts. Reached Put Wall, Put Wall 3, King.",
+   "text": "Two-sided trade, no side in control. Range 293 pts (27,996 to 28,289), net -139 pts. Reached Put Wall, Put Wall 3, King.",
    "live": true,
-   "open": 28230.0,
+   "open": 28229.75,
    "high": 28289.0,
    "low": 27996.25,
-   "close": 28134.5
+   "close": 28090.5
   }
  ],
  "headlines": [
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "ts": 1798430699.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "source": "CNBC",
@@ -70,7 +77,7 @@
  ],
  "big_move": {
   "time": "Wed 9:44 AM",
-  "points": 153.8,
+  "points": 153.5,
   "possible": []
  },
  "ok": {
@@ -79,5 +86,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-27 22:50"
+ "last_bar_et": "2026-12-27 23:58"
 }
