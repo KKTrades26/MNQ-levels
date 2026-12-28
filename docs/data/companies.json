@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-27 18:29",
+ "updated_et": "2026-12-27 19:02",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28155.25,
+ "mnq_price": 28142.75,
  "mnq_source": "quote last",
- "total_pts": 52.0,
+ "total_pts": 51.9,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+     "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
+     "tag": "bullish",
+     "published": "Sun 6:30 PM ET",
+     "ts": 1798414200.0
+    },
+    {
      "title": "Anthony Scaramucci Says US Government Could \u2018Keep Pounding\u2019 Nvidia\u2019s Jensen Huang Until He Quits If China Chip Allegations Prove True",
      "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html",
      "source": "Benzinga",
      "tag": "neutral",
      "published": "Sun 4:30 PM ET",
      "ts": 1798407004.0
-    },
-    {
-     "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
-     "url": "https://www.fool.com/investing/2026/12/27/vertex-is-building-5-potential-billion-dollar-drug-franchises-heres-why-investors-should-pay-attention/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 5:36 PM ET",
-     "ts": 1798410962.0
     }
    ]
   },
