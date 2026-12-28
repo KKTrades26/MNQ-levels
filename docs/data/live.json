@@ -1,32 +1,32 @@
 {
- "updated_et": "2026-12-28 18:04",
+ "updated_et": "2026-12-28 18:09",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall, Put Wall, G-Flip.",
    "live": false,
-   "open": 28230.0,
+   "open": 28229.75,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.5
+   "close": 27907.25
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +177 pts. Reached Put Wall, G-Flip.",
+   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +178 pts. Reached Put Wall, G-Flip.",
    "live": false,
-   "open": 27908.0,
+   "open": 27907.5,
    "high": 28111.75,
    "low": 27905.25,
-   "close": 28084.75
+   "close": 28085.0
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 212 pts (27,919 to 28,131), net +12 pts. Reached Put Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 212 pts (27,919 to 28,131), net +13 pts. Reached Put Wall.",
    "live": false,
-   "open": 28085.25,
+   "open": 28084.5,
    "high": 28131.0,
    "low": 27918.75,
    "close": 28097.5
@@ -46,7 +46,7 @@
    "state": "Balanced",
    "text": "Two-sided trade, no side in control. Range 108 pts (28,109 to 28,217), net +61 pts.",
    "live": true,
-   "open": 28140.25,
+   "open": 28140.5,
    "high": 28217.25,
    "low": 28109.25,
    "close": 28201.5
@@ -158,7 +158,7 @@
  ],
  "big_move": {
   "time": "Sun 6:34 PM",
-  "points": -90.8,
+  "points": -89.2,
   "possible": []
  },
  "ok": {
