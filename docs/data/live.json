@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 15:14",
+ "updated_et": "2026-12-28 15:58",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,15 +44,22 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Quiet, tight range. Range 20 pts (28,136 to 28,156), net +12 pts.",
+   "text": "Quiet, tight range. Range 52 pts (28,133 to 28,184), net +5 pts. Reached G-Flip.",
    "live": true,
    "open": 28140.5,
-   "high": 28156.5,
-   "low": 28136.25,
-   "close": 28152.5
+   "high": 28184.25,
+   "low": 28132.75,
+   "close": 28145.75
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "ts": 1798488139.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
    "source": "MarketWatch",
@@ -93,13 +100,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
    "ts": 1798477161.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba strike, chip stocks, and initiations \u2014 it's a busy Monday for investors",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-   "ts": 1798476861.0,
    "sentiment": "neutral"
   },
   {
@@ -167,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 15:04"
+ "last_bar_et": "2026-12-28 15:48"
 }
