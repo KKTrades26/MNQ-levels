@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-28 00:08",
+ "updated_et": "2026-12-28 01:07",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 293 pts (27,996 to 28,289), net -139 pts. Reached Put Wall, Put Wall 3, King.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 293 pts (27,996 to 28,289), net -196 pts. Reached Put Wall, Put Wall 3, King.",
    "live": true,
    "open": 28229.75,
    "high": 28289.0,
    "low": 27996.25,
-   "close": 28090.5
+   "close": 28033.5
   }
  ],
  "headlines": [
@@ -51,6 +51,24 @@
  ],
  "trump": [
   {
+   "text": "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: https://www.newsmax.com/newsfront/trump-nytimes-defamation/2026/11/19/id/1276942/",
+   "link": "https://www.trumpstruth.org/statuses/44097",
+   "ts": 1798435880.0,
+   "sentiment": "neutral"
+  },
+  {
+   "text": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: https://www.newsmax.com/finance/streettalk/white-house-donald-trump-economy/2026/11/30/id/1277931/",
+   "link": "https://www.trumpstruth.org/statuses/44095",
+   "ts": 1798435849.0,
+   "sentiment": "neutral"
+  },
+  {
+   "text": "Trump Hits 17 Major Accomplishments in 2026: https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/",
+   "link": "https://www.trumpstruth.org/statuses/44096",
+   "ts": 1798435823.0,
+   "sentiment": "neutral"
+  },
+  {
    "text": "The Kennedy Center Honors is now airing on CBS. Watch it, it\u2019s really a great Show! President DONALD J. TRUMP",
    "link": "https://www.trumpstruth.org/statuses/44094",
    "ts": 1798423535.0,
@@ -60,18 +78,6 @@
    "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
    "link": "https://www.trumpstruth.org/statuses/44092",
    "ts": 1798406773.0,
-   "sentiment": "bearish"
-  },
-  {
-   "text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
-   "link": "https://www.trumpstruth.org/statuses/44089",
-   "ts": 1798395661.0,
-   "sentiment": "neutral"
-  },
-  {
-   "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and r",
-   "link": "https://www.trumpstruth.org/statuses/44088",
-   "ts": 1798390945.0,
    "sentiment": "bearish"
   }
  ],
@@ -86,5 +92,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-27 23:58"
+ "last_bar_et": "2026-12-28 00:57"
 }

@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-28 00:08",
+ "updated_et": "2026-12-28 01:07",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28090.5,
+ "mnq_price": 28033.75,
  "mnq_source": "quote last",
- "total_pts": 51.8,
+ "total_pts": 51.7,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -44,7 +44,7 @@
    "weight": 5.2,
    "price": 466.63,
    "chg": 1.16,
-   "pts": 16.9,
+   "pts": 16.8,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-     "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM",
+     "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G",
      "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Sun 8:52 PM ET",
-     "ts": 1798422740.0
+     "tag": "neutral",
+     "published": "Mon 12:10 AM ET",
+     "ts": 1798434636.0
     },
     {
-     "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Sun 7:17 PM ET",
-     "ts": 1798417047.0
+     "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+     "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Mon 12:02 AM ET",
+     "ts": 1798434147.0
     }
    ]
   },
@@ -131,11 +131,19 @@
    "weight": 4.27,
    "price": 398.38,
    "chg": -0.4,
-   "pts": -4.9,
+   "pts": -4.8,
    "prev": 400.0,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+     "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Mon 12:02 AM ET",
+     "ts": 1798434147.0
+    },
     {
      "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Sun 10:08 AM ET",
      "ts": 1798384117.0
-    },
-    {
-     "title": "Burry Just Bought Broadcom, Calling It a \u201cNatural Winner.\u201d Its $43 Billion Backstop Is the Catch",
-     "url": "https://www.tikr.com/blog/burry-just-bought-broadcom-calling-it-a-natural-winner-its-43-billion-backstop-is-the-catch?ref=yahoofinance&tlnk=yf-261227-q8hj5vvj",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 10:06 AM ET",
-     "ts": 1798384008.0
     }
    ]
   },
@@ -160,7 +160,7 @@
    "weight": 3.66,
    "price": 736.89,
    "chg": 1.0,
-   "pts": 10.3,
+   "pts": 10.2,
    "prev": 729.6,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018You\u2019re So Wrong\u2019: Gary Black Pushes Back on Tesla Bull\u2019s Claim That Car Sales Will Become a \u2018Rounding Error\u2019 as Elon Musk Bets Big on Optimus, Robotaxis",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html",
+     "source": "Benzinga",
+     "tag": "neutral",
+     "published": "Sun 11:30 PM ET",
+     "ts": 1798432206.0
+    },
+    {
      "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It \u2018This Decade\u2019s iPhone\u2019 \u2013 Musk Says \u2018Believe The Exponential\u2019",
      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-bear-whitney-tilson-turns-bullish-after-cybercab-ride-calls-it-this-decade-s-i-phone-musk-says-believe-the-exponential/cNdMIHuRaBx",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Sun 10:36 PM ET",
      "ts": 1798428971.0
-    },
-    {
-     "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-     "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/",
-     "source": "Motley Fool",
-     "tag": "bearish",
-     "published": "Sun 5:13 PM ET",
-     "ts": 1798409581.0
     }
    ]
   }
