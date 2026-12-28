@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 08:34",
+ "updated_et": "2026-12-28 09:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,27 +14,41 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 134 pts (27,905 to 28,040), net +114 pts. Reached Put Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +184 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27908.0,
-   "high": 28039.5,
+   "high": 28111.75,
    "low": 27905.25,
-   "close": 28021.5
+   "close": 28092.5
   }
  ],
  "headlines": [
   {
+   "title": "Trump says he will let export control bill become law without his signature",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "ts": 1798467673.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798464315.0,
+   "ts": 1798467327.0,
    "sentiment": "neutral"
   },
   {
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "ts": 1798463725.0,
+   "ts": 1798466041.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "ts": 1798464598.0,
    "sentiment": "neutral"
   },
   {
@@ -63,13 +77,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798430699.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says he will let export-control bill become law without his signature",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "ts": 1798412311.0,
    "sentiment": "neutral"
   },
   {
@@ -123,5 +130,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 08:24"
+ "last_bar_et": "2026-12-28 09:20"
 }
