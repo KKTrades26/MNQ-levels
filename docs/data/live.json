@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 17:30",
+ "updated_et": "2026-12-28 18:04",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,6 +54,13 @@
  ],
  "headlines": [
   {
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798498188.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
@@ -79,13 +86,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
    "ts": 1798481580.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798481508.0,
    "sentiment": "neutral"
   },
   {

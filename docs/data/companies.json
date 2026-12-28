@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 17:30",
+ "updated_et": "2026-12-28 18:04",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
  "mnq_price": 28201.5,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Risky business: Amazon\u2019s purported $80B chip loan deal with Nvidia set to open",
+     "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Mon 5:42 PM ET",
+     "ts": 1798497752.0
+    },
+    {
      "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
      "url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Mon 4:52 PM ET",
      "ts": 1798494721.0
-    },
-    {
-     "title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-     "url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Mon 3:31 PM ET",
-     "ts": 1798489882.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798490342.0
     },
     {
-     "title": "Is Booking Stock About To Rebound Again?",
-     "url": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28",
+     "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+     "url": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28",
      "source": "Trefis",
-     "tag": "bullish",
-     "published": "Mon 4:17 PM ET",
-     "ts": 1798492644.0
+     "tag": "neutral",
+     "published": "Mon 5:46 PM ET",
+     "ts": 1798497988.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798493820.0
     },
     {
-     "title": "Mizuho Thinks This Stock Could Benefit From Trump\u2019s Go-Ahead For Chip Export Controls",
-     "url": "https://stocktwits.com/news-articles/markets/equity/mizuho-thinks-this-stock-could-benefit-from-trump-s-go-ahead-for-chip-export-controls/cNdMC4GRaai",
-     "source": "Stocktwits",
-     "tag": "bearish",
-     "published": "Mon 4:55 PM ET",
-     "ts": 1798494930.0
+     "title": "Musk Admits SpaceX\u2019s Deeper Grok Looping Code Doesn\u2019t \u201cYet Show Confidence.\u201d Grok 3.6T\u2019s Payoff Rides on the Fix",
+     "url": "https://www.tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?ref=yahoofinance&tlnk=yf-261228-3j5ph6h8",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Mon 5:43 PM ET",
+     "ts": 1798497786.0
     }
    ]
   },
