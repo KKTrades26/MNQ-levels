@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-27 22:04",
+ "updated_et": "2026-12-27 23:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28078.25,
+ "mnq_price": 28134.5,
  "mnq_source": "quote last",
- "total_pts": 51.8,
+ "total_pts": 51.9,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -15,7 +15,7 @@
    "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.0,
+   "pts": 19.1,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It \u2018This Decade\u2019s iPhone\u2019 \u2013 Musk Says \u2018Believe The Exponential\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-bear-whitney-tilson-turns-bullish-after-cybercab-ride-calls-it-this-decade-s-i-phone-musk-says-believe-the-exponential/cNdMIHuRaBx",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Sun 10:36 PM ET",
+     "ts": 1798428971.0
+    },
+    {
      "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
      "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/",
      "source": "Motley Fool",
      "tag": "bearish",
      "published": "Sun 5:13 PM ET",
      "ts": 1798409581.0
-    },
-    {
-     "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
-     "url": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 12:20 PM ET",
-     "ts": 1798392031.0
     }
    ]
   }
