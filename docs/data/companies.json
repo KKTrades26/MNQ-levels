@@ -1,22 +1,22 @@
 {
- "updated_et": "2026-12-28 03:47",
+ "updated_et": "2026-12-28 04:43",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 27976.25,
+ "mnq_price": 27972.75,
  "mnq_source": "quote last",
- "total_pts": 51.6,
- "up": 5,
- "down": 3,
- "agree": "Mixed",
+ "total_pts": 27.0,
+ "up": 8,
+ "down": 0,
+ "agree": "Mostly up",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
    "price": 345.67,
-   "chg": 0.9,
-   "pts": 18.9,
-   "prev": 342.59,
+   "chg": 0.04,
+   "pts": 0.9,
+   "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -43,9 +43,9 @@
    "name": "Microsoft Corp",
    "weight": 5.2,
    "price": 466.63,
-   "chg": 1.16,
-   "pts": 16.8,
-   "prev": 461.3,
+   "chg": 0.3,
+   "pts": 4.4,
+   "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -72,9 +72,9 @@
    "name": "NVIDIA Corp",
    "weight": 5.12,
    "price": 141.83,
-   "chg": 0.67,
-   "pts": 9.7,
-   "prev": 140.88,
+   "chg": 0.69,
+   "pts": 9.9,
+   "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -87,12 +87,12 @@
      "ts": 1798445502.0
     },
     {
-     "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G",
-     "source": "Stocktwits",
+     "title": "Dollar strengthens amid fragile sentiment,\u00a0yen on intervention watch",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+     "source": "Reuters",
      "tag": "neutral",
-     "published": "Mon 12:10 AM ET",
-     "ts": 1798434636.0
+     "published": "Mon 4:32 AM ET",
+     "ts": 1798450344.0
     }
    ]
   },
@@ -101,9 +101,9 @@
    "name": "Amazon.com Inc",
    "weight": 4.45,
    "price": 274.21,
-   "chg": 0.29,
-   "pts": 3.7,
-   "prev": 273.41,
+   "chg": 0.14,
+   "pts": 1.7,
+   "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -130,12 +130,20 @@
    "name": "Broadcom Inc",
    "weight": 4.27,
    "price": 398.38,
-   "chg": -0.4,
-   "pts": -4.8,
-   "prev": 400.0,
+   "chg": 0.4,
+   "pts": 4.8,
+   "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+     "url": "https://www.fool.com/investing/2026/12/28/broadcom-stock-is-headed-for-another-winning-fourth-quarter-history-says-what-tends-to-happen-after-new-year-s/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 4:01 AM ET",
+     "ts": 1798448461.0
+    },
     {
      "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
      "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6",
@@ -143,14 +151,6 @@
      "tag": "bullish",
      "published": "Mon 12:02 AM ET",
      "ts": 1798434147.0
-    },
-    {
-     "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Sun 10:08 AM ET",
-     "ts": 1798384117.0
     }
    ]
   },
@@ -159,9 +159,9 @@
    "name": "Meta Platforms Inc",
    "weight": 3.66,
    "price": 736.89,
-   "chg": 1.0,
-   "pts": 10.2,
-   "prev": 729.6,
+   "chg": 0.09,
+   "pts": 0.9,
+   "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -188,9 +188,9 @@
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
    "price": 155.15,
-   "chg": -0.19,
-   "pts": -1.8,
-   "prev": 155.44,
+   "chg": 0.1,
+   "pts": 1.0,
+   "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -217,9 +217,9 @@
    "name": "Tesla Inc",
    "weight": 3.49,
    "price": 393.52,
-   "chg": -0.1,
-   "pts": -1.0,
-   "prev": 393.92,
+   "chg": 0.35,
+   "pts": 3.4,
+   "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
