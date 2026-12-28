@@ -1,19 +1,19 @@
 {
  "generated_et": "2026-12-28 07:11",
- "price": 28145.75,
+ "price": 28198.75,
  "price_source": "quote last",
  "levels_price": 28274.08,
- "bias": "Bearish",
+ "bias": "Neutral",
  "expected_day": "Range",
- "confidence": "Medium",
- "score": -2,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 18 pts above price, and it decides which way this leans. Options expect about \u00b1368 pts today.",
+ "confidence": "Low",
+ "score": 1,
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 35 pts below price, and it decides which way this leans. Options expect about \u00b1368 pts today.",
  "why": [
-  "Gamma is positive and price is 18 pts below the gamma flip.",
-  "Last 5 sessions: +2.8%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 15.6 (+5.3% on the day), rising, which is cautious."
+  "Gamma is positive and price is 35 pts above the gamma flip.",
+  "Last 5 sessions: +3.0%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 15.4 (+4.1% on the day), steady."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with medium confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -32,14 +32,14 @@
   "regime": "Positive gamma",
   "net_gex_billion": 2.33,
   "vix": {
-   "level": 15.6,
-   "change_pct": 5.3
+   "level": 15.4,
+   "change_pct": 4.1
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Trending up",
-  "ch5_pct": 2.8,
-  "from_ath_pct": -11.0,
+  "ch5_pct": 3.0,
+  "from_ath_pct": -10.8,
   "expected_move": 368
  },
  "trend": {
@@ -51,8 +51,8 @@
    25750.15,
    28034.44
   ],
-  "fail_if_below": 28034.44,
-  "fail_if_above": 28163.53
+  "fail_if_below": 28163.53,
+  "fail_if_above": 28242.1
  },
  "news": {
   "ok": true,

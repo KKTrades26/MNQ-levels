@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-28 15:58",
+ "updated_et": "2026-12-28 16:38",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28145.75,
+ "mnq_price": 28198.75,
  "mnq_source": "quote last",
- "total_pts": -9.6,
+ "total_pts": -11.4,
  "up": 3,
  "down": 5,
  "agree": "Mixed",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 343.89,
-   "chg": -0.47,
-   "pts": -10.1,
+   "price": 343.76,
+   "chg": -0.51,
+   "pts": -10.9,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 463.88,
-   "chg": -0.29,
-   "pts": -4.2,
+   "price": 463.73,
+   "chg": -0.32,
+   "pts": -4.7,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -73,11 +73,19 @@
    "weight": 5.12,
    "price": 141.85,
    "chg": 0.7,
-   "pts": 10.1,
+   "pts": 10.2,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+     "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Mon 4:16 PM ET",
+     "ts": 1798492579.0
+    },
     {
      "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount",
      "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
@@ -85,14 +93,6 @@
      "tag": "bullish",
      "published": "Mon 12:18 PM ET",
      "ts": 1798478302.0
-    },
-    {
-     "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-     "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Mon 11:58 AM ET",
-     "ts": 1798477101.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 274.11,
-   "chg": 0.1,
-   "pts": 1.3,
+   "price": 274.04,
+   "chg": 0.08,
+   "pts": 1.0,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 403.95,
-   "chg": 1.8,
-   "pts": 21.7,
+   "price": 404.12,
+   "chg": 1.85,
+   "pts": 22.2,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 729.24,
-   "chg": -0.95,
-   "pts": -9.8,
+   "price": 729.11,
+   "chg": -0.97,
+   "pts": -10.0,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -174,12 +174,12 @@
      "ts": 1798490342.0
     },
     {
-     "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
-     "source": "Reuters",
-     "tag": "bearish",
-     "published": "Mon 2:34 PM ET",
-     "ts": 1798486445.0
+     "title": "Is Booking Stock About To Rebound Again?",
+     "url": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28",
+     "source": "Trefis",
+     "tag": "bullish",
+     "published": "Mon 4:17 PM ET",
+     "ts": 1798492644.0
     }
    ]
   },
@@ -187,13 +187,21 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 154.51,
-   "chg": -0.31,
-   "pts": -3.1,
+   "price": 154.47,
+   "chg": -0.34,
+   "pts": -3.3,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
+     "url": "https://www.tikr.com/blog/spacex-has-stalled-since-june-why-jefferies-sees-35-upside?ref=yahoofinance&tlnk=yf-261228-39rj992f",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Mon 3:50 PM ET",
+     "ts": 1798491017.0
+    },
     {
      "title": "How Data Center Power Deals Will Impact Bloom Energy Stock",
      "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-power-deals-impact-200702520.html",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Mon 3:07 PM ET",
      "ts": 1798488422.0
-    },
-    {
-     "title": "Elon Musk Says Starlink Capturing 51% of Global Internet Is \u2018Quite Likely,\u2019 Sees Rest of Industry Growing Much Slower",
-     "url": "https://finance.yahoo.com/technology/articles/elon-musk-says-starlink-capturing-190006103.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Mon 2:00 PM ET",
-     "ts": 1798484406.0
     }
    ]
   },
@@ -216,28 +216,28 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 385.93,
-   "chg": -1.58,
-   "pts": -15.5,
+   "price": 385.83,
+   "chg": -1.61,
+   "pts": -15.8,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Tesla faces unexpected twist as 20 EVs disappear",
-     "url": "https://www.thestreet.com/automotive/tesla-faces-unexpected-twist-as-20-evs-disappear",
-     "source": "TheStreet",
+     "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
+     "url": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Mon 2:33 PM ET",
-     "ts": 1798486380.0
+     "published": "Mon 4:26 PM ET",
+     "ts": 1798493183.0
     },
     {
-     "title": "Tesla\u2019s New 96-Stall Robotaxi Charging Hub Has Investors Betting on a Massive Fleet Expansion: \u2018The Tsunami Is Building\u2019",
-     "url": "https://finance.yahoo.com/technology/articles/tesla-96-stall-robotaxi-charging-193005783.html",
-     "source": "Benzinga",
+     "title": "Truckers have been waiting for electric semis. Now Tesla\u2019s are ready to roll.",
+     "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
+     "source": "Washington Post",
      "tag": "neutral",
-     "published": "Mon 2:30 PM ET",
-     "ts": 1798486205.0
+     "published": "Mon 4:12 PM ET",
+     "ts": 1798492369.0
     }
    ]
   }
