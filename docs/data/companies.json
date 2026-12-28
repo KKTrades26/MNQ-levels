@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-27 19:02",
+ "updated_et": "2026-12-27 20:07",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28142.75,
+ "mnq_price": 28115.5,
  "mnq_source": "quote last",
  "total_pts": 51.9,
  "up": 5,
@@ -15,7 +15,7 @@
    "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.1,
+   "pts": 19.0,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Sun 7:17 PM ET",
+     "ts": 1798417056.0
+    },
+    {
      "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It \u2018Doesn\u2019t Look Like the Craziest Thing I\u2019ve Ever Acquired.\u2019 The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
      "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Sun 5:23 PM ET",
      "ts": 1798410180.0
-    },
-    {
-     "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January\u2019s Report Must Show Capex Pays",
-     "url": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 3:20 PM ET",
-     "ts": 1798402833.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Sun 7:17 PM ET",
+     "ts": 1798417047.0
+    },
+    {
      "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
      "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication",
      "source": "BeInCrypto",
      "tag": "bullish",
      "published": "Sun 6:30 PM ET",
      "ts": 1798414200.0
-    },
-    {
-     "title": "Anthony Scaramucci Says US Government Could \u2018Keep Pounding\u2019 Nvidia\u2019s Jensen Huang Until He Quits If China Chip Allegations Prove True",
-     "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Sun 4:30 PM ET",
-     "ts": 1798407004.0
     }
    ]
   },
