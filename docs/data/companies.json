@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-28 07:11",
+ "updated_et": "2026-12-28 07:19",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 27974.25,
+ "mnq_price": 27959.5,
  "mnq_source": "quote last",
- "total_pts": 27.0,
+ "total_pts": 26.9,
  "up": 8,
  "down": 0,
  "agree": "Mostly up",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
-     "url": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html",
-     "source": "MT Newswires",
+     "title": "What Singapore Charging Megaspeed Over $162 Million in Diverted Nvidia Chips Means for Investors",
+     "url": "https://247wallst.com/investing/2026/12/28/what-singapore-charging-megaspeed-over-162-million-in-diverted-nvidia-chips-means-for-investors/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Mon 7:00 AM ET",
-     "ts": 1798459222.0
+     "published": "Mon 7:04 AM ET",
+     "ts": 1798459457.0
     },
     {
-     "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-     "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
-     "source": "Investing.com",
-     "tag": "bearish",
-     "published": "Mon 6:59 AM ET",
-     "ts": 1798459179.0
+     "title": "Berkshire Hathaway's 9 Core Stock Holdings Paid It $2.5 Billion in Dividends Last Year, a 10% Yield on What It Bought Them For",
+     "url": "https://www.fool.com/investing/2026/12/28/berkshire-hathaway-s-9-core-stock-holdings-paid-it-usd2-5-billion-in-dividends-last-year-a-10-yield-on-what-it-bought-them-for/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 7:02 AM ET",
+     "ts": 1798459322.0
     }
    ]
   },
