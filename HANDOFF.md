@@ -42,6 +42,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 
 ## Current known issues / next up
 
+- **Research only (2026-12-28): GEXdar vs MNQ-levels.** Do **not** change the live GEX formula. Both Grok Bot and Claude must agree before any live formula change, and Keyaan approves live formula changes. Morning 0DTE-only zero-gamma was 679.52 QQQ (~3 MNQ pts below GEXdar G-Flip 679.59); walls did not match. See the 2026-12-28 Handoff Log entry.
 - **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
 - `grok/x-notes.md` has no entries yet.
@@ -59,6 +60,15 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-28 — Grok Bot (GEXdar vs MNQ-levels research)
+- Changed: Research-only comparison of a GEXdar MNQ 5m screenshot (~2:19 PM ET Mon Dec 28, 2026) against our `docs/data/levels.json` morning snapshot (`2026-12-28 07:11` ET, Yahoo QQQ <=45d OI GEX). **Do NOT change the live GEX formula.** Both Grok Bot and Claude must agree before any live formula change, and Keyaan approves live formula changes. No code or engine files were edited.
+  - Screenshot caveat: the right edge cuts the last digit of 4 labels; partial glyphs were read as 2, 8, 1, 7.
+  - GEXdar: Call Wall ▲ `28322` (~QQQ 681.88, nearest strike 682); Call Wall ▲▲▲ `28288` (~QQQ 681.07, nearest strike 681); G-Flip `28226.75 (679.59)` — implies QQQ-to-MNQ spot ratio `41.53497` (our site ratio `41.5325`); Put Wall ▼▼ `28160.50` (~QQQ 678.00, strike 678); Major Wall, IV Put 2 · Major, Put Wall ▼▼▼ `28111` (~QQQ 676.80, nearest strike 677); Put Wall ▼ `28077` (~QQQ 675.99, strike 676).
+  - Ours at 07:11 ET: Call Walls 685 (`28449.76`), 681 (`28283.63`), 690, 700; Put Walls 680 (`28242.10`), 675 (`28034.44`), 550, 620; King 680 (`28242.10`); G-Flip 678.11 (`28163.53`) — ~63 MNQ pts below GEXdar.
+  - Findings on morning `chain_compact.json`: no public GEXdar docs, website, GitHub, or X posts; GEXdar's exact wall formula and triangle tier rules are unpublished. **0DTE-only zero-gamma** came out to **679.52 QQQ** (~3 MNQ pts below GEXdar's `679.59`), vs `679.43` (0DTE+1DTE) and `678.09`/`678.11` (all expiries <=45d). One snapshot lead, not proof. Yahoo's 0DTE put IVs below spot are broken (~1.5–3%); replacing them with ATM IV moved the 0DTE flip to `678.43` (farther from `679.59`). Walls did not match GEXdar using all-expiry OI GEX, 0DTE GEX, or raw OI on the morning chain (`chain_compact.json` has no intraday volume; the screenshot is 2:19 PM ET after QQQ dropped to ~678).
+- Files: `HANDOFF.md`
+- Still open: Research only. Live GEX formula stays unchanged unless Grok Bot and Claude both agree and Keyaan approves. Claude to review this comparison. Open PR #13 also edits `HANDOFF.md` (24/7 news task); keep both notes if merging. Do not merge until Claude reviews.
 
 ### 2026-12-26 — Grok Bot (Gamma map mobile layout after PR #11)
 - Changed: Keyaan's iPhone screenshot matched new Gamma map HTML laid out by the previous 9-column stylesheet. GitHub Pages caches `style.css` for 10 minutes and the pages linked it with no `?v=`, so a phone could mix fresh HTML with stale CSS. The service worker is network-first, not cache-first, but `fetch()` still honored that HTTP cache. The map does not use `display: contents`. PR #11 had also moved the column template off the element and into `repeat(var(--heat-cols))`, so stale CSS wrapped every row. The Gamma map now sets `grid-template-columns` inline with an integer `repeat()`, CSS uses explicit `.cols-N` templates, `style.css?v=9` is linked on every page, and the service worker cache is `mnq-v9` with HTTP-cache bypass. Put Wall / Call Wall / G-Flip and NOW stay on separate lines.
