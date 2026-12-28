@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-28 11:14",
+ "updated_et": "2026-12-28 12:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28012.25,
+ "mnq_price": 28090.25,
  "mnq_source": "quote last",
- "total_pts": -80.6,
- "up": 0,
- "down": 8,
+ "total_pts": -52.4,
+ "up": 2,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 343.63,
-   "chg": -0.55,
-   "pts": -11.6,
+   "price": 344.06,
+   "chg": -0.43,
+   "pts": -9.0,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 463.75,
-   "chg": -0.32,
-   "pts": -4.6,
+   "price": 465.63,
+   "chg": 0.09,
+   "pts": 1.3,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -58,12 +58,12 @@
      "ts": 1798463436.0
     },
     {
-     "title": "Musk: The Speed of Light \u201cGuarantees a Vast Number of Super Intelligences.\u201d No Single AI Lab Gets to Win",
-     "url": "https://www.tikr.com/blog/musk-the-speed-of-light-guarantees-a-vast-number-of-super-intelligences-no-single-ai-lab-gets-to-win?ref=yahoofinance&tlnk=yf-261228-8c224763",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Mon 10:38 AM ET",
-     "ts": 1798472313.0
+     "title": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+     "source": "Reuters",
+     "tag": "bearish",
+     "published": "Mon 11:59 AM ET",
+     "ts": 1798477175.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.12,
-   "price": 139.91,
-   "chg": -0.67,
-   "pts": -9.6,
+   "price": 140.29,
+   "chg": -0.41,
+   "pts": -5.9,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
-     "url": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html",
+     "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+     "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
      "source": "Yahoo Finance Video",
-     "tag": "bearish",
-     "published": "Mon 11:01 AM ET",
-     "ts": 1798473717.0
+     "tag": "neutral",
+     "published": "Mon 11:58 AM ET",
+     "ts": 1798477101.0
     },
     {
-     "title": "Trump Refused To Sign AI Chip Export Bill. But Nvidia's Blackwell Chip Sales To China Still Face a Ban From Jan. 1.",
-     "url": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334",
-     "source": "International Business Times",
-     "tag": "bearish",
-     "published": "Mon 10:46 AM ET",
-     "ts": 1798472795.0
+     "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
+     "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Mon 11:15 AM ET",
+     "ts": 1798474529.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 273.0,
-   "chg": -0.3,
-   "pts": -3.8,
+   "price": 273.55,
+   "chg": -0.1,
+   "pts": -1.3,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -116,12 +116,12 @@
      "ts": 1798473789.0
     },
     {
-     "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
-     "url": "https://247wallst.com/investing/2026/12/28/even-on-the-worst-day-to-buy-amazon-in-the-dot-com-bubble-1000-still-became-more-than-45000/",
-     "source": "24/7 Wall St.",
+     "title": "Ranking the Best Magnificent Seven Stocks for 2027",
+     "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Mon 9:32 AM ET",
-     "ts": 1798468327.0
+     "published": "Mon 11:35 AM ET",
+     "ts": 1798475701.0
     }
    ]
   },
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 396.24,
-   "chg": -0.14,
-   "pts": -1.7,
+   "price": 397.88,
+   "chg": 0.27,
+   "pts": 3.3,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Put $1,000 Into Broadcom in 2016 and the Dividends Alone Now Pay You More Than $150 a Year",
+     "url": "https://247wallst.com/investing/2026/12/28/put-1000-into-broadcom-in-2016-and-the-dividends-alone-now-pay-you-more-than-150-a-year/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Mon 11:27 AM ET",
+     "ts": 1798475254.0
+    },
     {
      "title": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Mon 10:51 AM ET",
      "ts": 1798473076.0
-    },
-    {
-     "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Mon 10:09 AM ET",
-     "ts": 1798470565.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 724.11,
-   "chg": -1.65,
-   "pts": -16.9,
+   "price": 728.59,
+   "chg": -1.04,
+   "pts": -10.7,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 153.8,
-   "chg": -0.77,
-   "pts": -7.6,
+   "price": 154.12,
+   "chg": -0.56,
+   "pts": -5.5,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,13 +216,21 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 382.17,
-   "chg": -2.54,
-   "pts": -24.8,
+   "price": 382.3,
+   "chg": -2.51,
+   "pts": -24.6,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Musk: Tesla\u2019s FSD Is \u201cToo Paranoid About Railway Crossings.\u201d Robotaxi Bulls Should Want That Fix Fast",
+     "url": "https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&tlnk=yf-261228-5jq24x8f",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Mon 11:41 AM ET",
+     "ts": 1798476087.0
+    },
     {
      "title": "Musk: SpaceX Is Tuning the \u201cRealism of Sims and Games.\u201d He Agrees That Could Train Tesla\u2019s Optimus",
      "url": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Mon 11:06 AM ET",
      "ts": 1798474006.0
-    },
-    {
-     "title": "Musk Tells Tesla Holders to \u201cBelieve the Exponential.\u201d Its Robotaxi Revenue Has to Catch Up to the Stock",
-     "url": "https://www.tikr.com/blog/musk-tells-tesla-holders-to-believe-the-exponential-its-robotaxi-revenue-has-to-catch-up-to-the-stock?ref=yahoofinance&tlnk=yf-261228-c723wpwg",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Mon 10:55 AM ET",
-     "ts": 1798473346.0
     }
    ]
   }
