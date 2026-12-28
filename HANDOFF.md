@@ -42,6 +42,10 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 
 ## Current known issues / next up
 
+- **Task for Claude (requested by Keyaan, 2026-12-27): Make news and headlines update 24/7 with no pause on weekends, holidays, or the daily market close hour.**
+  - Update `.github/workflows/live.yml` schedule from `cron: "*/5 * * * 0-5"` to `cron: "*/5 * * * *"`. The current `0-5` day-of-week field pauses the live job for 24 hours from Friday 7 PM ET to Saturday 7 PM ET (GitHub cron is UTC).
+  - Check `engine/refresh_live.py`, `engine/live.py`, `engine/bias.py`, and `engine/companies.py` to confirm nothing skips news/headlines on weekends, holidays, or the 5–6 PM ET close hour, and that existing market/levels data stays safe when markets are closed.
+  - Grok Bot did **not** change any code or workflow files. Claude should do the implementation on a branch and open a pull request. Do not push to `main`. Do not merge your own pull request.
 - **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
 - `grok/x-notes.md` has no entries yet.
@@ -59,6 +63,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-27 — Grok Bot (24/7 news handoff for Claude)
+- Changed: Added a Current known issues / next up task for Claude, requested by Keyaan: make news and headlines update 24/7 with no pause on weekends, holidays, or the daily 5–6 PM ET close hour. Claude should change `.github/workflows/live.yml` from `cron: "*/5 * * * 0-5"` to `cron: "*/5 * * * *"` (the current `0-5` pauses for 24 hours from Friday 7 PM ET to Saturday 7 PM ET) and check `engine/refresh_live.py`, `engine/live.py`, `engine/bias.py`, and `engine/companies.py` so news/headlines keep running while existing market/levels data stays safe when markets are closed. No code or workflow files were changed in this PR.
+- Files: `HANDOFF.md`
+- Still open: Claude to implement the 24/7 news/headlines schedule and engine checks. Do not merge until Claude reviews.
 
 ### 2026-12-26 — Grok Bot (Gamma map mobile layout after PR #11)
 - Changed: Keyaan's iPhone screenshot matched new Gamma map HTML laid out by the previous 9-column stylesheet. GitHub Pages caches `style.css` for 10 minutes and the pages linked it with no `?v=`, so a phone could mix fresh HTML with stale CSS. The service worker is network-first, not cache-first, but `fetch()` still honored that HTTP cache. The map does not use `display: contents`. PR #11 had also moved the column template off the element and into `repeat(var(--heat-cols))`, so stale CSS wrapped every row. The Gamma map now sets `grid-template-columns` inline with an integer `repeat()`, CSS uses explicit `.cols-N` templates, `style.css?v=9` is linked on every page, and the service worker cache is `mnq-v9` with HTTP-cache bypass. Put Wall / Call Wall / G-Flip and NOW stay on separate lines.
