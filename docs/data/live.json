@@ -1,35 +1,35 @@
 {
- "updated_et": "2026-12-28 10:20",
+ "updated_et": "2026-12-28 11:14",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall 2, Put Wall, Put Wall 2.",
    "live": false,
-   "open": 28229.75,
+   "open": 28230.0,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.25
+   "close": 27907.5
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +178 pts. Reached Put Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +177 pts. Reached Put Wall 2.",
    "live": false,
-   "open": 27907.5,
+   "open": 27908.0,
    "high": 28111.75,
    "low": 27905.25,
-   "close": 28085.0
+   "close": 28084.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 179 pts (27,919 to 28,098), net -21 pts. Reached Put Wall 2.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 212 pts (27,919 to 28,131), net -73 pts. Reached Put Wall 2.",
    "live": true,
-   "open": 28084.5,
-   "high": 28098.0,
+   "open": 28085.25,
+   "high": 28131.0,
    "low": 27918.75,
-   "close": 28063.75
+   "close": 28012.25
   }
  ],
  "headlines": [
@@ -37,7 +37,7 @@
    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798471038.0,
+   "ts": 1798473298.0,
    "sentiment": "neutral"
   },
   {
@@ -74,13 +74,6 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "ts": 1798462841.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "ts": 1798460160.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -131,7 +124,7 @@
  ],
  "big_move": {
   "time": "Thu 9:33 AM",
-  "points": 133.0,
+  "points": 133.5,
   "possible": []
  },
  "ok": {
@@ -140,5 +133,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 10:10"
+ "last_bar_et": "2026-12-28 11:04"
 }

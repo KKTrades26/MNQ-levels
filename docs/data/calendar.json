@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 10:20",
+ "updated_et": "2026-12-28 11:14",
  "source": "TradingView calendar feed",
  "events": [
   {
@@ -333,12 +333,14 @@
    "title": "Dallas Fed Manufacturing Index",
    "impact": "Medium",
    "why": "US economic report. It can move price at the release.",
-   "actual": "",
+   "actual": "-1.9",
    "forecast": "",
    "previous": "6.8",
    "result": "",
-   "last": [],
-   "last_n": 0,
+   "last": [
+    -28.2
+   ],
+   "last_n": 1,
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""
