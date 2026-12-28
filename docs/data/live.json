@@ -1,18 +1,25 @@
 {
- "updated_et": "2026-12-28 01:07",
+ "updated_et": "2026-12-28 02:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 293 pts (27,996 to 28,289), net -196 pts. Reached Put Wall, Put Wall 3, King.",
+   "text": "Sellers pushed price down and kept it there. Range 360 pts (27,929 to 28,289), net -289 pts. Reached Put Wall, Put Wall 3, King.",
    "live": true,
    "open": 28229.75,
    "high": 28289.0,
-   "low": 27996.25,
-   "close": 28033.5
+   "low": 27929.0,
+   "close": 27940.75
   }
  ],
  "headlines": [
+  {
+   "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "ts": 1798442485.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
    "source": "CNBC",
@@ -82,8 +89,8 @@
   }
  ],
  "big_move": {
-  "time": "Wed 9:44 AM",
-  "points": 153.5,
+  "time": "Thu 9:33 AM",
+  "points": 133.0,
   "possible": []
  },
  "ok": {
@@ -92,5 +99,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 00:57"
+ "last_bar_et": "2026-12-28 02:25"
 }

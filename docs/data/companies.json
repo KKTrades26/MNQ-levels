@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-28 01:07",
+ "updated_et": "2026-12-28 02:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28033.75,
+ "mnq_price": 27940.75,
  "mnq_source": "quote last",
- "total_pts": 51.7,
+ "total_pts": 51.6,
  "up": 5,
  "down": 3,
  "agree": "Mixed",
@@ -15,11 +15,19 @@
    "weight": 7.53,
    "price": 345.67,
    "chg": 0.9,
-   "pts": 19.0,
+   "pts": 18.9,
    "prev": 342.59,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Mon 1:09 AM ET",
+     "ts": 1798438140.0
+    },
     {
      "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
      "url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Sun 11:51 AM ET",
      "ts": 1798390268.0
-    },
-    {
-     "title": "Not Apple. Not Nvidia. This Could Be 2027\u2019s Biggest Stock Winner",
-     "url": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Sun 11:33 AM ET",
-     "ts": 1798389192.0
     }
    ]
   },
