@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 13:42",
+ "updated_et": "2026-12-28 14:32",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,13 +33,13 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (28,046 to 28,134), net +33 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 115 pts (28,046 to 28,161), net +58 pts. Reached G-Flip.",
    "live": true,
    "open": 28097.25,
-   "high": 28134.5,
+   "high": 28161.0,
    "low": 28046.0,
-   "close": 28130.25
+   "close": 28155.5
   }
  ],
  "headlines": [
@@ -79,17 +79,10 @@
    "sentiment": "neutral"
   },
   {
-   "title": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
+   "title": "Cuba strike, chip stocks, and initiations \u2014 it's a busy Monday for investors",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-   "ts": 1798475970.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-   "ts": 1798470060.0,
+   "link": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
+   "ts": 1798476861.0,
    "sentiment": "neutral"
   },
   {
@@ -157,5 +150,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 13:32"
+ "last_bar_et": "2026-12-28 14:22"
 }
