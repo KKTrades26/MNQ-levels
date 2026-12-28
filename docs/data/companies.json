@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-27 21:12",
+ "updated_et": "2026-12-27 22:04",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28057.0,
+ "mnq_price": 28078.25,
  "mnq_source": "quote last",
  "total_pts": 51.8,
  "up": 5,
@@ -44,11 +44,19 @@
    "weight": 5.2,
    "price": 466.63,
    "chg": 1.16,
-   "pts": 16.8,
+   "pts": 16.9,
    "prev": 461.3,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
+     "url": "https://www.thestreet.com/investing/microsofts-360-ai-proposition-faces-an-uncomfortable-test",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Sun 9:47 PM ET",
+     "ts": 1798426020.0
+    },
     {
      "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Sun 7:17 PM ET",
      "ts": 1798417056.0
-    },
-    {
-     "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It \u2018Doesn\u2019t Look Like the Craziest Thing I\u2019ve Ever Acquired.\u2019 The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-     "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Sun 5:23 PM ET",
-     "ts": 1798410180.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Sun 9:13 PM ET",
+     "ts": 1798424025.0
+    },
+    {
      "title": "Will Anthropic Stock Be Worth More Than Amazon?",
      "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27",
      "source": "Trefis",
      "tag": "neutral",
      "published": "Sun 11:50 AM ET",
      "ts": 1798390203.0
-    },
-    {
-     "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 11:38 AM ET",
-     "ts": 1798389481.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "OpenAI \u201cCan\u2019t Really Compete With Meta and Google\u201d in Agents or Ads, per Bradley Tusk. That\u2019s Great News for Meta",
-     "url": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 5:20 PM ET",
-     "ts": 1798410041.0
-    },
-    {
-     "title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/",
+     "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.",
+     "url": "https://www.fool.com/investing/2026/12/27/could-spacex-stock-repeat-facebook-s-ipo-success-here-s-what-a-usd10-000-investment-could-be-worth-by-2031/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Sun 11:58 AM ET",
-     "ts": 1798390739.0
+     "published": "Sun 9:50 PM ET",
+     "ts": 1798426202.0
+    },
+    {
+     "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Sun 9:13 PM ET",
+     "ts": 1798424025.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Sun 9:13 PM ET",
+     "ts": 1798424025.0
+    },
+    {
      "title": "Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad News for CoreWeave",
      "url": "https://www.tikr.com/blog/musk-space-will-be-by-far-the-cheapest-place-to-put-ai-within-36-months-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-6m4xhwj2",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Sun 5:06 PM ET",
      "ts": 1798409180.0
-    },
-    {
-     "title": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
-     "url": "https://www.fool.com/investing/2026/12/27/if-youd-invested-10000-in-each-of-these-5-space-stocks-at-the-start-of-2026-heres-how-much-youd-have-today/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Sun 4:05 PM ET",
-     "ts": 1798405501.0
     }
    ]
   },
