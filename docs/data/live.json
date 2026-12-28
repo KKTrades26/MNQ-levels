@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 12:10",
+ "updated_et": "2026-12-28 12:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -30,9 +30,40 @@
    "high": 28131.0,
    "low": 27918.75,
    "close": 28097.5
+  },
+  {
+   "label": "12:00 PM \u00b7 Midday",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 45 pts (28,053 to 28,098), net -41 pts.",
+   "live": true,
+   "open": 28097.25,
+   "high": 28098.25,
+   "low": 28053.0,
+   "close": 28056.5
   }
  ],
  "headlines": [
+  {
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "ts": 1798479071.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "ts": 1798478205.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798478016.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
    "source": "CNBC",
@@ -45,20 +76,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
    "ts": 1798475970.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798475079.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "ts": 1798474591.0,
    "sentiment": "neutral"
   },
   {
@@ -88,13 +105,6 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "ts": 1798462841.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "ts": 1798430699.0,
-   "sentiment": "neutral"
   },
   {
    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
@@ -147,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 12:00"
+ "last_bar_et": "2026-12-28 12:45"
 }

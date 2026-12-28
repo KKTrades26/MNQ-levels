@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-28 12:10",
+ "updated_et": "2026-12-28 12:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28090.25,
+ "mnq_price": 28056.5,
  "mnq_source": "quote last",
- "total_pts": -52.4,
- "up": 2,
- "down": 6,
+ "total_pts": -47.8,
+ "up": 1,
+ "down": 7,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 344.06,
-   "chg": -0.43,
-   "pts": -9.0,
+   "price": 344.83,
+   "chg": -0.2,
+   "pts": -4.3,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 465.63,
-   "chg": 0.09,
-   "pts": 1.3,
+   "price": 464.93,
+   "chg": -0.06,
+   "pts": -0.9,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Mon 12:15 PM ET",
+     "ts": 1798478127.0
+    },
     {
      "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
      "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
@@ -56,14 +64,6 @@
      "tag": "bearish",
      "published": "Mon 8:10 AM ET",
      "ts": 1798463436.0
-    },
-    {
-     "title": "Wall St falls as China chip bill, Cuba strikes rattle markets",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
-     "source": "Reuters",
-     "tag": "bearish",
-     "published": "Mon 11:59 AM ET",
-     "ts": 1798477175.0
     }
    ]
   },
@@ -71,13 +71,21 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.12,
-   "price": 140.29,
-   "chg": -0.41,
-   "pts": -5.9,
+   "price": 139.93,
+   "chg": -0.66,
+   "pts": -9.5,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount",
+     "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bullish",
+     "published": "Mon 12:18 PM ET",
+     "ts": 1798478302.0
+    },
     {
      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
      "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
@@ -85,14 +93,6 @@
      "tag": "neutral",
      "published": "Mon 11:58 AM ET",
      "ts": 1798477101.0
-    },
-    {
-     "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-     "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Mon 11:15 AM ET",
-     "ts": 1798474529.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 273.55,
-   "chg": -0.1,
-   "pts": -1.3,
+   "price": 273.49,
+   "chg": -0.12,
+   "pts": -1.5,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
+     "url": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Mon 11:39 AM ET",
+     "ts": 1798475940.0
+    },
     {
      "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
      "url": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Mon 11:03 AM ET",
      "ts": 1798473789.0
-    },
-    {
-     "title": "Ranking the Best Magnificent Seven Stocks for 2027",
-     "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Mon 11:35 AM ET",
-     "ts": 1798475701.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 397.88,
-   "chg": 0.27,
-   "pts": 3.3,
+   "price": 397.98,
+   "chg": 0.3,
+   "pts": 3.6,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,28 +158,28 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 728.59,
-   "chg": -1.04,
-   "pts": -10.7,
+   "price": 728.73,
+   "chg": -1.02,
+   "pts": -10.5,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Meta Spends $104 Billion. Would Halving It Help?",
-     "url": "https://www.trefis.com/stock/meta/articles/638626/meta-spends-104-billion-a-year-on-buildings-and-machines-would-halving-that-lift-the-stock/2026-12-28",
-     "source": "Trefis",
+     "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
+     "url": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Mon 10:25 AM ET",
-     "ts": 1798471506.0
+     "published": "Mon 11:39 AM ET",
+     "ts": 1798475940.0
     },
     {
-     "title": "META near-term technical setup: bullish trend, crowded oscillators",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-term-technical-setup-133657943.html",
-     "source": "Investing.com",
+     "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
+     "url": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Mon 8:36 AM ET",
-     "ts": 1798465017.0
+     "published": "Mon 12:35 PM ET",
+     "ts": 1798479301.0
     }
    ]
   },
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 154.12,
-   "chg": -0.56,
-   "pts": -5.5,
+   "price": 154.54,
+   "chg": -0.29,
+   "pts": -2.9,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,13 +216,21 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 382.3,
-   "chg": -2.51,
-   "pts": -24.6,
+   "price": 383.39,
+   "chg": -2.23,
+   "pts": -21.8,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Musk: As FSD Went, \u201cSo It Will Go With\u201d Humanoid Robots. Is Tesla\u2019s Optimus Next?",
+     "url": "https://www.tikr.com/blog/musk-as-fsd-went-so-it-will-go-with-humanoid-robots-is-teslas-optimus-next?ref=yahoofinance&tlnk=yf-261228-jq6j34fp",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Mon 12:30 PM ET",
+     "ts": 1798479039.0
+    },
     {
      "title": "Musk: Tesla\u2019s FSD Is \u201cToo Paranoid About Railway Crossings.\u201d Robotaxi Bulls Should Want That Fix Fast",
      "url": "https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&tlnk=yf-261228-5jq24x8f",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Mon 11:41 AM ET",
      "ts": 1798476087.0
-    },
-    {
-     "title": "Musk: SpaceX Is Tuning the \u201cRealism of Sims and Games.\u201d He Agrees That Could Train Tesla\u2019s Optimus",
-     "url": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Mon 11:06 AM ET",
-     "ts": 1798474006.0
     }
    ]
   }
