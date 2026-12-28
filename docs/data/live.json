@@ -1,25 +1,25 @@
 {
- "updated_et": "2026-12-28 06:27",
+ "updated_et": "2026-12-28 07:11",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Put Wall, Put Wall 3, King.",
+   "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall 2, Put Wall, Put Wall 2.",
    "live": false,
-   "open": 28230.0,
+   "open": 28229.75,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.5
+   "close": 27907.25
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 134 pts (27,905 to 28,040), net +98 pts. Reached Put Wall 3.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 134 pts (27,905 to 28,040), net +67 pts. Reached Put Wall 2.",
    "live": true,
-   "open": 27908.0,
+   "open": 27907.5,
    "high": 28039.5,
    "low": 27905.25,
-   "close": 28006.0
+   "close": 27974.25
   }
  ],
  "headlines": [
@@ -27,7 +27,14 @@
    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798455129.0,
+   "ts": 1798459302.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Google just pulled off a surprising AI comeback. Here\u2019s how.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "ts": 1798459200.0,
    "sentiment": "neutral"
   },
   {
@@ -93,7 +100,7 @@
  ],
  "big_move": {
   "time": "Thu 9:33 AM",
-  "points": 133.5,
+  "points": 133.0,
   "possible": []
  },
  "ok": {
@@ -102,5 +109,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 06:17"
+ "last_bar_et": "2026-12-28 07:00"
 }

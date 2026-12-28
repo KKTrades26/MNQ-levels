@@ -1,27 +1,27 @@
 {
- "generated_et": "2026-12-25 18:00",
- "price": 28004.75,
+ "generated_et": "2026-12-28 07:11",
+ "price": 27974.25,
  "price_source": "quote last",
  "levels_price": 28274.08,
- "bias": "Neutral",
+ "bias": "Bearish",
  "expected_day": "Balanced",
- "confidence": "Low",
- "score": 0,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 298 pts below price, and it decides which way this leans. Options expect about \u00b1148 pts today.",
+ "confidence": "Medium",
+ "score": -2,
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 189 pts above price, and it decides which way this leans. Options expect about \u00b1368 pts today.",
  "why": [
-  "Gamma is positive and price is 298 pts above the gamma flip.",
-  "Last 5 sessions: +2.3%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 17.1 (+15.5% on the day), rising, which is cautious."
+  "Gamma is positive and price is 189 pts below the gamma flip.",
+  "Last 5 sessions: +2.2%. The last session closed outside the one before it, so one side has been in control.",
+  "VIX is 17.2 (+16.1% on the day), rising, which is cautious."
  ],
- "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with medium confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
-   "mnq": 29072.75
+   "mnq": 28449.76
   },
   {
    "name": "G-Flip",
-   "mnq": 27707.21
+   "mnq": 28163.53
   },
   {
    "name": "Put Wall",
@@ -30,26 +30,26 @@
  ],
  "tiles": {
   "regime": "Positive gamma",
-  "net_gex_billion": 2.72,
+  "net_gex_billion": 2.33,
   "vix": {
-   "level": 17.1,
-   "change_pct": 15.5
+   "level": 17.2,
+   "change_pct": 16.1
   },
   "auction": "Imbalanced",
   "auction_sub": "Initiative selling \u00b7 closed below the prior range",
   "structure": "Trending up",
-  "ch5_pct": 2.3,
-  "from_ath_pct": -11.4,
-  "expected_move": 148
+  "ch5_pct": 2.2,
+  "from_ath_pct": -11.5,
+  "expected_move": 368
  },
  "trend": {
   "up": [
-   28449.76,
-   28657.42
+   28283.63,
+   28449.76
   ],
   "down": [
-   26996.12,
-   27411.45
+   22842.88,
+   25750.15
   ],
   "fail_if_below": 27826.77,
   "fail_if_above": 28034.44

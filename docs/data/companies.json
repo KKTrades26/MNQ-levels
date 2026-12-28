@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 06:27",
+ "updated_et": "2026-12-28 07:11",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28004.75,
+ "mnq_price": 27974.25,
  "mnq_source": "quote last",
  "total_pts": 27.0,
  "up": 8,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/us-strike-cuba-weighs-on-stocks-nvda-smci-msft-skhy-focus/cNdMk7bRa98",
-     "source": "Stocktwits",
+     "title": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
+     "url": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html",
+     "source": "MT Newswires",
      "tag": "neutral",
-     "published": "Mon 6:19 AM ET",
-     "ts": 1798456769.0
+     "published": "Mon 7:00 AM ET",
+     "ts": 1798459222.0
     },
     {
-     "title": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
-     "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x",
-     "source": "TIKR",
+     "title": "Chip shares fall as strict new U.S. chip export curbs loom",
+     "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
+     "source": "Investing.com",
      "tag": "bearish",
-     "published": "Mon 5:33 AM ET",
-     "ts": 1798453996.0
+     "published": "Mon 6:59 AM ET",
+     "ts": 1798459179.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Mon 6:53 AM ET",
+     "ts": 1798458817.0
+    },
+    {
      "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Sun 9:13 PM ET",
      "ts": 1798424025.0
-    },
-    {
-     "title": "Will Anthropic Stock Be Worth More Than Amazon?",
-     "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Sun 11:50 AM ET",
-     "ts": 1798390203.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798424025.0
     },
     {
-     "title": "Elon Musk, Jensen Huang, Hollywood and big pharma \u2014 these were 2026\u2019s surprise winners and losers in business",
-     "url": "https://nypost.com/2026/12/28/business/elon-musk-conquered-wall-street-david-ellison-took-over-hollywood-and-jensen-huang-endured-a-year-from-hell-2026s-business-winners-and-losers/",
-     "source": "NY Post",
+     "title": "Market Chatter: Jim Chanos Short on SpaceX, Says Musk's Company is Worth Less Than $1 Trillion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-jim-chanos-short-120914135.html",
+     "source": "MT Newswires",
      "tag": "neutral",
-     "published": "Mon 6:00 AM ET",
-     "ts": 1798455600.0
+     "published": "Mon 7:09 AM ET",
+     "ts": 1798459754.0
     }
    ]
   },
