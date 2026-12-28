@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 02:35",
+ "updated_et": "2026-12-28 03:47",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 27940.75,
+ "mnq_price": 27976.25,
  "mnq_source": "quote last",
  "total_pts": 51.6,
  "up": 5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+     "url": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Mon 3:11 AM ET",
+     "ts": 1798445502.0
+    },
+    {
      "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html",
      "source": "Zacks",
      "tag": "neutral",
      "published": "Mon 1:09 AM ET",
      "ts": 1798438140.0
-    },
-    {
-     "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
-     "url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Sun 11:51 AM ET",
-     "ts": 1798390268.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+     "url": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Mon 3:11 AM ET",
+     "ts": 1798445502.0
+    },
+    {
      "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Mon 12:10 AM ET",
      "ts": 1798434636.0
-    },
-    {
-     "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-     "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Mon 12:02 AM ET",
-     "ts": 1798434147.0
     }
    ]
   },

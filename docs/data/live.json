@@ -1,15 +1,25 @@
 {
- "updated_et": "2026-12-28 02:35",
+ "updated_et": "2026-12-28 03:47",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 360 pts (27,929 to 28,289), net -289 pts. Reached Put Wall, Put Wall 3, King.",
-   "live": true,
+   "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Put Wall, Put Wall 3, King.",
+   "live": false,
    "open": 28229.75,
    "high": 28289.0,
-   "low": 27929.0,
-   "close": 27940.75
+   "low": 27862.0,
+   "close": 27907.25
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 77 pts (27,905 to 27,982), net +69 pts.",
+   "live": true,
+   "open": 27907.5,
+   "high": 27982.25,
+   "low": 27905.25,
+   "close": 27976.25
   }
  ],
  "headlines": [
@@ -17,7 +27,7 @@
    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798442485.0,
+   "ts": 1798445181.0,
    "sentiment": "neutral"
   },
   {
@@ -39,13 +49,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
    "ts": 1798412311.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-   "ts": 1798411536.0,
    "sentiment": "neutral"
   },
   {
@@ -99,5 +102,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 02:25"
+ "last_bar_et": "2026-12-28 03:37"
 }
