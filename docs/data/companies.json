@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 16:38",
+ "updated_et": "2026-12-28 17:21",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28198.75,
+ "mnq_price": 28201.5,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -29,12 +29,12 @@
      "ts": 1798490940.0
     },
     {
-     "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
-     "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
-     "source": "TIKR",
+     "title": "Top Analyst Reports for Apple, Visa & Cisco",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Mon 12:06 PM ET",
-     "ts": 1798477564.0
+     "published": "Mon 3:25 PM ET",
+     "ts": 1798489500.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 4:52 PM ET",
+     "ts": 1798494721.0
+    },
+    {
      "title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
      "url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Mon 3:31 PM ET",
      "ts": 1798489882.0
-    },
-    {
-     "title": "You can ask an outside AI bot to shop on Amazon now, but it still can\u2019t hit \u201cbuy\u201d",
-     "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/",
-     "source": "Digital Trends",
-     "tag": "neutral",
-     "published": "Mon 3:26 PM ET",
-     "ts": 1798489579.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
-     "url": "https://www.tikr.com/blog/spacex-has-stalled-since-june-why-jefferies-sees-35-upside?ref=yahoofinance&tlnk=yf-261228-39rj992f",
-     "source": "TIKR",
+     "title": "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale",
+     "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-says-space-x-starship-could-soon-outlaunch-the-world-in-a-day-analyst-calls-cost-cuts-key-to-unlocking-space-economy-scale/cNdMzY1Raah",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Mon 3:50 PM ET",
-     "ts": 1798491017.0
+     "published": "Mon 4:37 PM ET",
+     "ts": 1798493820.0
     },
     {
-     "title": "How Data Center Power Deals Will Impact Bloom Energy Stock",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-power-deals-impact-200702520.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Mon 3:07 PM ET",
-     "ts": 1798488422.0
+     "title": "Mizuho Thinks This Stock Could Benefit From Trump\u2019s Go-Ahead For Chip Export Controls",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mizuho-thinks-this-stock-could-benefit-from-trump-s-go-ahead-for-chip-export-controls/cNdMC4GRaai",
+     "source": "Stocktwits",
+     "tag": "bearish",
+     "published": "Mon 4:55 PM ET",
+     "ts": 1798494930.0
     }
    ]
   },
