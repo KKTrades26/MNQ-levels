@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 09:30",
+ "updated_et": "2026-12-28 10:20",
  "source": "TradingView calendar feed",
  "events": [
   {
@@ -362,6 +362,57 @@
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""
+  },
+  {
+   "iso": "2027-01-05T10:00:00-05:00",
+   "day": "Tue Jan 5",
+   "time": "10:00 AM",
+   "title": "JOLTs Job Openings",
+   "impact": "High",
+   "why": "Job openings. Watched by the Fed.",
+   "actual": "",
+   "forecast": "7.75M",
+   "previous": "7.739M",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 3,
+   "combined_release": true,
+   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
+  },
+  {
+   "iso": "2027-01-05T10:00:00-05:00",
+   "day": "Tue Jan 5",
+   "time": "10:00 AM",
+   "title": "ISM Manufacturing Employment",
+   "impact": "Medium",
+   "why": "Business health survey. Can move price on a surprise.",
+   "actual": "",
+   "forecast": "",
+   "previous": "54.2",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 3,
+   "combined_release": true,
+   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
+  },
+  {
+   "iso": "2027-01-05T10:00:00-05:00",
+   "day": "Tue Jan 5",
+   "time": "10:00 AM",
+   "title": "ISM Manufacturing PMI",
+   "impact": "High",
+   "why": "Business health survey. Can move price on a surprise.",
+   "actual": "",
+   "forecast": "55.1",
+   "previous": "55.4",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 3,
+   "combined_release": true,
+   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
   }
  ],
  "holidays": [

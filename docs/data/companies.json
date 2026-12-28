@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-28 09:30",
+ "updated_et": "2026-12-28 10:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28092.5,
+ "mnq_price": 28063.75,
  "mnq_source": "quote last",
- "total_pts": -29.0,
- "up": 4,
- "down": 4,
- "agree": "Mixed",
+ "total_pts": -56.9,
+ "up": 2,
+ "down": 5,
+ "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 346.86,
-   "chg": 0.38,
-   "pts": 8.1,
+   "price": 343.78,
+   "chg": -0.51,
+   "pts": -10.7,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
+     "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Mon 10:03 AM ET",
+     "ts": 1798470224.0
+    },
     {
      "title": "Micron Just Landed Apple\u2014Why 2027 Earnings Power Still Re-Rates It",
      "url": "https://247wallst.com/investing/2026/12/28/micron-just-landed-apple-why-2027-earnings-power-still-re-rates-it/",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Mon 9:17 AM ET",
      "ts": 1798467453.0
-    },
-    {
-     "title": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
-     "url": "https://www.trefis.com/stock/aapl/articles/638579/your-ira-must-pay-78-431-sell-apple-stock-or-move-it/2026-12-28",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Mon 9:05 AM ET",
-     "ts": 1798466705.0
     }
    ]
   },
@@ -42,28 +42,28 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 465.88,
-   "chg": 0.14,
-   "pts": 2.0,
+   "price": 465.23,
+   "chg": 0.0,
+   "pts": 0.0,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI",
-     "url": "https://247wallst.com/investing/2026/12/28/burn-33-5b-in-cash-or-bank-18-6b-amazon-vs-microsoft-just-exposed-whos-actually-paying-for-ai/",
-     "source": "24/7 Wall St.",
+     "title": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dividends-buybacks-keep-microsoft-stock-135200129.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Mon 8:35 AM ET",
-     "ts": 1798464956.0
+     "published": "Mon 8:52 AM ET",
+     "ts": 1798465920.0
     },
     {
-     "title": "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents",
-     "url": "https://247wallst.com/investing/2026/12/28/microsoft-ceo-satya-nadella-wants-an-emergency-brake-on-ai-agents/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Mon 8:22 AM ET",
-     "ts": 1798464160.0
+     "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+     "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
+     "source": "Yahoo Finance",
+     "tag": "bearish",
+     "published": "Mon 8:10 AM ET",
+     "ts": 1798463436.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.12,
-   "price": 138.6,
-   "chg": -1.6,
-   "pts": -23.1,
+   "price": 140.16,
+   "chg": -0.5,
+   "pts": -7.1,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-     "url": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/",
-     "source": "Motley Fool",
+     "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+     "url": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Mon 9:20 AM ET",
-     "ts": 1798467602.0
+     "published": "Mon 10:03 AM ET",
+     "ts": 1798470228.0
     },
     {
-     "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth",
-     "url": "https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html",
-     "source": "Yahoo Personal Finance",
+     "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
+     "url": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Mon 9:17 AM ET",
-     "ts": 1798467423.0
+     "published": "Mon 9:55 AM ET",
+     "ts": 1798469705.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 272.19,
-   "chg": -0.6,
-   "pts": -7.5,
+   "price": 274.4,
+   "chg": 0.21,
+   "pts": 2.6,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
+     "url": "https://247wallst.com/investing/2026/12/28/even-on-the-worst-day-to-buy-amazon-in-the-dot-com-bubble-1000-still-became-more-than-45000/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Mon 9:32 AM ET",
+     "ts": 1798468327.0
+    },
     {
      "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who\u2019s Actually Paying for AI",
      "url": "https://247wallst.com/investing/2026/12/28/burn-33-5b-in-cash-or-bank-18-6b-amazon-vs-microsoft-just-exposed-whos-actually-paying-for-ai/",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Mon 8:35 AM ET",
      "ts": 1798464956.0
-    },
-    {
-     "title": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Mon 7:20 AM ET",
-     "ts": 1798460402.0
     }
    ]
   },
@@ -129,28 +129,28 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 399.38,
-   "chg": 0.65,
-   "pts": 7.8,
+   "price": 398.08,
+   "chg": 0.33,
+   "pts": 3.9,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Is Broadcom Stock Still A Buy Right Now?",
-     "url": "https://www.trefis.com/stock/avgo/articles/638948/is-broadcom-stock-still-a-buy-right-now/2026-12-28",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Mon 8:40 AM ET",
-     "ts": 1798465206.0
+     "title": "\u2018A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,\u2019 Says Michael Burry. Broadcom Has Soared 32% in a Month",
+     "url": "https://247wallst.com/investing/2026/12/28/a-weaker-nvidia-is-good-for-broadcom-and-makes-near-term-hypergrowth-more-likely-says-michael-burry-broadcom-has-soared-32-in-a-month/",
+     "source": "24/7 Wall St.",
+     "tag": "bearish",
+     "published": "Mon 9:48 AM ET",
+     "ts": 1798469331.0
     },
     {
-     "title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html",
-     "source": "GuruFocus.com",
-     "tag": "bearish",
-     "published": "Mon 8:18 AM ET",
-     "ts": 1798463921.0
+     "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+     "url": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 9:20 AM ET",
+     "ts": 1798467602.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 725.69,
-   "chg": -1.43,
-   "pts": -14.7,
+   "price": 729.26,
+   "chg": -0.95,
+   "pts": -9.7,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 155.72,
-   "chg": 0.47,
-   "pts": 4.7,
+   "price": 153.36,
+   "chg": -1.05,
+   "pts": -10.4,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Rocket Lab Closes 2026 at \u201c100% Mission Success\u201d With a Record 26 Electron Launches. Now Neutron Has to Deliver",
-     "url": "https://www.tikr.com/blog/rocket-lab-closes-2026-at-100-mission-success-with-a-record-26-electron-launches-now-neutron-has-to-deliver?ref=yahoofinance&tlnk=yf-261228-6r64pvq8",
-     "source": "TIKR",
+     "title": "Mizuho\u2019s Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year",
+     "url": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Mon 8:20 AM ET",
-     "ts": 1798464033.0
+     "published": "Mon 9:50 AM ET",
+     "ts": 1798469440.0
     },
     {
-     "title": "Elon Musk Expands SpaceX's $2.8 Billion Stock Giveaway to Millions More American Children",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacexs-2-131517453.html",
-     "source": "GuruFocus.com",
+     "title": "Your Child May Own $310 Of SpaceX. Buy More?",
+     "url": "https://www.trefis.com/stock/spcx/articles/637836/your-child-may-own-310-of-spacex-buy-more/2026-12-28",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Mon 8:15 AM ET",
-     "ts": 1798463717.0
+     "published": "Mon 9:50 AM ET",
+     "ts": 1798469405.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 389.58,
-   "chg": -0.65,
-   "pts": -6.4,
+   "price": 381.95,
+   "chg": -2.6,
+   "pts": -25.4,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -232,12 +232,12 @@
      "ts": 1798460253.0
     },
     {
-     "title": "\u2018You\u2019re So Wrong\u2019: Gary Black Pushes Back on Tesla Bull\u2019s Claim That Car Sales Will Become a \u2018Rounding Error\u2019 as Elon Musk Bets Big on Optimus, Robotaxis",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html",
-     "source": "Benzinga",
+     "title": "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
+     "url": "https://www.tikr.com/blog/uber-fell-25-6-in-2026-while-operating-profit-rose-30-are-robotaxis-already-priced-in?ref=yahoofinance&tlnk=yf-261228-2rpq9pm4",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Sun 11:30 PM ET",
-     "ts": 1798432206.0
+     "published": "Mon 9:36 AM ET",
+     "ts": 1798468587.0
     }
    ]
   }

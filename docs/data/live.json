@@ -1,47 +1,64 @@
 {
- "updated_et": "2026-12-28 09:30",
+ "updated_et": "2026-12-28 10:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall 2, Put Wall, Put Wall 2.",
    "live": false,
-   "open": 28230.0,
+   "open": 28229.75,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.5
+   "close": 27907.25
   },
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +184 pts. Reached Put Wall 2.",
-   "live": true,
-   "open": 27908.0,
+   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +178 pts. Reached Put Wall 2.",
+   "live": false,
+   "open": 27907.5,
    "high": 28111.75,
    "low": 27905.25,
-   "close": 28092.5
+   "close": 28085.0
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 179 pts (27,919 to 28,098), net -21 pts. Reached Put Wall 2.",
+   "live": true,
+   "open": 28084.5,
+   "high": 28098.0,
+   "low": 27918.75,
+   "close": 28063.75
   }
  ],
  "headlines": [
   {
-   "title": "Trump says he will let export control bill become law without his signature",
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "ts": 1798467673.0,
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798471038.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798467327.0,
+   "title": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+   "ts": 1798470060.0,
    "sentiment": "neutral"
   },
   {
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "ts": 1798466041.0,
+   "ts": 1798468405.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says he will let export control bill become law without his signature",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "ts": 1798467673.0,
    "sentiment": "neutral"
   },
   {
@@ -63,13 +80,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
    "ts": 1798460160.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Google just pulled off a surprising AI comeback. Here\u2019s how.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-   "ts": 1798459200.0,
    "sentiment": "neutral"
   },
   {
@@ -121,7 +131,7 @@
  ],
  "big_move": {
   "time": "Thu 9:33 AM",
-  "points": 133.5,
+  "points": 133.0,
   "possible": []
  },
  "ok": {
@@ -130,5 +140,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 09:20"
+ "last_bar_et": "2026-12-28 10:10"
 }
