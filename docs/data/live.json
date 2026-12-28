@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 14:32",
+ "updated_et": "2026-12-28 15:14",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,15 +34,32 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 115 pts (28,046 to 28,161), net +58 pts. Reached G-Flip.",
-   "live": true,
+   "text": "Two-sided trade, no side in control. Range 134 pts (28,046 to 28,180), net +44 pts. Reached G-Flip.",
+   "live": false,
    "open": 28097.25,
-   "high": 28161.0,
+   "high": 28180.25,
    "low": 28046.0,
-   "close": 28155.5
+   "close": 28141.25
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 20 pts (28,136 to 28,156), net +12 pts.",
+   "live": true,
+   "open": 28140.5,
+   "high": 28156.5,
+   "low": 28136.25,
+   "close": 28152.5
   }
  ],
  "headlines": [
+  {
+   "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "ts": 1798486260.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
    "source": "MarketWatch",
@@ -140,8 +157,8 @@
   }
  ],
  "big_move": {
-  "time": "Thu 9:33 AM",
-  "points": 133.0,
+  "time": "Sun 6:34 PM",
+  "points": -89.2,
   "possible": []
  },
  "ok": {
@@ -150,5 +167,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 14:22"
+ "last_bar_et": "2026-12-28 15:04"
 }

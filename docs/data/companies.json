@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-28 14:32",
+ "updated_et": "2026-12-28 15:14",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28155.5,
+ "mnq_price": 28152.5,
  "mnq_source": "quote last",
- "total_pts": -20.4,
+ "total_pts": -14.8,
  "up": 3,
  "down": 5,
  "agree": "Mixed",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 344.56,
-   "chg": -0.28,
-   "pts": -6.0,
+   "price": 344.45,
+   "chg": -0.31,
+   "pts": -6.6,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,28 +42,28 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 465.11,
-   "chg": -0.03,
-   "pts": -0.4,
+   "price": 464.71,
+   "chg": -0.11,
+   "pts": -1.6,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html",
+     "title": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html",
      "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Mon 12:15 PM ET",
-     "ts": 1798478127.0
+     "tag": "bearish",
+     "published": "Mon 2:38 PM ET",
+     "ts": 1798486728.0
     },
     {
-     "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
-     "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
-     "source": "Yahoo Finance",
-     "tag": "bearish",
-     "published": "Mon 8:10 AM ET",
-     "ts": 1798463436.0
+     "title": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/better-expected-earnings-reaffirm-growth-192754491.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Mon 2:27 PM ET",
+     "ts": 1798486074.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.12,
-   "price": 141.08,
-   "chg": 0.16,
-   "pts": 2.2,
+   "price": 142.08,
+   "chg": 0.87,
+   "pts": 12.5,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 274.18,
-   "chg": 0.13,
-   "pts": 1.6,
+   "price": 273.86,
+   "chg": 0.01,
+   "pts": 0.1,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
+     "url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Mon 2:30 PM ET",
+     "ts": 1798486203.0
+    },
     {
      "title": "Amazon Has 285 Ways to Get to Orbit",
      "url": "https://www.fool.com/investing/2026/12/28/amazon-has-285-ways-to-get-to-orbit/",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Mon 2:05 PM ET",
      "ts": 1798484701.0
-    },
-    {
-     "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-     "url": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Mon 11:03 AM ET",
-     "ts": 1798473789.0
     }
    ]
   },
@@ -129,7 +129,7 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 401.49,
+   "price": 401.48,
    "chg": 1.18,
    "pts": 14.2,
    "prev": 396.79,
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 730.06,
-   "chg": -0.84,
-   "pts": -8.7,
+   "price": 729.46,
+   "chg": -0.92,
+   "pts": -9.5,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -174,12 +174,12 @@
      "ts": 1798479300.0
     },
     {
-     "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
-     "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Mon 12:06 PM ET",
-     "ts": 1798477564.0
+     "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+     "source": "Reuters",
+     "tag": "bearish",
+     "published": "Mon 2:34 PM ET",
+     "ts": 1798486445.0
     }
    ]
   },
@@ -187,20 +187,20 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 154.43,
-   "chg": -0.36,
-   "pts": -3.6,
+   "price": 154.21,
+   "chg": -0.5,
+   "pts": -5.0,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html",
-     "source": "Zacks",
+     "title": "Elon Musk Says Starlink Capturing 51% of Global Internet Is \u2018Quite Likely,\u2019 Sees Rest of Industry Growing Much Slower",
+     "url": "https://finance.yahoo.com/technology/articles/elon-musk-says-starlink-capturing-190006103.html",
+     "source": "Benzinga",
      "tag": "neutral",
-     "published": "Mon 12:35 PM ET",
-     "ts": 1798479300.0
+     "published": "Mon 2:00 PM ET",
+     "ts": 1798484406.0
     },
     {
      "title": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After \u2018Leak\u2019 on X",
@@ -216,28 +216,28 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 384.2,
-   "chg": -2.02,
-   "pts": -19.9,
+   "price": 384.58,
+   "chg": -1.93,
+   "pts": -18.9,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html",
-     "source": "GuruFocus.com",
+     "title": "Tesla faces unexpected twist as 20 EVs disappear",
+     "url": "https://www.thestreet.com/automotive/tesla-faces-unexpected-twist-as-20-evs-disappear",
+     "source": "TheStreet",
      "tag": "neutral",
-     "published": "Mon 1:29 PM ET",
-     "ts": 1798482582.0
+     "published": "Mon 2:33 PM ET",
+     "ts": 1798486380.0
     },
     {
-     "title": "Wall Street Is Divided on Tesla Stock. Here\u2019s What Could Settle the Debate.",
-     "url": "https://247wallst.com/investing/2026/12/28/wall-street-is-divided-on-tesla-stock-heres-what-could-settle-the-debate/",
-     "source": "24/7 Wall St.",
+     "title": "Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-sentiment-weakens-pricing-193003989.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Mon 1:03 PM ET",
-     "ts": 1798480983.0
+     "published": "Mon 2:30 PM ET",
+     "ts": 1798486203.0
     }
    ]
   }
