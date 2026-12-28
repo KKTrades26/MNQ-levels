@@ -1,25 +1,25 @@
 {
- "updated_et": "2026-12-28 07:19",
+ "updated_et": "2026-12-28 08:34",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall 2, Put Wall, Put Wall 2.",
    "live": false,
-   "open": 28229.75,
+   "open": 28230.0,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.25
+   "close": 27907.5
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 134 pts (27,905 to 28,040), net +52 pts. Reached Put Wall 2.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 134 pts (27,905 to 28,040), net +114 pts. Reached Put Wall 2.",
    "live": true,
-   "open": 27907.5,
+   "open": 27908.0,
    "high": 28039.5,
    "low": 27905.25,
-   "close": 27959.5
+   "close": 28021.5
   }
  ],
  "headlines": [
@@ -27,7 +27,28 @@
    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798459302.0,
+   "ts": 1798464315.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "ts": 1798463725.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "ts": 1798462841.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+   "ts": 1798460160.0,
    "sentiment": "neutral"
   },
   {
@@ -42,13 +63,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798430699.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "ts": 1798424942.0,
    "sentiment": "neutral"
   },
   {
@@ -67,6 +81,12 @@
   }
  ],
  "trump": [
+  {
+   "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
+   "link": "https://www.trumpstruth.org/statuses/44109",
+   "ts": 1798464553.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: https://www.newsmax.com/newsfront/trump-nytimes-defamation/2026/11/19/id/1276942/",
    "link": "https://www.trumpstruth.org/statuses/44097",
@@ -90,17 +110,11 @@
    "link": "https://www.trumpstruth.org/statuses/44094",
    "ts": 1798423535.0,
    "sentiment": "neutral"
-  },
-  {
-   "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
-   "link": "https://www.trumpstruth.org/statuses/44092",
-   "ts": 1798406773.0,
-   "sentiment": "bearish"
   }
  ],
  "big_move": {
   "time": "Thu 9:33 AM",
-  "points": 133.0,
+  "points": 133.5,
   "possible": []
  },
  "ok": {
@@ -109,5 +123,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 07:08"
+ "last_bar_et": "2026-12-28 08:24"
 }
