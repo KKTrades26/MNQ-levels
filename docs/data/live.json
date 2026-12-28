@@ -1,55 +1,15 @@
 {
- "updated_et": "2026-12-28 18:09",
+ "updated_et": "2026-12-28 18:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Call Wall, Put Wall, G-Flip.",
-   "live": false,
-   "open": 28229.75,
-   "high": 28289.0,
-   "low": 27862.0,
-   "close": 27907.25
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 206 pts (27,905 to 28,112), net +178 pts. Reached Put Wall, G-Flip.",
-   "live": false,
-   "open": 27907.5,
-   "high": 28111.75,
-   "low": 27905.25,
-   "close": 28085.0
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 212 pts (27,919 to 28,131), net +13 pts. Reached Put Wall.",
-   "live": false,
-   "open": 28084.5,
-   "high": 28131.0,
-   "low": 27918.75,
-   "close": 28097.5
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 134 pts (28,046 to 28,180), net +44 pts.",
-   "live": false,
-   "open": 28097.25,
-   "high": 28180.25,
-   "low": 28046.0,
-   "close": 28141.25
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 108 pts (28,109 to 28,217), net +61 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (28,158 to 28,236), net -1 pts.",
    "live": true,
-   "open": 28140.5,
-   "high": 28217.25,
-   "low": 28109.25,
-   "close": 28201.5
+   "open": 28210.25,
+   "high": 28236.25,
+   "low": 28158.0,
+   "close": 28209.0
   }
  ],
  "headlines": [
@@ -158,7 +118,7 @@
  ],
  "big_move": {
   "time": "Sun 6:34 PM",
-  "points": -89.2,
+  "points": -90.8,
   "possible": []
  },
  "ok": {
@@ -167,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 16:59"
+ "last_bar_et": "2026-12-28 18:35"
 }
