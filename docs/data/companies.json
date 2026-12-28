@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 04:43",
+ "updated_et": "2026-12-28 05:37",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 27972.75,
+ "mnq_price": 27987.0,
  "mnq_source": "quote last",
  "total_pts": 27.0,
  "up": 8,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
-     "url": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Mon 3:11 AM ET",
-     "ts": 1798445502.0
+     "title": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/28/a-once-in-a-decade-investment-opportunity-how-a-usd10-000-investment-in-nvidia-made-now-could-double-your-money-by-the-end-of-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 5:20 AM ET",
+     "ts": 1798453202.0
     },
     {
-     "title": "Dollar strengthens amid fragile sentiment,\u00a0yen on intervention watch",
-     "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
-     "source": "Reuters",
+     "title": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/28/stock-market-history-says-this-will-happen-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Mon 4:32 AM ET",
-     "ts": 1798450344.0
+     "published": "Mon 5:32 AM ET",
+     "ts": 1798453922.0
     }
    ]
   },

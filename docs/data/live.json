@@ -1,25 +1,25 @@
 {
- "updated_et": "2026-12-28 04:43",
+ "updated_et": "2026-12-28 05:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 427 pts (27,862 to 28,289), net -322 pts. Reached Put Wall, Put Wall 3, King.",
    "live": false,
-   "open": 28230.0,
+   "open": 28229.75,
    "high": 28289.0,
    "low": 27862.0,
-   "close": 27907.5
+   "close": 27907.25
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 121 pts (27,905 to 28,026), net +65 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 121 pts (27,905 to 28,026), net +80 pts.",
    "live": true,
-   "open": 27908.0,
+   "open": 27907.5,
    "high": 28026.5,
    "low": 27905.25,
-   "close": 27972.75
+   "close": 27987.0
   }
  ],
  "headlines": [
@@ -27,7 +27,7 @@
    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "ts": 1798450531.0,
+   "ts": 1798454013.0,
    "sentiment": "neutral"
   },
   {
@@ -93,7 +93,7 @@
  ],
  "big_move": {
   "time": "Thu 9:33 AM",
-  "points": 133.5,
+  "points": 133.0,
   "possible": []
  },
  "ok": {
@@ -102,5 +102,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 04:33"
+ "last_bar_et": "2026-12-28 05:27"
 }
