@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-28 12:55",
+ "updated_et": "2026-12-28 13:42",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28056.5,
+ "mnq_price": 28130.0,
  "mnq_source": "quote last",
- "total_pts": -47.8,
- "up": 1,
- "down": 7,
- "agree": "Mostly down",
+ "total_pts": -21.3,
+ "up": 3,
+ "down": 5,
+ "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.53,
-   "price": 344.83,
-   "chg": -0.2,
-   "pts": -4.3,
+   "price": 344.63,
+   "chg": -0.26,
+   "pts": -5.5,
    "prev": 345.53,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
+     "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Mon 12:06 PM ET",
+     "ts": 1798477564.0
+    },
     {
      "title": "Stock Of The Year: Apple",
      "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Mon 10:13 AM ET",
      "ts": 1798470808.0
-    },
-    {
-     "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
-     "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Mon 10:03 AM ET",
-     "ts": 1798470224.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.2,
-   "price": 464.93,
-   "chg": -0.06,
-   "pts": -0.9,
+   "price": 465.55,
+   "chg": 0.07,
+   "pts": 1.0,
    "prev": 465.23,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.12,
-   "price": 139.93,
-   "chg": -0.66,
-   "pts": -9.5,
+   "price": 140.53,
+   "chg": -0.23,
+   "pts": -3.4,
    "prev": 140.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -100,20 +100,20 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.45,
-   "price": 273.49,
-   "chg": -0.12,
-   "pts": -1.5,
+   "price": 274.43,
+   "chg": 0.22,
+   "pts": 2.8,
    "prev": 273.83,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
-     "url": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html",
-     "source": "Zacks",
+     "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
+     "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Mon 11:39 AM ET",
-     "ts": 1798475940.0
+     "published": "Mon 12:06 PM ET",
+     "ts": 1798477564.0
     },
     {
      "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.27,
-   "price": 397.98,
-   "chg": 0.3,
-   "pts": 3.6,
+   "price": 401.07,
+   "chg": 1.08,
+   "pts": 13.0,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -145,12 +145,12 @@
      "ts": 1798475254.0
     },
     {
-     "title": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html",
-     "source": "MT Newswires",
+     "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
+     "url": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Mon 10:51 AM ET",
-     "ts": 1798473076.0
+     "published": "Mon 12:55 PM ET",
+     "ts": 1798480525.0
     }
    ]
   },
@@ -158,28 +158,28 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.66,
-   "price": 728.73,
-   "chg": -1.02,
-   "pts": -10.5,
+   "price": 731.95,
+   "chg": -0.58,
+   "pts": -6.0,
    "prev": 736.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
-     "url": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html",
+     "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html",
      "source": "Zacks",
      "tag": "neutral",
-     "published": "Mon 11:39 AM ET",
-     "ts": 1798475940.0
+     "published": "Mon 12:35 PM ET",
+     "ts": 1798479300.0
     },
     {
-     "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
-     "url": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/",
-     "source": "Motley Fool",
+     "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
+     "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Mon 12:35 PM ET",
-     "ts": 1798479301.0
+     "published": "Mon 12:06 PM ET",
+     "ts": 1798477564.0
     }
    ]
   },
@@ -187,13 +187,21 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.54,
-   "price": 154.54,
-   "chg": -0.29,
-   "pts": -2.9,
+   "price": 154.43,
+   "chg": -0.36,
+   "pts": -3.6,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Mon 12:35 PM ET",
+     "ts": 1798479300.0
+    },
     {
      "title": "SpaceX vs. Rocket Lab: Which Space Stock to Buy for 2027?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-vs-rocket-lab-space-154355448.html",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Mon 10:43 AM ET",
      "ts": 1798472635.0
-    },
-    {
-     "title": "Musk: \u201cStarship Will Be Absurdly Off-Scale\u201d in Tonnage to Orbit. So Where Does That Leave Rocket Lab?",
-     "url": "https://www.tikr.com/blog/musk-starship-will-be-absurdly-off-scale-in-tonnage-to-orbit-so-where-does-that-leave-rocket-lab?ref=yahoofinance&tlnk=yf-261228-9qwfwrj5",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Mon 11:06 AM ET",
-     "ts": 1798473961.0
     }
    ]
   },
@@ -216,28 +216,28 @@
    "ticker": "TSLA",
    "name": "Tesla Inc",
    "weight": 3.49,
-   "price": 383.39,
-   "chg": -2.23,
-   "pts": -21.8,
+   "price": 384.3,
+   "chg": -2.0,
+   "pts": -19.6,
    "prev": 392.14,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Musk: As FSD Went, \u201cSo It Will Go With\u201d Humanoid Robots. Is Tesla\u2019s Optimus Next?",
-     "url": "https://www.tikr.com/blog/musk-as-fsd-went-so-it-will-go-with-humanoid-robots-is-teslas-optimus-next?ref=yahoofinance&tlnk=yf-261228-jq6j34fp",
-     "source": "TIKR",
+     "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Mon 12:30 PM ET",
-     "ts": 1798479039.0
+     "published": "Mon 1:29 PM ET",
+     "ts": 1798482582.0
     },
     {
-     "title": "Musk: Tesla\u2019s FSD Is \u201cToo Paranoid About Railway Crossings.\u201d Robotaxi Bulls Should Want That Fix Fast",
-     "url": "https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&tlnk=yf-261228-5jq24x8f",
-     "source": "TIKR",
+     "title": "Wall Street Is Divided on Tesla Stock. Here\u2019s What Could Settle the Debate.",
+     "url": "https://247wallst.com/investing/2026/12/28/wall-street-is-divided-on-tesla-stock-heres-what-could-settle-the-debate/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Mon 11:41 AM ET",
-     "ts": 1798476087.0
+     "published": "Mon 1:03 PM ET",
+     "ts": 1798480983.0
     }
    ]
   }

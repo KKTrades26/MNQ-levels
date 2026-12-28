@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 12:55",
+ "updated_et": "2026-12-28 13:42",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,16 +33,30 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Quiet, tight range. Range 45 pts (28,053 to 28,098), net -41 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (28,046 to 28,134), net +33 pts.",
    "live": true,
    "open": 28097.25,
-   "high": 28098.25,
-   "low": 28053.0,
-   "close": 28056.5
+   "high": 28134.5,
+   "low": 28046.0,
+   "close": 28130.25
   }
  ],
  "headlines": [
+  {
+   "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "ts": 1798481580.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798481508.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "source": "CNBC",
@@ -55,13 +69,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798478205.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798478016.0,
    "sentiment": "neutral"
   },
   {
@@ -105,16 +112,15 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "ts": 1798462841.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-   "ts": 1798351201.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
+   "link": "https://www.trumpstruth.org/statuses/44111",
+   "ts": 1798482225.0,
+   "sentiment": "neutral"
+  },
   {
    "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
    "link": "https://www.trumpstruth.org/statuses/44109",
@@ -138,12 +144,6 @@
    "link": "https://www.trumpstruth.org/statuses/44096",
    "ts": 1798435823.0,
    "sentiment": "neutral"
-  },
-  {
-   "text": "The Kennedy Center Honors is now airing on CBS. Watch it, it\u2019s really a great Show! President DONALD J. TRUMP",
-   "link": "https://www.trumpstruth.org/statuses/44094",
-   "ts": 1798423535.0,
-   "sentiment": "neutral"
   }
  ],
  "big_move": {
@@ -157,5 +157,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 12:45"
+ "last_bar_et": "2026-12-28 13:32"
 }
