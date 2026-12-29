@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 02:49",
+ "updated_et": "2026-12-29 03:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 135 pts (28,128 to 28,263), net +32 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 135 pts (28,128 to 28,263), net +27 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28263.25,
    "low": 28128.0,
-   "close": 28241.75
+   "close": 28237.25
   }
  ],
  "headlines": [
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 02:39"
+ "last_bar_et": "2026-12-29 02:50"
 }

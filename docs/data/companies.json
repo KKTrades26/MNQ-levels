@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 02:49",
+ "updated_et": "2026-12-29 03:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28247.0,
+ "mnq_price": 28235.25,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Opinion: A Capex Slowdown \u201cActually Ironically Benefits the Spenders.\u201d Microsoft and Meta Holders Could Come Out Ahead",
+     "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 2:36 AM ET",
+     "ts": 1798529817.0
+    },
+    {
      "title": "Microsoft CEO pours cold water on Wall Street\u2019s biggest bet",
      "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype",
      "source": "TheStreet",
      "tag": "neutral",
      "published": "Mon 8:03 PM ET",
      "ts": 1798506180.0
-    },
-    {
-     "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
-     "url": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future",
-     "source": "Barchart",
-     "tag": "neutral",
-     "published": "Mon 5:08 PM ET",
-     "ts": 1798495706.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race \u2014 But Sees A Bigger Threat Putting Micron In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 12:29 AM ET",
-     "ts": 1798522156.0
-    },
-    {
      "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
      "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
      "source": "Yahoo Finance Video",
      "tag": "neutral",
      "published": "Mon 4:16 PM ET",
      "ts": 1798492579.0
+    },
+    {
+     "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount",
+     "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
+     "source": "Yahoo Finance Video",
+     "tag": "bullish",
+     "published": "Mon 12:18 PM ET",
+     "ts": 1798478302.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Opinion: A Capex Slowdown \u201cActually Ironically Benefits the Spenders.\u201d Microsoft and Meta Holders Could Come Out Ahead",
+     "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 2:36 AM ET",
+     "ts": 1798529817.0
+    },
+    {
      "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
      "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Mon 3:39 PM ET",
      "ts": 1798490342.0
-    },
-    {
-     "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
-     "url": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Mon 5:46 PM ET",
-     "ts": 1798497988.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.54,
    "price": 154.47,
    "chg": -0.34,
-   "pts": -3.4,
+   "pts": -3.3,
    "prev": 154.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
