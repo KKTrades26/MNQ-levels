@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:35",
+ "updated_et": "2026-12-29 07:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,22 +13,62 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -124 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -97 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28083.75
+   "close": 28111.0
   }
  ],
  "headlines": [
+  {
+   "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
+   "ts": 1798548108.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "summary": "Treasury yields rise as investors await Fed Minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "ts": 1798548086.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "summary": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "ts": 1798545333.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "summary": "American Airlines pauses Cuba flights until at least Jan. 2",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "summary": "Stocks rise as markets shrug off US attack on Cuba",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798542168.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are lower",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798541287.0,
    "sentiment": "neutral"
   },
   {
@@ -46,14 +86,6 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "ts": 1798538134.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "summary": "Treasury yields rise as investors await Fed Minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798536195.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -86,38 +118,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
    "ts": 1798512568.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "summary": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798508470.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "summary": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798506107.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says the Fed is America\u2019s biggest enemy. Why he can\u2019t stop rate hikes.",
-   "summary": "Trump says the Fed is America's biggest enemy.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
-   "ts": 1798493734.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-   "summary": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
-   "ts": 1798491718.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -191,10 +191,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:25",
+ "last_bar_et": "2026-12-29 07:35",
  "summary_v": 2
 }

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 07:36",
+ "updated_et": "2026-12-29 07:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28082.5,
+ "mnq_price": 28110.75,
  "mnq_source": "quote last",
  "total_pts": -3.6,
  "up": 4,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
-     "url": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html",
-     "source": "GuruFocus.com",
+     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Tue 7:08 AM ET",
-     "ts": 1798546110.0
+     "published": "Tue 7:36 AM ET",
+     "ts": 1798547818.0
     },
     {
-     "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-     "url": "https://www.fool.com/investing/2026/12/29/should-you-buy-nvidia-stock-before-jan-5/",
-     "source": "Motley Fool",
+     "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
+     "url": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html",
+     "source": " TheStreet",
      "tag": "neutral",
-     "published": "Tue 6:37 AM ET",
-     "ts": 1798544221.0
+     "published": "Tue 7:34 AM ET",
+     "ts": 1798547659.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "6 Space Stocks, Ranked From Best to Worst for 2027",
-     "url": "https://www.fool.com/investing/2026/12/28/6-space-stocks-ranked-from-best-to-worst-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Mon 9:20 PM ET",
-     "ts": 1798510802.0
-    },
-    {
      "title": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
      "url": "https://www.fool.com/investing/2026/12/29/spacex-is-worth-usd2-1-trillion-here-s-what-has-to-go-right-in-2027-to-justify-that/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 7:05 AM ET",
      "ts": 1798545902.0
+    },
+    {
+     "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
+     "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html",
+     "source": "LA Times",
+     "tag": "neutral",
+     "published": "Tue 6:00 AM ET",
+     "ts": 1798542000.0
     }
    ]
   },
@@ -232,12 +232,12 @@
      "ts": 1798518082.0
     },
     {
-     "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-     "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-     "source": "Stocktwits",
+     "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",
+     "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Mon 10:52 PM ET",
-     "ts": 1798516340.0
+     "published": "Tue 7:25 AM ET",
+     "ts": 1798547140.0
     }
    ]
   }
