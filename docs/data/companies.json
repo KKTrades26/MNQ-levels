@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-29 09:40",
+ "updated_et": "2026-12-29 09:50",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28152.0,
+ "mnq_price": 28204.25,
  "mnq_source": "quote last",
- "total_pts": -8.4,
- "up": 4,
- "down": 4,
- "agree": "Mixed",
+ "total_pts": -31.2,
+ "up": 2,
+ "down": 6,
+ "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 344.21,
-   "chg": 0.15,
-   "pts": 3.1,
+   "price": 343.8,
+   "chg": 0.03,
+   "pts": 0.6,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -29,12 +29,12 @@
      "ts": 1798552767.0
     },
     {
-     "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
-     "source": "Investing.com",
+     "title": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-sustain-gross-margin-expansion-133800980.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Tue 8:01 AM ET",
-     "ts": 1798549310.0
+     "published": "Tue 8:38 AM ET",
+     "ts": 1798551480.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 462.51,
-   "chg": -0.49,
-   "pts": -7.1,
+   "price": 462.23,
+   "chg": -0.55,
+   "pts": -8.0,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -58,12 +58,12 @@
      "ts": 1798552248.0
     },
     {
-     "title": "Google Cloud Is \u201cSet to Overtake Azure\u201d Next Quarter. Microsoft Holders Should Worry",
-     "url": "https://www.tikr.com/blog/google-cloud-is-set-to-overtake-azure-next-quarter-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261229-cvv2f3gv",
-     "source": "TIKR",
+     "title": "1 Stock That Could Deliver Monster Returns in 2027",
+     "url": "https://247wallst.com/investing/2026/12/29/1-stock-that-could-deliver-monster-returns-in-2027/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Tue 8:50 AM ET",
-     "ts": 1798552242.0
+     "published": "Tue 9:37 AM ET",
+     "ts": 1798555030.0
     }
    ]
   },
@@ -71,13 +71,21 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 142.02,
-   "chg": 0.08,
-   "pts": 1.2,
+   "price": 141.58,
+   "chg": -0.23,
+   "pts": -3.4,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Musk pushes back on report of special treatment from Nvidia",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html",
+     "source": "Proactive",
+     "tag": "neutral",
+     "published": "Tue 9:29 AM ET",
+     "ts": 1798554540.0
+    },
     {
      "title": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html",
@@ -85,14 +93,6 @@
      "tag": "neutral",
      "published": "Tue 9:27 AM ET",
      "ts": 1798554473.0
-    },
-    {
-     "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
-     "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 8:51 AM ET",
-     "ts": 1798552260.0
     }
    ]
   },
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 404.82,
-   "chg": 0.17,
-   "pts": 2.0,
+   "price": 402.89,
+   "chg": -0.31,
+   "pts": -3.8,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-broadcom-133003826.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Tue 8:30 AM ET",
+     "ts": 1798551003.0
+    },
     {
      "title": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-broadcom-inc-130005595.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Tue 8:00 AM ET",
      "ts": 1798549205.0
-    },
-    {
-     "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
-     "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 5:13 AM ET",
-     "ts": 1798539182.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 725.15,
-   "chg": -0.39,
-   "pts": -4.0,
+   "price": 725.26,
+   "chg": -0.38,
+   "pts": -3.8,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 153.92,
-   "chg": -0.49,
-   "pts": -4.9,
+   "price": 153.67,
+   "chg": -0.65,
+   "pts": -6.5,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 482.89,
-   "chg": -0.01,
-   "pts": -0.1,
+   "price": 479.17,
+   "chg": -0.78,
+   "pts": -7.6,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",

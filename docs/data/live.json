@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:40",
+ "updated_et": "2026-12-29 09:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,13 +16,31 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 124 pts (28,088 to 28,212), net +112 pts. Reached Put Wall 2, G-Flip.",
+   "live": true,
+   "open": 28092.0,
+   "high": 28211.75,
+   "low": 28087.75,
+   "close": 28204.25
   }
  ],
  "headlines": [
+  {
+   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+   "summary": "Treasury yields rise, leaving 10-year yield above 5%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "ts": 1798555552.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
    "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
@@ -36,8 +54,24 @@
    "summary": "Stocks waver after losing session as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798552457.0,
+   "ts": 1798554894.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
+   "summary": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
+   "ts": 1798554780.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+   "summary": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "ts": 1798552477.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
@@ -56,28 +90,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-   "summary": "Treasury yields rise, leaving 10-year yield above 5%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798549784.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "summary": "Trump says U.S. has 'total control' of Hormuz",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798549211.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
-   "summary": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798548960.0,
-   "sentiment": "bearish"
   },
   {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
@@ -102,14 +120,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "ts": 1798547634.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
-   "summary": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "ts": 1798545333.0,
-   "sentiment": "neutral"
   },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -174,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -195,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:30",
+ "last_bar_et": "2026-12-29 09:40",
  "summary_v": 2
 }
