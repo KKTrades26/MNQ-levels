@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:25",
+ "updated_et": "2026-12-29 08:28",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -79 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -83 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28129.0
+   "close": 28125.0
   }
  ],
  "headlines": [
@@ -88,6 +88,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "summary": "Stocks rise as markets shrug off US attack on Cuba",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798542168.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
    "summary": "Will inflation come down in 2027?",
    "source": "Yahoo Finance",
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
    "ts": 1798538466.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won\u2019t Escalate",
-   "summary": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won't Escalate",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ?oc=5",
-   "ts": 1798522200.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 08:15",
+ "last_bar_et": "2026-12-29 08:18",
  "summary_v": 2
 }
