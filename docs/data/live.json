@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 16:35",
+ "updated_et": "2026-12-29 16:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -43,13 +43,13 @@
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 60 pts (27,977 to 28,037), net +16 pts. Reached Put Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +22 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28000.5
+   "close": 28005.75
   }
  ],
  "headlines": [
@@ -70,6 +70,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "ts": 1798578780.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
    "summary": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
    "source": "MarketWatch",
@@ -78,12 +86,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "summary": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-   "ts": 1798578099.0,
-   "sentiment": "bearish"
+   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+   "ts": 1798578146.0,
+   "sentiment": "neutral"
   },
   {
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -139,14 +147,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
    "ts": 1798561900.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How the rivalry between the US and Cuba began",
-   "summary": "The rivalry between the US and Cuba began",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798556568.0,
    "sentiment": "neutral"
   }
  ],
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:25",
+ "last_bar_et": "2026-12-29 16:35",
  "summary_v": 2
 }

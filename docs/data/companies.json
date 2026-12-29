@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 16:35",
+ "updated_et": "2026-12-29 16:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28000.5,
+ "mnq_price": 28005.75,
  "mnq_source": "quote last",
  "total_pts": -69.1,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Jensen Huang Leaving Is \u201con the Table\u201d Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-     "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 4:07 PM ET",
-     "ts": 1798578433.0
+     "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html",
+     "source": "GuruFocus.com",
+     "tag": "bearish",
+     "published": "Tue 4:33 PM ET",
+     "ts": 1798579984.0
     },
     {
-     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
-     "source": "Yahoo Finance",
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Tue 12:58 PM ET",
-     "ts": 1798567135.0
+     "published": "Tue 4:30 PM ET",
+     "ts": 1798579803.0
     }
    ]
   },
@@ -218,11 +218,19 @@
    "weight": 3.48,
    "price": 476.95,
    "chg": -1.24,
-   "pts": -12.0,
+   "pts": -12.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Tue 4:30 PM ET",
+     "ts": 1798579803.0
+    },
     {
      "title": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Tue 3:55 PM ET",
      "ts": 1798577733.0
-    },
-    {
-     "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-     "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Tue 2:38 PM ET",
-     "ts": 1798573137.0
     }
    ]
   }
