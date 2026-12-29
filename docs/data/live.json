@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 06:00",
+ "updated_et": "2026-12-29 06:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,23 +14,15 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -75 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -86 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28096.5,
-   "close": 28132.75
+   "close": 28122.25
   }
  ],
  "headlines": [
-  {
-   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "US stocks fell",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798541287.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "summary": "US chip export fight with China",
@@ -48,28 +40,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "summary": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0YzZDFfQ0lJUjNNQVQ5YmFhRVdydl9nN2NrUm1aTi1ONk8yT0UxQldrS3ZoTWNmNi13em5vS1BIX2FGQXdBWmJhVmRaRTl4ay1Xd2ZrUWdIUU1qc0dRRlA3YmFDRl9QVzZzekdJT0t4bVhKZlRhUzdaa1A1ZzdNcXczYzdFbGtUaGRJXzZQR3NfN3RlbDY4aG9FbHMwclNHaGpHcVJXSVEtLWRmOTkxaW9n?oc=5",
-   "ts": 1798537699.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Treasury yields rise as investors await Fed Minutes",
    "summary": "Treasury yields rise as investors await Fed Minutes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "ts": 1798536195.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "summary": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "ts": 1798536073.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -96,27 +72,51 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "title": "Trump says the Fed is America\u2019s biggest enemy. Why he can\u2019t stop rate hikes.",
    "summary": "Trump attacked the Fed",
-   "source": "ABC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-   "ts": 1798501229.0,
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
+   "ts": 1798493734.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+   "summary": "US stocks fell",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+   "ts": 1798491718.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "ts": 1798484594.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "ts": 1798487146.0,
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "summary": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged\u2026",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "ts": 1798478205.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
-   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
-   "source": "GV Wire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
-   "ts": 1798485749.0,
+   "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
+   "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
+   "ts": 1798475268.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "summary": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+   "ts": 1798452112.0,
    "sentiment": "neutral"
   }
  ],
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -186,9 +186,9 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 05:47"
+ "last_bar_et": "2026-12-29 06:00"
 }

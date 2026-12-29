@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 06:00",
+ "updated_et": "2026-12-29 06:11",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28132.75,
+ "mnq_price": 28121.5,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Opinion: \u201cThe Easy Money in AI Has Been Made,\u201d per Steve Eisman. Nvidia Holders Need a Second Act",
+     "url": "https://www.tikr.com/blog/opinion-the-easy-money-in-ai-has-been-made-per-steve-eisman-nvidia-holders-need-a-second-act?ref=yahoofinance&tlnk=yf-261229-v3rphwgq",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 5:51 AM ET",
+     "ts": 1798541473.0
+    },
+    {
      "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
      "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 5:13 AM ET",
      "ts": 1798539182.0
-    },
-    {
-     "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
-     "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 4:50 AM ET",
-     "ts": 1798537802.0
     }
    ]
   },
