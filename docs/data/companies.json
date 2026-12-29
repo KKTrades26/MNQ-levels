@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 07:25",
+ "updated_et": "2026-12-29 07:36",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28085.25,
+ "mnq_price": 28082.5,
  "mnq_source": "quote last",
  "total_pts": -3.6,
  "up": 4,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
+     "url": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Tue 7:15 AM ET",
+     "ts": 1798546537.0
+    },
+    {
      "title": "Trump Moves to Stop \u201cthe Corporate Offshoring of White-Collar Jobs.\u201d Microsoft Is Already Under Scrutiny",
      "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 6:51 AM ET",
      "ts": 1798545060.0
-    },
-    {
-     "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html",
-     "source": "GuruFocus.com",
-     "tag": "bearish",
-     "published": "Tue 6:38 AM ET",
-     "ts": 1798544333.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
+     "url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 7:07 AM ET",
+     "ts": 1798546053.0
+    },
+    {
      "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
      "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 6:50 AM ET",
      "ts": 1798545002.0
-    },
-    {
-     "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/29/amazon-vs-alibaba-both-are-pouring-billions-into-ai-but-which-stock-is-the-smarter-buy-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 6:06 AM ET",
-     "ts": 1798542361.0
     }
    ]
   },
