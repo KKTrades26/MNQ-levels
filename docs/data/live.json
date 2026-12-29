@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 06:27",
+ "updated_et": "2026-12-29 06:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -128 pts. Reached Call Wall.",
+   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -112 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28080.0,
-   "close": 28080.25
+   "close": 28095.5
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "ts": 1798543431.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "summary": "US attacked Cuba",
@@ -104,19 +112,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
-   "summary": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
-   "source": "ClashReport",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFhQndtUmJhZjlBd2ZSSFFBbFVpLUluZDJLOWNaa21zZUpUZDFlTm80M1F4eWRqX0NIRDNuLXh3US1kSzJMcjR5bFdYeXl3WjRpSXpfYk9OUzh2QlZxR0lzbXpEZEYxMnk0Q3REWUVBWnlkcExqdFVHSTFkcVV1VE9kWkh3R1VlZllGS01oNjNJN01WQkRoaEJJU1c3N05nSHcxWFpiUXdKbXVpREdfeTJKMGppMzVnd2M2TEN3?oc=5",
-   "ts": 1798488480.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
-   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
-   "source": "GV Wire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
-   "ts": 1798485749.0,
+   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "ts": 1798487146.0,
    "sentiment": "neutral"
   }
  ],
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 06:17"
+ "last_bar_et": "2026-12-29 06:25"
 }
