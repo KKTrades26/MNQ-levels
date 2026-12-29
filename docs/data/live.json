@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 06:35",
+ "updated_et": "2026-12-29 06:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -112 pts. Reached Call Wall.",
+   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -104 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28080.0,
-   "close": 28095.5
+   "close": 28103.75
   }
  ],
  "headlines": [
@@ -112,11 +112,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "ts": 1798487146.0,
+   "title": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
+   "summary": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
+   "source": "ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFhQndtUmJhZjlBd2ZSSFFBbFVpLUluZDJLOWNaa21zZUpUZDFlTm80M1F4eWRqX0NIRDNuLXh3US1kSzJMcjR5bFdYeXl3WjRpSXpfYk9OUzh2QlZxR0lzbXpEZEYxMnk0Q3REWUVBWnlkcExqdFVHSTFkcVV1VE9kWkh3R1VlZllGS01oNjNJN01WQkRoaEJJU1c3N05nSHcxWFpiUXdKbXVpREdfeTJKMGppMzVnd2M2TEN3?oc=5",
+   "ts": 1798488480.0,
    "sentiment": "neutral"
   }
  ],
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 06:25"
+ "last_bar_et": "2026-12-29 06:35"
 }

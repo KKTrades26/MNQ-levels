@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 06:35",
+ "updated_et": "2026-12-29 06:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28095.0,
+ "mnq_price": 28104.5,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+     "url": "https://www.fool.com/investing/2026/12/29/should-you-buy-nvidia-stock-before-jan-5/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 6:37 AM ET",
+     "ts": 1798544221.0
+    },
+    {
      "title": "Opinion: \u201cThe Easy Money in AI Has Been Made,\u201d per Steve Eisman. Nvidia Holders Need a Second Act",
      "url": "https://www.tikr.com/blog/opinion-the-easy-money-in-ai-has-been-made-per-steve-eisman-nvidia-holders-need-a-second-act?ref=yahoofinance&tlnk=yf-261229-v3rphwgq",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 5:51 AM ET",
      "ts": 1798541473.0
-    },
-    {
-     "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-     "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Mon 4:16 PM ET",
-     "ts": 1798492579.0
     }
    ]
   },
