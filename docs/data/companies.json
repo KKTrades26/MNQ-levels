@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 16:49",
+ "updated_et": "2026-12-29 17:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28013.5,
+ "mnq_price": 28008.25,
  "mnq_source": "quote last",
  "total_pts": -69.1,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html",
-     "source": "GuruFocus.com",
-     "tag": "bearish",
-     "published": "Tue 4:33 PM ET",
-     "ts": 1798579984.0
+     "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+     "url": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 4:48 PM ET",
+     "ts": 1798580920.0
     },
     {
-     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-     "source": "Investing.com",
+     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Tue 4:30 PM ET",
-     "ts": 1798579803.0
+     "published": "Tue 12:58 PM ET",
+     "ts": 1798567135.0
     }
    ]
   },
@@ -116,12 +116,12 @@
      "ts": 1798577580.0
     },
     {
-     "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
-     "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-could-210738746.html",
-     "source": "Simply Wall St.",
+     "title": "3 of My Favorite AI Stocks for 2027",
+     "url": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 4:07 PM ET",
-     "ts": 1798578458.0
+     "published": "Tue 4:50 PM ET",
+     "ts": 1798581002.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798578654.0
     },
     {
-     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html",
-     "source": "MT Newswires",
-     "tag": "bearish",
-     "published": "Tue 3:56 PM ET",
-     "ts": 1798577813.0
+     "title": "Veteran Bank Names SpaceX Its Top 2027 AI Power Play",
+     "url": "https://finance.yahoo.com/technology/ai/articles/veteran-bank-names-spacex-top-213807352.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Tue 4:38 PM ET",
+     "ts": 1798580287.0
     }
    ]
   },
