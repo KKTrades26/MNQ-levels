@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 12:40",
+ "updated_et": "2026-12-29 12:48",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -34,15 +34,23 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -58 pts. Reached G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -57 pts. Reached G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
    "low": 28064.0,
-   "close": 28070.5
+   "close": 28071.5
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+   "summary": "Stocks falter for a second day as Treasury yields rise",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798566300.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
@@ -130,14 +138,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
    "ts": 1798548108.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
-   "summary": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlo1eWtxX2x4MkJJWTRpcTRFN3dNQ3M1OGluMXhwYUl3U2ZTUTdsRTRkc2h0TGJyMEN6NF9MVWpUbkZ3M1pQNVhrSlBlek9icE9POXV1aDdYWHdUanNZd3hLRlU3YTFfLWVLOWpVbk5qYkJCbnBMMEt4TGRma0hYdDJ6ZGlqUWktVlBKdFJmZ1lLNS1YdnRiWC1vM25OZ19Ea3N3NWw1a0cwR0dtU1NoMUZHWC1WYUNXS2Z5cXR1ZlJ4Zw?oc=5",
-   "ts": 1798543800.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -193,8 +193,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 12:30",
+ "last_bar_et": "2026-12-29 12:38",
  "summary_v": 2
 }
