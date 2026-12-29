@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 23:30",
+ "updated_et": "2026-12-28 23:41",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28200.0,
+ "mnq_price": 28201.0,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+     "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
+     "source": "Simply Wall St.",
+     "tag": "bearish",
+     "published": "Mon 11:22 PM ET",
+     "ts": 1798518127.0
+    },
+    {
      "title": "Should You Buy Tesla Stock Before Earnings?",
      "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Mon 8:50 PM ET",
      "ts": 1798509001.0
-    },
-    {
-     "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-     "url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Mon 7:23 PM ET",
-     "ts": 1798503801.0
     }
    ]
   }
