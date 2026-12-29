@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:45",
+ "updated_et": "2026-12-29 10:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -24,15 +24,23 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +88 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +100 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28179.5
+   "close": 28192.5
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks waver after losing session as Treasury yields rise: Live updates",
+   "summary": "Stocks waver after losing session as Treasury yields rise",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798556658.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
    "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
@@ -82,20 +90,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
-   "ts": 1798547818.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Dollar pauses after rally as investors take Cuba strike in stride",
    "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "ts": 1798547634.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
+   "summary": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlo1eWtxX2x4MkJJWTRpcTRFN3dNQ3M1OGluMXhwYUl3U2ZTUTdsRTRkc2h0TGJyMEN6NF9MVWpUbkZ3M1pQNVhrSlBlek9icE9POXV1aDdYWHdUanNZd3hLRlU3YTFfLWVLOWpVbk5qYkJCbnBMMEt4TGRma0hYdDJ6ZGlqUWktVlBKdFJmZ1lLNS1YdnRiWC1vM25OZ19Ea3N3NWw1a0cwR0dtU1NoMUZHWC1WYUNXS2Z5cXR1ZlJ4Zw?oc=5",
+   "ts": 1798543800.0,
+   "sentiment": "neutral"
   },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -119,14 +127,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538466.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
-   "summary": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
-   "ts": 1798532930.0,
    "sentiment": "neutral"
   }
  ],
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:35",
+ "last_bar_et": "2026-12-29 10:45",
  "summary_v": 2
 }
