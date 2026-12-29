@@ -1,24 +1,24 @@
 {
- "updated_et": "2026-12-29 18:40",
+ "updated_et": "2026-12-29 18:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 46 pts (27,977 to 28,023), net -4 pts.",
+   "text": "Two-sided trade, no side in control. Range 46 pts (27,977 to 28,023), net +1 pts.",
    "live": true,
    "open": 28003.5,
    "high": 28023.0,
    "low": 27976.75,
-   "close": 28000.0
+   "close": 28004.25
   }
  ],
  "headlines": [
   {
-   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798584360.0,
+   "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+   "summary": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
+   "ts": 1798581540.0,
    "sentiment": "bearish"
   },
   {
@@ -102,11 +102,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
-   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
-   "ts": 1798561900.0,
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXhyeUJzNHVhWjBQYS1LYVZoVm45aHZwS2FJMEt2Zk1PdjZMVGdqTXQ1OHdUZ3NScjdzWl91T1FaQlptbDlmUjkxZ3JrMXlkVzFiM2xKOWRaTUlhamJEZ1J1czZ1N1V5TE54OFdHR1JqcEV3ZFV0V2Y5Vl95aml1bHhtUTlIWTFNRU11RERIcG5xbmtpMzYxYlBB?oc=5",
+   "ts": 1798564040.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 18:30",
+ "last_bar_et": "2026-12-29 18:40",
  "summary_v": 2
 }

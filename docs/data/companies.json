@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 18:40",
+ "updated_et": "2026-12-29 18:50",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28001.5,
+ "mnq_price": 28004.25,
  "mnq_source": "quote last",
  "total_pts": -69.1,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-     "url": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 6:25 PM ET",
-     "ts": 1798586702.0
-    },
-    {
      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
      "source": "Yahoo Finance",
      "tag": "neutral",
      "published": "Tue 12:58 PM ET",
      "ts": 1798567135.0
+    },
+    {
+     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Tue 7:36 AM ET",
+     "ts": 1798547818.0
     }
    ]
   },
@@ -218,7 +218,7 @@
    "weight": 3.48,
    "price": 476.95,
    "chg": -1.24,
-   "pts": -12.0,
+   "pts": -12.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
