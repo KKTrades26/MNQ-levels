@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:00",
+ "updated_et": "2026-12-29 09:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -92 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -84 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28116.5
+   "close": 28123.75
   }
  ],
  "headlines": [
+  {
+   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are lower",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798552457.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
    "summary": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
@@ -53,14 +61,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798549211.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are lower",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz?oc=5",
-   "ts": 1798548429.0,
    "sentiment": "neutral"
   },
   {
@@ -174,7 +174,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 08:50",
+ "last_bar_et": "2026-12-29 09:00",
  "summary_v": 2
 }

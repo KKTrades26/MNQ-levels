@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 09:00",
+ "updated_et": "2026-12-29 09:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28117.0,
+ "mnq_price": 28123.5,
  "mnq_source": "quote last",
- "total_pts": -3.6,
+ "total_pts": -3.7,
  "up": 4,
  "down": 4,
  "agree": "Mixed",
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
+     "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
+     "source": "24/7 Wall St.",
+     "tag": "bullish",
+     "published": "Tue 8:59 AM ET",
+     "ts": 1798552767.0
+    },
+    {
      "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
      "source": "Investing.com",
      "tag": "neutral",
      "published": "Tue 8:01 AM ET",
      "ts": 1798549310.0
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Tue 7:55 AM ET",
-     "ts": 1798548900.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Michael Burry Spots a Big Problem With Nvidia Stock",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-spots-big-problem-134833004.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Tue 8:48 AM ET",
+     "ts": 1798552113.0
+    },
+    {
      "title": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bets-9-million-133359295.html",
      "source": "GuruFocus.com",
      "tag": "bearish",
      "published": "Tue 8:33 AM ET",
      "ts": 1798551239.0
-    },
-    {
-     "title": "Nvidia Has \u201cBecome the Co-Signer for the AI Boom.\u201d Its Holders Now Carry Its Customers\u2019 Debts",
-     "url": "https://www.tikr.com/blog/nvidia-has-become-the-co-signer-for-the-ai-boom-its-holders-now-carry-its-customers-debts?ref=yahoofinance&tlnk=yf-261229-m47jgffj",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 8:32 AM ET",
-     "ts": 1798551166.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon's Anthropic Stake Could Lose $110 Billion",
+     "url": "https://www.trefis.com/stock/amzn/articles/639819/amazon-s-anthropic-stake-could-lose-110-billion/2026-12-29",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Tue 8:55 AM ET",
+     "ts": 1798552544.0
+    },
+    {
      "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
      "url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 7:07 AM ET",
      "ts": 1798546053.0
-    },
-    {
-     "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
-     "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 6:50 AM ET",
-     "ts": 1798545002.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
+     "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
+     "source": "24/7 Wall St.",
+     "tag": "bullish",
+     "published": "Tue 8:59 AM ET",
+     "ts": 1798552767.0
+    },
+    {
      "title": "Sheryl Sandberg nearly took Facebook's first offer \u2014 until her husband stepped in. Why asking for more can pay off big",
      "url": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html",
      "source": "Moneywise",
      "tag": "neutral",
      "published": "Tue 8:00 AM ET",
      "ts": 1798549200.0
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Tue 7:51 AM ET",
-     "ts": 1798548660.0
     }
    ]
   },
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
+     "url": "https://247wallst.com/investing/2026/12/29/openai-could-own-77-billion-of-amd-for-almost-nothing/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Tue 8:52 AM ET",
+     "ts": 1798552354.0
+    },
+    {
      "title": "What Next For Cerebras Stock After The Drop?",
      "url": "https://www.trefis.com/stock/cbrs/articles/639837/what-next-for-cerebras-stock-after-the-drop/2026-12-29",
      "source": "Trefis",
      "tag": "bearish",
      "published": "Tue 7:45 AM ET",
      "ts": 1798548317.0
-    },
-    {
-     "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",
-     "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 7:25 AM ET",
-     "ts": 1798547140.0
     }
    ]
   }
