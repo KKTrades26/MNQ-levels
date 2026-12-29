@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 18:00",
+ "updated_et": "2026-12-29 18:10",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -896,14 +896,95 @@
    ],
    "baseline_held": 20,
    "baseline_broke": 7
+  },
+  {
+   "start": "2026-12-29 18:01",
+   "end": "2026-12-29 18:10",
+   "closed": false,
+   "levels": [
+    {
+     "name": "Call Wall",
+     "mnq": 28239.52,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 2",
+     "mnq": 28031.88,
+     "status": "Held",
+     "touches": 1
+    },
+    {
+     "name": "Call Wall 3",
+     "mnq": 28654.81,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 4",
+     "mnq": 29070.1,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall",
+     "mnq": 27824.24,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 2",
+     "mnq": 27408.95,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 3",
+     "mnq": 27616.59,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 4",
+     "mnq": 26993.66,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "King",
+     "mnq": 28239.52,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "G-Flip",
+     "mnq": 27855.19,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Charm",
+     "mnq": 28239.52,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "VEX",
+     "mnq": 29070.1,
+     "status": "Not touched",
+     "touches": 0
+    }
+   ],
+   "baseline_held": 5,
+   "baseline_broke": 1
   }
  ],
  "by_type": {
   "Call Wall": {
-   "touched": 7,
-   "held": 6,
+   "touched": 8,
+   "held": 7,
    "broke": 1,
-   "hold_rate": 86
+   "hold_rate": 88
   },
   "Put Wall": {
    "touched": 9,
@@ -931,13 +1012,13 @@
   }
  },
  "total": {
-  "touched": 26,
-  "held": 16,
+  "touched": 27,
+  "held": 17,
   "broke": 10,
-  "hold_rate": 62
+  "hold_rate": 63
  },
  "baseline_hold_rate": 66,
- "baseline_decided": 268,
- "decided": 26,
+ "baseline_decided": 274,
+ "decided": 27,
  "first_start": "2026-12-21 16:00"
 }

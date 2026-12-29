@@ -1,6 +1,17 @@
 {
- "updated_et": "2026-12-29 18:10",
- "sessions": [],
+ "updated_et": "2026-12-29 18:20",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 41 pts (27,982 to 28,023), net -8 pts.",
+   "live": true,
+   "open": 28003.5,
+   "high": 28023.0,
+   "low": 27982.0,
+   "close": 27995.25
+  }
+ ],
  "headlines": [
   {
    "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
@@ -23,6 +34,14 @@
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798579847.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
    "ts": 1798579847.0,
    "sentiment": "neutral"
   },
@@ -88,14 +107,6 @@
    "source": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
    "ts": 1798568880.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "ts": 1798565460.0,
    "sentiment": "neutral"
   }
  ],
@@ -164,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 18:00",
+ "last_bar_et": "2026-12-29 18:10",
  "summary_v": 2
 }

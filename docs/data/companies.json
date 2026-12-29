@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 18:10",
+ "updated_et": "2026-12-29 18:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 27998.75,
+ "mnq_price": 27994.25,
  "mnq_source": "quote last",
  "total_pts": -69.0,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+     "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Tue 6:07 PM ET",
+     "ts": 1798585620.0
+    },
+    {
      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google\u2019s Gemini \u2014  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
      "source": "Stocktwits",
      "tag": "bearish",
      "published": "Tue 5:53 PM ET",
      "ts": 1798584805.0
-    },
-    {
-     "title": "Nvidia Will Sell Only to \u201cHighly Trusted American Partners,\u201d per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
-     "url": "https://www.tikr.com/blog/nvidia-will-sell-only-to-highly-trusted-american-partners-per-brad-gerstner-everyone-else-rents-so-what-happens-to-margins?ref=yahoofinance&tlnk=yf-261229-7p9hwxgg",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 5:51 PM ET",
-     "ts": 1798584666.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798580704.0
     },
     {
-     "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
-     "source": "GuruFocus.com",
+     "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+     "url": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564",
+     "source": "CryptoProwl",
      "tag": "neutral",
-     "published": "Tue 3:06 PM ET",
-     "ts": 1798574776.0
+     "published": "Tue 5:28 PM ET",
+     "ts": 1798583280.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.53,
    "price": 154.5,
    "chg": -0.12,
-   "pts": -1.2,
+   "pts": -1.1,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
