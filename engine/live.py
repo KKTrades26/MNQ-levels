@@ -10,6 +10,7 @@ Every step is wrapped so one broken feed never stops the others.
 import json, os, re, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
+from urllib.parse import urlparse
 
 DATA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 LIVE = os.path.join(DATA, "live.json")
@@ -435,23 +436,49 @@ def sane_source(name):
     return True
 
 
+def link_host(link):
+    try:
+        host = (urlparse(link or "").hostname or "").lower()
+    except Exception:
+        return ""
+    if host.startswith("www."):
+        host = host[4:]
+    return host
+
+
+def host_matches(host, domain):
+    host = (host or "").lower()
+    domain = (domain or "").lower()
+    return bool(host and domain and (host == domain or host.endswith("." + domain)))
+
+
 def source_from_link(link):
-    low = (link or "").lower()
-    for host, name in HOST_SOURCES:
-        if host in low:
+    host = link_host(link)
+    for domain, name in HOST_SOURCES:
+        if host_matches(host, domain):
             return name
     return ""
 
 
+def source_name_reliable(source):
+    """Match publisher names exactly or as whole words. Never scan the URL for short tokens."""
+    low = clean_source_name(source).lower()
+    if not low:
+        return False
+    if clean_source_name(source) in PRIMARY_FEEDS or low in {name.lower() for name in PRIMARY_FEEDS}:
+        return True
+    for name in RELIABLE_SOURCES:
+        if low == name:
+            return True
+        if re.search(r"(^|[^a-z0-9])" + re.escape(name) + r"([^a-z0-9]|$)", low):
+            return True
+    return False
+
+
 def reliable_source(source="", link=""):
-    src = clean_source_name(source)
-    if src in PRIMARY_FEEDS:
+    if source_name_reliable(source):
         return True
-    blob = f"{src} {link or ''}".lower()
-    if any(s == src.lower() or s in blob for s in RELIABLE_SOURCES):
-        return True
-    host_src = source_from_link(link)
-    return bool(host_src)
+    return bool(source_from_link(link))
 
 
 def split_google_source(title, default):

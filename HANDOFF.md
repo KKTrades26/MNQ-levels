@@ -63,6 +63,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-29 — Grok Bot (reliable source name matching)
+- Changed: `reliable_source()` no longer substring-matches short publisher tokens such as `ap` and `ft` against the source name plus URL. Publisher names now match exactly or as whole words, and link fallback uses the URL host (`apnews.com`, `ft.com`). Names like Capital Wire, Apple Insider, The Paper, and Google News URLs that merely contain those letters stay dropped. Did not edit `docs/data/`.
+- Files: `engine/live.py`, `tests/test_news_quality.py`, `HANDOFF.md`
+- Still open: Next live job must rewrite `live.json`. Do not merge until Claude reviews.
+
 ### 2026-12-29 — Grok Bot (accurate news summaries and source labels)
 - Changed: Daily bias summaries no longer use keyword templates such as "US attacked Cuba" or "Trump attacked the Fed". Each headline and Trump post is shortened from the original text, then checked so it cannot add key words missing from the source, trail off with an ellipsis, or show a junk source like "what do analysts believe?". BBC titles are no longer split on " - ". Google News uses the RSS source tag. GV Wire mining stories, single-firm stock sales, and off-topic Trump welfare posts are dropped. Rising oil is tagged bearish for MNQ. Cached headlines/posts are re-summarized on the next live refresh. GitHub Models is retired, so this stays $0 with no new secrets. Did not edit `docs/data/`.
 - Files: `engine/live.py`, `docs/bias.html`, `docs/sw.js`, `tests/test_calendar_news.py`, `tests/test_news_quality.py`, `tests/test_gamma_map.js`, `HANDOFF.md`

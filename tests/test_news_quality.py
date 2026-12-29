@@ -116,6 +116,37 @@ class TestObservedNewsBugs(unittest.TestCase):
         summary = self._assert_faithful(OIL)
         self.assertIn("Oil", summary)
 
+    def test_short_reliable_tokens_do_not_substring_match(self):
+        false_friends = [
+            ("Capital Wire", ""),
+            ("Apple Insider", ""),
+            ("The Paper", ""),
+            ("After Hours", ""),
+            ("Left Coast News", "https://leftcoast.example/cuba-story"),
+            ("GV Wire", "https://news.google.com/rss/articles/after-capital-apple-paper-shift"),
+            ("Unknown Blog", "https://news.google.com/rss/articles/CBMiapftxxxx"),
+        ]
+        for source, link in false_friends:
+            self.assertFalse(live.reliable_source(source, link), source)
+            self.assertFalse(
+                live.us_market_story(
+                    "Trump says Cuba posed a direct threat after U.S. attacks island",
+                    source,
+                    link,
+                ),
+                source,
+            )
+        self.assertTrue(live.reliable_source("AP"))
+        self.assertTrue(live.reliable_source("AP News"))
+        self.assertTrue(live.reliable_source("Associated Press"))
+        self.assertTrue(live.reliable_source("FT"))
+        self.assertTrue(live.reliable_source("Financial Times"))
+        self.assertTrue(live.reliable_source("Unknown", "https://apnews.com/article/cuba-strike"))
+        self.assertTrue(live.reliable_source("Unknown", "https://www.ft.com/content/cuba-strike"))
+        self.assertEqual(live.source_from_link("https://apnews.com/article/cuba-strike"), "Associated Press")
+        self.assertEqual(live.source_from_link("https://www.ft.com/content/cuba-strike"), "Financial Times")
+        self.assertEqual(live.source_from_link("https://news.google.com/rss/articles/CBMiapftxxxx"), "")
+
     def test_google_source_tag_beats_title_split(self):
         item = Element("item")
         SubElement(item, "title").text = "Stocks rise as markets shrug off US attack on Cuba - Reuters"
