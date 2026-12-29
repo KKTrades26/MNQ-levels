@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:17",
+ "updated_et": "2026-12-29 07:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,10 +19,18 @@
    "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28085.75
+   "close": 28085.5
   }
  ],
  "headlines": [
+  {
+   "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "summary": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "ts": 1798545333.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "summary": "American Airlines pauses Cuba flights until at least Jan. 2",
@@ -69,14 +77,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "ts": 1798536195.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "summary": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "ts": 1798536073.0,
    "sentiment": "bearish"
   },
   {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:07",
+ "last_bar_et": "2026-12-29 07:15",
  "summary_v": 2
 }
