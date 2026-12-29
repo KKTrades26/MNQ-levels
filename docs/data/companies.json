@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:55",
+ "updated_et": "2026-12-29 18:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28009.5,
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
+     "source": "Zacks",
+     "tag": "bearish",
+     "published": "Tue 4:45 PM ET",
+     "ts": 1798580704.0
+    },
+    {
      "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Tue 3:06 PM ET",
      "ts": 1798574776.0
-    },
-    {
-     "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
-     "url": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 2:56 PM ET",
-     "ts": 1798574211.0
     }
    ]
   },

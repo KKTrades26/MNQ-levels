@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:55",
+ "updated_et": "2026-12-29 18:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -53,6 +53,14 @@
   }
  ],
  "headlines": [
+  {
+   "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+   "summary": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
+   "ts": 1798581540.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
    "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
@@ -139,14 +147,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
    "ts": 1798565460.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
-   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
-   "ts": 1798561900.0,
    "sentiment": "neutral"
   }
  ],
