@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:15",
+ "updated_et": "2026-12-29 07:17",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,26 +14,34 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -120 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -122 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28087.25
+   "close": 28085.75
   }
  ],
  "headlines": [
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "summary": "US attacked Cuba",
+   "summary": "American Airlines pauses Cuba flights until at least Jan. 2",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
-   "sentiment": "bearish"
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "summary": "Stocks rise as markets shrug off US attack on Cuba",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798542168.0,
+   "sentiment": "bullish"
   },
   {
    "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "US stocks fell",
+   "summary": "S&P 500 futures are lower",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
    "ts": 1798541287.0,
@@ -41,18 +49,18 @@
   },
   {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "US chip export fight with China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538465.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "summary": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0YzZDFfQ0lJUjNNQVQ5YmFhRVdydl9nN2NrUm1aTi1ONk8yT0UxQldrS3ZoTWNmNi13em5vS1BIX2FGQXdBWmJhVmRaRTl4ay1Xd2ZrUWdIUU1qc0dRRlA3YmFDRl9QVzZzekdJT0t4bVhKZlRhUzdaa1A1ZzdNcXczYzdFbGtUaGRJXzZQR3NfN3RlbDY4aG9FbHMwclNHaGpHcVJXSVEtLWRmOTkxaW9n?oc=5",
-   "ts": 1798537699.0,
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "summary": "Trump says Cuba posed 'direct threat to our homeland' after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798538134.0,
    "sentiment": "neutral"
   },
   {
@@ -69,11 +77,19 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "ts": 1798536073.0,
-   "sentiment": "bullish"
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Why has the US struck Cuba and what do we know so far?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798521533.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's\u2026",
+   "summary": "Trump says U.S. has 'total control' of Hormuz",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798521451.0,
@@ -81,49 +97,34 @@
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
-   "summary": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
+   "summary": "Tougher U.S. chip curbs put Washington and Beijing's trade truce to test",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "ts": 1798519362.0,
    "sentiment": "bearish"
   },
   {
-   "title": "Trump said Cuba's drones and weapons were a threat",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
    "summary": "Trump said Cuba's drones and weapons were a threat",
-   "source": "what do analysts believe?",
+   "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
    "ts": 1798512568.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-   "summary": "Trump attacked the Fed",
-   "source": "ABC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-   "ts": 1798501229.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
-   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
-   "source": "GV Wire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
-   "ts": 1798485749.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-   "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-   "ts": 1798484594.0,
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "summary": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798508470.0,
    "sentiment": "neutral"
   }
  ],
  "trump": [
   {
    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
-   "summary": "Trump says US attacked Cuba",
+   "full_text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami \u2014 as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
+   "summary": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community.",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
    "ts": 1798482225.0,
@@ -131,8 +132,19 @@
    "tag": "important"
   },
   {
+   "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroye",
+   "full_text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "summary": "At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117862674195337436",
+   "ts": 1798441683.0,
+   "sentiment": "neutral",
+   "tag": "important"
+  },
+  {
    "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
-   "summary": "US chip export fight with China",
+   "full_text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History \u2014 Now, all of that is DEAD \u2014 And this, in order to show false bravado, and how \u201ctough\u201d certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I\u2019m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United States, and were getting ready to announce even more. We would have had, in the not too distant future, more than 50% of the Chips being made throughout the World, right here in the U.S.A. where, currently, we have almost none. These Factories, because of TARIFFS, are currently under construction, and will soon be completed. They are the Biggest, of any kind, in the World! That\u2019s better than any unnecessary Legislation \u2014 Legislation that we, largely, already have. Our Farmers will be hurt, our Prescription Drug Manufacturers will be hurt, and everyone else that I can think of, including the American Taxpayer, will be hurt. One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price. At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A. They will greatly accelerate their Chipmaking process which, until this ridiculous Bill was passed, they had no intention of doing, and that will be the least harm that we\u2019re talking about. I won\u2019t go into the details of the far more dangerous \u201charms\u201d that are likely to happen. That\u2019s the way it is, but somehow, I\u2019ll find a way for America to get through it \u2014 I always do! Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security. Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "summary": "I am not going to sign the Export Controls Modernization Act of 2026",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
    "ts": 1798406773.0,
@@ -141,7 +153,8 @@
   },
   {
    "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowe",
-   "summary": "Trump attacked the Fed",
+   "full_text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy. The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy. When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD! President DONALD J. TRUMP",
+   "summary": "Interest Expense is our Number One cost, higher than the Military, or anything else!",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117860385300539003",
    "ts": 1798406758.0,
@@ -150,26 +163,18 @@
   },
   {
    "text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
-   "summary": "Iran military news in focus",
+   "full_text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
+   "summary": "Iran says that their Nuclear Activity is \"stronger than before.\"",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
    "ts": 1798395661.0,
    "sentiment": "neutral",
    "tag": "important"
-  },
-  {
-   "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and r",
-   "summary": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our\u2026",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117859348987577600",
-   "ts": 1798390945.0,
-   "sentiment": "bearish",
-   "tag": "bearish"
   }
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:05"
+ "last_bar_et": "2026-12-29 07:07",
+ "summary_v": 2
 }
