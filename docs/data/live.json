@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 17:23",
+ "updated_et": "2026-12-29 17:26",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 135 pts (28,128 to 28,263), net -3 pts. Reached Call Wall, Put Wall 2, King.",
+   "text": "Two-sided trade, no side in control. Range 135 pts (28,128 to 28,263), net -3 pts. Reached Call Wall, King.",
    "live": false,
    "open": 28210.25,
    "high": 28263.25,
@@ -14,7 +14,7 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, King.",
    "live": false,
    "open": 28208.0,
    "high": 28253.5,
@@ -24,7 +24,7 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts.",
    "live": false,
    "open": 28092.0,
    "high": 28212.5,
@@ -34,7 +34,7 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 168 pts (27,960 to 28,129), net -144 pts. Reached Put Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 168 pts (27,960 to 28,129), net -144 pts. Reached Call Wall 2.",
    "live": false,
    "open": 28128.5,
    "high": 28128.75,
@@ -44,7 +44,7 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +26 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +26 pts. Reached Call Wall 2.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
@@ -66,14 +66,6 @@
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798579847.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
-   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
    "ts": 1798579847.0,
    "sentiment": "neutral"
   },
@@ -147,6 +139,14 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
    "ts": 1798565460.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
+   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
+   "ts": 1798561900.0,
    "sentiment": "neutral"
   }
  ],
