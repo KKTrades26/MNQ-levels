@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:55",
+ "updated_et": "2026-12-29 11:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,31 +16,23 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +100 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +62 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28192.5
+   "close": 28154.25
   }
  ],
  "headlines": [
-  {
-   "title": "Stocks waver after losing session as Treasury yields rise: Live updates",
-   "summary": "Stocks waver after losing session as Treasury yields rise",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798556658.0,
-   "sentiment": "bearish"
-  },
   {
    "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
    "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
@@ -48,6 +40,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
    "ts": 1798554972.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks waver after losing session as Treasury yields rise: Live updates",
+   "summary": "Stocks waver after losing session as Treasury yields rise",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798554894.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
@@ -183,8 +183,8 @@
   }
  ],
  "big_move": {
-  "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "time": "Mon 10:12 AM",
+  "points": 75.5,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:45",
+ "last_bar_et": "2026-12-29 10:55",
  "summary_v": 2
 }
