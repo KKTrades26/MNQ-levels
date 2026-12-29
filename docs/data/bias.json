@@ -1,15 +1,15 @@
 {
  "generated_et": "2026-12-28 18:09",
- "price": 28223.75,
+ "price": 28236.75,
  "price_source": "quote last",
  "levels_price": 28186.5,
  "bias": "Bullish",
  "expected_day": "Range",
  "confidence": "Medium",
  "score": 2,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 314 pts below price, and it decides which way this leans. Options expect about \u00b1195 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 327 pts below price, and it decides which way this leans. Options expect about \u00b1195 pts today.",
  "why": [
-  "Gamma is positive and price is 314 pts above the gamma flip.",
+  "Gamma is positive and price is 327 pts above the gamma flip.",
   "Last 5 sessions: +0.2%. The last session closed inside the one before it, so the market has been balanced.",
   "VIX is 15.4 (+4.1% on the day), steady."
  ],
