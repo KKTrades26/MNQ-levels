@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 03:50",
+ "updated_et": "2026-12-29 04:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 49 pts (28,202 to 28,252), net +34 pts. Reached Call Wall.",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 51 pts (28,202 to 28,254), net +10 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
-   "high": 28251.5,
+   "high": 28253.5,
    "low": 28202.5,
-   "close": 28241.75
+   "close": 28218.5
   }
  ],
  "headlines": [
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 03:40"
+ "last_bar_et": "2026-12-29 03:50"
 }
