@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:00",
+ "updated_et": "2026-12-29 04:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 51 pts (28,202 to 28,254), net +10 pts. Reached Call Wall.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 51 pts (28,202 to 28,254), net +2 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28202.5,
-   "close": 28218.5
+   "close": 28210.0
   }
  ],
  "headlines": [
@@ -28,7 +28,7 @@
    "summary": "Trump says US attacked Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798533482.0,
+   "ts": 1798535136.0,
    "sentiment": "neutral"
   },
   {
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 03:50"
+ "last_bar_et": "2026-12-29 04:00"
 }
