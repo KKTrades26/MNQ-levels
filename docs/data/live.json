@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 16:00",
+ "updated_et": "2026-12-29 16:07",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +32 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +20 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28015.75
+   "close": 28003.5
   }
  ],
  "headlines": [
@@ -75,14 +75,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
    "ts": 1798574355.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-   "ts": 1798574125.0,
    "sentiment": "neutral"
   },
   {
@@ -142,11 +134,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil prices dip despite Gulf tanker attacks",
-   "summary": "Oil prices dip despite Gulf tanker attacks",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "ts": 1798552477.0,
+   "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
+   "summary": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
+   "ts": 1798551784.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
+   "summary": "Cuba posed 'direct threat to our homeland', says Trump after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798549910.0,
    "sentiment": "neutral"
   }
  ],
@@ -225,6 +225,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 15:50",
+ "last_bar_et": "2026-12-29 15:57",
  "summary_v": 2
 }
