@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:50",
+ "updated_et": "2026-12-29 10:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,20 +16,20 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 124 pts (28,088 to 28,212), net +112 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +60 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.0,
-   "high": 28211.75,
+   "open": 28092.5,
+   "high": 28212.5,
    "low": 28087.75,
-   "close": 28204.25
+   "close": 28152.0
   }
  ],
  "headlines": [
@@ -38,7 +38,7 @@
    "summary": "Treasury yields rise, leaving 10-year yield above 5%",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798555552.0,
+   "ts": 1798555924.0,
    "sentiment": "bearish"
   },
   {
@@ -48,14 +48,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
    "ts": 1798554972.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks waver after losing session as Treasury yields rise: Live updates",
-   "summary": "Stocks waver after losing session as Treasury yields rise",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798554894.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
@@ -128,6 +120,14 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+   "summary": "Will inflation come down in 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+   "ts": 1798542000.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:40",
+ "last_bar_et": "2026-12-29 09:50",
  "summary_v": 2
 }

@@ -1,19 +1,19 @@
 {
  "generated_et": "2026-12-29 07:05",
- "price": 28204.25,
+ "price": 28152.75,
  "price_source": "quote last",
  "levels_price": 28186.5,
- "bias": "Bullish",
+ "bias": "Neutral",
  "expected_day": "Range",
- "confidence": "Medium",
- "score": 2,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 101 pts below price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
+ "confidence": "Low",
+ "score": 0,
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 49 pts below price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
  "why": [
-  "Gamma is positive and price is 101 pts above the gamma flip.",
-  "Last 5 sessions: +0.1%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 15.5 (+0.7% on the day), steady."
+  "Gamma is positive and price is 49 pts above the gamma flip.",
+  "Last 5 sessions: -0.1%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 15.5 (+0.3% on the day), steady."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: bullish, with medium confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -33,13 +33,13 @@
   "net_gex_billion": 2.94,
   "vix": {
    "level": 15.5,
-   "change_pct": 0.7
+   "change_pct": 0.3
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Ranging",
-  "ch5_pct": 0.1,
-  "from_ath_pct": -10.8,
+  "ch5_pct": -0.1,
+  "from_ath_pct": -11.0,
   "expected_move": 345
  },
  "trend": {
@@ -48,11 +48,11 @@
    28449.4
   ],
   "down": [
-   28034.08,
-   28158.67
+   27909.48,
+   28034.08
   ],
-  "fail_if_below": 28158.67,
-  "fail_if_above": 28241.74
+  "fail_if_below": 28103.45,
+  "fail_if_above": 28158.67
  },
  "news": {
   "ok": true,
