@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 14:50",
+ "updated_et": "2026-12-29 15:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -34,15 +34,23 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 168 pts (27,960 to 28,129), net -152 pts. Reached Put Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 168 pts (27,960 to 28,129), net -132 pts. Reached Put Wall, G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
    "low": 27960.5,
-   "close": 27976.75
+   "close": 27996.0
   }
  ],
  "headlines": [
+  {
+   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
+   "ts": 1798574355.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
    "summary": "Stocks falter for a second day as longer-dated Treasury yields rise",
@@ -76,6 +84,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798562921.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
    "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
    "source": "MarketWatch",
@@ -100,6 +116,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+   "summary": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "ts": 1798552477.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
    "summary": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
    "source": "MarketWatch",
@@ -114,30 +138,6 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "ts": 1798549910.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Trump says U.S. has 'total control' of Hormuz",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "ts": 1798549211.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "summary": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5",
-   "ts": 1798548828.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "European stocks steady, US futures weaken as AI fears linger",
-   "summary": "European stocks steady, US futures weaken as AI fears linger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798548730.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -193,8 +193,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 14:40",
+ "last_bar_et": "2026-12-29 14:50",
  "summary_v": 2
 }

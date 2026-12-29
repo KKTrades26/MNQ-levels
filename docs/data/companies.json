@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-29 14:50",
+ "updated_et": "2026-12-29 15:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 27976.5,
+ "mnq_price": 27995.5,
  "mnq_source": "quote last",
- "total_pts": -75.5,
- "up": 0,
- "down": 8,
+ "total_pts": -76.0,
+ "up": 1,
+ "down": 7,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.23,
-   "chg": -0.14,
-   "pts": -2.9,
+   "price": 343.18,
+   "chg": -0.15,
+   "pts": -3.2,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -79,12 +79,12 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-     "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 1:56 PM ET",
-     "ts": 1798570611.0
+     "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+     "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Tue 2:38 PM ET",
+     "ts": 1798573137.0
     },
     {
      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 273.56,
-   "chg": -0.13,
-   "pts": -1.7,
+   "price": 273.42,
+   "chg": -0.19,
+   "pts": -2.3,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 398.66,
-   "chg": -1.36,
-   "pts": -16.5,
+   "price": 398.6,
+   "chg": -1.37,
+   "pts": -16.7,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
+     "source": "TipRanks",
+     "tag": "neutral",
+     "published": "Tue 2:47 PM ET",
+     "ts": 1798573645.0
+    },
     {
      "title": "Broadcom (AVGO), What Is Behind The Fresh Attention?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-behind-fresh-attention-191924280.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Tue 2:19 PM ET",
      "ts": 1798571964.0
-    },
-    {
-     "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?",
-     "url": "https://247wallst.com/investing/2026/12/29/10000-in-nvidia-stock-vs-10000-in-broadcom-which-could-be-worth-more-by-2030/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 1:03 PM ET",
-     "ts": 1798567424.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 722.21,
-   "chg": -0.79,
-   "pts": -8.1,
+   "price": 721.74,
+   "chg": -0.86,
+   "pts": -8.7,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -174,12 +174,12 @@
      "ts": 1798570225.0
     },
     {
-     "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
-     "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Tue 2:00 PM ET",
-     "ts": 1798570800.0
+     "title": "Wall St eases as AI worries, rising yields spur caution",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
+     "source": "Reuters",
+     "tag": "bearish",
+     "published": "Tue 2:43 PM ET",
+     "ts": 1798573395.0
     }
    ]
   },
@@ -187,13 +187,21 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 154.5,
-   "chg": -0.12,
-   "pts": -1.2,
+   "price": 154.7,
+   "chg": 0.01,
+   "pts": 0.1,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Musk: No Rival Is Building for Mars, So \u201cTheir Goals Are Simply Too Low.\u201d Is Rocket Lab Aiming Too Small?",
+     "url": "https://www.tikr.com/blog/musk-no-rival-is-building-for-mars-so-their-goals-are-simply-too-low-is-rocket-lab-aiming-too-small?ref=yahoofinance&tlnk=yf-261229-g2rrvh4v",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 2:46 PM ET",
+     "ts": 1798573588.0
+    },
     {
      "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
      "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Tue 2:00 PM ET",
      "ts": 1798570800.0
-    },
-    {
-     "title": "Not Rockets. Not Starlink. This Is the Business That Could Define SpaceX's Valuation.",
-     "url": "https://www.fool.com/investing/2026/12/29/not-rockets-not-starlink-this-is-the-business-that-could-define-spacex-s-valuation/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 1:52 PM ET",
-     "ts": 1798570321.0
     }
    ]
   },
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 476.77,
-   "chg": -1.27,
-   "pts": -12.4,
+   "price": 476.82,
+   "chg": -1.26,
+   "pts": -12.3,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+     "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Tue 2:38 PM ET",
+     "ts": 1798573137.0
+    },
     {
      "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
      "url": "https://www.tikr.com/blog/nvidia-is-down-25-in-2026-while-amd-is-up-122-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261229-446wfc49",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Tue 1:35 PM ET",
      "ts": 1798569323.0
-    },
-    {
-     "title": "Advanced Micro Devices (AMD) Positioned as the Most Credible Alternative at Scale in AI Computing",
-     "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-positioned-165155777.html",
-     "source": "Insider Monkey",
-     "tag": "neutral",
-     "published": "Tue 11:51 AM ET",
-     "ts": 1798563115.0
     }
    ]
   }
