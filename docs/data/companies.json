@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 05:50",
+ "updated_et": "2026-12-29 06:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28121.5,
+ "mnq_price": 28132.75,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
+     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-microsoft-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-10000-right-now/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 5:43 AM ET",
+     "ts": 1798540982.0
+    },
+    {
      "title": "Opinion: A Capex Slowdown \u201cActually Ironically Benefits the Spenders.\u201d Microsoft and Meta Holders Could Come Out Ahead",
      "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 2:36 AM ET",
      "ts": 1798529817.0
-    },
-    {
-     "title": "Microsoft CEO pours cold water on Wall Street\u2019s biggest bet",
-     "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Mon 8:03 PM ET",
-     "ts": 1798506180.0
     }
    ]
   },
@@ -116,12 +116,12 @@
      "ts": 1798535762.0
     },
     {
-     "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
-     "url": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/",
-     "source": "Motley Fool",
+     "title": "The First \u201cMillion-Dollar Journeyman Electrician\u201d Could Arrive by 2029, per SemiAnalysis. That\u2019s Why Meta and Amazon Are Building Modular",
+     "url": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Mon 7:21 PM ET",
-     "ts": 1798503662.0
+     "published": "Tue 1:50 AM ET",
+     "ts": 1798527031.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798529817.0
     },
     {
-     "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-     "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/",
-     "source": "Motley Fool",
+     "title": "The First \u201cMillion-Dollar Journeyman Electrician\u201d Could Arrive by 2029, per SemiAnalysis. That\u2019s Why Meta and Amazon Are Building Modular",
+     "url": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Mon 3:39 PM ET",
-     "ts": 1798490342.0
+     "published": "Tue 1:50 AM ET",
+     "ts": 1798527031.0
     }
    ]
   },

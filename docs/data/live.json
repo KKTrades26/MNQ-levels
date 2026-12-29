@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 05:50",
+ "updated_et": "2026-12-29 06:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -88 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -75 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28096.5,
-   "close": 28120.5
+   "close": 28132.75
   }
  ],
  "headlines": [
@@ -28,7 +28,7 @@
    "summary": "US stocks fell",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798539555.0,
+   "ts": 1798541287.0,
    "sentiment": "neutral"
   },
   {
@@ -72,14 +72,6 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-   "ts": 1798535667.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's\u2026",
    "source": "CNBC",
@@ -117,6 +109,14 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
    "ts": 1798487146.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
+   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
+   "source": "GV Wire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
+   "ts": 1798485749.0,
    "sentiment": "neutral"
   }
  ],
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 05:40"
+ "last_bar_et": "2026-12-29 05:47"
 }
