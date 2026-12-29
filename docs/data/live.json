@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:10",
+ "updated_et": "2026-12-29 04:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 51 pts (28,202 to 28,254), net +2 pts. Reached Call Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 97 pts (28,156 to 28,254), net -48 pts. Reached Call Wall.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
-   "low": 28202.5,
-   "close": 28210.0
+   "low": 28156.5,
+   "close": 28160.25
   }
  ],
  "headlines": [
@@ -38,6 +38,14 @@
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798521451.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Asia shares rise as Cuba refrains from retaliation",
+   "summary": "Asia shares rise as Cuba refrains from retaliation",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798520597.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
@@ -104,20 +112,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
-   "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
-   "ts": 1798475268.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
-   "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15\u2026",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
-   "ts": 1798475100.0,
-   "sentiment": "neutral"
+   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+   "summary": "US stocks rose",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ?oc=5",
+   "ts": 1798477691.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:00"
+ "last_bar_et": "2026-12-29 04:10"
 }

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 04:10",
+ "updated_et": "2026-12-29 04:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28206.75,
+ "mnq_price": 28160.25,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple\u2019s Record Pace. Time to Buy?",
+     "url": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 12:13 AM ET",
+     "ts": 1798521237.0
+    },
+    {
      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist",
      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Mon 9:21 PM ET",
      "ts": 1798510903.0
-    },
-    {
-     "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-     "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
-     "source": "Bloomberg",
-     "tag": "neutral",
-     "published": "Mon 8:26 PM ET",
-     "ts": 1798507583.0
     }
    ]
   },
