@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 16:25",
+ "updated_et": "2026-12-29 16:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -39,34 +39,42 @@
    "open": 28128.5,
    "high": 28128.75,
    "low": 27960.5,
-   "close": 27984.0
+   "close": 27984.5
   },
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 60 pts (27,977 to 28,037), net +14 pts. Reached Put Wall.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 60 pts (27,977 to 28,037), net +16 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 27998.25
+   "close": 28000.5
   }
  ],
  "headlines": [
+  {
+   "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+   "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+   "ts": 1798579907.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798579847.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
    "summary": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-   "ts": 1798578146.0,
    "sentiment": "neutral"
   },
   {
@@ -110,19 +118,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stocks little changed in US, Europe a day after Cuba strike",
+   "summary": "Stocks little changed in US, Europe a day after Cuba strike",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798570530.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
    "ts": 1798565460.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798562921.0,
    "sentiment": "neutral"
   },
   {
@@ -139,14 +147,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
    "ts": 1798556568.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
-   "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
-   "ts": 1798554972.0,
    "sentiment": "neutral"
   }
  ],
@@ -190,21 +190,11 @@
    "ts": 1798441683.0,
    "sentiment": "neutral",
    "tag": "important"
-  },
-  {
-   "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
-   "full_text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History \u2014 Now, all of that is DEAD \u2014 And this, in order to show false bravado, and how \u201ctough\u201d certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I\u2019m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United States, and were getting ready to announce even more. We would have had, in the not too distant future, more than 50% of the Chips being made throughout the World, right here in the U.S.A. where, currently, we have almost none. These Factories, because of TARIFFS, are currently under construction, and will soon be completed. They are the Biggest, of any kind, in the World! That\u2019s better than any unnecessary Legislation \u2014 Legislation that we, largely, already have. Our Farmers will be hurt, our Prescription Drug Manufacturers will be hurt, and everyone else that I can think of, including the American Taxpayer, will be hurt. One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price. At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A. They will greatly accelerate their Chipmaking process which, until this ridiculous Bill was passed, they had no intention of doing, and that will be the least harm that we\u2019re talking about. I won\u2019t go into the details of the far more dangerous \u201charms\u201d that are likely to happen. That\u2019s the way it is, but somehow, I\u2019ll find a way for America to get through it \u2014 I always do! Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security. Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "summary": "I am not going to sign the Export Controls Modernization Act of 2026",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
-   "ts": 1798406773.0,
-   "sentiment": "bearish",
-   "tag": "bearish"
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -225,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:15",
+ "last_bar_et": "2026-12-29 16:25",
  "summary_v": 2
 }

@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 16:25",
+ "updated_et": "2026-12-29 16:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 27997.75,
+ "mnq_price": 28000.5,
  "mnq_source": "quote last",
- "total_pts": -69.0,
+ "total_pts": -69.1,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-azures-lead-over-210832117.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Tue 4:08 PM ET",
+     "ts": 1798578512.0
+    },
+    {
      "title": "How Deep Could Microsoft Stock's Next Fall Go?",
      "url": "https://www.trefis.com/stock/msft/articles/639697/how-deep-could-microsoft-stock-s-next-fall-go/2026-12-29",
      "source": "Trefis",
      "tag": "bearish",
      "published": "Tue 2:11 PM ET",
      "ts": 1798571464.0
-    },
-    {
-     "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
-     "source": "Reuters",
-     "tag": "bearish",
-     "published": "Tue 4:00 PM ET",
-     "ts": 1798578044.0
     }
    ]
   },
@@ -116,12 +116,12 @@
      "ts": 1798577580.0
     },
     {
-     "title": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html",
-     "source": "Insider Monkey",
+     "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
+     "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-could-210738746.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Tue 11:35 AM ET",
-     "ts": 1798562133.0
+     "published": "Tue 4:07 PM ET",
+     "ts": 1798578458.0
     }
    ]
   },
