@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-29 11:20",
+ "updated_et": "2026-12-29 11:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28125.75,
+ "mnq_price": 28131.75,
  "mnq_source": "quote last",
- "total_pts": -16.3,
- "up": 1,
- "down": 7,
+ "total_pts": -12.5,
+ "up": 2,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.67,
-   "chg": -0.01,
-   "pts": -0.2,
+   "price": 344.1,
+   "chg": 0.11,
+   "pts": 2.4,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-surged-following-record-161621864.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Tue 11:16 AM ET",
+     "ts": 1798560981.0
+    },
     {
      "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
      "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
@@ -27,14 +35,6 @@
      "tag": "bullish",
      "published": "Tue 8:59 AM ET",
      "ts": 1798552767.0
-    },
-    {
-     "title": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-sustain-gross-margin-expansion-133800980.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Tue 8:38 AM ET",
-     "ts": 1798551480.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 461.89,
-   "chg": -0.62,
-   "pts": -9.0,
+   "price": 461.68,
+   "chg": -0.67,
+   "pts": -9.7,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 272.97,
-   "chg": -0.35,
-   "pts": -4.4,
+   "price": 273.17,
+   "chg": -0.28,
+   "pts": -3.5,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Amazon Is the \u2018Best Robotics Play in the Market\u2019 \u2014 \u2018Even Better Than Tesla,\u2019 Says Joseph Carlson",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64481148/joseph-carlson-amazon-tesla-robotics?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
+     "tag": "neutral",
+     "published": "Tue 11:16 AM ET",
+     "ts": 1798561016.0
+    },
     {
      "title": "While Amazon Is Buying Nuclear Power, This Small Nuclear Stock Is Buying Uranium Assets. Is It Worth Investing In?",
      "url": "https://247wallst.com/investing/2026/12/29/while-amazon-is-buying-nuclear-power-this-small-nuclear-stock-is-buying-uranium-assets-is-it-worth-investing-in/",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Tue 10:56 AM ET",
      "ts": 1798559809.0
-    },
-    {
-     "title": "Is Amazon Stock Increasing Your Market Risk?",
-     "url": "https://www.trefis.com/stock/amzn/articles/639757/is-amazon-stock-increasing-your-market-risk/2026-12-29",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Tue 10:50 AM ET",
-     "ts": 1798559404.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 403.56,
-   "chg": -0.15,
-   "pts": -1.8,
+   "price": 403.06,
+   "chg": -0.27,
+   "pts": -3.3,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 726.27,
-   "chg": -0.24,
-   "pts": -2.4,
+   "price": 726.12,
+   "chg": -0.26,
+   "pts": -2.6,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 157.33,
-   "chg": 1.71,
-   "pts": 17.0,
+   "price": 157.7,
+   "chg": 1.95,
+   "pts": 19.4,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
-     "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html",
+     "title": "5 of the most prominent AI CEOs are set to testify before Congress",
+     "url": "https://finance.yahoo.com/markets/article/5-of-the-most-prominent-ai-ceos-are-set-to-testify-before-congress-162518843.html",
      "source": "Yahoo Finance",
-     "tag": "bullish",
-     "published": "Tue 11:10 AM ET",
-     "ts": 1798560604.0
+     "tag": "neutral",
+     "published": "Tue 11:25 AM ET",
+     "ts": 1798561518.0
     },
     {
-     "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
-     "url": "https://www.fool.com/investing/2026/12/29/is-spacex-stock-a-buy-near-150-heres-my-honest-answer/",
-     "source": "Motley Fool",
+     "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-162018125.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Tue 10:35 AM ET",
-     "ts": 1798558501.0
+     "published": "Tue 11:20 AM ET",
+     "ts": 1798561218.0
     }
    ]
   },
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 479.79,
-   "chg": -0.65,
-   "pts": -6.4,
+   "price": 479.88,
+   "chg": -0.63,
+   "pts": -6.2,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Export Curbs To China Change The Bull Case For AMD Stock?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html",
+     "source": "Simply Wall St.",
+     "tag": "bearish",
+     "published": "Tue 11:07 AM ET",
+     "ts": 1798560434.0
+    },
     {
      "title": "Jim Cramer: \u201cRobots Use a Huge Amount of CPUs, Not GPUs.\u201d Is AMD the Robotics Winner Instead of Nvidia?",
      "url": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Tue 10:21 AM ET",
      "ts": 1798557683.0
-    },
-    {
-     "title": "Is AMD Stock a Buy for 2027?",
-     "url": "https://www.fool.com/investing/2026/12/29/is-amd-stock-a-buy-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 9:20 AM ET",
-     "ts": 1798554002.0
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 11:20",
+ "updated_et": "2026-12-29 11:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +32 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +39 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
    "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28124.0
+   "close": 28131.75
   }
  ],
  "headlines": [
@@ -38,7 +38,7 @@
    "summary": "Stocks falter for a second day as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798556658.0,
+   "ts": 1798561080.0,
    "sentiment": "bearish"
   },
   {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 11:10",
+ "last_bar_et": "2026-12-29 11:20",
  "summary_v": 2
 }
