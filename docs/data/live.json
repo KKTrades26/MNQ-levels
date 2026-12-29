@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:37",
+ "updated_et": "2026-12-29 04:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -53 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -59 pts. Reached Call Wall.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28133.25,
-   "close": 28154.5
+   "close": 28149.25
   }
  ],
  "headlines": [
@@ -54,14 +54,6 @@
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798521451.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Asia shares rise as Cuba refrains from retaliation",
-   "summary": "Asia shares rise as Cuba refrains from retaliation",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798520597.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
@@ -118,6 +110,14 @@
    "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
    "ts": 1798484594.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
+   "summary": "US chip export fight with China",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
+   "ts": 1798481917.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:27"
+ "last_bar_et": "2026-12-29 04:35"
 }
