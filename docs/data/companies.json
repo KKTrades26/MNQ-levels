@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 04:20",
+ "updated_et": "2026-12-29 04:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28160.25,
+ "mnq_price": 28157.25,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
+     "url": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 4:16 AM ET",
+     "ts": 1798535762.0
+    },
+    {
      "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
      "url": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Mon 7:21 PM ET",
      "ts": 1798503662.0
-    },
-    {
-     "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Mon 6:11 PM ET",
-     "ts": 1798499507.0
     }
    ]
   },

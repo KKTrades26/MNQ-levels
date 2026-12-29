@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:20",
+ "updated_et": "2026-12-29 04:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 97 pts (28,156 to 28,254), net -48 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -50 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
-   "low": 28156.5,
-   "close": 28160.25
+   "low": 28133.25,
+   "close": 28158.25
   }
  ],
  "headlines": [
+  {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "summary": "Treasury yields rise as investors await Fed Minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "ts": 1798536195.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
    "summary": "Trump says US attacked Cuba",
@@ -30,6 +38,14 @@
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "ts": 1798535136.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+   "summary": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "ts": 1798529250.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -102,22 +118,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
    "ts": 1798481917.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "summary": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged\u2026",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "ts": 1798478205.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
-   "summary": "US stocks rose",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ?oc=5",
-   "ts": 1798477691.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:10"
+ "last_bar_et": "2026-12-29 04:20"
 }
