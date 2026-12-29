@@ -2,7 +2,7 @@ name: Update live
 
 on:
   schedule:
-    - cron: "*/5 * * * 0-5"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,6 +22,9 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - run: python engine/refresh_live.py
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       - name: Save the update
         run: |
           git config user.name "levels-bot"
@@ -30,3 +33,5 @@ jobs:
           git diff --staged --quiet || git commit -m "Update live"
           git pull --rebase -X theirs origin main
           git push
+      - name: Health check calendar and news
+        run: python engine/health.py

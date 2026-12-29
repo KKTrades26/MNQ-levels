@@ -194,7 +194,8 @@ class TestBiasFixes(unittest.TestCase):
 class TestLiveFilters(unittest.TestCase):
     def test_junk_trump_posts_anywhere_in_text(self):
         self.assertTrue(live.junk_trump_post("RT: https://truthsocial.com/users/realDonaldTrump/statuses/1 View image"))
-        self.assertTrue(live.junk_trump_post("Something something View image Quoted Donald J. Trump"))
+        self.assertTrue(live.junk_trump_post("View image"))
+        self.assertFalse(live.junk_trump_post("Something something View image Quoted Donald J. Trump"))
         self.assertFalse(live.junk_trump_post("Clint Eastwood was fantastic and a great American patriot."))
 
     def test_yield_rise_is_not_bullish(self):

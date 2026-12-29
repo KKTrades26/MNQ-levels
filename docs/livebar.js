@@ -145,6 +145,62 @@
     };
   }
 
+  var NEWS_STALE_MIN = 15;
+
+  function parseUpdatedEt(stamp) {
+    var m = String(stamp || "").match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+    if (!m) return null;
+    var utc = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], 0);
+    for (var i = 0; i < 4; i++) {
+      var parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23",
+      }).formatToParts(new Date(utc));
+      var got = {};
+      parts.forEach(function (p) { got[p.type] = p.value; });
+      var asUtc = Date.UTC(+got.year, +got.month - 1, +got.day, +got.hour, +got.minute, 0);
+      var want = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], 0);
+      var diff = want - asUtc;
+      if (!diff) break;
+      utc += diff;
+    }
+    return utc;
+  }
+
+  function newsAgeMin(stamp, nowMs) {
+    var ts = parseUpdatedEt(stamp);
+    if (ts == null) return null;
+    return ((nowMs == null ? Date.now() : nowMs) - ts) / 60000;
+  }
+
+  function newsStatus(stamp, nowMs, staleMin) {
+    staleMin = staleMin == null ? NEWS_STALE_MIN : staleMin;
+    var age = newsAgeMin(stamp, nowMs);
+    if (age == null) {
+      return { stale: true, text: "News last updated: unknown", ageMin: null };
+    }
+    var when = new Date(parseUpdatedEt(stamp)).toLocaleString("en-US", {
+      timeZone: "America/New_York",
+      month: "short",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+    }) + " ET";
+    if (age > staleMin) {
+      return {
+        stale: true,
+        ageMin: age,
+        text: "News is stale. Last updated " + when + " (" + Math.round(age) + " min ago).",
+      };
+    }
+    return { stale: false, ageMin: age, text: "News last updated " + when };
+  }
+
   root.MNQLivePrice = {
     YAHOO_API: YAHOO_API,
     MOTIVE_URL: MOTIVE_URL,
@@ -153,6 +209,7 @@
     MOTIVE_POLL_MS: MOTIVE_POLL_MS,
     YAHOO_POLL_MS: YAHOO_POLL_MS,
     MOTIVE_RECHECK_MS: MOTIVE_RECHECK_MS,
+    NEWS_STALE_MIN: NEWS_STALE_MIN,
     parseMotiveQuote: parseMotiveQuote,
     parseYahooQuote: parseYahooQuote,
     fetchMotive: fetchMotive,
@@ -160,6 +217,9 @@
     resolveLivePrice: resolveLivePrice,
     shouldProbeMotive: shouldProbeMotive,
     createMotiveGate: createMotiveGate,
+    parseUpdatedEt: parseUpdatedEt,
+    newsAgeMin: newsAgeMin,
+    newsStatus: newsStatus,
   };
 
   if (typeof document === "undefined") return;
@@ -170,6 +230,30 @@
   bar.style.cssText = "display:flex;flex-wrap:wrap;align-items:center;gap:14px;background:#12161f;border:1px solid #1e2533;border-radius:14px;padding:12px 16px;margin:14px 0 0;font-variant-numeric:tabular-nums";
   bar.innerHTML = '<span style="font-size:12px;font-weight:600;letter-spacing:.06em;color:#8b93a7">MNQ LIVE</span><span id="lbp" style="font-size:24px;font-weight:700">…</span><span id="lbc" style="font-size:15px;font-weight:600"></span><span id="lbsrc" style="font-size:12px;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:4px 10px;border:1px solid #1e2533;color:#8b93a7"></span><span id="lbn" style="font-size:13px;color:#aab2c5;flex:1 1 260px"></span><span id="lbt" style="font-size:12px;color:#8b93a7"></span>';
   nav.parentNode.insertBefore(bar, nav.nextSibling);
+
+  var newsBar = document.createElement("div");
+  newsBar.id = "newsstat";
+  newsBar.className = "newsstat";
+  newsBar.textContent = "News last updated: checking…";
+  bar.parentNode.insertBefore(newsBar, bar.nextSibling);
+
+  function paintNewsStatus(stamp) {
+    var info = newsStatus(stamp);
+    newsBar.className = "newsstat" + (info.stale ? " stale" : "");
+    newsBar.textContent = info.text;
+  }
+
+  function loadNewsStatus() {
+    fetch("data/live.json?t=" + Date.now())
+      .then(function (r) { return r.json(); })
+      .then(function (d) { paintNewsStatus(d && d.updated_et); })
+      .catch(function () {
+        newsBar.className = "newsstat stale";
+        newsBar.textContent = "News last updated: could not load live.json";
+      });
+  }
+  loadNewsStatus();
+  setInterval(loadNewsStatus, 60000);
 
   var $ = function (i) { return document.getElementById(i); };
   var lv = null;

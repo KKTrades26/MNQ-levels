@@ -1,0 +1,111 @@
+"""
+Fail loudly when the calendar is missing Forex Factory high-impact USD events
+or when news/live.json is stale. Run after the live job: python engine/health.py
+"""
+import json
+import os
+import sys
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "engine"))
+
+import econ  # noqa: E402
+
+ET = ZoneInfo("America/New_York")
+DATA = os.path.join(ROOT, "docs", "data")
+NEWS_STALE_MIN = 20
+CAL_STALE_MIN = 30
+
+
+def parse_et(stamp):
+    if not stamp:
+        return None
+    text = str(stamp).strip().replace("T", " ")
+    for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d %H:%M:%S"):
+        try:
+            return datetime.strptime(text[:19], fmt).replace(tzinfo=ET)
+        except ValueError:
+            continue
+    try:
+        dt = datetime.fromisoformat(str(stamp))
+        return dt if dt.tzinfo else dt.replace(tzinfo=ET)
+    except Exception:
+        return None
+
+
+def age_minutes(stamp, now=None):
+    now = now or datetime.now(ET)
+    dt = parse_et(stamp)
+    if dt is None:
+        return None
+    return (now - dt.astimezone(ET)).total_seconds() / 60.0
+
+
+def load_json(name):
+    path = os.path.join(DATA, name)
+    with open(path) as f:
+        return json.load(f)
+
+
+def check_calendar(now=None, ff_events=None, calendar=None):
+    now = now or datetime.now(ET)
+    calendar = calendar if calendar is not None else load_json("calendar.json")
+    problems = []
+    age = age_minutes(calendar.get("updated_et"), now)
+    if age is None:
+        problems.append("calendar.json has no readable updated_et")
+    elif age > CAL_STALE_MIN:
+        problems.append(f"calendar.json is stale ({age:.0f} min old, updated_et={calendar.get('updated_et')})")
+    if ff_events is None:
+        try:
+            ff_events = econ.fetch_ff_high(now)
+        except Exception as ex:
+            problems.append(f"could not read Forex Factory high-impact feed: {ex}")
+            return problems
+    needed = [e for e in ff_events if econ.in_session_window(e["dt"])]
+    missing = econ.calendar_covers(calendar.get("events") or [], needed)
+    for e in missing:
+        problems.append(
+            "calendar.json is missing Forex Factory high-impact event: "
+            f"{e['title']} at {e['dt'].strftime('%Y-%m-%d %-I:%M %p')} ET"
+        )
+    return problems
+
+
+def check_news(now=None, live=None, max_age_min=NEWS_STALE_MIN):
+    now = now or datetime.now(ET)
+    live = live if live is not None else load_json("live.json")
+    problems = []
+    age = age_minutes(live.get("updated_et"), now)
+    if age is None:
+        problems.append("live.json has no readable updated_et")
+    elif age > max_age_min:
+        problems.append(f"news is stale ({age:.0f} min old, updated_et={live.get('updated_et')})")
+    ok = live.get("ok") or {}
+    if ok.get("headlines") is False:
+        problems.append("headline feeds failed on the last live update")
+    feeds = ok.get("feeds") or {}
+    dead = [name for name, up in feeds.items() if not up]
+    if feeds and len(dead) == len(feeds):
+        problems.append("every headline feed is dead: " + ", ".join(dead))
+    elif dead:
+        print("warning: dead headline feeds:", ", ".join(dead))
+    return problems
+
+
+def main(now=None):
+    now = now or datetime.now(ET)
+    problems = check_calendar(now) + check_news(now)
+    if problems:
+        print("HEALTH CHECK FAILED")
+        for p in problems:
+            print(" -", p)
+        return 1
+    print("HEALTH CHECK OK", now.strftime("%Y-%m-%d %H:%M"), "ET")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -59,8 +59,8 @@ def fetch_news(now_et):
     """Returns (ok, items). Never raises."""
     try:
         from zoneinfo import ZoneInfo
-        req = urllib.request.Request(CAL_URL, headers={"User-Agent": "Mozilla/5.0"})
-        raw = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+        import econ
+        raw = econ.ff_thisweek_raw(now_et)
         items = []
         for e in raw:
             if e.get("country") != "USD" or e.get("impact") not in ("High", "Medium"):

@@ -1,5 +1,5 @@
 /* Network first, and skip the HTTP cache so a new page never mixes with a stale stylesheet. */
-var C='mnq-v9',SHELL=['./','index.html','style.css?v=9','quotes.js','chart-utils.js','research-utils.js','trade-utils.js','surfaces-utils.js','livebar.js','nowbar.js','bias.html','surfaces.html','calendar.html','companies.html','research.html'];
+var C='mnq-v11',SHELL=['./','index.html','style.css?v=11','quotes.js','chart-utils.js','research-utils.js','trade-utils.js','surfaces-utils.js','livebar.js','nowbar.js','bias.html','surfaces.html','calendar.html','companies.html','research.html'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL)}).catch(function(){}));self.skipWaiting()});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C}).map(function(x){return caches.delete(x)}))}));self.clients.claim()});
 self.addEventListener('fetch',function(e){
