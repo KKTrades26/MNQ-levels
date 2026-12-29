@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:22",
+ "updated_et": "2026-12-29 09:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -61 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -73 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28147.25
+   "close": 28134.5
   }
  ],
  "headlines": [
@@ -61,6 +61,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798549211.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip as Other Worries Persist",
+   "summary": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
+   "ts": 1798548960.0,
    "sentiment": "neutral"
   },
   {
@@ -110,17 +118,19 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
    "ts": 1798542000.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798538466.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disuni",
+   "full_text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \u201cHope Certificate\u201d that will make a Deal impossible to get until that \u201chope\u201d is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone \u2014 The only thing that isn\u2019t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
+   "summary": "Iran is desperate to make a Deal",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+   "ts": 1798554450.0,
+   "sentiment": "neutral",
+   "tag": "important"
+  },
   {
    "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete ",
    "full_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let\u2019s END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR\u2019S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J. TRUMP",
@@ -160,21 +170,11 @@
    "ts": 1798406773.0,
    "sentiment": "bearish",
    "tag": "bearish"
-  },
-  {
-   "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowe",
-   "full_text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy. The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy. When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD! President DONALD J. TRUMP",
-   "summary": "Interest Expense is our Number One cost, higher than the Military, or anything else!",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117860385300539003",
-   "ts": 1798406758.0,
-   "sentiment": "neutral",
-   "tag": "important"
   }
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:12",
+ "last_bar_et": "2026-12-29 09:20",
  "summary_v": 2
 }
