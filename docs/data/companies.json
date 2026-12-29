@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 00:25",
+ "updated_et": "2026-12-29 00:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28233.0,
+ "mnq_price": 28212.75,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -131,7 +131,7 @@
    "weight": 4.27,
    "price": 404.12,
    "chg": 1.85,
-   "pts": 22.3,
+   "pts": 22.2,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798510802.0
     },
     {
-     "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-     "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Mon 11:07 PM ET",
-     "ts": 1798517220.0
+     "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
+     "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
+     "source": "Motley Fool",
+     "tag": "bullish",
+     "published": "Tue 12:20 AM ET",
+     "ts": 1798521602.0
     }
    ]
   },
