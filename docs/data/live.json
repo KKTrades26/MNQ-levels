@@ -1,18 +1,34 @@
 {
- "updated_et": "2026-12-29 00:15",
+ "updated_et": "2026-12-29 00:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +0 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +21 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28259.75,
    "low": 28128.0,
-   "close": 28210.5
+   "close": 28231.5
   }
  ],
  "headlines": [
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "US attacked Cuba",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798521533.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's\u2026",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "ts": 1798521451.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
    "summary": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
@@ -22,19 +38,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's\u2026",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "ts": 1798516773.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "US attacked Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798513087.0,
+   "title": "Trump said Cuba's drones and weapons were a threat",
+   "summary": "Trump said Cuba's drones and weapons were a threat",
+   "source": "what do analysts believe?",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798512568.0,
    "sentiment": "neutral"
   },
   {
@@ -100,14 +108,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
    "ts": 1798475100.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "summary": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5",
-   "ts": 1798470360.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -159,7 +159,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-28 23:58"
+ "last_bar_et": "2026-12-29 00:15"
 }
