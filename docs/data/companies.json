@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 08:16",
+ "updated_et": "2026-12-29 08:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28143.75,
+ "mnq_price": 28129.25,
  "mnq_source": "quote last",
  "total_pts": -3.7,
  "up": 4,
@@ -145,12 +145,12 @@
      "ts": 1798539182.0
     },
     {
-     "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
-     "url": "https://www.barchart.com/story/news/9457541/dear-broadcom-stock-fans-mark-your-calendars-for-january-1",
-     "source": "Barchart",
+     "title": "Which corners of tech sector look best positioned to outperform in 2027?",
+     "url": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Mon 3:44 PM ET",
-     "ts": 1798490691.0
+     "published": "Tue 8:17 AM ET",
+     "ts": 1798550257.0
     }
    ]
   },

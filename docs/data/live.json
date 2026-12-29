@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:15",
+ "updated_et": "2026-12-29 08:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -64 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -79 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28143.75
+   "close": 28129.0
   }
  ],
  "headlines": [
@@ -48,6 +48,22 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip as Other Worries Persist",
+   "summary": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
+   "ts": 1798548960.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are lower",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798548429.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "source": "MarketWatch",
@@ -61,14 +77,6 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "ts": 1798545333.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are lower",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798545257.0,
    "sentiment": "neutral"
   },
   {
@@ -88,14 +96,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "European stocks steady, US futures weaken as AI fears linger",
-   "summary": "European stocks steady, US futures weaken as AI fears linger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798539213.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
@@ -104,20 +104,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798521533.0,
+   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798538466.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
-   "summary": "Tougher U.S. chip curbs put Washington and Beijing's trade truce to test",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "ts": 1798519362.0,
-   "sentiment": "bearish"
+   "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won\u2019t Escalate",
+   "summary": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won't Escalate",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ?oc=5",
+   "ts": 1798522200.0,
+   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -174,7 +174,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 08:05",
+ "last_bar_et": "2026-12-29 08:15",
  "summary_v": 2
 }

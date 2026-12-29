@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:05",
+ "updated_et": "2026-12-29 08:15",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -818,7 +818,7 @@
   },
   {
    "start": "2026-12-29 07:05",
-   "end": "2026-12-29 08:05",
+   "end": "2026-12-29 08:15",
    "closed": false,
    "levels": [
     {
@@ -854,8 +854,8 @@
     {
      "name": "Put Wall 2",
      "mnq": 28158.67,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Touched",
+     "touches": 1
     },
     {
      "name": "Put Wall 3",
@@ -895,7 +895,7 @@
     }
    ],
    "baseline_held": 4,
-   "baseline_broke": 2
+   "baseline_broke": 6
   }
  ],
  "by_type": {
@@ -906,7 +906,7 @@
    "hold_rate": 86
   },
   "Put Wall": {
-   "touched": 7,
+   "touched": 8,
    "held": 4,
    "broke": 3,
    "hold_rate": 57
@@ -931,13 +931,13 @@
   }
  },
  "total": {
-  "touched": 24,
+  "touched": 25,
   "held": 15,
   "broke": 9,
   "hold_rate": 62
  },
- "baseline_hold_rate": 65,
- "baseline_decided": 247,
+ "baseline_hold_rate": 64,
+ "baseline_decided": 251,
  "decided": 24,
  "first_start": "2026-12-21 16:00"
 }
