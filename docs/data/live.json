@@ -1,18 +1,34 @@
 {
- "updated_et": "2026-12-28 22:50",
+ "updated_et": "2026-12-28 23:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +43 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +18 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28259.75,
    "low": 28128.0,
-   "close": 28253.0
+   "close": 28228.5
   }
  ],
  "headlines": [
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's\u2026",
+   "source": "CNBC Politics",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "ts": 1798516773.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to the test",
+   "summary": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to the test",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "ts": 1798516519.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "summary": "US attacked Cuba",
@@ -36,6 +52,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
    "ts": 1798491718.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
+   "summary": "Polymarket Cuba Bets: 61 New Accounts Stand to Collect $143,000",
+   "source": "ClashReport",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFhQndtUmJhZjlBd2ZSSFFBbFVpLUluZDJLOWNaa21zZUpUZDFlTm80M1F4eWRqX0NIRDNuLXh3US1kSzJMcjR5bFdYeXl3WjRpSXpfYk9OUzh2QlZxR0lzbXpEZEYxMnk0Q3REWUVBWnlkcExqdFVHSTFkcVV1VE9kWkh3R1VlZllGS01oNjNJN01WQkRoaEJJU1c3N05nSHcxWFpiUXdKbXVpREdfeTJKMGppMzVnd2M2TEN3?oc=5",
+   "ts": 1798488480.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
@@ -83,30 +107,6 @@
    "source": "Fortune",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
    "ts": 1798475100.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "summary": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5",
-   "ts": 1798470360.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Best Stocks To Buy In 2027 As Money Managers Look Beyond Big Tech",
-   "summary": "Best Stocks To Buy In 2027 As Money Managers Look Beyond Big Tech",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGNZVlNoTHNYSVVMSG9mUVdTWVJqVXh2S01JUE1LTHJ4Qkxlc0hSeTRBblM2STd2UzR6TGIwOWstamlwNS1LY0w5dFFZV00wMi10cFdrdFdfXzIzdUVqVUgxVEJnRGFUYWo1ZEdKMkFVV3lubzI5bG53NHBvTWQxTDVDMG5Tak4xOHp5dFZ5MTRGd0ZBS1NxYU9CLVNZRWZ6bG1IcXZJWGJzRk1COGEw?oc=5",
-   "ts": 1798457400.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How One Trader Tried to Ride Out the Nvidia Storm",
-   "summary": "How One Trader Tried to Ride Out the Nvidia Storm",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
-   "ts": 1798452112.0,
    "sentiment": "neutral"
   }
  ],
@@ -159,7 +159,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-28 22:40"
+ "last_bar_et": "2026-12-28 22:50"
 }
