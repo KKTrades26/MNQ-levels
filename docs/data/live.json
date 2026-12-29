@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 05:40",
+ "updated_et": "2026-12-29 05:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,18 +14,18 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -81 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -88 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28096.5,
-   "close": 28127.25
+   "close": 28120.5
   }
  ],
  "headlines": [
   {
-   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on\u2026",
+   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "US stocks fell",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
    "ts": 1798539555.0,
@@ -112,12 +112,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-   "summary": "US stocks fell",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
-   "ts": 1798491718.0,
-   "sentiment": "bearish"
+   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "ts": 1798487146.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 05:30"
+ "last_bar_et": "2026-12-29 05:40"
 }
