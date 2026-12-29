@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 12:20",
+ "updated_et": "2026-12-29 12:31",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,23 +26,31 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -52 pts. Reached G-Flip.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 65 pts (28,064 to 28,129), net -22 pts. Reached G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
    "low": 28064.0,
-   "close": 28076.75
+   "close": 28106.0
   }
  ],
  "headlines": [
+  {
+   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+   "ts": 1798565227.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -52,28 +60,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798562820.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
    "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
    "ts": 1798561900.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Treasury Yields Rise, Nasdaq Slips",
-   "summary": "Stock Market Today: Treasury Yields Rise, Nasdaq Slips",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798561080.0,
-   "sentiment": "bearish"
   },
   {
    "title": "How the rivalry between the US and Cuba began",
@@ -89,14 +81,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
    "ts": 1798554972.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
-   "summary": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "ts": 1798552477.0,
    "sentiment": "neutral"
   },
   {
@@ -132,12 +116,28 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
-   "summary": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlo1eWtxX2x4MkJJWTRpcTRFN3dNQ3M1OGluMXhwYUl3U2ZTUTdsRTRkc2h0TGJyMEN6NF9MVWpUbkZ3M1pQNVhrSlBlek9icE9POXV1aDdYWHdUanNZd3hLRlU3YTFfLWVLOWpVbk5qYkJCbnBMMEt4TGRma0hYdDJ6ZGlqUWktVlBKdFJmZ1lLNS1YdnRiWC1vM25OZ19Ea3N3NWw1a0cwR0dtU1NoMUZHWC1WYUNXS2Z5cXR1ZlJ4Zw?oc=5",
-   "ts": 1798543800.0,
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "summary": "American Airlines pauses Cuba flights until at least Jan. 2",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "ts": 1798543170.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Why has the US struck Cuba and what do we know so far?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798521533.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
+   "summary": "Tougher U.S. chip curbs put Washington and Beijing's trade truce to test",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "ts": 1798519362.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -193,8 +193,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -211,10 +211,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 12:10",
+ "last_bar_et": "2026-12-29 12:21",
  "summary_v": 2
 }
