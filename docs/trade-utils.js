@@ -325,6 +325,8 @@
     return m ? h + "h " + m + "m" : h + "h";
   }
 
+  var NO_TRADE_BEFORE_MS = 2 * 60 * 60 * 1000; // no-trade window starts 2 hours before red news
+
   function redNewsCountdown(events, now) {
     now = now == null ? Date.now() : (now instanceof Date ? now.getTime() : Number(now));
     var groups = groupHigh(events);
@@ -351,18 +353,20 @@
     }
     if (upcoming) {
       var wait = upcoming.t - now;
+      var label = groupLabel(upcoming) + ", " + groupTime(upcoming);
+      if (wait > NO_TRADE_BEFORE_MS) {
+        // Far away: show the countdown only. "No trade" starts 2 hours before.
+        return {
+          state: "calm",
+          tone: "calm",
+          text: "Next red news in " + formatWait(wait) + " (" + label + ")",
+        };
+      }
       var hot = wait <= 60 * 60 * 1000;
       return {
         state: hot ? "alert" : "soon",
         tone: hot ? "alert" : "soon",
-        text:
-          "Red news in " +
-          formatWait(wait) +
-          " (" +
-          groupLabel(upcoming) +
-          ", " +
-          groupTime(upcoming) +
-          ") — no trade",
+        text: "Red news in " + formatWait(wait) + " (" + label + ") — no trade",
       };
     }
     var nextBit = later
