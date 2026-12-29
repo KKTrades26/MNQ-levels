@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 18:20",
+ "updated_et": "2026-12-29 18:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 41 pts (27,982 to 28,023), net -8 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 46 pts (27,977 to 28,023), net +12 pts.",
    "live": true,
    "open": 28003.5,
    "high": 28023.0,
-   "low": 27982.0,
-   "close": 27995.25
+   "low": 27976.75,
+   "close": 28015.0
   }
  ],
  "headlines": [
@@ -36,22 +36,6 @@
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798579847.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
-   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-   "ts": 1798579847.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
-   "summary": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798579380.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
@@ -107,6 +91,22 @@
    "source": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
    "ts": 1798568880.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+   "ts": 1798565460.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
+   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
+   "ts": 1798561900.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 18:10",
+ "last_bar_et": "2026-12-29 18:20",
  "summary_v": 2
 }
