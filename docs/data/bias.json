@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-29 07:05",
- "price": 28020.75,
+ "price": 28015.25,
  "price_source": "quote last",
  "levels_price": 28186.5,
  "bias": "Bearish",
  "expected_day": "Range",
  "confidence": "High",
  "score": -3,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 83 pts above price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 88 pts above price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
  "why": [
-  "Gamma is positive and price is 83 pts below the gamma flip.",
+  "Gamma is positive and price is 88 pts below the gamma flip.",
   "Last 5 sessions: -0.6%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 15.8 (+2.7% on the day), steady."
+  "VIX is 16.0 (+3.8% on the day), steady."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -32,8 +32,8 @@
   "regime": "Positive gamma",
   "net_gex_billion": 2.94,
   "vix": {
-   "level": 15.8,
-   "change_pct": 2.7
+   "level": 16.0,
+   "change_pct": 3.8
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",

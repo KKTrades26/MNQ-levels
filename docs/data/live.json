@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 13:40",
+ "updated_et": "2026-12-29 13:51",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,12 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 111 pts (28,018 to 28,129), net -109 pts. Reached Put Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 140 pts (27,989 to 28,129), net -113 pts. Reached Put Wall, G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
-   "low": 28017.5,
-   "close": 28019.25
+   "low": 27989.0,
+   "close": 28015.25
   }
  ],
  "headlines": [
@@ -124,20 +124,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "summary": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5",
-   "ts": 1798548828.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "European stocks steady, US futures weaken as AI fears linger",
    "summary": "European stocks steady, US futures weaken as AI fears linger",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
    "ts": 1798548730.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
+   "ts": 1798548108.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 13:30",
+ "last_bar_et": "2026-12-29 13:40",
  "summary_v": 2
 }
