@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 09:10",
+ "updated_et": "2026-12-29 09:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28123.5,
+ "mnq_price": 28144.75,
  "mnq_source": "quote last",
  "total_pts": -3.7,
  "up": 4,
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-broadcom-inc-130005595.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Tue 8:00 AM ET",
+     "ts": 1798549205.0
+    },
+    {
      "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
      "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 5:13 AM ET",
      "ts": 1798539182.0
-    },
-    {
-     "title": "Marvell Was One of 2026\u2019s Biggest Winners. Our Bull Case Puts It at $340+",
-     "url": "https://247wallst.com/investing/2026/12/29/marvell-was-one-of-2026s-biggest-winners-our-bull-case-puts-it-at-340/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 8:33 AM ET",
-     "ts": 1798551230.0
     }
    ]
   },
@@ -232,12 +232,12 @@
      "ts": 1798552354.0
     },
     {
-     "title": "What Next For Cerebras Stock After The Drop?",
-     "url": "https://www.trefis.com/stock/cbrs/articles/639837/what-next-for-cerebras-stock-after-the-drop/2026-12-29",
-     "source": "Trefis",
-     "tag": "bearish",
-     "published": "Tue 7:45 AM ET",
-     "ts": 1798548317.0
+     "title": "The biggest stock winners of 2026",
+     "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Tue 9:09 AM ET",
+     "ts": 1798553372.0
     }
    ]
   }

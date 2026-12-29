@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:10",
+ "updated_et": "2026-12-29 09:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -84 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -64 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28123.75
+   "close": 28143.75
   }
  ],
  "headlines": [
@@ -174,7 +174,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:00",
+ "last_bar_et": "2026-12-29 09:10",
  "summary_v": 2
 }
