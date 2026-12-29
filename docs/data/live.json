@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 13:10",
+ "updated_et": "2026-12-29 13:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,15 +34,23 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -50 pts. Reached G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 83 pts (28,046 to 28,129), net -58 pts. Reached G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
-   "low": 28064.0,
-   "close": 28078.75
+   "low": 28046.0,
+   "close": 28070.75
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+   "summary": "Stocks falter for a second day as Treasury yields rise",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798566420.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
@@ -130,14 +138,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
    "ts": 1798548730.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
-   "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
-   "ts": 1798548108.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 13:00",
+ "last_bar_et": "2026-12-29 13:10",
  "summary_v": 2
 }
