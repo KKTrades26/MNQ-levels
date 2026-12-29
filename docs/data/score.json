@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 03:30",
+ "updated_et": "2026-12-29 03:31",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -737,7 +737,7 @@
   },
   {
    "start": "2026-12-28 18:09",
-   "end": "2026-12-29 03:30",
+   "end": "2026-12-29 03:31",
    "closed": false,
    "levels": [
     {
@@ -813,8 +813,8 @@
      "touches": 0
     }
    ],
-   "baseline_held": 12,
-   "baseline_broke": 5
+   "baseline_held": 11,
+   "baseline_broke": 6
   }
  ],
  "by_type": {
