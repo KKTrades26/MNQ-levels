@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 05:25",
+ "updated_et": "2026-12-29 05:32",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28101.0,
+ "mnq_price": 28123.25,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -44,7 +44,7 @@
    "weight": 5.2,
    "price": 463.73,
    "chg": -0.13,
-   "pts": -1.9,
+   "pts": -2.0,
    "prev": 464.35,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions",
+     "url": "https://finance.yahoo.com/technology/articles/tesla-faces-nhtsa-engineering-probe-101537280.html",
+     "source": "MT Newswires",
+     "tag": "bearish",
+     "published": "Tue 5:15 AM ET",
+     "ts": 1798539337.0
+    },
+    {
      "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
      "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
      "source": "Investing.com",
      "tag": "neutral",
      "published": "Tue 12:08 AM ET",
      "ts": 1798520886.0
-    },
-    {
-     "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
-     "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish",
-     "published": "Mon 11:22 PM ET",
-     "ts": 1798518127.0
     }
    ]
   }
