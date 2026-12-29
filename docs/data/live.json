@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:55",
+ "updated_et": "2026-12-29 05:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,37 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 136 pts (28,118 to 28,254), net -83 pts. Reached Call Wall.",
+   "text": "Sellers pushed price down and kept it there. Range 148 pts (28,106 to 28,254), net -93 pts. Reached Call Wall.",
    "live": true,
    "open": 28207.75,
    "high": 28253.5,
-   "low": 28118.0,
-   "close": 28124.75
+   "low": 28106.0,
+   "close": 28114.5
   }
  ],
  "headlines": [
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "US chip export fight with China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798538465.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
    "summary": "Trump says US attacked Cuba",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "ts": 1798538134.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on\u2026",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798537976.0,
    "sentiment": "neutral"
   },
   {
@@ -40,20 +56,20 @@
    "sentiment": "bearish"
   },
   {
-   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on\u2026",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798533854.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
    "summary": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "ts": 1798529250.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
+   "summary": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0YzZDFfQ0lJUjNNQVQ5YmFhRVdydl9nN2NrUm1aTi1ONk8yT0UxQldrS3ZoTWNmNi13em5vS1BIX2FGQXdBWmJhVmRaRTl4ay1Xd2ZrUWdIUU1qc0dRRlA3YmFDRl9QVzZzekdJT0t4bVhKZlRhUzdaa1A1ZzdNcXczYzdFbGtUaGRJXzZQR3NfN3RlbDY4aG9FbHMwclNHaGpHcVJXSVEtLWRmOTkxaW9n?oc=5",
+   "ts": 1798524060.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -102,22 +118,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
    "ts": 1798491718.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "ts": 1798487146.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
-   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
-   "source": "GV Wire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
-   "ts": 1798485749.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:45"
+ "last_bar_et": "2026-12-29 04:55"
 }

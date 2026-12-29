@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 04:55",
+ "updated_et": "2026-12-29 05:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28124.75,
+ "mnq_price": 28115.25,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
+     "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 4:50 AM ET",
+     "ts": 1798537802.0
+    },
+    {
      "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
      "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 3:20 AM ET",
      "ts": 1798532402.0
-    },
-    {
-     "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race \u2014 But Sees A Bigger Threat Putting Micron In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 12:29 AM ET",
-     "ts": 1798522156.0
     }
    ]
   },
