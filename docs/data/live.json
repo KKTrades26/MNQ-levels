@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 14:20",
+ "updated_et": "2026-12-29 14:29",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,21 +34,29 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 140 pts (27,989 to 28,129), net -125 pts. Reached Put Wall, G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 142 pts (27,986 to 28,129), net -120 pts. Reached Put Wall, G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
-   "low": 27989.0,
-   "close": 28003.5
+   "low": 27986.5,
+   "close": 28008.25
   }
  ],
  "headlines": [
   {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Why has the US struck Cuba and what do we know so far?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798572398.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
    "summary": "Stocks falter for a second day as longer-dated Treasury yields rise",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798571580.0,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz?oc=5",
+   "ts": 1798571940.0,
    "sentiment": "bearish"
   },
   {
@@ -64,14 +72,6 @@
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798562921.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
-   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
    "ts": 1798562921.0,
    "sentiment": "neutral"
   },
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 14:10",
+ "last_bar_et": "2026-12-29 14:19",
  "summary_v": 2
 }
