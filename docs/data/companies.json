@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 07:55",
+ "updated_et": "2026-12-29 08:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28112.5,
+ "mnq_price": 28124.75,
  "mnq_source": "quote last",
- "total_pts": -3.6,
+ "total_pts": -3.7,
  "up": 4,
  "down": 4,
  "agree": "Mixed",
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
-     "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/",
-     "source": "Motley Fool",
+     "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Tue 6:50 AM ET",
-     "ts": 1798545002.0
+     "published": "Tue 8:01 AM ET",
+     "ts": 1798549310.0
     },
     {
-     "title": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple\u2019s Record Pace. Time to Buy?",
-     "url": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g",
-     "source": "TIKR",
+     "title": "Apple Stock At $344: What If China Hits Back?",
+     "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Tue 12:13 AM ET",
-     "ts": 1798521237.0
+     "published": "Tue 7:50 AM ET",
+     "ts": 1798548639.0
     }
    ]
   },
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Opinion: OpenAI Could Be \u201cthe Last of the $3 Trillion IPOs.\u201d Microsoft Holders Would Finally See Their Stake\u2019s Worth",
+     "url": "https://www.tikr.com/blog/opinion-openai-could-be-the-last-of-the-3-trillion-ipos-microsoft-holders-would-finally-see-their-stakes-worth?ref=yahoofinance&tlnk=yf-261229-24mhm9jj",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 7:20 AM ET",
+     "ts": 1798546827.0
+    },
+    {
      "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
      "url": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Tue 7:15 AM ET",
      "ts": 1798546537.0
-    },
-    {
-     "title": "Trump Moves to Stop \u201cthe Corporate Offshoring of White-Collar Jobs.\u201d Microsoft Is Already Under Scrutiny",
-     "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 6:51 AM ET",
-     "ts": 1798545060.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Sheryl Sandberg nearly took Facebook's first offer \u2014 until her husband stepped in. Why asking for more can pay off big",
+     "url": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html",
+     "source": "Moneywise",
+     "tag": "neutral",
+     "published": "Tue 8:00 AM ET",
+     "ts": 1798549200.0
+    },
+    {
      "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
      "url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 7:07 AM ET",
      "ts": 1798546053.0
-    },
-    {
-     "title": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
-     "url": "https://www.trefis.com/stock/xlc/articles/639512/meta-or-alphabet-media-fund-xlc-s-biggest-stock-changed-15-times-since-2019/2026-12-29",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Tue 7:00 AM ET",
-     "ts": 1798545656.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
-     "url": "https://www.fool.com/investing/2026/12/29/spacex-is-worth-usd2-1-trillion-here-s-what-has-to-go-right-in-2027-to-justify-that/",
-     "source": "Motley Fool",
+     "title": "Space Launch Shortage Will Peak In 2028 And 2029, Says Space Capital\u2019s Chad Anderson \u2014 \u2018But It\u2019s Temporary\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-launch-shortage-will-peak-in-2028-and-2029-says-space-capital-s-chad-anderson-but-it-s-temporary/cNdwstZRaOo",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Tue 7:05 AM ET",
-     "ts": 1798545902.0
+     "published": "Tue 7:51 AM ET",
+     "ts": 1798548666.0
     },
     {
-     "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
-     "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html",
-     "source": "LA Times",
+     "title": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
+     "url": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Tue 6:00 AM ET",
-     "ts": 1798542000.0
+     "published": "Tue 7:58 AM ET",
+     "ts": 1798549104.0
     }
    ]
   },
@@ -224,12 +224,12 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Mon 11:21 PM ET",
-     "ts": 1798518082.0
+     "title": "What Next For Cerebras Stock After The Drop?",
+     "url": "https://www.trefis.com/stock/cbrs/articles/639837/what-next-for-cerebras-stock-after-the-drop/2026-12-29",
+     "source": "Trefis",
+     "tag": "bearish",
+     "published": "Tue 7:45 AM ET",
+     "ts": 1798548317.0
     },
     {
      "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",

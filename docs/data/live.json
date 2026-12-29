@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:55",
+ "updated_et": "2026-12-29 08:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,22 +14,30 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -95 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -83 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28112.5
+   "close": 28124.75
   }
  ],
  "headlines": [
   {
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "summary": "Treasury yields rise as investors await Fed Minutes",
+   "title": "Treasury yields rise as investors look ahead to Fed minutes",
+   "summary": "Treasury yields rise as investors look ahead to Fed minutes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798548403.0,
+   "ts": 1798549493.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "summary": "Trump says U.S. has 'total control' of Hormuz",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "ts": 1798549211.0,
+   "sentiment": "neutral"
   },
   {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
@@ -64,12 +72,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks rise as markets shrug off US attack on Cuba",
-   "summary": "Stocks rise as markets shrug off US attack on Cuba",
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
    "ts": 1798542168.0,
-   "sentiment": "bullish"
+   "sentiment": "bearish"
   },
   {
    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
@@ -84,7 +92,7 @@
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798538465.0,
+   "ts": 1798538466.0,
    "sentiment": "neutral"
   },
   {
@@ -101,14 +109,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798521533.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "summary": "Trump says U.S. has 'total control' of Hormuz",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "ts": 1798521451.0,
    "sentiment": "neutral"
   },
   {
@@ -174,7 +174,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:45",
+ "last_bar_et": "2026-12-29 07:55",
  "summary_v": 2
 }
