@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 06:10",
+ "updated_et": "2026-12-29 06:21",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,30 +13,30 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 157 pts (28,096 to 28,254), net -86 pts. Reached Call Wall.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 170 pts (28,084 to 28,254), net -118 pts. Reached Call Wall.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
-   "low": 28096.5,
-   "close": 28122.25
+   "low": 28083.75,
+   "close": 28089.75
   }
  ],
  "headlines": [
+  {
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "summary": "US attacked Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "ts": 1798543170.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "summary": "US chip export fight with China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538465.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "summary": "Trump says US attacked Cuba",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798538134.0,
    "sentiment": "neutral"
   },
   {
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 06:00"
+ "last_bar_et": "2026-12-29 06:11"
 }

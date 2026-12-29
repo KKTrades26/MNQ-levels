@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 06:11",
+ "updated_et": "2026-12-29 06:21",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28121.5,
+ "mnq_price": 28084.75,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -44,7 +44,7 @@
    "weight": 5.2,
    "price": 463.73,
    "chg": -0.13,
-   "pts": -2.0,
+   "pts": -1.9,
    "prev": 464.35,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -87,12 +87,12 @@
      "ts": 1798541473.0
     },
     {
-     "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
-     "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
-     "source": "Motley Fool",
+     "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+     "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Tue 5:13 AM ET",
-     "ts": 1798539182.0
+     "published": "Mon 4:16 PM ET",
+     "ts": 1798492579.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/29/amazon-vs-alibaba-both-are-pouring-billions-into-ai-but-which-stock-is-the-smarter-buy-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 6:06 AM ET",
+     "ts": 1798542361.0
+    },
+    {
      "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
      "url": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 4:16 AM ET",
      "ts": 1798535762.0
-    },
-    {
-     "title": "The First \u201cMillion-Dollar Journeyman Electrician\u201d Could Arrive by 2029, per SemiAnalysis. That\u2019s Why Meta and Amazon Are Building Modular",
-     "url": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 1:50 AM ET",
-     "ts": 1798527031.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798510802.0
     },
     {
-     "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
-     "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
-     "source": "Motley Fool",
-     "tag": "bullish",
-     "published": "Tue 12:20 AM ET",
-     "ts": 1798521602.0
+     "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
+     "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html",
+     "source": "LA Times",
+     "tag": "neutral",
+     "published": "Tue 6:00 AM ET",
+     "ts": 1798542000.0
     }
    ]
   },
