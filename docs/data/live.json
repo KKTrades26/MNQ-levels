@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 06:45",
+ "updated_et": "2026-12-29 06:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,23 +14,15 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -104 pts. Reached Call Wall.",
+   "text": "Sellers pushed price down and kept it there. Range 174 pts (28,080 to 28,254), net -117 pts. Reached Call Wall.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28080.0,
-   "close": 28103.75
+   "close": 28090.75
   }
  ],
  "headlines": [
-  {
-   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-   "ts": 1798543431.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "summary": "US attacked Cuba",
@@ -38,6 +30,14 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Asia shares rise as Cuba refrains from retaliation",
+   "summary": "Asia shares rise as Cuba refrains from retaliation",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798542168.0,
+   "sentiment": "bullish"
   },
   {
    "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 06:35"
+ "last_bar_et": "2026-12-29 06:45"
 }
