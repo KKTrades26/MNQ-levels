@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:40",
+ "updated_et": "2026-12-29 08:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -71 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -107 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28137.0
+   "close": 28100.75
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
+   "summary": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
+   "ts": 1798551784.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
    "summary": "Cuba posed 'direct threat to our homeland', says Trump after U.S. attacks island",
@@ -48,12 +56,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip as Other Worries Persist",
-   "summary": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798548960.0,
-   "sentiment": "neutral"
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798548703.0,
+   "sentiment": "bearish"
   },
   {
    "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
@@ -102,14 +110,6 @@
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538466.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "ts": 1798537963.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 08:30",
+ "last_bar_et": "2026-12-29 08:40",
  "summary_v": 2
 }

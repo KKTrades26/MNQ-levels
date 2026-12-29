@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 08:40",
+ "updated_et": "2026-12-29 08:50",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28137.0,
+ "mnq_price": 28101.5,
  "mnq_source": "quote last",
- "total_pts": -3.7,
+ "total_pts": -3.6,
  "up": 4,
  "down": 4,
  "agree": "Mixed",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bets-9-million-133359295.html",
+     "source": "GuruFocus.com",
+     "tag": "bearish",
+     "published": "Tue 8:33 AM ET",
+     "ts": 1798551239.0
+    },
+    {
      "title": "Waiting On Nvidia Paid Off Only Half The Time",
      "url": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29",
      "source": "Trefis",
      "tag": "neutral",
      "published": "Tue 8:05 AM ET",
      "ts": 1798549519.0
-    },
-    {
-     "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
-     "tag": "neutral",
-     "published": "Tue 8:03 AM ET",
-     "ts": 1798549403.0
     }
    ]
   },
@@ -145,12 +145,12 @@
      "ts": 1798539182.0
     },
     {
-     "title": "Which corners of tech sector look best positioned to outperform in 2027?",
-     "url": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html",
-     "source": "Investing.com",
+     "title": "Marvell Was One of 2026\u2019s Biggest Winners. Our Bull Case Puts It at $340+",
+     "url": "https://247wallst.com/investing/2026/12/29/marvell-was-one-of-2026s-biggest-winners-our-bull-case-puts-it-at-340/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Tue 8:17 AM ET",
-     "ts": 1798550257.0
+     "published": "Tue 8:33 AM ET",
+     "ts": 1798551230.0
     }
    ]
   },
