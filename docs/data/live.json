@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 03:20",
+ "updated_et": "2026-12-29 03:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,24 +13,16 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Quiet, tight range. Range 22 pts (28,202 to 28,225), net +7 pts.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 38 pts (28,202 to 28,240), net +27 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
-   "high": 28224.75,
+   "open": 28207.75,
+   "high": 28240.0,
    "low": 28202.5,
-   "close": 28214.75
+   "close": 28235.0
   }
  ],
  "headlines": [
-  {
-   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-   "ts": 1798527600.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "summary": "US attacked Cuba",
@@ -118,6 +110,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
    "ts": 1798475268.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
+   "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15\u2026",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
+   "ts": 1798475100.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 03:10"
+ "last_bar_et": "2026-12-29 03:20"
 }
