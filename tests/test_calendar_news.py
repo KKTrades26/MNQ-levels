@@ -179,6 +179,77 @@ class TestLiveNewsFilters(unittest.TestCase):
         )
         self.assertEqual(src, "ABC News")
 
+    def test_motley_fool_checkmate_headline_is_dropped(self):
+        title = 'Did Anthropic Just Say "Checkmate" to Nvidia?'
+        self.assertFalse(live.us_market_story(title, "The Motley Fool"))
+        self.assertTrue(live.opinion_source("The Motley Fool"))
+        self.assertTrue(live.clickbait_headline(title))
+
+    def test_clickbait_patterns_are_dropped(self):
+        self.assertFalse(live.us_market_story(
+            "Two Fed hikes, then a surprise cut? Here's Goldman Sachs's new 2027 playbook.",
+            "MarketWatch",
+        ))
+        self.assertFalse(live.us_market_story(
+            "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+            "CNBC",
+            "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+        ))
+        self.assertFalse(live.us_market_story(
+            "From AI bets to oil shocks: Turbulent 2026 in six charts",
+            "CNBC",
+        ))
+        self.assertFalse(live.us_market_story("Should you buy Nvidia after the chip selloff?", "Zacks"))
+        self.assertFalse(live.us_market_story("Here's why Tesla is a buy after earnings", "InvestorPlace"))
+        self.assertFalse(live.us_market_story("Nvidia earnings preview: 5 stocks to watch", "Benzinga"))
+        self.assertFalse(live.us_market_story("Why Apple looks cheap versus the Nasdaq", "Seeking Alpha"))
+
+    def test_hard_us_market_news_from_2026_12_28_is_kept(self):
+        keep = [
+            ("Why has the US struck Cuba and what do we know so far?", "BBC"),
+            ("Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US", "ABC News"),
+            ("Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks", "MarketWatch"),
+            ("Not just chips: How new controls on China exports could hit the broader AI trade", "MarketWatch"),
+            ("Gold slides over 1% as strong dollar, Fed hike bets weigh", "Reuters"),
+        ]
+        for title, source in keep:
+            self.assertTrue(live.us_market_story(title, source), title)
+
+    def test_existing_summaries_stay_for_kept_news(self):
+        self.assertEqual(
+            live.plain_summary("Why has the US struck Cuba and what do we know so far?"),
+            "US attacked Cuba",
+        )
+        self.assertEqual(
+            live.plain_summary("Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US"),
+            "Trump attacked the Fed",
+        )
+        self.assertEqual(
+            live.plain_summary("Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks"),
+            "US stocks fell",
+        )
+        self.assertEqual(
+            live.plain_summary("Not just chips: How new controls on China exports could hit the broader AI trade"),
+            "US chip export fight with China",
+        )
+
+    def test_duplicate_headlines_collapse_on_near_identical_summary(self):
+        items = [
+            {
+                "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+                "summary": "Trump attacked the Fed",
+                "ts": 2,
+            },
+            {
+                "title": "Trump says Federal Reserve is the biggest and most dangerous enemy of the US",
+                "summary": "Trump attacked the Fed",
+                "ts": 1,
+            },
+        ]
+        out = live.dedupe_items(items, "title", 12)
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["ts"], 2)
+
 
 class TestTrumpMarketPosts(unittest.TestCase):
     CUBA = (
@@ -219,6 +290,42 @@ class TestTrumpMarketPosts(unittest.TestCase):
             "not necessary, and does serious damage to our relationship with China."
         )
         self.assertIn(live.trump_tag(text), ("important", "bearish", "bullish"))
+        self.assertEqual(live.plain_summary(text), "US chip export fight with China")
+
+    def test_duplicate_cuba_truth_social_posts_are_deduped(self):
+        popular = (
+            "The attack on Cuba was very popular within the United States, especially among the "
+            "Hispanic Community. Emmanuel Macron, soon to be the former President of France, which "
+            "has absolutely nothing to do with Cuba, and never will, was against the strike."
+        )
+        statement = (
+            "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States "
+            "Military and the United States Southern Command have launched a precision strike against Cuba."
+        )
+        posts = [
+            {
+                "text": popular,
+                "summary": live.plain_summary(popular),
+                "source": "Truth Social",
+                "ts": 1798482225.0,
+                "tag": live.trump_tag(popular),
+            },
+            {
+                "text": statement,
+                "summary": live.plain_summary(statement),
+                "source": "Truth Social",
+                "ts": 1798441683.0,
+                "tag": live.trump_tag(statement),
+            },
+        ]
+        self.assertEqual(posts[0]["summary"], "Trump says US attacked Cuba")
+        self.assertEqual(posts[1]["summary"], "Trump says US attacked Cuba")
+        self.assertEqual(posts[0]["tag"], "important")
+        self.assertEqual(posts[1]["tag"], "important")
+        out = live.dedupe_items(posts, "text", 5)
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["text"], popular)
+        self.assertEqual(out[0]["tag"], "important")
 
 
 if __name__ == "__main__":
