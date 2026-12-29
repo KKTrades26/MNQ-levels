@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 15:10",
+ "updated_et": "2026-12-29 15:19",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -40,6 +40,16 @@
    "high": 28128.75,
    "low": 27960.5,
    "close": 27984.0
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 36 pts (27,977 to 28,014), net +20 pts.",
+   "live": true,
+   "open": 27984.0,
+   "high": 28013.5,
+   "low": 27977.25,
+   "close": 28004.0
   }
  ],
  "headlines": [
@@ -52,11 +62,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
-   "summary": "Stocks falter for a second day as longer-dated Treasury yields rise",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798573020.0,
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "US defends attack on Cuba",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798574013.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders \u2014 live updates",
+   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "ts": 1798573920.0,
    "sentiment": "bearish"
   },
   {
@@ -129,14 +147,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798549211.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "summary": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5",
-   "ts": 1798548828.0,
    "sentiment": "neutral"
   }
  ],
@@ -215,6 +225,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 15:00",
+ "last_bar_et": "2026-12-29 15:09",
  "summary_v": 2
 }
