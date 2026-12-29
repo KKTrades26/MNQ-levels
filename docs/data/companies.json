@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 14:01",
+ "updated_et": "2026-12-29 14:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28011.75,
+ "mnq_price": 28035.5,
  "mnq_source": "quote last",
- "total_pts": -60.1,
+ "total_pts": -70.5,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.51,
-   "chg": -0.06,
-   "pts": -1.2,
+   "price": 343.67,
+   "chg": -0.01,
+   "pts": -0.3,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 460.83,
-   "chg": -0.85,
-   "pts": -12.3,
+   "price": 460.89,
+   "chg": -0.84,
+   "pts": -12.1,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 139.85,
-   "chg": -1.45,
-   "pts": -20.9,
+   "price": 139.7,
+   "chg": -1.56,
+   "pts": -22.4,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Opinion: \u201cNvidia Is the US Economy.\u201d Then Washington\u2019s Chip Curbs Hit Every Portfolio",
-     "url": "https://www.tikr.com/blog/opinion-nvidia-is-the-us-economy-then-washingtons-chip-curbs-hit-every-portfolio?ref=yahoofinance&tlnk=yf-261229-9g328ggr",
-     "source": "TIKR",
-     "tag": "bearish",
-     "published": "Tue 1:06 PM ET",
-     "ts": 1798567600.0
+     "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
+     "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 1:56 PM ET",
+     "ts": 1798570611.0
     },
     {
-     "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?",
-     "url": "https://247wallst.com/investing/2026/12/29/10000-in-nvidia-stock-vs-10000-in-broadcom-which-could-be-worth-more-by-2030/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 1:03 PM ET",
-     "ts": 1798567424.0
+     "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html",
+     "source": "GuruFocus.com",
+     "tag": "bearish",
+     "published": "Tue 1:40 PM ET",
+     "ts": 1798569645.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 273.27,
-   "chg": -0.24,
-   "pts": -3.0,
+   "price": 273.62,
+   "chg": -0.11,
+   "pts": -1.4,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 399.74,
-   "chg": -1.09,
-   "pts": -13.3,
+   "price": 398.68,
+   "chg": -1.35,
+   "pts": -16.5,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,28 +158,28 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 722.56,
-   "chg": -0.75,
-   "pts": -7.6,
+   "price": 722.32,
+   "chg": -0.78,
+   "pts": -7.9,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Can Oracle survive its massive AI bet?",
-     "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
-     "source": "Yahoo Finance Video",
+     "title": "The AI trade has swallowed the stock market. Investors are barely noticing \u2014 yet.",
+     "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Tue 1:43 PM ET",
-     "ts": 1798569789.0
+     "published": "Tue 2:00 PM ET",
+     "ts": 1798570800.0
     },
     {
-     "title": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-tuesday-183924949.html",
-     "source": "MT Newswires",
-     "tag": "bearish",
-     "published": "Tue 1:39 PM ET",
-     "ts": 1798569564.0
+     "title": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Tue 1:44 PM ET",
+     "ts": 1798569854.0
     }
    ]
   },
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 156.16,
-   "chg": 0.96,
-   "pts": 9.5,
+   "price": 155.36,
+   "chg": 0.44,
+   "pts": 4.4,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798570800.0
     },
     {
-     "title": "Can Oracle survive its massive AI bet?",
-     "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
-     "source": "Yahoo Finance Video",
+     "title": "Not Rockets. Not Starlink. This Is the Business That Could Define SpaceX's Valuation.",
+     "url": "https://www.fool.com/investing/2026/12/29/not-rockets-not-starlink-this-is-the-business-that-could-define-spacex-s-valuation/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 1:43 PM ET",
-     "ts": 1798569789.0
+     "published": "Tue 1:52 PM ET",
+     "ts": 1798570321.0
     }
    ]
   },
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 477.37,
-   "chg": -1.15,
-   "pts": -11.2,
+   "price": 475.88,
+   "chg": -1.46,
+   "pts": -14.2,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
+     "url": "https://www.tikr.com/blog/nvidia-is-down-25-in-2026-while-amd-is-up-122-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261229-446wfc49",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 1:35 PM ET",
+     "ts": 1798569323.0
+    },
     {
      "title": "Advanced Micro Devices (AMD) Positioned as the Most Credible Alternative at Scale in AI Computing",
      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-positioned-165155777.html",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Tue 11:51 AM ET",
      "ts": 1798563115.0
-    },
-    {
-     "title": "AMD Stock Doubled Because Its Profits Did",
-     "url": "https://www.trefis.com/stock/amd/articles/639787/why-amd-stock-doubled-without-getting-pricier/2026-12-29",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Tue 11:20 AM ET",
-     "ts": 1798561204.0
     }
    ]
   }
