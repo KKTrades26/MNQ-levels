@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 00:05",
+ "updated_et": "2026-12-29 00:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28219.5,
+ "mnq_price": 28211.5,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -131,7 +131,7 @@
    "weight": 4.27,
    "price": 404.12,
    "chg": 1.85,
-   "pts": 22.3,
+   "pts": 22.2,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Tue 12:08 AM ET",
+     "ts": 1798520886.0
+    },
+    {
      "title": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
      "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
      "source": "Simply Wall St.",
      "tag": "bearish",
      "published": "Mon 11:22 PM ET",
      "ts": 1798518127.0
-    },
-    {
-     "title": "Should You Buy Tesla Stock Before Earnings?",
-     "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Mon 8:50 PM ET",
-     "ts": 1798509001.0
     }
    ]
   }
