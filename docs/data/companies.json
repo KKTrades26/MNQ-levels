@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 18:45",
+ "updated_et": "2026-12-28 19:36",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28208.25,
+ "mnq_price": 28181.75,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
+     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Mon 7:19 PM ET",
+     "ts": 1798503590.0
+    },
+    {
      "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
      "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Mon 6:16 PM ET",
      "ts": 1798499766.0
-    },
-    {
-     "title": "Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
-     "url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html",
-     "source": "Simply Wall St.",
-     "tag": "bearish",
-     "published": "Mon 6:12 PM ET",
-     "ts": 1798499524.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
+     "url": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Mon 7:21 PM ET",
+     "ts": 1798503662.0
+    },
+    {
      "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
      "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Mon 6:11 PM ET",
      "ts": 1798499507.0
-    },
-    {
-     "title": "Risky business: Amazon\u2019s purported $80B chip loan deal with Nvidia set to open",
-     "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html",
-     "source": "Investing.com",
-     "tag": "neutral",
-     "published": "Mon 5:42 PM ET",
-     "ts": 1798497752.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798493820.0
     },
     {
-     "title": "Musk Admits SpaceX\u2019s Deeper Grok Looping Code Doesn\u2019t \u201cYet Show Confidence.\u201d Grok 3.6T\u2019s Payoff Rides on the Fix",
-     "url": "https://www.tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?ref=yahoofinance&tlnk=yf-261228-3j5ph6h8",
-     "source": "TIKR",
+     "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
+     "url": "https://www.fool.com/investing/2026/12/28/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027-in-a-worst-case-scenario/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Mon 5:43 PM ET",
-     "ts": 1798497786.0
+     "published": "Mon 7:20 PM ET",
+     "ts": 1798503602.0
     }
    ]
   },

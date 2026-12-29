@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-28 18:45",
+ "updated_et": "2026-12-28 19:36",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (28,158 to 28,236), net -1 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 87 pts (28,158 to 28,245), net -28 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
-   "high": 28236.25,
+   "high": 28245.0,
    "low": 28158.0,
-   "close": 28209.0
+   "close": 28181.75
   }
  ],
  "headlines": [
@@ -127,5 +127,5 @@
   "headlines": true,
   "trump": true
  },
- "last_bar_et": "2026-12-28 18:35"
+ "last_bar_et": "2026-12-28 19:26"
 }
