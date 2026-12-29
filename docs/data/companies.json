@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 03:30",
+ "updated_et": "2026-12-29 03:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28235.25,
+ "mnq_price": 28230.0,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+     "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 3:20 AM ET",
+     "ts": 1798532402.0
+    },
+    {
      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race \u2014 But Sees A Bigger Threat Putting Micron In Focus",
      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Tue 12:29 AM ET",
      "ts": 1798522156.0
-    },
-    {
-     "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-     "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 12:20 AM ET",
-     "ts": 1798521602.0
     }
    ]
   },

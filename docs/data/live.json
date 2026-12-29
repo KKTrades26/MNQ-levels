@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 03:30",
+ "updated_et": "2026-12-29 03:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,22 +13,22 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 38 pts (28,202 to 28,240), net +27 pts. Reached Call Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 49 pts (28,202 to 28,252), net +22 pts. Reached Call Wall.",
    "live": true,
-   "open": 28207.75,
-   "high": 28240.0,
+   "open": 28208.0,
+   "high": 28251.5,
    "low": 28202.5,
-   "close": 28235.0
+   "close": 28229.75
   }
  ],
  "headlines": [
   {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "US attacked Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798521533.0,
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "summary": "Trump says US attacked Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798533482.0,
    "sentiment": "neutral"
   },
   {
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 03:20"
+ "last_bar_et": "2026-12-29 03:30"
 }
