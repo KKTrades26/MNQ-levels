@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 07:45",
+ "updated_et": "2026-12-29 07:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28110.75,
+ "mnq_price": 28112.5,
  "mnq_source": "quote last",
  "total_pts": -3.6,
  "up": 4,
@@ -87,12 +87,12 @@
      "ts": 1798547818.0
     },
     {
-     "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
-     "url": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html",
-     "source": " TheStreet",
+     "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
+     "url": "https://www.fool.com/investing/2026/12/29/nvidia-stock-could-hit-usd400-by-2028-here-s-what-has-to-happen/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 7:34 AM ET",
-     "ts": 1798547659.0
+     "published": "Tue 7:35 AM ET",
+     "ts": 1798547701.0
     }
    ]
   },

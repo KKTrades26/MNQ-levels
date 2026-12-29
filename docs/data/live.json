@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:45",
+ "updated_et": "2026-12-29 07:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -97 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -95 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28111.0
+   "close": 28112.5
   }
  ],
  "headlines": [
+  {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "summary": "Treasury yields rise as investors await Fed Minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "ts": 1798548403.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
@@ -32,19 +40,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "summary": "Treasury yields rise as investors await Fed Minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798548086.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
    "summary": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "ts": 1798545333.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are lower",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798545257.0,
    "sentiment": "neutral"
   },
   {
@@ -64,11 +72,11 @@
    "sentiment": "bullish"
   },
   {
-   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are lower",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798541287.0,
+   "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+   "summary": "Will inflation come down in 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+   "ts": 1798542000.0,
    "sentiment": "neutral"
   },
   {
@@ -110,14 +118,6 @@
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "ts": 1798519362.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "summary": "Trump said Cuba's drones and weapons were a threat",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798512568.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:35",
+ "last_bar_et": "2026-12-29 07:45",
  "summary_v": 2
 }
