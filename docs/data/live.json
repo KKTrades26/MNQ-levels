@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 03:41",
+ "updated_et": "2026-12-29 03:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 49 pts (28,202 to 28,252), net +28 pts. Reached Call Wall.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 49 pts (28,202 to 28,252), net +34 pts. Reached Call Wall.",
    "live": true,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28251.5,
    "low": 28202.5,
-   "close": 28235.5
+   "close": 28241.75
   }
  ],
  "headlines": [
@@ -46,14 +46,6 @@
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "ts": 1798519362.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
-   "summary": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObHJIeURVaDQxd2hzSGFVRW5ieEtsT0lZS19rdFdPTG9hckdvMk9SNUlWNWhYTHdpa213b1A1Rmc3LVE2Mjc0RUtESUVHekdna255LXY5bWJmWl9CVDhSZWthOWxoeXhGdDU3NHNFMVBXTHNiVVowOW1NTFN3Y3JaN0JjZUR6TngxdHA5b0JZM1ZQUHAzSkxfZGQwcEljSUp2bHNnQVUzWFJpWHVILVRkNl8zT0xXYWJDUWo1NlRLMU1nZVdLVGdsT2ZvM04zakNZM1VWYktic2Vpa3BKUzc4R2NOUjRMMWZqNy0wOUpZVHBFNzA?oc=5",
-   "ts": 1798513980.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Trump said Cuba's drones and weapons were a threat",
@@ -118,6 +110,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
    "ts": 1798475268.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
+   "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15\u2026",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
+   "ts": 1798475100.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 03:31"
+ "last_bar_et": "2026-12-29 03:40"
 }
