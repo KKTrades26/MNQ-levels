@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:45",
+ "updated_et": "2026-12-29 04:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,24 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -59 pts. Reached Call Wall.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 136 pts (28,118 to 28,254), net -83 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
-   "low": 28133.25,
-   "close": 28149.25
+   "low": 28118.0,
+   "close": 28124.75
   }
  ],
  "headlines": [
+  {
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+   "summary": "Trump says US attacked Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798538134.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Treasury yields rise as investors await Fed Minutes",
    "summary": "Treasury yields rise as investors await Fed Minutes",
@@ -32,11 +40,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "summary": "Trump says US attacked Cuba",
+   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "summary": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on\u2026",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798535136.0,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798533854.0,
    "sentiment": "neutral"
   },
   {
@@ -54,6 +62,14 @@
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798521451.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Asia shares rise as Cuba refrains from retaliation",
+   "summary": "Asia shares rise as Cuba refrains from retaliation",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798520597.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
@@ -101,22 +117,6 @@
    "source": "GV Wire",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
    "ts": 1798485749.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-   "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-   "ts": 1798484594.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
-   "summary": "US chip export fight with China",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
-   "ts": 1798481917.0,
    "sentiment": "neutral"
   }
  ],
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:35"
+ "last_bar_et": "2026-12-29 04:45"
 }
