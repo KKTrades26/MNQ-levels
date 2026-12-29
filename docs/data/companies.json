@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 05:15",
+ "updated_et": "2026-12-29 05:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28125.5,
+ "mnq_price": 28101.0,
  "mnq_source": "quote last",
  "total_pts": 0.3,
  "up": 5,
@@ -44,7 +44,7 @@
    "weight": 5.2,
    "price": 463.73,
    "chg": -0.13,
-   "pts": -2.0,
+   "pts": -1.9,
    "prev": 464.35,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+     "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 5:13 AM ET",
+     "ts": 1798539182.0
+    },
+    {
      "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
      "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 4:50 AM ET",
      "ts": 1798537802.0
-    },
-    {
-     "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
-     "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 3:20 AM ET",
-     "ts": 1798532402.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+     "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 5:13 AM ET",
+     "ts": 1798539182.0
+    },
+    {
      "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
      "url": "https://www.barchart.com/story/news/9457541/dear-broadcom-stock-fans-mark-your-calendars-for-january-1",
      "source": "Barchart",
      "tag": "neutral",
      "published": "Mon 3:44 PM ET",
      "ts": 1798490691.0
-    },
-    {
-     "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html",
-     "source": "Simply Wall St.",
-     "tag": "bullish",
-     "published": "Mon 3:07 PM ET",
-     "ts": 1798488460.0
     }
    ]
   },

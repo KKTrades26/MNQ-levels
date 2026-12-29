@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 05:15",
+ "updated_et": "2026-12-29 05:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 148 pts (28,106 to 28,254), net -82 pts. Reached Call Wall.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 157 pts (28,096 to 28,254), net -107 pts. Reached Call Wall.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
-   "low": 28106.0,
-   "close": 28125.5
+   "low": 28096.5,
+   "close": 28101.0
   }
  ],
  "headlines": [
@@ -50,7 +50,7 @@
   {
    "title": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
    "summary": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0YzZDFfQ0lJUjNNQVQ5YmFhRVdydl9nN2NrUm1aTi1ONk8yT0UxQldrS3ZoTWNmNi13em5vS1BIX2FGQXdBWmJhVmRaRTl4ay1Xd2ZrUWdIUU1qc0dRRlA3YmFDRl9QVzZzekdJT0t4bVhKZlRhUzdaa1A1ZzdNcXczYzdFbGtUaGRJXzZQR3NfN3RlbDY4aG9FbHMwclNHaGpHcVJXSVEtLWRmOTkxaW9n?oc=5",
    "ts": 1798537699.0,
    "sentiment": "neutral"
@@ -62,6 +62,14 @@
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "ts": 1798536195.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "ts": 1798535667.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
@@ -110,14 +118,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
    "ts": 1798491718.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "ts": 1798487146.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 05:05"
+ "last_bar_et": "2026-12-29 05:15"
 }
