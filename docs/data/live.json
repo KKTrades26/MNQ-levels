@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:00",
+ "updated_et": "2026-12-29 17:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +24 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +26 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28008.25
+   "close": 28009.5
   }
  ],
  "headlines": [
@@ -83,6 +83,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+   "ts": 1798578146.0,
    "sentiment": "neutral"
   },
   {
@@ -139,14 +147,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
    "ts": 1798561900.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How the rivalry between the US and Cuba began",
-   "summary": "The rivalry between the US and Cuba began",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798556568.0,
    "sentiment": "neutral"
   }
  ],
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:50",
+ "last_bar_et": "2026-12-29 16:59",
  "summary_v": 2
 }
