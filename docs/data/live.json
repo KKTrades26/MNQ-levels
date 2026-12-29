@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:10",
+ "updated_et": "2026-12-29 17:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -134,19 +134,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+   "summary": "IonQ Delivers a Big Moment for Quantum Stocks",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
+   "ts": 1798568880.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
    "ts": 1798565460.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
-   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
-   "ts": 1798561900.0,
    "sentiment": "neutral"
   }
  ],
