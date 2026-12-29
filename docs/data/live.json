@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 18:39",
+ "updated_et": "2026-12-29 18:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 46 pts (27,977 to 28,023), net +2 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 46 pts (27,977 to 28,023), net -4 pts.",
    "live": true,
    "open": 28003.5,
    "high": 28023.0,
    "low": 27976.75,
-   "close": 28005.5
+   "close": 28000.0
   }
  ],
  "headlines": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 18:29",
+ "last_bar_et": "2026-12-29 18:30",
  "summary_v": 2
 }
