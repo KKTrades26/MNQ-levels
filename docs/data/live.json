@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 02:35",
+ "updated_et": "2026-12-29 02:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 134 pts (28,128 to 28,262), net +46 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 135 pts (28,128 to 28,263), net +28 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
-   "high": 28261.75,
+   "high": 28263.25,
    "low": 28128.0,
-   "close": 28256.5
+   "close": 28237.75
   }
  ],
  "headlines": [
@@ -44,14 +44,6 @@
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "ts": 1798519362.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
-   "summary": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObHJIeURVaDQxd2hzSGFVRW5ieEtsT0lZS19rdFdPTG9hckdvMk9SNUlWNWhYTHdpa213b1A1Rmc3LVE2Mjc0RUtESUVHekdna255LXY5bWJmWl9CVDhSZWthOWxoeXhGdDU3NHNFMVBXTHNiVVowOW1NTFN3Y3JaN0JjZUR6TngxdHA5b0JZM1ZQUHAzSkxfZGQwcEljSUp2bHNnQVUzWFJpWHVILVRkNl8zT0xXYWJDUWo1NlRLMU1nZVdLVGdsT2ZvM04zakNZM1VWYktic2Vpa3BKUzc4R2NOUjRMMWZqNy0wOUpZVHBFNzA?oc=5",
-   "ts": 1798513980.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Trump said Cuba's drones and weapons were a threat",
@@ -107,6 +99,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798478205.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
+   "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
+   "ts": 1798475268.0,
    "sentiment": "neutral"
   }
  ],
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 02:25"
+ "last_bar_et": "2026-12-29 02:35"
 }
