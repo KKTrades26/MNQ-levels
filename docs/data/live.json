@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:17",
+ "updated_et": "2026-12-29 10:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,31 +16,23 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +61 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +77 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28153.25
+   "close": 28169.25
   }
  ],
  "headlines": [
-  {
-   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-   "summary": "Treasury yields rise, leaving 10-year yield above 5%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798555924.0,
-   "sentiment": "bearish"
-  },
   {
    "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
    "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
@@ -98,12 +90,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "ts": 1798547634.0,
-   "sentiment": "bullish"
+   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
+   "ts": 1798547818.0,
+   "sentiment": "neutral"
   },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -112,6 +104,14 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798542168.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:07",
+ "last_bar_et": "2026-12-29 10:15",
  "summary_v": 2
 }

@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-29 07:05",
- "price": 28147.5,
+ "price": 28171.5,
  "price_source": "quote last",
  "levels_price": 28186.5,
  "bias": "Neutral",
  "expected_day": "Range",
  "confidence": "Low",
  "score": 0,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 44 pts below price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 68 pts below price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
  "why": [
-  "Gamma is positive and price is 44 pts above the gamma flip.",
-  "Last 5 sessions: -0.1%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 15.6 (+0.8% on the day), steady."
+  "Gamma is positive and price is 68 pts above the gamma flip.",
+  "Last 5 sessions: -0.0%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 15.6 (+1.0% on the day), steady."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -33,13 +33,13 @@
   "net_gex_billion": 2.94,
   "vix": {
    "level": 15.6,
-   "change_pct": 0.8
+   "change_pct": 1.0
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Ranging",
-  "ch5_pct": -0.1,
-  "from_ath_pct": -11.0,
+  "ch5_pct": -0.0,
+  "from_ath_pct": -10.9,
   "expected_move": 345
  },
  "trend": {
@@ -48,11 +48,11 @@
    28449.4
   ],
   "down": [
-   27909.48,
-   28034.08
+   28034.08,
+   28158.67
   ],
-  "fail_if_below": 28103.45,
-  "fail_if_above": 28158.67
+  "fail_if_below": 28158.67,
+  "fail_if_above": 28241.74
  },
  "news": {
   "ok": true,
