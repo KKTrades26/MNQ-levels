@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:35",
+ "updated_et": "2026-12-29 10:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -23,13 +23,13 @@
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +70 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +88 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
    "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28161.5
+   "close": 28179.5
   }
  ],
  "headlines": [
@@ -40,14 +40,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
    "ts": 1798554972.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
-   "summary": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798554780.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
@@ -82,20 +74,28 @@
    "sentiment": "neutral"
   },
   {
-   "title": "European stocks steady, US futures weaken as AI fears linger",
-   "summary": "European stocks steady, US futures weaken as AI fears linger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798548703.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
    "ts": 1798548108.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
+   "ts": 1798547818.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "ts": 1798547634.0,
+   "sentiment": "bullish"
   },
   {
    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:25",
+ "last_bar_et": "2026-12-29 10:35",
  "summary_v": 2
 }
