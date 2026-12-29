@@ -43,7 +43,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 ## Current known issues / next up
 
 - Cloudflare Worker `mnq-live-cron` (`worker/live-cron.js`) still needs Keyaan to deploy it and add a `GITHUB_TOKEN` secret. Until then, live updates rely on GitHub's `*/5 * * * *` cron, which can lag. Setup steps are in `worker/README.md`.
-- Forex Factory news (`forexfactory.com/news`) has no public RSS/JSON and is blocked by a Cloudflare challenge from GitHub runners and from a Worker fetch. Daily bias headlines therefore use the free wire-style sources FF aggregates, filtered to US market-moving stories. Optional Workers AI summaries need GitHub secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`; without them the updater uses rule-based one-liners. Opinion/clickbait publishers and question/listicle headlines are dropped; hard US news (Cuba, Fed, stocks, China chips) stays.
+- Forex Factory news (`forexfactory.com/news`) has no public RSS/JSON and is blocked by a Cloudflare challenge from GitHub runners and from a Worker fetch. Daily bias headlines therefore use the free wire-style sources FF aggregates, filtered to US market-moving stories. GitHub Models was retired on 2026-07-30, so summaries are faithful shortened originals, with optional Workers AI only if Cloudflare secrets already exist. A summary that invents facts, ends in an ellipsis, or has a junk source label is replaced or dropped. Cached `live.json` items are re-summarized on the next refresh. Do not bypass Forex Factory.
 - Open PRs #13 and #14 also edit `HANDOFF.md`. If those land with this change, keep every note.
 - **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
@@ -62,6 +62,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-29 — Grok Bot (accurate news summaries and source labels)
+- Changed: Daily bias summaries no longer use keyword templates such as "US attacked Cuba" or "Trump attacked the Fed". Each headline and Trump post is shortened from the original text, then checked so it cannot add key words missing from the source, trail off with an ellipsis, or show a junk source like "what do analysts believe?". BBC titles are no longer split on " - ". Google News uses the RSS source tag. GV Wire mining stories, single-firm stock sales, and off-topic Trump welfare posts are dropped. Rising oil is tagged bearish for MNQ. Cached headlines/posts are re-summarized on the next live refresh. GitHub Models is retired, so this stays $0 with no new secrets. Did not edit `docs/data/`.
+- Files: `engine/live.py`, `docs/bias.html`, `docs/sw.js`, `tests/test_calendar_news.py`, `tests/test_news_quality.py`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Next live job must rewrite `live.json`. Do not merge until Claude reviews.
 
 ### 2026-12-29 — Grok Bot (drop clickbait news and duplicate Truth Social posts)
 - Changed: Daily bias headlines now keep Forex Factory-style hard US market news only. Opinion/clickbait sources (Motley Fool, Seeking Alpha, Zacks, InvestorPlace, Benzinga, and similar) are dropped, along with question headlines, "Here's why" / "should you buy", investing-club pitches, and listicles. Real reports stay, including the BBC Cuba strike question, Fed, stocks fell, and China chips. Trump posts and headlines are deduped by near-identical text or summary, so two "Trump says US attacked Cuba" Truth Social entries collapse to the newest one. Existing Bullish/Bearish/Important tags and rule-based summaries stay. No paid APIs. Did not edit `docs/data/`.

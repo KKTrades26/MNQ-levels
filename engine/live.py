@@ -60,7 +60,7 @@ BULL = ["rally", "rallies", "surge", "surges", "soar", "soars", "jump", "jumps",
         "tax cut", "stimulus", "approved", "approves", "breakthrough", "eases", "relief", "pause tariffs"]
 BEAR = ["fall", "falls", "drop", "drops", "plunge", "plunges", "slump", "slumps", "slide", "slides", "tumble",
         "tumbles", "selloff", "sell-off", "miss", "misses", "downgrade", "downgrades", "weak", "weaker", "recession",
-        "fear", "fears", "rate hike", "rate hikes", "hot inflation", "hotter", "tariff", "tariffs", "ban", "bans",
+        "fear", "fears", "rate hike", "rate hikes", "hot inflation", "hotter", "tariff", "tariffs",
         "probe", "lawsuit", "sues", "cut guidance", "cuts forecast", "warns", "warning", "layoffs", "crash", "sink",
         "sinks", "slashes", "export controls", "restrictions", "sanctions", "shutdown", "default", "curb", "curbs"]
 BULL_FIX = ["tariff relief", "tariffs paused", "pause tariffs", "tariffs lifted", "drops tariffs", "ends tariffs"]
@@ -71,6 +71,11 @@ YIELD_UP = re.compile(r"\b(yield|yields|treasury)\b.{0,40}\b(rise|rises|rising|r
 YIELD_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|climb|climbs)\b.{0,40}\b(yield|yields|treasury)\b")
 INFLATION_HOT = re.compile(r"\binflation\b.{0,40}\b(elevated|hot|hotter|rise|rises|rising|high|sticky|accelerat\w*)\b")
 INFLATION_HOT_REV = re.compile(r"\b(elevated|hot|hotter|sticky|high)\b.{0,20}\binflation\b")
+OIL_UP = re.compile(r"\b(oil|crude|brent|wti)\b.{0,48}\b(rise|rises|rising|rose|jump|jumps|surge|surges|soar|soars|climb|climbs|gain|gains|higher|rally|rallies)\b")
+OIL_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|surge|surges|soar|soars|climb|climbs|gain|gains|rally|rallies)\b.{0,48}\b(oil|crude|brent|wti)\b")
+OIL_DOWN = re.compile(r"\b(oil|crude|brent|wti)\b.{0,48}\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b")
+OIL_DOWN_REV = re.compile(r"\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b.{0,48}\b(oil|crude|brent|wti)\b")
+MARKET_BAN = re.compile(r"\b(export ban|chip ban|flight ban|faa ban|trading ban|oil ban)\b")
 
 
 def keyword_hit(title, keywords=None):
@@ -103,6 +108,19 @@ def sentiment(text):
         for w in ("rise", "rises", "rising", "jump", "jumps", "climb", "climbs"):
             if " " + w + " " in t:
                 b = max(0, b - 1)
+    # Rising oil is usually a cost shock for Nasdaq / MNQ, even when the verb is "rise".
+    if OIL_UP.search(t) or OIL_UP_REV.search(t):
+        r += 2
+        for w in ("rise", "rises", "rising", "jump", "jumps", "climb", "climbs", "gain", "gains", "rally", "rallies"):
+            if " " + w + " " in t:
+                b = max(0, b - 1)
+    if OIL_DOWN.search(t) or OIL_DOWN_REV.search(t):
+        b += 2
+        for w in ("fall", "falls", "drop", "drops", "slide", "slides"):
+            if " " + w + " " in t:
+                r = max(0, r - 1)
+    if MARKET_BAN.search(t):
+        r += 1
     return "bullish" if b > r else "bearish" if r > b else "neutral"
 
 
@@ -135,11 +153,22 @@ TRUMP_IMPORTANT = [
     "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "invasion",
     "sanction", "sanctions", "shutdown", "executive order", "executive orders",
     "nasdaq", "nvidia", "apple", "microsoft", "tesla", "amazon", "meta", "google", "alphabet",
-    "oil", "opec", "chip", "chips", "semiconductor",
+    "oil", "opec", "chip", "chips", "semiconductor", "interest expense", "interest rate",
 ]
 TRUMP_NOISE = [
     "accomplishments", "legal victory", "defamation", "new york times", "nyt",
     "kennedy center", "watch it", "great show", "fake news media",
+]
+TRUMP_OFFTOPIC = [
+    "welfare", "immigrant", "immigrants", "immigration", "somali", "somalia",
+    "remittance", "remittances", "scammer", "scammers", "money transfers",
+]
+TRUMP_MARKET_CORE = [
+    "tariff", "tariffs", "fed", "federal reserve", "powell", "interest rate", "interest rates",
+    "interest expense", "rate cut", "rate hike", "nasdaq", "stocks", "treasury", "yield",
+    "oil", "opec", "china", "chip", "chips", "export control", "export controls",
+    "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "war", "missile", "nuclear",
+    "nvidia", "shutdown", "sanction", "sanctions",
 ]
 
 
@@ -161,6 +190,11 @@ def trump_noise(text):
     if "newsmax.com" in low and not trump_important(t) and sentiment(t) == "neutral":
         return True
     if "roaring" in blob and "soaring" in blob and not trump_important(t):
+        return True
+    if any(k in blob for k in TRUMP_OFFTOPIC) and not any(
+        re.search(r"\b" + re.escape(k) + r"\b", blob) if " " not in k else k in blob
+        for k in TRUMP_MARKET_CORE
+    ):
         return True
     return False
 
@@ -319,6 +353,57 @@ FOREIGN_ONLY = [
     "boxing day", "kospi", "south korea",
 ]
 GOOGLE_SRC_JUNK = ("breaking news", "latest news", "latest headlines")
+PRIMARY_FEEDS = {
+    "CNBC", "CNBC Economy", "CNBC Politics", "MarketWatch", "NPR", "BBC",
+    "New York Times", "Federal Reserve", "Forex Factory", "Truth Social",
+}
+RELIABLE_SOURCES = (
+    "cnbc", "marketwatch", "npr", "bbc", "new york times", "nyt", "federal reserve",
+    "reuters", "bloomberg", "associated press", "ap news", "ap", "abc news", "cbs news",
+    "nbc news", "cnn", "wall street journal", "wsj", "financial times", "ft",
+    "yahoo finance", "politico", "axios", "washington post", "fox business",
+    "barron's", "barrons", "the economist", "economist", "nikkei", "dow jones",
+    "the hill", "semafor", "kitco", "pbs", "npr news",
+)
+HOST_SOURCES = (
+    ("cnbc.com", "CNBC"),
+    ("marketwatch.com", "MarketWatch"),
+    ("npr.org", "NPR"),
+    ("bbc.co.uk", "BBC"),
+    ("bbc.com", "BBC"),
+    ("nytimes.com", "New York Times"),
+    ("federalreserve.gov", "Federal Reserve"),
+    ("reuters.com", "Reuters"),
+    ("bloomberg.com", "Bloomberg"),
+    ("apnews.com", "Associated Press"),
+    ("wsj.com", "WSJ"),
+    ("ft.com", "Financial Times"),
+    ("abcnews.go.com", "ABC News"),
+    ("abcnews.com", "ABC News"),
+)
+LOW_RELEVANCE = (
+    "mining co", "canadian mining", "cobalt industry", "seeks control of",
+    "firm sells", "global stocks",
+)
+SUMMARY_LIMIT = 120
+SUMMARY_STOP = {
+    "a", "an", "the", "of", "to", "in", "on", "for", "and", "or", "as", "at", "by",
+    "from", "with", "is", "are", "was", "were", "be", "been", "being", "that", "this",
+    "it", "its", "their", "they", "he", "she", "his", "her", "our", "we", "you", "i",
+    "me", "my", "not", "no", "than", "then", "so", "if", "but", "about", "into",
+    "over", "after", "before", "up", "down", "out", "off", "just", "more", "most",
+    "will", "would", "can", "could", "may", "might", "has", "have", "had", "do",
+    "does", "did", "says", "said", "say", "who", "what", "why", "how", "when",
+    "where", "which", "also", "via", "per",
+}
+KEY_SHORT = {
+    "us", "uk", "eu", "un", "ai", "fed", "oil", "gdp", "cpi", "pce", "sec", "fda",
+    "doj", "imf", "ecb", "opec", "wto", "faa",
+}
+SOURCE_ALIASES = {
+    "fed": ("fed", "federal", "reserve"),
+    "us": ("us", "usa", "u.s", "united"),
+}
 
 
 def hook_hit(text, hook):
@@ -328,6 +413,47 @@ def hook_hit(text, hook):
     return re.search(r"\b" + re.escape(hook) + r"\b", low) is not None
 
 
+def clean_source_name(name):
+    n = re.sub(r"\s+", " ", name or "").strip()
+    n = re.split(r"\s+-\s+", n)[0].strip()
+    return n
+
+
+def sane_source(name):
+    n = clean_source_name(name)
+    if not n or len(n) < 2 or len(n) > 42:
+        return False
+    low = n.lower()
+    if n.endswith("?") or n[:1].islower():
+        return False
+    if re.match(r"(what|why|how|who|when|where|which)\b", low):
+        return False
+    if any(j in low for j in GOOGLE_SRC_JUNK):
+        return False
+    if low in ("google news", "news", "unknown"):
+        return False
+    return True
+
+
+def source_from_link(link):
+    low = (link or "").lower()
+    for host, name in HOST_SOURCES:
+        if host in low:
+            return name
+    return ""
+
+
+def reliable_source(source="", link=""):
+    src = clean_source_name(source)
+    if src in PRIMARY_FEEDS:
+        return True
+    blob = f"{src} {link or ''}".lower()
+    if any(s == src.lower() or s in blob for s in RELIABLE_SOURCES):
+        return True
+    host_src = source_from_link(link)
+    return bool(host_src)
+
+
 def split_google_source(title, default):
     text = (title or "").strip()
     parts = [p.strip() for p in text.split(" - ") if p.strip()]
@@ -335,11 +461,42 @@ def split_google_source(title, default):
         len(parts[-1]) > 42
         or any(j in parts[-1].lower() for j in GOOGLE_SRC_JUNK)
         or parts[-1].lower().startswith("http")
+        or not sane_source(parts[-1])
     ):
         parts.pop()
-    if len(parts) > 1 and 2 <= len(parts[-1]) <= 42:
-        return " - ".join(parts[:-1]), parts[-1]
+    if len(parts) > 1 and sane_source(parts[-1]):
+        return " - ".join(parts[:-1]), clean_source_name(parts[-1])
     return text, default
+
+
+def parse_feed_item(item, default_src):
+    """Use the RSS <source> tag when present. Never treat a BBC clause as a publisher."""
+    raw_title = clean(item.findtext("title"))
+    link = item.findtext("link") or ""
+    tagged = ""
+    source_el = item.find("source")
+    if source_el is not None:
+        tagged = clean_source_name(source_el.text or "")
+    if default_src == "Google News":
+        title, split_src = split_google_source(raw_title, default_src)
+        source = tagged or split_src
+        if not sane_source(source):
+            source = source_from_link(link) or default_src
+            title = raw_title
+        return title, clean_source_name(source) or default_src, link
+    source = source_from_link(link) or default_src
+    return raw_title, source, link
+
+
+def repair_cached_source(title, source, link, default=""):
+    title = (title or "").strip()
+    source = clean_source_name(source)
+    if sane_source(source) and reliable_source(source, link):
+        return title, source
+    fixed = source_from_link(link) or (default if sane_source(default) else "")
+    if not fixed and sane_source(source):
+        fixed = source
+    return title, fixed or source
 
 
 def _plain_punct(text):
@@ -369,7 +526,10 @@ def clickbait_headline(title):
 def hard_reported_news(title):
     """Keep wire-style event reports even when the headline is phrased as a question."""
     low = _plain_punct(title).lower()
-    if "cuba" in low and any(w in low for w in ("struck", "strike", "strikes", "attack", "attacks", "attacked")):
+    if "cuba" in low and any(w in low for w in (
+        "struck", "strike", "strikes", "attack", "attacks", "attacked",
+        "threat", "drone", "drones", "weapons", "flight", "flights", "faa",
+    )):
         return True
     if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks", "wall street")) and any(
         w in low for w in ("fell", "fall", "falls", "lower", "drop", "drops", "sink", "sank")
@@ -383,8 +543,21 @@ def hard_reported_news(title):
     return False
 
 
+def low_relevance_story(title):
+    low = " " + _plain_punct(title).lower() + " "
+    if any(p in low for p in LOW_RELEVANCE):
+        return True
+    if "mining" in low and any(w in low for w in ("cuba", "cobalt", "stake")):
+        return True
+    return False
+
+
 def us_market_story(title, source="", link=""):
     if opinion_source(source, link, title):
+        return False
+    if source and not reliable_source(source, link):
+        return False
+    if low_relevance_story(title):
         return False
     low = " " + _plain_punct(title).lower() + " "
     if any(p in low for p in DROP_HEADLINE):
@@ -396,30 +569,143 @@ def us_market_story(title, source="", link=""):
     return any(hook_hit(title, h) for h in STRONG_HOOKS)
 
 
-def plain_summary(text):
-    """Short rule-based line a teen trader can read instantly."""
-    raw = strip_trump_media(text or "")
-    low = raw.lower()
-    if "cuba" in low and any(w in low for w in ("attack", "strike", "bomb", "struck", "military")):
-        return "Trump says US attacked Cuba" if "trump" in low or "president" in low else "US attacked Cuba"
-    if "cuba" in low and "flight" in low:
-        return "US Cuba strike disrupted flights"
-    if ("fed" in low or "federal reserve" in low) and "trump" in low:
-        return "Trump attacked the Fed"
-    if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks", "wall street")) and any(w in low for w in ("fall", "fell", "lower", "drop", "sink")):
-        return "US stocks fell"
-    if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks")) and any(w in low for w in ("rise", "rose", "higher", "rally", "jump")):
-        return "US stocks rose"
-    if "export control" in low or ("chip" in low and "china" in low):
-        return "US chip export fight with China"
-    if "iran" in low and any(w in low for w in ("war", "strike", "nuclear", "military")):
-        return "Iran military news in focus"
-    t = re.sub(r"\s+", " ", raw).strip()
-    t = re.sub(r"\s*(here's why|here is why|live updates?).*$", "", t, flags=re.I).strip(" -:")
-    t = re.sub(r"\s+[—\-]\s+.*$", "", t).strip()
+def _norm_news(text):
+    t = _plain_punct(text or "").lower()
+    t = t.replace("u.s.", "us").replace("u.s", "us")
+    return t
+
+
+def _stem_word(word):
+    w = (word or "").lower().strip("'")
+    for suf in ("ingly", "edly", "ing", "ed", "es", "s"):
+        if len(w) > 5 and w.endswith(suf):
+            return w[: -len(suf)]
+    return w
+
+
+def content_words(text):
+    words = re.findall(r"[a-z0-9']+", _norm_news(text))
+    out = []
+    for raw in words:
+        w = raw.strip("'")
+        if not w or w in SUMMARY_STOP:
+            continue
+        if len(w) < 3 and w not in KEY_SHORT:
+            continue
+        out.append(_stem_word(w) if w not in KEY_SHORT else w)
+    return out
+
+
+def summary_invents_facts(summary, source):
+    """True when the summary adds key nouns/verbs that are not in the source text."""
+    src_words = set(content_words(source))
+    src_raw = set(re.findall(r"[a-z0-9']+", _norm_news(source)))
+    src_blob = " " + _norm_news(source) + " "
+    missing = []
+    for word in content_words(summary):
+        aliases = SOURCE_ALIASES.get(word, (word,))
+        if any(
+            a in src_words
+            or a in src_raw
+            or re.search(r"\b" + re.escape(a) + r"\b", src_blob)
+            for a in aliases
+        ):
+            continue
+        if any(
+            (len(s) >= 4 and len(word) >= 4 and (s.startswith(word) or word.startswith(s)))
+            for s in src_words
+        ):
+            continue
+        missing.append(word)
+    return missing
+
+
+def summary_quality_problems(summary, source, source_name=""):
+    problems = []
+    text = (summary or "").strip()
+    if not text:
+        problems.append("empty summary")
+    if text.endswith("…") or text.endswith("...") or "…" in text:
+        problems.append("trailing ellipsis")
+    if source_name and not sane_source(source_name):
+        problems.append("bad source label")
+    invented = summary_invents_facts(text, source)
+    if invented:
+        problems.append("invented words: " + ", ".join(invented[:6]))
+    return problems
+
+
+def _clean_summary_source(text):
+    t = strip_trump_media(_plain_punct(text or ""))
+    t = re.sub(r"https?://\S+", " ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"\s*[:\-]\s*Live updates?\.?$", "", t, flags=re.I).strip()
+    t = re.sub(r"\s+Live updates?\.?$", "", t, flags=re.I).strip(" -:,")
+    t = re.sub(r"\s+[—-]\s+what .+\?$", "", t, flags=re.I).strip()
+    t = re.sub(r"^(how|why)\s+(?!(has|have|is|are|was|were|did|do|does|can|could)\b)", "", t, flags=re.I).strip()
+    t = re.sub(r":\s+(how|why)\s+", ": ", t, flags=re.I).strip()
+    if t:
+        t = t[0].upper() + t[1:]
+    t = re.sub(r"\s+President DJT\.?$", "", t, flags=re.I).strip()
+    t = re.sub(r"\s+President DONALD J\. TRUMP\.?$", "", t, flags=re.I).strip()
+    t = re.sub(r"^A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\s*", "", t, flags=re.I).strip()
+    return t
+
+
+def _first_sentence(text):
+    for m in re.finditer(r"[.!?][\"']?(?:\s+|$)", text or ""):
+        chunk = text[: m.end()].strip()
+        last = (chunk.rstrip("\"'").split() or [""])[-1]
+        if re.search(r"(?:U\.S|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|Inc|Ltd|vs)\.$", last, re.I):
+            continue
+        if chunk.rstrip("\"'").endswith("U.S."):
+            continue
+        return chunk
+    return (text or "").strip()
+
+
+def _trim_clause(text, limit=SUMMARY_LIMIT):
+    t = (text or "").strip()
+    sentence = _first_sentence(t)
+    if sentence and 24 <= len(sentence) <= max(limit, 140):
+        t = sentence
+    seps = [", following "]
     if len(t) > 88:
-        t = t[:85].rsplit(" ", 1)[0] + "…"
-    return t or raw[:88]
+        seps.extend([", after ", " after ", ", amid ", " as ", " because ", " while ", "; "])
+    if len(t) > limit:
+        seps.extend([" to ", " which ", " that "])
+    for sep in seps:
+        idx = t.lower().find(sep)
+        if idx >= 24:
+            left = t[:idx].strip(" ,;:-")
+            if 24 <= len(left) <= max(limit, 140):
+                t = left
+                break
+    if len(t) <= max(limit, 140) and (t == sentence or len(t) <= limit or "Cuba" in t or "Fed" in t):
+        return t.rstrip(" ,;:-")
+    if len(t) <= limit:
+        return t.rstrip(" ,;:-")
+    cut = t[:limit]
+    if "," in cut:
+        left = cut.rsplit(",", 1)[0].strip(" ,;:-")
+        if len(left) >= 40:
+            return left
+    left = cut.rsplit(" ", 1)[0].strip(" ,;:-")
+    left = re.sub(r"\b\w+'s$", "", left).strip(" ,;:-")
+    return left or t[:limit].strip()
+
+
+def plain_summary(text):
+    """Faithful short line. Never invents a topic that is not in the source."""
+    cleaned = _clean_summary_source(text)
+    short = _trim_clause(cleaned)
+    short = short.replace("…", "").replace("...", "").strip(" ,;:-")
+    if not short:
+        short = cleaned[:SUMMARY_LIMIT].rsplit(" ", 1)[0].strip()
+    if summary_invents_facts(short, text):
+        fallback = _trim_clause(_clean_summary_source(text), SUMMARY_LIMIT)
+        return fallback.replace("…", "").replace("...", "").strip(" ,;:-")
+    return short
 
 
 def workers_ai_summary(text):
@@ -430,8 +716,12 @@ def workers_ai_summary(text):
         return None
     body = json.dumps({
         "messages": [
-            {"role": "system", "content": "Rewrite the news in one short plain English sentence a teen understands. No hype. Max 12 words."},
-            {"role": "user", "content": text[:500]},
+            {"role": "system", "content": (
+                "Rewrite the news in one short plain English sentence a teen understands. "
+                "Use only facts that are in the text. Do not add places, people, or actions. "
+                "No hype. No ellipsis. Max 16 words."
+            )},
+            {"role": "user", "content": text[:700]},
         ]
     }).encode()
     req = urllib.request.Request(
@@ -444,7 +734,8 @@ def workers_ai_summary(text):
         with urllib.request.urlopen(req, timeout=12) as r:
             payload = json.loads(r.read().decode())
         out = (((payload.get("result") or {}).get("response")) or "").strip().strip('"')
-        if 8 <= len(out) <= 110:
+        out = out.replace("…", "").replace("...", "").strip()
+        if 8 <= len(out) <= 120 and not summary_quality_problems(out, text):
             return out
     except Exception as ex:
         print("Workers AI summary skipped:", ex)
@@ -452,7 +743,38 @@ def workers_ai_summary(text):
 
 
 def make_summary(text):
-    return workers_ai_summary(text) or plain_summary(text) or (text or "")[:88]
+    try:
+        ai = workers_ai_summary(text)
+        if ai and not summary_quality_problems(ai, text):
+            return ai
+        return plain_summary(text) or _clean_summary_source(text)[:SUMMARY_LIMIT]
+    except Exception as ex:
+        print("summary fallback:", ex)
+        return _clean_summary_source(text)[:SUMMARY_LIMIT]
+
+
+def polish_headline(item):
+    item = dict(item or {})
+    title, source = repair_cached_source(item.get("title", ""), item.get("source", ""), item.get("link", ""))
+    item["title"] = title
+    item["source"] = source
+    item["summary"] = make_summary(title)
+    item["sentiment"] = sentiment(title)
+    return item
+
+
+def polish_trump(item):
+    item = dict(item or {})
+    text = strip_trump_media(item.get("full_text") or item.get("text") or "")
+    item["full_text"] = text
+    item["text"] = text[:280]
+    item["source"] = "Truth Social"
+    item["summary"] = make_summary(text)
+    item["sentiment"] = sentiment(text)
+    tag = trump_tag(text)
+    if tag:
+        item["tag"] = tag
+    return item
 
 
 def fetch_ff_news(now_ts):
@@ -531,8 +853,7 @@ def fetch_headlines(now_ts):
         try:
             root = ET.fromstring(get(url))
             for it in root.iter("item"):
-                title, source = split_google_source(clean(it.findtext("title")), src)
-                link = it.findtext("link") or ""
+                title, source, link = parse_feed_item(it, src)
                 if not us_market_story(title, source, link):
                     continue
                 try:
@@ -581,6 +902,7 @@ def fetch_trump(now_ts):
             link = it.findtext(TRUTH_NS + "originalUrl") or it.findtext("link") or ""
             out.append({
                 "text": text[:280],
+                "full_text": text,
                 "summary": make_summary(text),
                 "source": "Truth Social",
                 "link": link,
@@ -588,7 +910,15 @@ def fetch_trump(now_ts):
                 "sentiment": sentiment(text),
                 "tag": tag,
             })
-        return True, dedupe_items(out, "text", 5)
+        polished = []
+        for post in dedupe_items(out, "text", 8):
+            tag = trump_tag(post.get("full_text") or post.get("text") or "")
+            if not tag:
+                continue
+            post = polish_trump(post)
+            post["tag"] = tag
+            polished.append(post)
+        return True, polished[:5]
     except Exception:
         return False, []
 
@@ -634,10 +964,12 @@ def run(levels_data):
     ok, heads, feed_ok = fetch_headlines(now.timestamp())
     out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
     if ok:
-        out["headlines"] = heads
+        out["headlines"] = [polish_headline(h) for h in heads if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))]
+        out["headlines"] = dedupe_items(out["headlines"], "title", 12)
     else:
         kept = []
         for h in prev.get("headlines") or []:
+            h = polish_headline(h)
             if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
                 kept.append(h)
         out["headlines"] = dedupe_items(kept, "title", 12)
@@ -649,15 +981,14 @@ def run(levels_data):
     else:
         kept = []
         for post in prev.get("trump") or []:
-            tag = post.get("tag") or trump_tag(post.get("text", ""))
+            post = polish_trump(post)
+            tag = trump_tag(post.get("full_text") or post.get("text") or "")
             if tag:
-                post = dict(post)
                 post["tag"] = tag
-                post["source"] = "Truth Social"
-                post["summary"] = post.get("summary") or make_summary(post.get("text", ""))
                 kept.append(post)
         out["trump"] = dedupe_items(kept, "text", 5)
         print("Trump feed failed; keeping previous market-moving posts")
+    out["summary_v"] = 2
     if df is not None:
         out["big_move"] = big_move(df, out["headlines"])
     os.makedirs(DATA, exist_ok=True)
