@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 11:10",
+ "updated_et": "2026-12-29 11:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,30 +16,38 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +57 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +32 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28148.75
+   "close": 28124.0
   }
  ],
  "headlines": [
   {
-   "title": "Stocks falter after losing session as Treasury yields rise: Live updates",
-   "summary": "Stocks falter after losing session as Treasury yields rise",
+   "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+   "summary": "Stocks falter for a second day as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
    "ts": 1798556658.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "How the rivalry between the US and Cuba began",
+   "summary": "The rivalry between the US and Cuba began",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798556568.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
@@ -120,14 +128,6 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
    "ts": 1798542000.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798538466.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 10:12 AM",
-  "points": 75.5,
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 11:00",
+ "last_bar_et": "2026-12-29 11:10",
  "summary_v": 2
 }
