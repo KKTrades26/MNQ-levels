@@ -1,18 +1,18 @@
 {
- "updated_et": "2026-12-29 06:55",
+ "updated_et": "2026-12-29 07:05",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-24",
- "mnq_price": 28090.5,
+ "weights_date": "2026-12-28",
+ "mnq_price": 28084.0,
  "mnq_source": "quote last",
- "total_pts": 0.3,
- "up": 5,
- "down": 3,
+ "total_pts": -3.6,
+ "up": 4,
+ "down": 4,
  "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.53,
+   "weight": 7.51,
    "price": 343.76,
    "chg": 0.06,
    "pts": 1.3,
@@ -21,27 +21,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
+     "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 6:50 AM ET",
+     "ts": 1798545002.0
+    },
+    {
      "title": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple\u2019s Record Pace. Time to Buy?",
      "url": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 12:13 AM ET",
      "ts": 1798521237.0
-    },
-    {
-     "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist",
-     "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Mon 9:21 PM ET",
-     "ts": 1798510903.0
     }
    ]
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 5.2,
+   "weight": 5.18,
    "price": 463.73,
    "chg": -0.13,
    "pts": -1.9,
@@ -50,27 +50,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-microsoft-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-10000-right-now/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 5:43 AM ET",
-     "ts": 1798540982.0
-    },
-    {
-     "title": "Opinion: A Capex Slowdown \u201cActually Ironically Benefits the Spenders.\u201d Microsoft and Meta Holders Could Come Out Ahead",
-     "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx",
+     "title": "Trump Moves to Stop \u201cthe Corporate Offshoring of White-Collar Jobs.\u201d Microsoft Is Already Under Scrutiny",
+     "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69",
      "source": "TIKR",
      "tag": "neutral",
-     "published": "Tue 2:36 AM ET",
-     "ts": 1798529817.0
+     "published": "Tue 6:51 AM ET",
+     "ts": 1798545060.0
+    },
+    {
+     "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html",
+     "source": "GuruFocus.com",
+     "tag": "bearish",
+     "published": "Tue 6:38 AM ET",
+     "ts": 1798544333.0
     }
    ]
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.12,
+   "weight": 5.14,
    "price": 141.85,
    "chg": 0.03,
    "pts": 0.4,
@@ -87,19 +87,19 @@
      "ts": 1798544221.0
     },
     {
-     "title": "Opinion: \u201cThe Easy Money in AI Has Been Made,\u201d per Steve Eisman. Nvidia Holders Need a Second Act",
-     "url": "https://www.tikr.com/blog/opinion-the-easy-money-in-ai-has-been-made-per-steve-eisman-nvidia-holders-need-a-second-act?ref=yahoofinance&tlnk=yf-261229-v3rphwgq",
+     "title": "Chip Curbs \u201cWill Trigger a Trade War,\u201d per Brad Gerstner. Nvidia Loses Twice if He\u2019s Right",
+     "url": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6",
      "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 5:51 AM ET",
-     "ts": 1798541473.0
+     "tag": "bearish",
+     "published": "Tue 6:20 AM ET",
+     "ts": 1798543226.0
     }
    ]
   },
   {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.45,
+   "weight": 4.46,
    "price": 274.04,
    "chg": 0.02,
    "pts": 0.2,
@@ -108,27 +108,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
+     "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Tue 6:50 AM ET",
+     "ts": 1798545002.0
+    },
+    {
      "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
      "url": "https://www.fool.com/coverage/better-buy/2026/12/29/amazon-vs-alibaba-both-are-pouring-billions-into-ai-but-which-stock-is-the-smarter-buy-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 6:06 AM ET",
      "ts": 1798542361.0
-    },
-    {
-     "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-     "url": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 4:16 AM ET",
-     "ts": 1798535762.0
     }
    ]
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.27,
+   "weight": 4.34,
    "price": 404.12,
    "chg": -0.21,
    "pts": -2.6,
@@ -157,7 +157,7 @@
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.66,
+   "weight": 3.63,
    "price": 729.11,
    "chg": 0.2,
    "pts": 2.0,
@@ -166,27 +166,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta to Appeal Smart Glasses Ruling on a Unit With Under 1% of Revenue",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Tue 6:54 AM ET",
+     "ts": 1798545269.0
+    },
+    {
      "title": "Opinion: A Capex Slowdown \u201cActually Ironically Benefits the Spenders.\u201d Microsoft and Meta Holders Could Come Out Ahead",
      "url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 2:36 AM ET",
      "ts": 1798529817.0
-    },
-    {
-     "title": "The First \u201cMillion-Dollar Journeyman Electrician\u201d Could Arrive by 2029, per SemiAnalysis. That\u2019s Why Meta and Amazon Are Building Modular",
-     "url": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 1:50 AM ET",
-     "ts": 1798527031.0
     }
    ]
   },
   {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
-   "weight": 3.54,
+   "weight": 3.53,
    "price": 154.47,
    "chg": -0.08,
    "pts": -0.8,
@@ -213,31 +213,31 @@
    ]
   },
   {
-   "ticker": "TSLA",
-   "name": "Tesla Inc",
-   "weight": 3.49,
-   "price": 385.83,
-   "chg": 0.17,
-   "pts": 1.6,
-   "prev": 385.19,
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices Inc",
+   "weight": 3.48,
+   "price": 484.13,
+   "chg": -0.23,
+   "pts": -2.3,
+   "prev": 485.25,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions",
-     "url": "https://finance.yahoo.com/technology/articles/tesla-faces-nhtsa-engineering-probe-101537280.html",
-     "source": "MT Newswires",
-     "tag": "bearish",
-     "published": "Tue 5:15 AM ET",
-     "ts": 1798539337.0
+     "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Mon 11:21 PM ET",
+     "ts": 1798518082.0
     },
     {
-     "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
-     "source": "Investing.com",
+     "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Tue 12:08 AM ET",
-     "ts": 1798520886.0
+     "published": "Mon 10:52 PM ET",
+     "ts": 1798516340.0
     }
    ]
   }

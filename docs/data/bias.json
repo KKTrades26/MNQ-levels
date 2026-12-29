@@ -1,19 +1,19 @@
 {
- "generated_et": "2026-12-28 18:09",
- "price": 28090.5,
+ "generated_et": "2026-12-29 07:05",
+ "price": 28084.0,
  "price_source": "quote last",
  "levels_price": 28186.5,
- "bias": "Neutral",
+ "bias": "Bearish",
  "expected_day": "Range",
- "confidence": "Low",
- "score": 0,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 180 pts below price, and it decides which way this leans. Options expect about \u00b1195 pts today.",
+ "confidence": "Medium",
+ "score": -2,
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 19 pts above price, and it decides which way this leans. Options expect about \u00b1345 pts today.",
  "why": [
-  "Gamma is positive and price is 180 pts above the gamma flip.",
+  "Gamma is positive and price is 19 pts below the gamma flip.",
   "Last 5 sessions: -0.3%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 16.0 (+3.4% on the day), steady."
+  "VIX is 16.0 (+3.9% on the day), steady."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is above the gamma flip. Lean: neutral, with low confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with medium confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -21,7 +21,7 @@
   },
   {
    "name": "G-Flip",
-   "mnq": 27910.23
+   "mnq": 28103.45
   },
   {
    "name": "Put Wall",
@@ -30,17 +30,17 @@
  ],
  "tiles": {
   "regime": "Positive gamma",
-  "net_gex_billion": 1.99,
+  "net_gex_billion": 2.94,
   "vix": {
    "level": 16.0,
-   "change_pct": 3.4
+   "change_pct": 3.9
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Ranging",
   "ch5_pct": -0.3,
   "from_ath_pct": -11.2,
-  "expected_move": 195
+  "expected_move": 345
  },
  "trend": {
   "up": [
@@ -48,11 +48,11 @@
    28449.4
   ],
   "down": [
-   27826.42,
+   27909.48,
    28034.08
   ],
   "fail_if_below": 28034.08,
-  "fail_if_above": 28241.74
+  "fail_if_above": 28103.45
  },
  "news": {
   "ok": true,
