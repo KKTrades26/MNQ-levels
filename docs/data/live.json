@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:20",
+ "updated_et": "2026-12-29 17:23",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -70,11 +70,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798578780.0,
+   "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+   "summary": "The Start of the Affair: Jensen Huang, Alice Huang and China's Chip Pipeline",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798579847.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+   "summary": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798579380.0,
    "sentiment": "bearish"
   },
   {
@@ -83,14 +91,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-   "ts": 1798578146.0,
    "sentiment": "neutral"
   },
   {
