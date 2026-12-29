@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 08:05",
+ "updated_et": "2026-12-29 08:16",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28124.75,
+ "mnq_price": 28143.75,
  "mnq_source": "quote last",
  "total_pts": -3.7,
  "up": 4,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
+     "tag": "neutral",
+     "published": "Tue 8:03 AM ET",
+     "ts": 1798549403.0
+    },
+    {
      "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
      "source": "Yahoo Finance",
      "tag": "neutral",
      "published": "Tue 7:36 AM ET",
      "ts": 1798547818.0
-    },
-    {
-     "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
-     "url": "https://www.fool.com/investing/2026/12/29/nvidia-stock-could-hit-usd400-by-2028-here-s-what-has-to-happen/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 7:35 AM ET",
-     "ts": 1798547701.0
     }
    ]
   },

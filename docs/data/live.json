@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:05",
+ "updated_et": "2026-12-29 08:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,29 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -83 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -64 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28124.75
+   "close": 28143.75
   }
  ],
  "headlines": [
   {
-   "title": "Treasury yields rise as investors look ahead to Fed minutes",
-   "summary": "Treasury yields rise as investors look ahead to Fed minutes",
+   "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
+   "summary": "Cuba posed 'direct threat to our homeland', says Trump after U.S. attacks island",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "ts": 1798549910.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+   "summary": "Treasury yields rise, leaving 10-year yield above 5%",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": 1798549493.0,
+   "ts": 1798549784.0,
    "sentiment": "bearish"
   },
   {
@@ -72,14 +80,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "European stocks steady, US futures weaken as AI fears linger",
-   "summary": "European stocks steady, US futures weaken as AI fears linger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798542168.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
    "summary": "Will inflation come down in 2027?",
    "source": "Yahoo Finance",
@@ -88,19 +88,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798539213.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538466.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "summary": "Trump says Cuba posed 'direct threat to our homeland' after U.S. attacks island",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798538134.0,
    "sentiment": "neutral"
   },
   {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 07:55",
+ "last_bar_et": "2026-12-29 08:05",
  "summary_v": 2
 }

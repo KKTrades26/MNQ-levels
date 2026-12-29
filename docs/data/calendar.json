@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 08:05",
+ "updated_et": "2026-12-29 08:16",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -432,6 +432,23 @@
    "same_minute_count": 3,
    "combined_release": true,
    "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
+  },
+  {
+   "iso": "2027-01-06T08:15:00-05:00",
+   "day": "Wed Jan 6",
+   "time": "8:15 AM",
+   "title": "ADP Employment Change",
+   "impact": "Medium",
+   "why": "Private jobs estimate. Often moves before the official jobs report.",
+   "actual": "",
+   "forecast": "45K",
+   "previous": "76K",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 1,
+   "combined_release": false,
+   "combined_note": ""
   }
  ],
  "holidays": [
