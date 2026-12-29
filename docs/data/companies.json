@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 12:10",
+ "updated_et": "2026-12-29 12:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28117.0,
+ "mnq_price": 28075.25,
  "mnq_source": "quote last",
- "total_pts": -38.5,
+ "total_pts": -32.5,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.22,
-   "chg": -0.14,
-   "pts": -3.0,
+   "price": 342.89,
+   "chg": -0.24,
+   "pts": -5.0,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 461.5,
-   "chg": -0.7,
-   "pts": -10.3,
+   "price": 460.96,
+   "chg": -0.82,
+   "pts": -11.9,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next.",
+     "url": "https://247wallst.com/investing/2026/12/29/microsoft-stock-is-approaching-a-potential-turning-point-heres-what-comes-next/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Tue 12:03 PM ET",
+     "ts": 1798563792.0
+    },
     {
      "title": "Why Does Nightview Capital Believe Microsoft\u2019s (MSFT) AI Distribution Advantage Is Difficult to Replicate?",
      "url": "https://finance.yahoo.com/technology/ai/articles/why-does-nightview-capital-believe-163714413.html",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Tue 11:37 AM ET",
      "ts": 1798562234.0
-    },
-    {
-     "title": "Satya Nadella Admits Wondering if AI \u201cWill Actually Leave People Better Off.\u201d Microsoft Holders Want Proof Its Capex Pays",
-     "url": "https://www.tikr.com/blog/satya-nadella-admits-wondering-if-ai-will-actually-leave-people-better-off-microsoft-holders-want-proof-its-capex-pays?ref=yahoofinance&tlnk=yf-261229-6m256v72",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 10:21 AM ET",
-     "ts": 1798557678.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 140.13,
-   "chg": -1.25,
-   "pts": -18.1,
+   "price": 140.31,
+   "chg": -1.13,
+   "pts": -16.3,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -87,12 +87,12 @@
      "ts": 1798564092.0
     },
     {
-     "title": "Here\u2019s What Solidifies NVIDIA\u2019s (NVDA)\u00a0Position in AI Workloads",
-     "url": "https://finance.yahoo.com/technology/ai/articles/solidifies-nvidia-nvda-position-ai-164255552.html",
-     "source": "Insider Monkey",
+     "title": "\u2018Everyone Has a Tax Loss,\u2019 Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVDA",
+     "url": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Tue 11:42 AM ET",
-     "ts": 1798562575.0
+     "published": "Tue 12:02 PM ET",
+     "ts": 1798563749.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 272.83,
-   "chg": -0.4,
-   "pts": -5.0,
+   "price": 273.05,
+   "chg": -0.32,
+   "pts": -4.0,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 401.54,
-   "chg": -0.65,
-   "pts": -7.9,
+   "price": 401.7,
+   "chg": -0.6,
+   "pts": -7.4,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+     "url": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Tue 12:02 PM ET",
+     "ts": 1798563751.0
+    },
     {
      "title": "Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-broadcom-133003826.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Tue 8:30 AM ET",
      "ts": 1798551003.0
-    },
-    {
-     "title": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-broadcom-inc-130005595.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Tue 8:00 AM ET",
-     "ts": 1798549205.0
     }
    ]
   },
@@ -158,20 +158,20 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 724.6,
-   "chg": -0.47,
-   "pts": -4.7,
+   "price": 725.09,
+   "chg": -0.4,
+   "pts": -4.1,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Meta\u2019s 2026 Legal Bill Could Reach $45.8 Billion",
-     "url": "https://247wallst.com/investing/2026/12/29/metas-2026-legal-bill-could-reach-45-8-billion/",
-     "source": "24/7 Wall St.",
+     "title": "Is Reddit Stock's Next Big Thing Already Here?",
+     "url": "https://www.trefis.com/stock/rddt/articles/639747/is-reddit-stock-s-next-big-thing-already-here/2026-12-29",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Tue 9:07 AM ET",
-     "ts": 1798553256.0
+     "published": "Tue 11:53 AM ET",
+     "ts": 1798563206.0
     },
     {
      "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 158.01,
-   "chg": 2.15,
-   "pts": 21.3,
+   "price": 158.37,
+   "chg": 2.39,
+   "pts": 23.6,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798562031.0
     },
     {
-     "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html",
-     "source": "Zacks",
+     "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html",
+     "source": "MT Newswires",
      "tag": "neutral",
-     "published": "Tue 10:40 AM ET",
-     "ts": 1798558802.0
+     "published": "Tue 11:35 AM ET",
+     "ts": 1798562151.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 477.61,
-   "chg": -1.1,
-   "pts": -10.8,
+   "price": 479.26,
+   "chg": -0.76,
+   "pts": -7.4,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
