@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 02:15",
+ "updated_et": "2026-12-29 02:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +28 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +30 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28259.75,
    "low": 28128.0,
-   "close": 28238.0
+   "close": 28240.0
   }
  ],
  "headlines": [
@@ -78,6 +78,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
+   "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
+   "source": "GV Wire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5",
+   "ts": 1798485749.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
    "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
    "source": "New York Times",
@@ -99,14 +107,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798478205.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
-   "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
-   "ts": 1798475268.0,
    "sentiment": "neutral"
   }
  ],
@@ -159,7 +159,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 02:05"
+ "last_bar_et": "2026-12-29 02:15"
 }
