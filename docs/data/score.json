@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 13:40",
+ "updated_et": "2026-12-29 13:51",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -818,7 +818,7 @@
   },
   {
    "start": "2026-12-29 07:05",
-   "end": "2026-12-29 13:40",
+   "end": "2026-12-29 13:51",
    "closed": false,
    "levels": [
     {
@@ -894,7 +894,7 @@
      "touches": 0
     }
    ],
-   "baseline_held": 17,
+   "baseline_held": 18,
    "baseline_broke": 7
   }
  ],
@@ -937,7 +937,7 @@
   "hold_rate": 62
  },
  "baseline_hold_rate": 66,
- "baseline_decided": 265,
+ "baseline_decided": 266,
  "decided": 26,
  "first_start": "2026-12-21 16:00"
 }
