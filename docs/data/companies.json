@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 03:10",
+ "updated_et": "2026-12-29 03:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28216.75,
+ "mnq_price": 28215.5,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -87,12 +87,12 @@
      "ts": 1798522156.0
     },
     {
-     "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-     "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-     "source": "Yahoo Finance Video",
+     "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+     "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Mon 4:16 PM ET",
-     "ts": 1798492579.0
+     "published": "Tue 12:20 AM ET",
+     "ts": 1798521602.0
     }
    ]
   },
@@ -131,7 +131,7 @@
    "weight": 4.27,
    "price": 404.12,
    "chg": 1.85,
-   "pts": 22.3,
+   "pts": 22.2,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
