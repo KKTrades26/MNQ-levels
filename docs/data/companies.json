@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 16:15",
+ "updated_et": "2026-12-29 16:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28007.5,
+ "mnq_price": 27997.75,
  "mnq_source": "quote last",
- "total_pts": -69.1,
+ "total_pts": -69.0,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -73,11 +73,19 @@
    "weight": 5.14,
    "price": 140.11,
    "chg": -1.27,
-   "pts": -18.3,
+   "pts": -18.2,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Jensen Huang Leaving Is \u201con the Table\u201d Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+     "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 4:07 PM ET",
+     "ts": 1798578433.0
+    },
     {
      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
@@ -85,14 +93,6 @@
      "tag": "neutral",
      "published": "Tue 12:58 PM ET",
      "ts": 1798567135.0
-    },
-    {
-     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Tue 7:36 AM ET",
-     "ts": 1798547818.0
     }
    ]
   },
@@ -195,20 +195,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Kratos vs Rocket Lab: how the two space stocks compare",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-vs-rocket-lab-two-211054990.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Tue 4:10 PM ET",
+     "ts": 1798578654.0
+    },
+    {
      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html",
      "source": "MT Newswires",
      "tag": "bearish",
      "published": "Tue 3:56 PM ET",
      "ts": 1798577813.0
-    },
-    {
-     "title": "Jefferies Says SpaceX Could Add 10 Gigawatts of AI Capacity in 2027",
-     "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-spacex-could-add-204425099.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Tue 3:44 PM ET",
-     "ts": 1798577065.0
     }
    ]
   },
@@ -218,7 +218,7 @@
    "weight": 3.48,
    "price": 476.95,
    "chg": -1.24,
-   "pts": -12.1,
+   "pts": -12.0,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",

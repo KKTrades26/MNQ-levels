@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 16:15",
+ "updated_et": "2026-12-29 16:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -39,17 +39,17 @@
    "open": 28128.5,
    "high": 28128.75,
    "low": 27960.5,
-   "close": 27984.5
+   "close": 27984.0
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +24 pts. Reached Put Wall.",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 60 pts (27,977 to 28,037), net +14 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28008.25
+   "close": 27998.25
   }
  ],
  "headlines": [
@@ -60,6 +60,22 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+   "ts": 1798578146.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+   "summary": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "ts": 1798578099.0,
+   "sentiment": "bearish"
   },
   {
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -84,22 +100,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
    "ts": 1798574355.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-   "ts": 1798574125.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798573920.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -203,8 +203,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -225,6 +225,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:05",
+ "last_bar_et": "2026-12-29 16:15",
  "summary_v": 2
 }
