@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 15:20",
+ "updated_et": "2026-12-29 15:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -39,17 +39,17 @@
    "open": 28128.5,
    "high": 28128.75,
    "low": 27960.5,
-   "close": 27984.5
+   "close": 27984.0
   },
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Quiet, tight range. Range 36 pts (27,977 to 28,014), net +22 pts.",
+   "text": "Quiet, tight range. Range 42 pts (27,977 to 28,019), net +30 pts.",
    "live": true,
    "open": 27984.0,
-   "high": 28013.5,
+   "high": 28019.25,
    "low": 27977.25,
-   "close": 28005.5
+   "close": 28013.5
   }
  ],
  "headlines": [
@@ -68,14 +68,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "ts": 1798574013.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798573920.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -148,6 +140,14 @@
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "ts": 1798549211.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
+   "ts": 1798548108.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -203,8 +203,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -221,10 +221,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 15:10",
+ "last_bar_et": "2026-12-29 15:20",
  "summary_v": 2
 }
