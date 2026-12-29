@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 04:30",
+ "updated_et": "2026-12-29 04:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -50 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 120 pts (28,133 to 28,254), net -53 pts. Reached Call Wall.",
    "live": true,
    "open": 28207.75,
    "high": 28253.5,
    "low": 28133.25,
-   "close": 28158.25
+   "close": 28154.5
   }
  ],
  "headlines": [
@@ -96,6 +96,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "ts": 1798487146.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry",
    "summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's\u2026",
    "source": "GV Wire",
@@ -109,14 +117,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
    "ts": 1798484594.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
-   "summary": "US chip export fight with China",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
-   "ts": 1798481917.0,
    "sentiment": "neutral"
   }
  ],
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 04:20"
+ "last_bar_et": "2026-12-29 04:27"
 }
