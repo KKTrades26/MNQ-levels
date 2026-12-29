@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 02:45",
+ "updated_et": "2026-12-29 02:49",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 135 pts (28,128 to 28,263), net +28 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 135 pts (28,128 to 28,263), net +32 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28263.25,
    "low": 28128.0,
-   "close": 28237.75
+   "close": 28241.75
   }
  ],
  "headlines": [
@@ -18,7 +18,7 @@
    "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-   "ts": 1798524180.0,
+   "ts": 1798527600.0,
    "sentiment": "neutral"
   },
   {
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 02:35"
+ "last_bar_et": "2026-12-29 02:39"
 }
