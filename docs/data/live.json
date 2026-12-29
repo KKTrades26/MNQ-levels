@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 13:31",
+ "updated_et": "2026-12-29 13:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,12 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 83 pts (28,046 to 28,129), net -76 pts. Reached G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 111 pts (28,018 to 28,129), net -109 pts. Reached Put Wall, G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
-   "low": 28046.0,
-   "close": 28052.5
+   "low": 28017.5,
+   "close": 28019.25
   }
  ],
  "headlines": [
@@ -66,14 +66,6 @@
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798562921.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline after Congress summons AI leaders \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall as yields rise; tech stocks decline",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798562820.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
@@ -138,6 +130,14 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5",
    "ts": 1798548828.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798548730.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 13:21",
+ "last_bar_et": "2026-12-29 13:30",
  "summary_v": 2
 }
