@@ -1,55 +1,93 @@
 {
- "updated_et": "2026-12-28 19:36",
+ "updated_et": "2026-12-28 22:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 87 pts (28,158 to 28,245), net -28 pts. Reached Call Wall.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 122 pts (28,128 to 28,250), net +21 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
-   "high": 28245.0,
-   "low": 28158.0,
-   "close": 28181.75
+   "high": 28249.75,
+   "low": 28128.0,
+   "close": 28231.0
   }
  ],
  "headlines": [
   {
-   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "ts": 1798498188.0,
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "US attacked Cuba",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798513087.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+   "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+   "summary": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
+   "ts": 1798506000.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "summary": "Trump attacked the Fed",
+   "source": "ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+   "ts": 1798501229.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+   "summary": "US stocks fell",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-   "ts": 1798491540.0,
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+   "ts": 1798491718.0,
    "sentiment": "bearish"
   },
   {
    "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
+   "summary": "Stocks are hit with a double-whammy",
    "source": "CNBC",
    "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
    "ts": 1798488139.0,
    "sentiment": "neutral"
   },
   {
-   "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-   "ts": 1798486260.0,
+   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "summary": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "ts": 1798487146.0,
    "sentiment": "neutral"
   },
   {
-   "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "ts": 1798484594.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
+   "summary": "US chip export fight with China",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-   "ts": 1798481580.0,
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
+   "ts": 1798481917.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+   "summary": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=49fd0660-df61-4575-ac4b-a0e5e7ae4aae&mod=mw_rss_bulletins",
+   "ts": 1798479694.0,
    "sentiment": "neutral"
   },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "summary": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "ts": 1798479071.0,
@@ -57,75 +95,90 @@
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "summary": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged\u2026",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "ts": 1798478205.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-   "ts": 1798477161.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "ts": 1798468405.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says he will let export control bill become law without his signature",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "ts": 1798467673.0,
-   "sentiment": "neutral"
+   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+   "summary": "US stocks rose",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ?oc=5",
+   "ts": 1798477691.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
   {
    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
-   "link": "https://www.trumpstruth.org/statuses/44111",
+   "summary": "Trump says US attacked Cuba",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
    "ts": 1798482225.0,
-   "sentiment": "neutral"
+   "sentiment": "neutral",
+   "tag": "important"
   },
   {
-   "text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-   "link": "https://www.trumpstruth.org/statuses/44109",
-   "ts": 1798464553.0,
-   "sentiment": "neutral"
+   "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroye",
+   "summary": "Trump says US attacked Cuba",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117862674195337436",
+   "ts": 1798441683.0,
+   "sentiment": "neutral",
+   "tag": "important"
   },
   {
-   "text": "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: https://www.newsmax.com/newsfront/trump-nytimes-defamation/2026/11/19/id/1276942/",
-   "link": "https://www.trumpstruth.org/statuses/44097",
-   "ts": 1798435880.0,
-   "sentiment": "neutral"
+   "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
+   "summary": "US chip export fight with China",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+   "ts": 1798406773.0,
+   "sentiment": "bearish",
+   "tag": "bearish"
   },
   {
-   "text": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: https://www.newsmax.com/finance/streettalk/white-house-donald-trump-economy/2026/11/30/id/1277931/",
-   "link": "https://www.trumpstruth.org/statuses/44095",
-   "ts": 1798435849.0,
-   "sentiment": "neutral"
+   "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowe",
+   "summary": "Trump attacked the Fed",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117860385300539003",
+   "ts": 1798406758.0,
+   "sentiment": "neutral",
+   "tag": "important"
   },
   {
-   "text": "Trump Hits 17 Major Accomplishments in 2026: https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/",
-   "link": "https://www.trumpstruth.org/statuses/44096",
-   "ts": 1798435823.0,
-   "sentiment": "neutral"
+   "text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
+   "summary": "Iran military news in focus",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
+   "ts": 1798395661.0,
+   "sentiment": "neutral",
+   "tag": "important"
   }
  ],
  "big_move": {
-  "time": "Sun 6:34 PM",
-  "points": -90.8,
+  "time": "Mon 9:39 AM",
+  "points": -85.0,
   "possible": []
  },
  "ok": {
   "prices": true,
   "score": true,
   "headlines": true,
+  "feeds": {
+   "Forex Factory": false,
+   "CNBC": true,
+   "CNBC Economy": true,
+   "CNBC Politics": true,
+   "MarketWatch": true,
+   "NPR": true,
+   "BBC": true,
+   "New York Times": true,
+   "Federal Reserve": true,
+   "Google News": true
+  },
   "trump": true
  },
- "last_bar_et": "2026-12-28 19:26"
+ "last_bar_et": "2026-12-28 22:20"
 }
