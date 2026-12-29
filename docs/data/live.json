@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:10",
+ "updated_et": "2026-12-29 10:17",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +65 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +61 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.0,
+   "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28156.75
+   "close": 28153.25
   }
  ],
  "headlines": [
@@ -98,14 +98,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Treasury Secretary: 4 million newly claimed Trump Accounts will receive SpaceX stock Wednesday",
-   "summary": "Treasury Secretary: 4 million newly claimed Trump Accounts will receive SpaceX stock Wednesday",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbnhBUndsQ1YtZVlndEJoVzJXeHZ0VnBzVHE4cU4zSW9EMjFNY2lXWk12emRjVnlZQ1JaQVJ3UjhTemxDNnJzNmRQOS1Ed3p6N3FaUmh6Z29va2tIOEJJcjRxZEZyN1ZsNTF6TVRxMktkd0lyS2N0QnIydGhwOU9sV1U1WEctVjJGY1lOelRJTEdMOHVBY293MTlSdF9pNFhOV0RtY2ZiNUN5YUhqZmo0TkUzaXBSX2stZXMta1hSOVJtSmhkM2hZMExRRi0xWTAySmJHSFlkSGtTckRCbHVrVnd4cGhKSUxl?oc=5",
-   "ts": 1798547976.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Dollar pauses after rally as investors take Cuba strike in stride",
    "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
    "source": "Reuters",
@@ -127,6 +119,14 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
    "ts": 1798542000.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798538466.0,
    "sentiment": "neutral"
   }
  ],
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:00",
+ "last_bar_et": "2026-12-29 10:07",
  "summary_v": 2
 }
