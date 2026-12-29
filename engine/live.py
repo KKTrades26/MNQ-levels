@@ -282,7 +282,26 @@ DROP_HEADLINE = [
     "3-etf portfolio", "moneyist", "retirement cost", "student-loan", "drugstore",
     "here's the price", "start buying", "families are moving", "affordable places",
     "truth social fantasy", "motley fool", "trillion dollar valuation",
+    "investment case", "here's why", "here is why", "should you buy", "should you sell",
+    "is it time to buy", "playbook",
 ]
+# Retail opinion / promo publishers. Forex Factory-style hard US news only.
+OPINION_SOURCES = (
+    "motley fool", "fool.com", "seeking alpha", "zacks", "investorplace",
+    "investor place", "benzinga", "thestreet", "the street", "marketbeat",
+    "tipranks", "gurufocus", "insider monkey", "insidermonkey", "24/7 wall",
+    "247wallst", "kiplinger", "nerdwallet", "investopedia",
+)
+OPINION_LINKS = (
+    "fool.com", "motleyfool", "seekingalpha.com", "zacks.com", "investorplace.com",
+    "benzinga.com", "thestreet.com", "cnbc.com/investingclub", "marketbeat.com",
+    "tipranks.com",
+)
+LISTICLE = re.compile(
+    r"\bin (?:\d+|two|three|four|five|six|seven|eight|nine|ten) charts\b"
+    r"|\b(?:top )?\d+ (?:stocks|ways|reasons|things|charts)\b",
+    re.I,
+)
 US_HOOKS = [
     "fed", "federal reserve", "powell", "fomc", "treasury", "nasdaq", "s&p", "dow",
     "wall street", "stocks", "futures", "tariff", "china", "cuba", "iran", "trump",
@@ -323,9 +342,54 @@ def split_google_source(title, default):
     return text, default
 
 
-def us_market_story(title):
-    low = " " + (title or "").lower() + " "
+def _plain_punct(text):
+    return (text or "").replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+
+
+def opinion_source(source="", link="", title=""):
+    blob = f"{source or ''} {link or ''} {title or ''}".lower()
+    return any(s in blob for s in OPINION_SOURCES) or any(s in blob for s in OPINION_LINKS)
+
+
+def clickbait_headline(title):
+    """Question bait, Here's why / should you buy, and chart/listicle roundups."""
+    t = _plain_punct(title).strip()
+    low = t.lower()
+    if t.endswith("?"):
+        return True
+    if any(p in low for p in (
+        "here's why", "here is why", "here's how", "here is how",
+        "should you buy", "should you sell", "should you own",
+        "is it time to buy", "is it time to sell", "investment case", "playbook",
+    )):
+        return True
+    return LISTICLE.search(low) is not None
+
+
+def hard_reported_news(title):
+    """Keep wire-style event reports even when the headline is phrased as a question."""
+    low = _plain_punct(title).lower()
+    if "cuba" in low and any(w in low for w in ("struck", "strike", "strikes", "attack", "attacks", "attacked")):
+        return True
+    if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks", "wall street")) and any(
+        w in low for w in ("fell", "fall", "falls", "lower", "drop", "drops", "sink", "sank")
+    ):
+        return True
+    if "china" in low and any(w in low for w in ("chip", "chips", "export control", "export controls", "export ban")):
+        return True
+    if ("federal reserve" in low or re.search(r"\bfed\b", low)) and "?" not in low and "playbook" not in low:
+        if "here's" not in low and "here is" not in low:
+            return True
+    return False
+
+
+def us_market_story(title, source="", link=""):
+    if opinion_source(source, link, title):
+        return False
+    low = " " + _plain_punct(title).lower() + " "
     if any(p in low for p in DROP_HEADLINE):
+        return False
+    if clickbait_headline(title) and not hard_reported_news(title):
         return False
     if any(p in low for p in FOREIGN_ONLY) and not any(hook_hit(title, h) for h in ("fed", "u.s.", "trump", "nasdaq", "cuba", "china")):
         return False
@@ -402,17 +466,18 @@ def fetch_ff_news(now_ts):
         items = []
         for m in re.finditer(r"<a[^>]+href=\"([^\"]+)\"[^>]*>([^<]{20,180})</a>", html, re.I):
             title = clean(m.group(2))
-            if not us_market_story(title):
+            link = m.group(1) if m.group(1).startswith("http") else "https://www.forexfactory.com" + m.group(1)
+            if not us_market_story(title, "Forex Factory", link):
                 continue
             items.append({
                 "title": title,
                 "summary": make_summary(title),
                 "source": "Forex Factory",
-                "link": m.group(1) if m.group(1).startswith("http") else "https://www.forexfactory.com" + m.group(1),
+                "link": link,
                 "ts": now_ts,
                 "sentiment": sentiment(title),
             })
-        return items[:15] or None
+        return dedupe_items(items, "title", 15) or None
     except Exception as ex:
         print("Forex Factory news failed:", ex)
         return None
@@ -434,6 +499,29 @@ def similar_headline(a, b):
     return len(ta & tb) / len(ta | tb) >= 0.7
 
 
+def near_duplicate_item(item, prev, text_key="title"):
+    """True when title/text or summary is near-identical to an already kept item."""
+    text = item.get(text_key) or item.get("title") or item.get("text") or ""
+    summary = item.get("summary") or text
+    prev_text = prev.get(text_key) or prev.get("title") or prev.get("text") or ""
+    prev_summary = prev.get("summary") or prev_text
+    return (
+        similar_headline(text, prev_text)
+        or similar_headline(summary, prev_summary)
+        or similar_headline(summary, prev_text)
+        or similar_headline(text, prev_summary)
+    )
+
+
+def dedupe_items(items, text_key="title", limit=12):
+    out = []
+    for it in sorted(items, key=lambda x: -float(x.get("ts") or 0)):
+        if any(near_duplicate_item(it, prev, text_key) for prev in out):
+            continue
+        out.append(it)
+    return out[:limit]
+
+
 def fetch_headlines(now_ts):
     ff_items = fetch_ff_news(now_ts)
     if ff_items:
@@ -444,7 +532,8 @@ def fetch_headlines(now_ts):
             root = ET.fromstring(get(url))
             for it in root.iter("item"):
                 title, source = split_google_source(clean(it.findtext("title")), src)
-                if not us_market_story(title):
+                link = it.findtext("link") or ""
+                if not us_market_story(title, source, link):
                     continue
                 try:
                     ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
@@ -456,7 +545,7 @@ def fetch_headlines(now_ts):
                     "title": title,
                     "summary": make_summary(title),
                     "source": source,
-                    "link": it.findtext("link") or "",
+                    "link": link,
                     "ts": ts,
                     "sentiment": sentiment(title),
                 })
@@ -466,13 +555,7 @@ def fetch_headlines(now_ts):
             feed_ok[src] = False
             print("headline feed failed:", src, ex)
             continue
-    out = []
-    for it in sorted(items, key=lambda x: -x["ts"]):
-        key = it.get("summary") or it["title"]
-        if any(similar_headline(key, prev.get("summary") or prev["title"]) or similar_headline(it["title"], prev["title"]) for prev in out):
-            continue
-        out.append(it)
-    return ok, out[:12], feed_ok
+    return ok, dedupe_items(items, "title", 12), feed_ok
 
 
 def fetch_trump(now_ts):
@@ -505,7 +588,7 @@ def fetch_trump(now_ts):
                 "sentiment": sentiment(text),
                 "tag": tag,
             })
-        return True, sorted(out, key=lambda x: -x["ts"])[:5]
+        return True, dedupe_items(out, "text", 5)
     except Exception:
         return False, []
 
@@ -553,7 +636,11 @@ def run(levels_data):
     if ok:
         out["headlines"] = heads
     else:
-        out["headlines"] = prev.get("headlines") or []
+        kept = []
+        for h in prev.get("headlines") or []:
+            if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
+                kept.append(h)
+        out["headlines"] = dedupe_items(kept, "title", 12)
         print("all headline feeds failed; keeping previous headlines")
     ok, tr = fetch_trump(now.timestamp())
     out["ok"]["trump"] = ok
@@ -569,7 +656,7 @@ def run(levels_data):
                 post["source"] = "Truth Social"
                 post["summary"] = post.get("summary") or make_summary(post.get("text", ""))
                 kept.append(post)
-        out["trump"] = kept
+        out["trump"] = dedupe_items(kept, "text", 5)
         print("Trump feed failed; keeping previous market-moving posts")
     if df is not None:
         out["big_move"] = big_move(df, out["headlines"])
