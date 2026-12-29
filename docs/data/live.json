@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-28 23:50",
+ "updated_et": "2026-12-28 23:56",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 132 pts (28,128 to 28,260), net -4 pts. Reached Call Wall.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +15 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28259.75,
    "low": 28128.0,
-   "close": 28206.0
+   "close": 28225.5
   }
  ],
  "headlines": [
@@ -38,12 +38,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+   "title": "Trump says the Fed is America\u2019s biggest enemy. Why he can\u2019t stop rate hikes.",
    "summary": "Trump attacked the Fed",
-   "source": "ABC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-   "ts": 1798501229.0,
-   "sentiment": "neutral"
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
+   "ts": 1798493734.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
@@ -78,14 +78,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
-   "summary": "US stocks rose",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ?oc=5",
-   "ts": 1798477691.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
    "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
    "source": "MarketWatch",
@@ -94,19 +86,27 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
-   "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15\u2026",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
-   "ts": 1798475100.0,
+   "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "summary": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+   "ts": 1798452112.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "summary": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5",
-   "ts": 1798470360.0,
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798446563.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "summary": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798429078.0,
    "sentiment": "neutral"
   }
  ],
@@ -176,9 +176,9 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
- "last_bar_et": "2026-12-28 23:40"
+ "last_bar_et": "2026-12-28 23:46"
 }
