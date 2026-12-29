@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 09:20",
+ "updated_et": "2026-12-29 09:22",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28144.75,
+ "mnq_price": 28146.5,
  "mnq_source": "quote last",
  "total_pts": -3.7,
  "up": 4,
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Tue 9:06 AM ET",
+     "ts": 1798553170.0
+    },
+    {
      "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
      "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
      "source": "24/7 Wall St.",
      "tag": "bullish",
      "published": "Tue 8:59 AM ET",
      "ts": 1798552767.0
-    },
-    {
-     "title": "Sheryl Sandberg nearly took Facebook's first offer \u2014 until her husband stepped in. Why asking for more can pay off big",
-     "url": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html",
-     "source": "Moneywise",
-     "tag": "neutral",
-     "published": "Tue 8:00 AM ET",
-     "ts": 1798549200.0
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:20",
+ "updated_et": "2026-12-29 09:22",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -64 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -61 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28143.75
+   "close": 28147.25
   }
  ],
  "headlines": [
@@ -122,6 +122,16 @@
  ],
  "trump": [
   {
+   "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete ",
+   "full_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let\u2019s END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR\u2019S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J. TRUMP",
+   "summary": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
+   "ts": 1798554091.0,
+   "sentiment": "bullish",
+   "tag": "bullish"
+  },
+  {
    "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
    "full_text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami \u2014 as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
    "summary": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community.",
@@ -160,16 +170,6 @@
    "ts": 1798406758.0,
    "sentiment": "neutral",
    "tag": "important"
-  },
-  {
-   "text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
-   "full_text": "Iran says that their Nuclear Activity is \u201cstronger than before.\u201d What is that all about? President DJT",
-   "summary": "Iran says that their Nuclear Activity is \"stronger than before.\"",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
-   "ts": 1798395661.0,
-   "sentiment": "neutral",
-   "tag": "important"
   }
  ],
  "big_move": {
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:10",
+ "last_bar_et": "2026-12-29 09:12",
  "summary_v": 2
 }
