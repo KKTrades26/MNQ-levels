@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 16:07",
+ "updated_et": "2026-12-29 16:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28003.5,
+ "mnq_price": 28007.5,
  "mnq_source": "quote last",
  "total_pts": -69.1,
  "up": 1,
@@ -58,12 +58,12 @@
      "ts": 1798571464.0
     },
     {
-     "title": "Europe's Quantum Rule Puts D-Wave Machine Sales At Risk",
-     "url": "https://www.trefis.com/stock/qbts/articles/639735/europe-s-quantum-rule-puts-d-wave-machine-sales-at-risk/2026-12-29",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Tue 3:15 PM ET",
-     "ts": 1798575305.0
+     "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
+     "source": "Reuters",
+     "tag": "bearish",
+     "published": "Tue 4:00 PM ET",
+     "ts": 1798578044.0
     }
    ]
   },
@@ -73,7 +73,7 @@
    "weight": 5.14,
    "price": 140.11,
    "chg": -1.27,
-   "pts": -18.2,
+   "pts": -18.3,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -218,7 +218,7 @@
    "weight": 3.48,
    "price": 476.95,
    "chg": -1.24,
-   "pts": -12.0,
+   "pts": -12.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
