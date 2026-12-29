@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 12:48",
+ "updated_et": "2026-12-29 13:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,12 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -57 pts. Reached G-Flip.",
+   "text": "Sellers pushed price down and kept it there. Range 65 pts (28,064 to 28,129), net -40 pts. Reached G-Flip.",
    "live": true,
    "open": 28128.5,
    "high": 28128.75,
    "low": 28064.0,
-   "close": 28071.5
+   "close": 28088.5
   }
  ],
  "headlines": [
@@ -48,7 +48,7 @@
    "summary": "Stocks falter for a second day as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798566300.0,
+   "ts": 1798566420.0,
    "sentiment": "bearish"
   },
   {
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 12:38",
+ "last_bar_et": "2026-12-29 12:50",
  "summary_v": 2
 }
