@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0e14">
 <title>MNQ calendar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <style>
 .stack{display:flex;flex-direction:column;gap:24px}
 .bl{color:#00c853}.br{color:#b266ff}.nu{color:#8b93a7}
@@ -41,7 +41,8 @@ function fmtLast(r){
 function render(d){
   var now=Date.now(),ev=d.events,next=null;
   var cut=now-36*3600000;ev=ev.filter(function(e){return new Date(e.iso).getTime()>cut});ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
-  $('chips').innerHTML='<span class="chip">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>';
+  var newsMeta=(window.MNQLivePrice&&MNQLivePrice.newsStatus)?MNQLivePrice.newsStatus(d.updated_et,Date.now(),30):{stale:false,text:'Updated '+d.updated_et+' ET'};
+  $('chips').innerHTML='<span class="chip'+(newsMeta.stale?' warn':'')+'">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>'+(newsMeta.stale?'<span class="chip warn">Calendar looks stale</span>':'');
   var h='';
   if(d.holidays&&d.holidays.length){
     h+='<div class="card"><div class="sm">US MARKET HOURS</div>'+d.holidays.map(function(x){return '<div style="padding:8px 0;border-bottom:1px solid #1e2533"><b>'+esc(x.name)+'</b> &middot; '+esc(x.day)+' &middot; '+esc(x.time)+' ET<div class="sm">'+esc(x.note)+'</div></div>'}).join('')+'</div>'}

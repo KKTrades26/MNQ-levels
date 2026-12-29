@@ -38,10 +38,12 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 | `probe/` | Saved probe output from the Probe sources workflow. |
 | `requirements.txt` | `yfinance` and `pandas`. |
 
-`README.md` is a short project blurb. The live job (`.github/workflows/live.yml`) runs every 5 minutes.
+`README.md` is a short project blurb. The live job (`.github/workflows/live.yml`) runs every 5 minutes, 24/7.
 
 ## Current known issues / next up
 
+- Cloudflare Worker `mnq-live-cron` (`worker/live-cron.js`) still needs Keyaan to deploy it and add a `GITHUB_TOKEN` secret. Until then, live updates rely on GitHub's `*/5 * * * *` cron, which can lag. Setup steps are in `worker/README.md`.
+- Open PRs #13 and #14 also edit `HANDOFF.md`. If those land with this change, keep every note.
 - **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
 - `grok/x-notes.md` has no entries yet.
@@ -59,6 +61,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-29 — Grok Bot (calendar merge, reliable news, Trump filter)
+- Changed: Calendar now merges High-impact USD Forex Factory events into TradingView, so FOMC Meeting Minutes on Wed Dec 30, 2026 at 2:00 PM ET can show on the calendar and red-news timer. If one feed fails, the other feed's events are kept. Live job cron is `*/5 * * * *` (24/7). Added a free Cloudflare Worker cron in `worker/live-cron.js` that triggers `workflow_dispatch` when `live.json` is older than 8 minutes. Site shows news last updated and a stale warning. Headline feeds/filters now keep major geopolitical stories and drop dupes. Trump posts keep only bullish, bearish, or important market posts. Health check fails the live workflow if FF high-impact events are missing or news is stale. Did not edit `docs/data/`.
+- Files: `engine/econ.py`, `engine/live.py`, `engine/health.py`, `.github/workflows/live.yml`, `.github/workflows/test.yml`, `worker/live-cron.js`, `worker/wrangler-live-cron.jsonc`, `worker/README.md`, `docs/livebar.js`, `docs/bias.html`, `docs/calendar.html`, `docs/style.css`, `docs/sw.js`, `docs/index.html`, `docs/companies.html`, `docs/research.html`, `docs/surfaces.html`, `tests/test_calendar_news.py`, `tests/test_news_status.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Keyaan must deploy `mnq-live-cron` and add `GITHUB_TOKEN`. Do not merge until Claude reviews. Open PRs #13 and #14 also edit `HANDOFF.md`; keep every note if they land together.
 
 ### 2026-12-26 — Grok Bot (Gamma map mobile layout after PR #11)
 - Changed: Keyaan's iPhone screenshot matched new Gamma map HTML laid out by the previous 9-column stylesheet. GitHub Pages caches `style.css` for 10 minutes and the pages linked it with no `?v=`, so a phone could mix fresh HTML with stale CSS. The service worker is network-first, not cache-first, but `fetch()` still honored that HTTP cache. The map does not use `display: contents`. PR #11 had also moved the column template off the element and into `repeat(var(--heat-cols))`, so stale CSS wrapped every row. The Gamma map now sets `grid-template-columns` inline with an integer `repeat()`, CSS uses explicit `.cols-N` templates, `style.css?v=9` is linked on every page, and the service worker cache is `mnq-v9` with HTTP-cache bypass. Put Wall / Call Wall / G-Flip and NOW stay on separate lines.

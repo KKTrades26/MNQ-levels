@@ -1,10 +1,12 @@
 """
 Builds docs/data/calendar.json (Economic calendar page) and keeps docs/data/reactions.json
 (how many MNQ points price moved in the 5 minutes after each report, saved every time).
-Source: TradingView's public calendar feed (has Actual numbers); Forex Factory feed as backup (no Actual).
+Source: TradingView's public calendar feed (has Actual numbers), merged with High-impact
+USD Forex Factory events so red-folder releases TradingView misses still show up.
+If one feed fails, the other feed's events are kept. If both fail, the previous calendar stays.
 Only US reports that can move MNQ. No overnight Asia/Europe events.
 """
-import json, os, urllib.request
+import json, os, re, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -212,14 +214,128 @@ def fetch_tv(now):
     return out
 
 
-def fetch_ff(now):
-    out = []
-    for e in get("https://nfs.faireconomy.media/ff_calendar_thisweek.json"):
-        if e.get("country") != "USD" or e.get("impact") not in ("High", "Medium"):
+FF_FEEDS = (
+    "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+    "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
+)
+TITLE_STOP = {
+    "the", "a", "an", "of", "and", "to", "for", "in", "on", "us", "u", "s",
+    "mom", "yoy", "qoq", "mm", "m", "index", "rate",
+}
+
+
+def _ff_row(e):
+    return {
+        "dt": datetime.fromisoformat(e["date"]).astimezone(ET),
+        "title": e["title"],
+        "impact": e["impact"],
+        "actual": None,
+        "forecast": e.get("forecast") or None,
+        "previous": e.get("previous") or None,
+        "unit": "",
+        "scale": "",
+    }
+
+
+def fetch_ff(now, impacts=("High", "Medium"), urls=None):
+    """USD Forex Factory events. thisweek is required; nextweek is used when the feed exists."""
+    urls = urls or FF_FEEDS
+    out, errors, fetched = [], [], 0
+    for i, url in enumerate(urls):
+        try:
+            rows = get(url)
+        except Exception as ex:
+            errors.append(f"{url}: {ex}")
+            if i == 0:
+                raise
             continue
-        out.append({"dt": datetime.fromisoformat(e["date"]).astimezone(ET), "title": e["title"], "impact": e["impact"],
-                    "actual": None, "forecast": e.get("forecast") or None, "previous": e.get("previous") or None, "unit": "", "scale": ""})
+        fetched += 1
+        for e in rows:
+            if e.get("country") != "USD" or e.get("impact") not in impacts:
+                continue
+            out.append(_ff_row(e))
+    if not fetched:
+        raise RuntimeError("; ".join(errors) or "Forex Factory feeds unavailable")
     return out
+
+
+def fetch_ff_high(now):
+    return fetch_ff(now, impacts=("High",))
+
+
+def norm_title(title):
+    t = (title or "").lower().replace("non-farm", "nonfarm").replace("non farm", "nonfarm")
+    t = t.replace("m/m", " ").replace("y/y", " ").replace("q/q", " ")
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def title_tokens(title):
+    return {w for w in norm_title(title).split() if w not in TITLE_STOP and len(w) > 1}
+
+
+def similar_title(a, b):
+    na, nb = norm_title(a), norm_title(b)
+    if not na or not nb:
+        return False
+    if na == nb or na in nb or nb in na:
+        return True
+    ta, tb = title_tokens(a), title_tokens(b)
+    if not ta or not tb:
+        return False
+    if len(ta & tb) / len(ta | tb) >= 0.5:
+        return True
+    if "claims" in ta and "claims" in tb:
+        return True
+    if "fomc" in ta and "fomc" in tb:
+        return True
+    if "minutes" in ta and "minutes" in tb and ("fomc" in ta or "fomc" in tb):
+        return True
+    pay_a = bool(ta & {"payroll", "payrolls", "nonfarm", "nfp"})
+    pay_b = bool(tb & {"payroll", "payrolls", "nonfarm", "nfp"})
+    return pay_a and pay_b
+
+
+def same_slot(a, b, minutes=5):
+    return abs((a - b).total_seconds()) <= minutes * 60
+
+
+def merge_events(primary, extra):
+    """Keep primary (TradingView) rows; add extra events that are not the same time + similar title.
+    If a match exists and the extra row is High impact, upgrade the kept row to High."""
+    out = [dict(e) for e in primary]
+    for e in extra:
+        match = next((p for p in out if same_slot(e["dt"], p["dt"]) and similar_title(e["title"], p["title"])), None)
+        if match:
+            if e.get("impact") == "High":
+                match["impact"] = "High"
+            if not match.get("forecast") and e.get("forecast"):
+                match["forecast"] = e.get("forecast")
+            if not match.get("previous") and e.get("previous"):
+                match["previous"] = e.get("previous")
+            continue
+        out.append(dict(e))
+    return out
+
+
+def in_session_window(dt):
+    return 7 <= dt.hour < 19
+
+
+def calendar_covers(events, needed):
+    """Return High-impact events from `needed` that are missing from calendar rows."""
+    missing = []
+    for e in needed:
+        dt = e["dt"] if isinstance(e.get("dt"), datetime) else datetime.fromisoformat(e["iso"])
+        title = e.get("title", "")
+        found = False
+        for row in events:
+            row_dt = row["dt"] if isinstance(row.get("dt"), datetime) else datetime.fromisoformat(row["iso"])
+            if same_slot(dt, row_dt) and similar_title(title, row.get("title", "")):
+                found = True
+                break
+        if not found:
+            missing.append(e)
+    return missing
 
 
 def num(x):
@@ -266,20 +382,60 @@ def reactions(events, now):
     return hist
 
 
+def _keep_previous_calendar(now, reason):
+    path = os.path.join(D, "calendar.json")
+    print("calendar feeds failed:", reason)
+    if os.path.exists(path):
+        print("keeping previous calendar.json")
+        try:
+            return json.load(open(path)).get("events", [])
+        except Exception:
+            pass
+    json.dump({"updated_et": now.strftime("%Y-%m-%d %H:%M"), "source": "unavailable", "events": [],
+               "holidays": holiday_notices(now)},
+              open(path, "w"), indent=1)
+    return []
+
+
 def run():
     now = datetime.now(ET)
-    src = "TradingView calendar feed"
+    tv, ff_high, ff_all = None, None, None
+    tv_err = ff_err = None
     try:
-        ev = fetch_tv(now)
+        tv = fetch_tv(now)
     except Exception as ex:
+        tv_err = ex
         print("TV failed:", ex)
+    try:
+        ff_high = fetch_ff_high(now)
+    except Exception as ex:
+        ff_err = ex
+        print("FF high failed:", ex)
+    if tv is None and ff_high is None:
+        try:
+            ff_all = fetch_ff(now)
+        except Exception as ex:
+            return _keep_previous_calendar(now, f"TV: {tv_err}; FF: {ff_err or ex}")
+    if tv is not None and ff_high is not None:
+        ev = merge_events(tv, ff_high)
+        src = "TradingView + Forex Factory"
+    elif tv is not None:
+        ev = tv
+        src = "TradingView calendar feed"
+    elif ff_high is not None:
+        try:
+            ev = fetch_ff(now)
+        except Exception:
+            ev = ff_high
         src = "Forex Factory feed (no actual numbers)"
-        ev = fetch_ff(now)
+    else:
+        ev = ff_all
+        src = "Forex Factory feed (no actual numbers)"
     ev.sort(key=lambda e: e["dt"])
     hist = reactions(ev, now)
     rows = []
     for e in ev:
-        if e["dt"].hour < 7 or e["dt"].hour >= 19:   # only reports that matter for the US session
+        if not in_session_window(e["dt"]):   # only reports that matter for the US session
             continue
         h = hist.get(e["title"], [])[-4:]
         rows.append({"iso": e["dt"].isoformat(), "day": e["dt"].strftime("%a %b %-d"), "time": e["dt"].strftime("%-I:%M %p"),

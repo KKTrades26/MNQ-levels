@@ -17,14 +17,20 @@ LIVE = os.path.join(DATA, "live.json")
 FEEDS = [
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
     ("CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
+    ("CNBC World", "https://www.cnbc.com/id/100727362/device/rss/rss.html"),
+    ("CNBC Politics", "https://www.cnbc.com/id/10000113/device/rss/rss.html"),
     ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
+    ("MarketWatch Bulletins", "https://feeds.content.dowjones.io/public/rss/mw_bulletins"),
 ]
 TRUMP_FEED = "https://trumpstruth.org/feed"
 KEYWORDS = ["fed", "federal reserve", "powell", "rate cut", "rate hike", "inflation", "cpi", "jobs report",
             "payroll", "tariff", "trump", "nasdaq", "s&p", "nvidia", "apple", "microsoft", "tesla", "amazon",
             "meta", "alphabet", "google", "treasury", "yield", "yields", "stocks", "wall street",
             "ai chip", "ai chips", "chip", "chips", "earnings",
-            "oil", "dollar", "recession", "shutdown", "china"]
+            "oil", "dollar", "recession", "shutdown", "china",
+            "war", "strike", "strikes", "attack", "attacks", "military", "missile", "missiles",
+            "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "sanction", "sanctions",
+            "opec", "crude", "fomc", "export control", "export controls", "geopolitical"]
 
 BLOCKS = [  # name, start hour offset from 18:00 ET, end offset (hours)
     ("6:00 PM \u00b7 Asia open", 0, 9),
@@ -89,17 +95,96 @@ def sentiment(text):
     return "bullish" if b > r else "bearish" if r > b else "neutral"
 
 
+def strip_trump_media(text):
+    """Keep the post body when the unofficial feed appends View image / View video."""
+    t = re.sub(r"\s*(view image|view video)\s*", " ", text or "", flags=re.I)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def junk_trump_post(text):
     """Drop image-only / raw RT leftovers anywhere in the copied Truth Social text."""
-    t = (text or "").strip()
+    t = strip_trump_media(text)
     low = t.lower()
     if len(t) < 20:
         return True
-    if "view image" in low:
+    if low in ("view video", "image post", "video post"):
+        return True
+    if low.startswith("image post from ") or low.startswith("video post from "):
         return True
     if "rt: https://truthsocial.com/" in low or "rt:https://truthsocial.com/" in low:
         return True
     return False
+
+
+TRUMP_IMPORTANT = [
+    "tariff", "tariffs", "trade", "china", "chinese", "export control", "export controls",
+    "fed", "federal reserve", "powell", "interest rate", "interest rates", "rate cut", "rate hike",
+    "rate cuts", "rate hikes", "fomc",
+    "war", "attack", "attacks", "strike", "strikes", "military", "missile", "missiles",
+    "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "invasion",
+    "sanction", "sanctions", "shutdown", "executive order", "executive orders",
+    "nasdaq", "nvidia", "apple", "microsoft", "tesla", "amazon", "meta", "google", "alphabet",
+    "oil", "opec", "chip", "chips", "semiconductor",
+]
+TRUMP_NOISE = [
+    "accomplishments", "legal victory", "defamation", "new york times", "nyt",
+    "kennedy center", "watch it", "great show", "fake news media",
+]
+
+
+def _trump_blob(text):
+    return " " + re.sub(r"[^a-z0-9&+\- ]", " ", (text or "").lower()) + " "
+
+
+def trump_noise(text):
+    """Self-promo, media/legal fights, and empty press-conference announcements."""
+    t = strip_trump_media(text)
+    low = t.lower()
+    blob = _trump_blob(t)
+    if "press conference" in low and len(t) < 140:
+        return True
+    if any(k in low for k in TRUMP_NOISE):
+        # Keep a noisy headline only when it also has a real market hook.
+        if not trump_important(t):
+            return True
+    if "newsmax.com" in low and not trump_important(t) and sentiment(t) == "neutral":
+        return True
+    if "roaring" in blob and "soaring" in blob and not trump_important(t):
+        return True
+    return False
+
+
+def trump_important(text):
+    blob = _trump_blob(strip_trump_media(text))
+    for raw in TRUMP_IMPORTANT:
+        k = raw.strip().lower()
+        if " " in k:
+            if k in blob:
+                return True
+        elif re.search(r"\b" + re.escape(k) + r"\b", blob):
+            return True
+    # Bare "rates" / "rate" is too broad unless it is about Fed policy or interest cost.
+    if re.search(r"\b(rates?|interest expense)\b", blob) and re.search(r"\b(fed|powell|interest|hike|cut|cuts)\b", blob):
+        return True
+    return False
+
+
+def trump_marketish(text):
+    t = strip_trump_media(text)
+    return trump_important(t) or keyword_hit(t)
+
+
+def trump_tag(text):
+    """bullish / bearish / important, or None if the post should be hidden."""
+    t = strip_trump_media(text)
+    if junk_trump_post(t) or trump_noise(t):
+        return None
+    sent = sentiment(t)
+    if sent in ("bullish", "bearish") and trump_marketish(t):
+        return sent
+    if trump_important(t):
+        return "important"
+    return None
 
 
 def get(url, timeout=20):
@@ -179,8 +264,24 @@ def clean(s):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
+def headline_key(title):
+    return re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()[:80]
+
+
+def similar_headline(a, b):
+    ka, kb = headline_key(a), headline_key(b)
+    if not ka or not kb:
+        return False
+    if ka == kb or ka in kb or kb in ka:
+        return True
+    ta, tb = set(ka.split()), set(kb.split())
+    if not ta or not tb:
+        return False
+    return len(ta & tb) / len(ta | tb) >= 0.7
+
+
 def fetch_headlines(now_ts):
-    items, ok = [], False
+    items, ok, feed_ok = [], False, {}
     for src, url in FEEDS:
         try:
             root = ET.fromstring(get(url))
@@ -196,15 +297,17 @@ def fetch_headlines(now_ts):
                     continue
                 items.append({"title": title, "source": src, "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(title)})
             ok = True
-        except Exception:
+            feed_ok[src] = True
+        except Exception as ex:
+            feed_ok[src] = False
+            print("headline feed failed:", src, ex)
             continue
-    seen, out = set(), []
+    out = []
     for it in sorted(items, key=lambda x: -x["ts"]):
-        k = it["title"].lower()[:60]
-        if k not in seen:
-            seen.add(k)
-            out.append(it)
-    return ok, out[:10]
+        if any(similar_headline(it["title"], prev["title"]) for prev in out):
+            continue
+        out.append(it)
+    return ok, out[:15], feed_ok
 
 
 def fetch_trump(now_ts):
@@ -212,17 +315,28 @@ def fetch_trump(now_ts):
         root = ET.fromstring(get(TRUMP_FEED))
         out = []
         for it in root.iter("item"):
-            text = clean(it.findtext("description")) or clean(it.findtext("title"))
+            text = strip_trump_media(clean(it.findtext("description")) or clean(it.findtext("title")))
             try:
                 ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
             except Exception:
                 continue
-            if junk_trump_post(text) or now_ts - ts > 48 * 3600:
+            if now_ts - ts > 48 * 3600:
                 continue
-            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(text)})
+            tag = trump_tag(text)
+            if not tag:
+                continue
+            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts,
+                        "sentiment": sentiment(text), "tag": tag})
         return True, sorted(out, key=lambda x: -x["ts"])[:5]
     except Exception:
         return False, []
+
+
+def previous_live():
+    try:
+        return json.load(open(LIVE))
+    except Exception:
+        return {}
 
 
 # ---------------------------------------------------------------- main
@@ -255,12 +369,30 @@ def run(levels_data):
         out["last_bar_et"] = df.index[-1].strftime("%Y-%m-%d %H:%M")
     except Exception as e:
         out["ok"]["prices"] = False
-    ok, heads = fetch_headlines(now.timestamp())
-    out["ok"]["headlines"], out["headlines"] = ok, heads
+    prev = previous_live()
+    ok, heads, feed_ok = fetch_headlines(now.timestamp())
+    out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
+    if ok:
+        out["headlines"] = heads
+    else:
+        out["headlines"] = prev.get("headlines") or []
+        print("all headline feeds failed; keeping previous headlines")
     ok, tr = fetch_trump(now.timestamp())
-    out["ok"]["trump"], out["trump"] = ok, tr
+    out["ok"]["trump"] = ok
+    if ok:
+        out["trump"] = tr
+    else:
+        kept = []
+        for post in prev.get("trump") or []:
+            tag = post.get("tag") or trump_tag(post.get("text", ""))
+            if tag:
+                post = dict(post)
+                post["tag"] = tag
+                kept.append(post)
+        out["trump"] = kept
+        print("Trump feed failed; keeping previous market-moving posts")
     if df is not None:
-        out["big_move"] = big_move(df, heads)
+        out["big_move"] = big_move(df, out["headlines"])
     os.makedirs(DATA, exist_ok=True)
     with open(LIVE, "w") as f:
         json.dump(out, f, indent=1)

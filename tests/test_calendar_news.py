@@ -1,0 +1,155 @@
+"""Calendar merge, news health, headline filters, and Trump post filters."""
+import os
+import sys
+import unittest
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "engine"))
+
+import econ  # noqa: E402
+import health  # noqa: E402
+import live  # noqa: E402
+
+ET = ZoneInfo("America/New_York")
+
+
+def et(y, m, d, hh, mm=0):
+    return datetime(y, m, d, hh, mm, tzinfo=ET)
+
+
+class TestCalendarMerge(unittest.TestCase):
+    def test_fomc_minutes_from_ff_fill_tradingview_gap(self):
+        tv = [{
+            "dt": et(2026, 12, 30, 10, 30),
+            "title": "Crude Oil Inventories",
+            "impact": "Medium",
+            "actual": None, "forecast": None, "previous": "0.8M", "unit": "", "scale": "",
+        }]
+        ff = [{
+            "dt": et(2026, 12, 30, 14, 0),
+            "title": "FOMC Meeting Minutes",
+            "impact": "High",
+            "actual": None, "forecast": None, "previous": None, "unit": "", "scale": "",
+        }]
+        merged = econ.merge_events(tv, ff)
+        titles = [e["title"] for e in merged]
+        self.assertIn("FOMC Meeting Minutes", titles)
+        fomc = next(e for e in merged if "FOMC" in e["title"])
+        self.assertEqual(fomc["impact"], "High")
+        self.assertEqual(fomc["dt"], et(2026, 12, 30, 14, 0))
+
+    def test_dedupes_same_time_and_similar_title(self):
+        tv = [{
+            "dt": et(2026, 12, 30, 14, 0),
+            "title": "FOMC Minutes",
+            "impact": "High",
+            "actual": None, "forecast": "", "previous": "", "unit": "", "scale": "",
+        }]
+        ff = [{
+            "dt": et(2026, 12, 30, 14, 0),
+            "title": "FOMC Meeting Minutes",
+            "impact": "High",
+            "actual": None, "forecast": None, "previous": None, "unit": "", "scale": "",
+        }]
+        merged = econ.merge_events(tv, ff)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["title"], "FOMC Minutes")
+
+    def test_calendar_covers_detects_missing_high_event(self):
+        rows = [{"iso": "2026-12-30T10:30:00-05:00", "title": "Crude Oil Inventories"}]
+        needed = [{"dt": et(2026, 12, 30, 14, 0), "title": "FOMC Meeting Minutes"}]
+        missing = econ.calendar_covers(rows, needed)
+        self.assertEqual(len(missing), 1)
+        covered = econ.calendar_covers(
+            rows + [{"iso": "2026-12-30T14:00:00-05:00", "title": "FOMC Meeting Minutes"}],
+            needed,
+        )
+        self.assertEqual(covered, [])
+
+
+class TestHealth(unittest.TestCase):
+    def test_health_fails_when_fomc_missing(self):
+        now = et(2026, 12, 29, 10, 0)
+        cal = {
+            "updated_et": "2026-12-29 09:55",
+            "events": [{"iso": "2026-12-30T10:30:00-05:00", "title": "Crude Oil Inventories", "impact": "Low"}],
+        }
+        ff = [{"dt": et(2026, 12, 30, 14, 0), "title": "FOMC Meeting Minutes", "impact": "High"}]
+        problems = health.check_calendar(now, ff_events=ff, calendar=cal)
+        self.assertTrue(any("FOMC Meeting Minutes" in p for p in problems))
+
+    def test_health_fails_when_news_is_stale(self):
+        now = et(2026, 12, 28, 21, 12)
+        live_data = {"updated_et": "2026-12-28 19:36", "ok": {"headlines": True, "feeds": {"CNBC": True}}}
+        problems = health.check_news(now, live=live_data, max_age_min=20)
+        self.assertTrue(any("stale" in p for p in problems))
+
+    def test_health_ok_when_fresh_and_complete(self):
+        now = et(2026, 12, 29, 10, 0)
+        cal = {
+            "updated_et": "2026-12-29 09:55",
+            "events": [{"iso": "2026-12-30T14:00:00-05:00", "title": "FOMC Meeting Minutes", "impact": "High"}],
+        }
+        ff = [{"dt": et(2026, 12, 30, 14, 0), "title": "FOMC Meeting Minutes", "impact": "High"}]
+        self.assertEqual(health.check_calendar(now, ff_events=ff, calendar=cal), [])
+        live_data = {"updated_et": "2026-12-29 09:55", "ok": {"headlines": True, "feeds": {"CNBC": True}}}
+        self.assertEqual(health.check_news(now, live=live_data), [])
+
+
+class TestLiveNewsFilters(unittest.TestCase):
+    def test_cuba_strike_headline_is_kept(self):
+        self.assertTrue(live.keyword_hit("American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA"))
+        self.assertTrue(live.keyword_hit("U.S. strikes on Cuba disrupted flights. What travel insurance may cover"))
+        self.assertTrue(live.keyword_hit("Lawmakers recoil from potential war with Cuba, as Trump intensifies threats"))
+
+    def test_similar_headlines_dedupe(self):
+        self.assertTrue(live.similar_headline(
+            "Trump says Cuba posed a direct threat after U.S. attacks island",
+            "Trump says Cuba posed a direct threat after US attacks island",
+        ))
+
+
+class TestTrumpMarketPosts(unittest.TestCase):
+    CUBA = (
+        "The attack on Cuba was very popular within the United States, especially among the "
+        "Hispanic Community. Emmanuel Macron, soon to be the former President of France, which "
+        "has absolutely nothing to do with Cuba, and never will, was against the strike."
+    )
+    LEGAL = (
+        "Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims "
+        "to Proceed: https://www.newsmax.com/newsfront/trump-nytimes-defamation/2026/11/19/id/1276942/"
+    )
+    ACCOMPLISHMENTS = (
+        "Trump Hits 17 Major Accomplishments in 2026: "
+        "https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/"
+    )
+    PRESSER = "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT"
+
+    def test_cuba_attack_post_passes(self):
+        self.assertEqual(live.trump_tag(self.CUBA), "important")
+        statement = (
+            "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States "
+            "Military and the United States Southern Command have launched a precision strike against Cuba. "
+            "View image"
+        )
+        self.assertEqual(live.trump_tag(statement), "important")
+
+    def test_newsmax_legal_and_accomplishments_are_dropped(self):
+        self.assertIsNone(live.trump_tag(self.LEGAL))
+        self.assertIsNone(live.trump_tag(self.ACCOMPLISHMENTS))
+
+    def test_empty_press_conference_announcement_is_dropped(self):
+        self.assertIsNone(live.trump_tag(self.PRESSER))
+
+    def test_export_controls_post_is_important(self):
+        text = (
+            "I am not going to sign the Export Controls Modernization Act of 2026 because it is "
+            "not necessary, and does serious damage to our relationship with China."
+        )
+        self.assertIn(live.trump_tag(text), ("important", "bearish", "bullish"))
+
+
+if __name__ == "__main__":
+    unittest.main()
