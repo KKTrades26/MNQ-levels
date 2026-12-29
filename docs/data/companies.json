@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-29 11:41",
+ "updated_et": "2026-12-29 11:50",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28129.25,
+ "mnq_price": 28130.5,
  "mnq_source": "quote last",
- "total_pts": -15.0,
+ "total_pts": -6.1,
  "up": 1,
- "down": 7,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.59,
-   "chg": -0.03,
-   "pts": -0.7,
+   "price": 343.72,
+   "chg": 0.0,
+   "pts": 0.1,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 461.77,
-   "chg": -0.65,
-   "pts": -9.4,
+   "price": 461.87,
+   "chg": -0.63,
+   "pts": -9.1,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Why Does Nightview Capital Believe Microsoft\u2019s (MSFT) AI Distribution Advantage Is Difficult to Replicate?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/why-does-nightview-capital-believe-163714413.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Tue 11:37 AM ET",
+     "ts": 1798562234.0
+    },
     {
      "title": "Satya Nadella Admits Wondering if AI \u201cWill Actually Leave People Better Off.\u201d Microsoft Holders Want Proof Its Capex Pays",
      "url": "https://www.tikr.com/blog/satya-nadella-admits-wondering-if-ai-will-actually-leave-people-better-off-microsoft-holders-want-proof-its-capex-pays?ref=yahoofinance&tlnk=yf-261229-6m256v72",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Tue 10:21 AM ET",
      "ts": 1798557678.0
-    },
-    {
-     "title": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030?",
-     "url": "https://247wallst.com/investing/2026/12/29/10000-in-microsoft-stock-vs-10000-in-amazon-which-could-be-worth-more-by-2030/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 10:03 AM ET",
-     "ts": 1798556611.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 140.98,
-   "chg": -0.66,
-   "pts": -9.5,
+   "price": 141.07,
+   "chg": -0.59,
+   "pts": -8.5,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
-     "url": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade",
-     "source": "TheStreet",
+     "title": "Here\u2019s What Solidifies NVIDIA\u2019s (NVDA)\u00a0Position in AI Workloads",
+     "url": "https://finance.yahoo.com/technology/ai/articles/solidifies-nvidia-nvda-position-ai-164255552.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Tue 11:15 AM ET",
-     "ts": 1798560938.0
+     "published": "Tue 11:42 AM ET",
+     "ts": 1798562575.0
     },
     {
-     "title": "The Last Time Nvidia Stock Was the Magnificent Seven\u2019s Worst, It Gained 76% the Next Year",
-     "url": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/",
-     "source": "24/7 Wall St.",
+     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Tue 10:53 AM ET",
-     "ts": 1798559621.0
+     "published": "Tue 7:36 AM ET",
+     "ts": 1798547818.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 273.07,
-   "chg": -0.31,
-   "pts": -3.9,
+   "price": 273.1,
+   "chg": -0.3,
+   "pts": -3.8,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html",
+     "source": "Insider Monkey",
+     "tag": "neutral",
+     "published": "Tue 11:35 AM ET",
+     "ts": 1798562133.0
+    },
     {
      "title": "Amazon Is the \u2018Best Robotics Play in the Market\u2019 \u2014 \u2018Even Better Than Tesla,\u2019 Says Joseph Carlson",
      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64481148/joseph-carlson-amazon-tesla-robotics?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Tue 11:16 AM ET",
      "ts": 1798561016.0
-    },
-    {
-     "title": "While Amazon Is Buying Nuclear Power, This Small Nuclear Stock Is Buying Uranium Assets. Is It Worth Investing In?",
-     "url": "https://247wallst.com/investing/2026/12/29/while-amazon-is-buying-nuclear-power-this-small-nuclear-stock-is-buying-uranium-assets-is-it-worth-investing-in/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 10:56 AM ET",
-     "ts": 1798559809.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 403.26,
-   "chg": -0.22,
-   "pts": -2.7,
+   "price": 403.52,
+   "chg": -0.15,
+   "pts": -1.9,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 725.72,
-   "chg": -0.31,
-   "pts": -3.2,
+   "price": 726.5,
+   "chg": -0.2,
+   "pts": -2.1,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -174,12 +174,12 @@
      "ts": 1798553256.0
     },
     {
-     "title": "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
-     "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html",
-     "source": "Simply Wall St.",
+     "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html",
+     "source": "MT Newswires",
      "tag": "neutral",
-     "published": "Tue 9:06 AM ET",
-     "ts": 1798553170.0
+     "published": "Tue 11:35 AM ET",
+     "ts": 1798562151.0
     }
    ]
   },
@@ -187,28 +187,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 158.0,
-   "chg": 2.15,
-   "pts": 21.3,
+   "price": 158.6,
+   "chg": 2.53,
+   "pts": 25.1,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
-     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html",
-     "source": "MT Newswires",
+     "title": "Here\u2019s What Strengthens Space Exploration Technologies Corp.\u2019s (SPCX) Competitive Position",
+     "url": "https://finance.yahoo.com/technology/articles/strengthens-space-exploration-technologies-corp-163351766.html",
+     "source": "Insider Monkey",
      "tag": "neutral",
-     "published": "Tue 11:35 AM ET",
-     "ts": 1798562151.0
+     "published": "Tue 11:33 AM ET",
+     "ts": 1798562031.0
     },
     {
-     "title": "Bloom Energy, GE Vernova Could Be Big AI Winners In 2027 As Data Centers Race To Secure Their Own Power, Says Baird\u2019s Ross Mayfield",
-     "url": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-ge-vernova-could-be-big-ai-winners-in-2027-as-data-centers-race-to-secure-their-own-power-says-baird-s-ross-mayfield/cNdwyViRaOy",
-     "source": "Stocktwits",
+     "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Tue 11:28 AM ET",
-     "ts": 1798561735.0
+     "published": "Tue 10:40 AM ET",
+     "ts": 1798558802.0
     }
    ]
   },
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 479.54,
-   "chg": -0.7,
-   "pts": -6.9,
+   "price": 480.02,
+   "chg": -0.6,
+   "pts": -5.9,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "AMD Stock Doubled Because Its Profits Did",
+     "url": "https://www.trefis.com/stock/amd/articles/639787/why-amd-stock-doubled-without-getting-pricier/2026-12-29",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Tue 11:20 AM ET",
+     "ts": 1798561204.0
+    },
     {
      "title": "Export Curbs To China Change The Bull Case For AMD Stock?",
      "url": "https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html",
@@ -230,14 +238,6 @@
      "tag": "bearish",
      "published": "Tue 11:07 AM ET",
      "ts": 1798560434.0
-    },
-    {
-     "title": "Jim Cramer: \u201cRobots Use a Huge Amount of CPUs, Not GPUs.\u201d Is AMD the Robotics Winner Instead of Nvidia?",
-     "url": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 10:21 AM ET",
-     "ts": 1798557683.0
     }
    ]
   }

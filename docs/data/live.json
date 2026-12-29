@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 11:41",
+ "updated_et": "2026-12-29 11:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -29,10 +29,18 @@
    "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28130.0
+   "close": 28131.0
   }
  ],
  "headlines": [
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798562921.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
    "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
@@ -46,7 +54,7 @@
    "summary": "Stocks falter for a second day as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798561680.0,
+   "ts": 1798561759.0,
    "sentiment": "bearish"
   },
   {
@@ -106,27 +114,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "ts": 1798547634.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
    "summary": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlo1eWtxX2x4MkJJWTRpcTRFN3dNQ3M1OGluMXhwYUl3U2ZTUTdsRTRkc2h0TGJyMEN6NF9MVWpUbkZ3M1pQNVhrSlBlek9icE9POXV1aDdYWHdUanNZd3hLRlU3YTFfLWVLOWpVbk5qYkJCbnBMMEt4TGRma0hYdDJ6ZGlqUWktVlBKdFJmZ1lLNS1YdnRiWC1vM25OZ19Ea3N3NWw1a0cwR0dtU1NoMUZHWC1WYUNXS2Z5cXR1ZlJ4Zw?oc=5",
    "ts": 1798543800.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "summary": "American Airlines pauses Cuba flights until at least Jan. 2",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "ts": 1798543170.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
-   "summary": "Will inflation come down in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
-   "ts": 1798542000.0,
    "sentiment": "neutral"
   }
  ],
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 11:30",
+ "last_bar_et": "2026-12-29 11:40",
  "summary_v": 2
 }
