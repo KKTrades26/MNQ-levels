@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 11:30",
+ "updated_et": "2026-12-29 11:41",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,21 +24,29 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +39 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +38 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
    "open": 28092.5,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28131.75
+   "close": 28130.0
   }
  ],
  "headlines": [
+  {
+   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
+   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
+   "ts": 1798561900.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
    "summary": "Stocks falter for a second day as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
-   "ts": 1798561080.0,
+   "ts": 1798561680.0,
    "sentiment": "bearish"
   },
   {
@@ -96,14 +104,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
    "ts": 1798548108.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "summary": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "ts": 1798547634.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
@@ -183,7 +183,7 @@
   }
  ],
  "big_move": {
-  "time": "Mon 10:12 AM",
+  "time": "Tue 9:34 AM",
   "points": 74.2,
   "possible": []
  },
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 11:20",
+ "last_bar_et": "2026-12-29 11:30",
  "summary_v": 2
 }
