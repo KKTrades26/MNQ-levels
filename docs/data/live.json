@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 09:30",
+ "updated_et": "2026-12-29 09:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,23 +13,31 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 189 pts (28,064 to 28,254), net -73 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": true,
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
    "open": 28207.75,
    "high": 28253.5,
    "low": 28064.5,
-   "close": 28134.5
+   "close": 28092.0
   }
  ],
  "headlines": [
   {
-   "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-   "summary": "S&P 500 futures are lower",
+   "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
+   "summary": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
+   "ts": 1798554972.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks waver after losing session as Treasury yields rise: Live updates",
+   "summary": "Stocks waver after losing session as Treasury yields rise",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
    "ts": 1798552457.0,
-   "sentiment": "neutral"
+   "sentiment": "bearish"
   },
   {
    "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
@@ -64,12 +72,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip as Other Worries Persist",
-   "summary": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Nasdaq Futures Slip",
+   "title": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
+   "summary": "Stock Market Today: Treasury Yields Rise, Dow Opens Flat",
    "source": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
    "ts": 1798548960.0,
-   "sentiment": "neutral"
+   "sentiment": "bearish"
   },
   {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
@@ -109,14 +117,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
-   "summary": "Will inflation come down in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
-   "ts": 1798542000.0,
    "sentiment": "neutral"
   }
  ],
@@ -195,6 +195,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:20",
+ "last_bar_et": "2026-12-29 09:30",
  "summary_v": 2
 }

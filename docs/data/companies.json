@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-29 09:30",
+ "updated_et": "2026-12-29 09:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28133.25,
+ "mnq_price": 28152.0,
  "mnq_source": "quote last",
- "total_pts": -14.2,
- "up": 1,
- "down": 7,
- "agree": "Mostly down",
+ "total_pts": -8.4,
+ "up": 4,
+ "down": 4,
+ "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 345.09,
-   "chg": 0.4,
-   "pts": 8.5,
+   "price": 344.21,
+   "chg": 0.15,
+   "pts": 3.1,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 464.65,
-   "chg": -0.03,
-   "pts": -0.4,
+   "price": 462.51,
+   "chg": -0.49,
+   "pts": -7.1,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft\u2019s Share of Global IT Spending by 2028. That\u2019s a Big Problem for Microsoft",
+     "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 8:50 AM ET",
+     "ts": 1798552248.0
+    },
     {
      "title": "Google Cloud Is \u201cSet to Overtake Azure\u201d Next Quarter. Microsoft Holders Should Worry",
      "url": "https://www.tikr.com/blog/google-cloud-is-set-to-overtake-azure-next-quarter-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261229-cvv2f3gv",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Tue 8:50 AM ET",
      "ts": 1798552242.0
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Tue 7:51 AM ET",
-     "ts": 1798548660.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 141.84,
-   "chg": -0.05,
-   "pts": -0.7,
+   "price": 142.02,
+   "chg": 0.08,
+   "pts": 1.2,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Opinion: AI Stocks Have \u201ca Slow Leak Out of the Balloon.\u201d Nvidia\u2019s Strong Earnings Won\u2019t Patch It",
-     "url": "https://www.tikr.com/blog/opinion-ai-stocks-have-a-slow-leak-out-of-the-balloon-nvidias-strong-earnings-wont-patch-it?ref=yahoofinance&tlnk=yf-261229-v6v2x9cv",
-     "source": "TIKR",
-     "tag": "bullish",
-     "published": "Tue 8:50 AM ET",
-     "ts": 1798552256.0
-    },
-    {
-     "title": "Michael Burry Spots a Big Problem With Nvidia Stock",
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-spots-big-problem-134833004.html",
+     "title": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Tue 8:48 AM ET",
-     "ts": 1798552113.0
+     "published": "Tue 9:27 AM ET",
+     "ts": 1798554473.0
+    },
+    {
+     "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
+     "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Tue 8:51 AM ET",
+     "ts": 1798552260.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 273.67,
-   "chg": -0.09,
-   "pts": -1.2,
+   "price": 274.23,
+   "chg": 0.11,
+   "pts": 1.4,
    "prev": 273.93,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -116,12 +116,12 @@
      "ts": 1798552544.0
     },
     {
-     "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
-     "url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q",
-     "source": "TIKR",
+     "title": "Retail can cost less than DTC, says Olive & June CEO",
+     "url": "https://finance.yahoo.com/video/retail-cost-less-dtc-says-140000802.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Tue 7:07 AM ET",
-     "ts": 1798546053.0
+     "published": "Tue 9:00 AM ET",
+     "ts": 1798552800.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 402.62,
-   "chg": -0.38,
-   "pts": -4.6,
+   "price": 404.82,
+   "chg": 0.17,
+   "pts": 2.0,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 723.09,
-   "chg": -0.67,
-   "pts": -6.9,
+   "price": 725.15,
+   "chg": -0.39,
+   "pts": -4.0,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 154.34,
-   "chg": -0.22,
-   "pts": -2.2,
+   "price": 153.92,
+   "chg": -0.49,
+   "pts": -4.9,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798548666.0
     },
     {
-     "title": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. \u201cWhere the AI Trade Goes Next Year Hinges on SpaceX\u201d",
-     "url": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9",
-     "source": "TIKR",
+     "title": "Jim Cramer Picks SpaceX and Anthropic as His Top AI Stocks for 2027",
+     "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-picks-spacex-anthropic-142459295.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Tue 8:51 AM ET",
-     "ts": 1798552278.0
+     "published": "Tue 9:24 AM ET",
+     "ts": 1798554299.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 479.59,
-   "chg": -0.69,
-   "pts": -6.8,
+   "price": 482.89,
+   "chg": -0.01,
+   "pts": -0.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
