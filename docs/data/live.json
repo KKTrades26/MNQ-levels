@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-29 01:45",
+ "updated_et": "2026-12-29 01:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +27 pts. Reached Call Wall.",
+   "text": "Price pushed down, then got rejected and bounced. Range 132 pts (28,128 to 28,260), net +23 pts. Reached Call Wall.",
    "live": true,
    "open": 28210.25,
    "high": 28259.75,
    "low": 28128.0,
-   "close": 28237.5
+   "close": 28233.25
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "summary": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "ts": 1798524180.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "summary": "US attacked Cuba",
@@ -36,6 +44,14 @@
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "ts": 1798519362.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
+   "summary": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObHJIeURVaDQxd2hzSGFVRW5ieEtsT0lZS19rdFdPTG9hckdvMk9SNUlWNWhYTHdpa213b1A1Rmc3LVE2Mjc0RUtESUVHekdna255LXY5bWJmWl9CVDhSZWthOWxoeXhGdDU3NHNFMVBXTHNiVVowOW1NTFN3Y3JaN0JjZUR6TngxdHA5b0JZM1ZQUHAzSkxfZGQwcEljSUp2bHNnQVUzWFJpWHVILVRkNl8zT0xXYWJDUWo1NlRLMU1nZVdLVGdsT2ZvM04zakNZM1VWYktic2Vpa3BKUzc4R2NOUjRMMWZqNy0wOUpZVHBFNzA?oc=5",
+   "ts": 1798513980.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Trump said Cuba's drones and weapons were a threat",
@@ -86,27 +102,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
-   "summary": "US stocks rose",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ?oc=5",
-   "ts": 1798477691.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
    "summary": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
    "ts": 1798475268.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
-   "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15\u2026",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
-   "ts": 1798475100.0,
    "sentiment": "neutral"
   }
  ],
@@ -180,5 +180,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 01:35"
+ "last_bar_et": "2026-12-29 01:45"
 }
