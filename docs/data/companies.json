@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 08:50",
+ "updated_et": "2026-12-29 09:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28101.5,
+ "mnq_price": 28117.0,
  "mnq_source": "quote last",
  "total_pts": -3.6,
  "up": 4,
@@ -29,12 +29,12 @@
      "ts": 1798549310.0
     },
     {
-     "title": "Apple Stock At $344: What If China Hits Back?",
-     "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29",
-     "source": "Trefis",
+     "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Tue 7:50 AM ET",
-     "ts": 1798548639.0
+     "published": "Tue 7:55 AM ET",
+     "ts": 1798548900.0
     }
    ]
   },
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
+     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Tue 7:51 AM ET",
+     "ts": 1798548660.0
+    },
+    {
      "title": "Opinion: OpenAI Could Be \u201cthe Last of the $3 Trillion IPOs.\u201d Microsoft Holders Would Finally See Their Stake\u2019s Worth",
      "url": "https://www.tikr.com/blog/opinion-openai-could-be-the-last-of-the-3-trillion-ipos-microsoft-holders-would-finally-see-their-stakes-worth?ref=yahoofinance&tlnk=yf-261229-24mhm9jj",
      "source": "TIKR",
      "tag": "neutral",
      "published": "Tue 7:20 AM ET",
      "ts": 1798546827.0
-    },
-    {
-     "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
-     "url": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 7:15 AM ET",
-     "ts": 1798546537.0
     }
    ]
   },
@@ -87,12 +87,12 @@
      "ts": 1798551239.0
     },
     {
-     "title": "Waiting On Nvidia Paid Off Only Half The Time",
-     "url": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29",
-     "source": "Trefis",
+     "title": "Nvidia Has \u201cBecome the Co-Signer for the AI Boom.\u201d Its Holders Now Carry Its Customers\u2019 Debts",
+     "url": "https://www.tikr.com/blog/nvidia-has-become-the-co-signer-for-the-ai-boom-its-holders-now-carry-its-customers-debts?ref=yahoofinance&tlnk=yf-261229-m47jgffj",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Tue 8:05 AM ET",
-     "ts": 1798549519.0
+     "published": "Tue 8:32 AM ET",
+     "ts": 1798551166.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798549200.0
     },
     {
-     "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
-     "url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q",
-     "source": "TIKR",
+     "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
+     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Tue 7:07 AM ET",
-     "ts": 1798546053.0
+     "published": "Tue 7:51 AM ET",
+     "ts": 1798548660.0
     }
    ]
   },
