@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:00",
+ "updated_et": "2026-12-29 10:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +60 pts. Reached Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +65 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28152.0
+   "close": 28156.75
   }
  ],
  "headlines": [
@@ -184,7 +184,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -84.5,
+  "points": -85.0,
   "possible": []
  },
  "ok": {
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 09:50",
+ "last_bar_et": "2026-12-29 10:00",
  "summary_v": 2
 }
