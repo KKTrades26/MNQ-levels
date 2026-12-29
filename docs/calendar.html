@@ -4,20 +4,43 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
 <style>
-.stack{display:flex;flex-direction:column;gap:24px}
-.bl{color:#00c853}.br{color:#b266ff}.nu{color:#8b93a7}
+.cal{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.main{flex:1 1 640px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.side{flex:1 1 300px;max-width:420px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tab,.flt{font:inherit;font-size:14px;font-weight:600;color:var(--soft);background:#151a24;border:1px solid #232a38;border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.tab.on{background:#242b3d;color:#e6e9ef;border-color:#3a4358}
+.tab.today{border-color:#4ade80}
+.tab.past{opacity:.7}
+.flt.off{opacity:.45}
+.sep{width:1px;height:28px;background:#232a38;margin:0 4px}
+.wk{display:flex;align-items:center;gap:10px}
+.wk button{font:inherit;font-size:18px;color:var(--soft);background:#151a24;border:1px solid #232a38;border-radius:999px;width:44px;height:44px;cursor:pointer}
+.wk button[disabled]{opacity:.3;cursor:default}
+.wk span{font-size:14px;color:var(--soft)}
+.bl{color:#4ade80}.br{color:#f87171}.nu{color:#e6e9ef}.mv{color:#b388ff}
 .t{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
-.t th{text-align:left;font-size:12px;color:#8b93a7;font-weight:600;padding:6px 8px;border-bottom:1px solid #1e2533}
-.t td{padding:10px 8px;border-bottom:1px solid #1e2533;vertical-align:top}
+.t th,.t td{text-align:left}
+.t th{font-size:12px;color:#8b93a7;font-weight:600;padding:6px 8px;border-bottom:1px solid #1e2533}
+.t td{padding:12px 8px;border-bottom:1px solid #1e2533;vertical-align:top}
+.t th.n,.t td.n{text-align:right;white-space:nowrap}
+.t td{font-size:14px}
 .t tr.next td{background:#161c28}
 .sm{font-size:12px;color:#8b93a7;line-height:1.5}
-.pl{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;border:1px solid #232a38}
-.pl.bullish{color:#00c853;border-color:#0b4d27}.pl.bearish{color:#b266ff;border-color:#4a2a70}.pl.neutral{color:#8b93a7}
+.pl{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid #232a38;margin-left:6px;vertical-align:middle}
+.pl.bullish{color:#4ade80;border-color:#14532d}.pl.bearish{color:#f87171;border-color:#7f1d1d}.pl.neutral{color:#8b93a7}
 .ds{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
-.scroll{overflow-x:auto}
-.t th,.t td{text-align:left}
-.t td:nth-child(n+3),.t th:nth-child(n+3){text-align:right}
-@media(max-width:600px){.hide{display:none}}
+.impc{white-space:nowrap}
+.big{font-size:44px;font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.big.hot{color:#f87171}
+.glance button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;padding:10px 8px;border-bottom:1px solid #1e2533;cursor:pointer;font-size:14px}
+.glance button:hover{background:#1a2030}
+.glance button.on{background:#242b3d}
+.glance .dots{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+.glance .dots i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.glance .cnt{flex:none;min-width:88px;text-align:right;color:#8b93a7;font-size:12px}
+.rule{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45}
+@media(max-width:600px){.hide{display:none}.big{font-size:34px}.tab{padding:8px 12px;font-size:13px}.t td,.t th{padding:10px 4px}}
 </style><link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -26,39 +49,98 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 </head><body><div class="wrap">
 <nav class="nav" aria-label="Pages"><a href="./">GEX levels</a><a href="bias.html">Daily bias</a><a class="on" href="calendar.html">Calendar</a><a href="companies.html">Company news</a><a href="research.html">Research</a><a href="surfaces.html">3D views</a></nav>
-<div class="top"><div><div class="eyebrow">US REPORTS THAT MOVE MNQ</div><h1>Economic calendar</h1></div><div class="chips" id="chips"><span class="chip">Loading…</span></div></div>
-<div class="stack" id="main"></div></div>
+<div class="top"><div><div class="eyebrow">MNQ &middot; US ECONOMIC EVENTS</div><h1>Calendar</h1></div><div class="chips" id="chips"><span class="chip">Loading&hellip;</span></div></div>
+<div id="hol"></div>
+<div class="bar" id="tabs"></div>
+<div class="cal">
+  <div class="main"><div class="card scroll" id="day"></div></div>
+  <div class="side">
+    <div class="card" id="next"></div>
+    <div class="card"><h2 style="margin:0 0 10px;font-size:18px">Rule of thumb</h2>
+      <div class="rule"><span class="ds" style="background:#f87171;margin-top:5px"></span><div><b>High:</b> no trade from 2 hours before until 15 minutes after.</div></div>
+      <div class="rule" style="margin-top:8px"><span class="ds" style="background:#fbbf24;margin-top:5px"></span><div><b>Medium:</b> smaller size, wider stops.</div></div>
+      <div class="rule" style="margin-top:8px"><span class="ds" style="background:#6b7388;margin-top:5px"></span><div><b>Quiet day:</b> nothing special to avoid.</div></div></div>
+    <div class="card glance"><h2 style="margin:0 0 6px;font-size:18px">This week at a glance</h2><div id="glance"></div><div class="sm" style="margin-top:8px">Tap a day to open it.</div></div>
+  </div>
+</div>
+<div class="card"><div class="sm"><b>Colors:</b> <span class="bl">green</span> = better than forecast, <span class="br">red</span> = worse, white = in line. For inflation and unemployment, lower is better. The tag (Bullish, Bearish, Neutral) is a quick guess for stocks from that gap. <span class="mv">Purple</span> = how many points MNQ moved in the first 5 minutes after the last reports. Only US reports are shown, because overnight Asia and Europe events do not move MNQ much.</div></div>
+</div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-function load(f,cb,err){fetch('data/'+f+'?t='+Date.now()).then(function(r){return r.json()}).then(cb).catch(function(){$('main').innerHTML='<div class="card"><div class="sm">'+(err||'Data is not ready yet. It appears after the next update.')+'</div></div>'})}
-
+var NO_TRADE_MIN=120;
+var D=null,sel=null,weekMon=null,show={High:true,Medium:true};
+var WD=['Mon','Tue','Wed','Thu','Fri'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function load(cb){fetch('data/calendar.json?t='+Date.now()).then(function(r){return r.json()}).then(cb).catch(function(){$('day').innerHTML='<div class="sm">Data is not ready yet. It appears after the next update.</div>'})}
+function ymd(d){return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')+'-'+String(d.getUTCDate()).padStart(2,'0')}
+function parse(k){var p=k.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]))}
+function addDays(k,n){var d=parse(k);d.setUTCDate(d.getUTCDate()+n);return ymd(d)}
+function mondayOf(k){var d=parse(k),w=(d.getUTCDay()+6)%7;return addDays(k,-w)}
+function todayET(){return new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'})}
+function lab(k){var d=parse(k);return MON[d.getUTCMonth()]+' '+d.getUTCDate()}
 function fmtLast(r){
   if(!r.last_n)return '<span class="sm">no saved moves yet</span>'+(r.combined_note?'<div class="sm">'+esc(r.combined_note)+'</div>':'');
   var a=r.last.reduce(function(s,x){return s+Math.abs(x)},0)/r.last.length;
-  return '<span class="sm">Last '+r.last_n+(r.last_n===1?' time':' times')+', first 5 min: '+r.last.map(function(x){return '<b class="'+(x>=0?'bl':'br')+'">'+(x>=0?'+':'')+x+'</b>'}).join(', ')+' pts &middot; average '+Math.round(a)+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'+(r.combined_note?'<div class="sm">'+esc(r.combined_note)+'</div>':'')
+  return '<span class="sm">Last '+r.last_n+(r.last_n===1?' time':' times')+', first 5 min: <span class="mv">'+r.last.map(function(x){return (x>=0?'+':'')+x}).join(', ')+' pts &middot; average '+Math.round(a)+'</span>'+(r.last_n<4?' &middot; collecting ('+r.last_n+' of 4 saved so far)':'')+'</span>'+(r.combined_note?'<div class="sm">'+esc(r.combined_note)+'</div>':'')
 }
+function tag(e){var r=e.result;if(!e.actual||!r)return '';
+  if(r==='better')return '<span class="pl bullish">Bullish</span>';
+  if(r==='worse')return '<span class="pl bearish">Bearish</span>';
+  return '<span class="pl neutral">Neutral</span>'}
+function events(){return D.events.map(function(e){e.k=e.iso.slice(0,10);e.t=new Date(e.iso).getTime();return e}).sort(function(a,b){return a.t-b.t})}
+function nextHigh(ev){var now=Date.now();for(var i=0;i<ev.length;i++)if(ev[i].impact==='High'&&ev[i].t>now)return ev[i];return null}
+function renderTabs(ev){
+  var today=todayET(),h='',fri=addDays(weekMon,4);
+  var hasPrev=ev.some(function(e){return e.k<weekMon}),hasNext=ev.some(function(e){return e.k>fri});
+  h+='<div class="wk"><button id="pw" aria-label="Previous week"'+(hasPrev?'':' disabled')+'>&lsaquo;</button><span>Week of '+lab(weekMon)+'</span><button id="nw" aria-label="Next week"'+(hasNext?'':' disabled')+'>&rsaquo;</button></div><span class="sep"></span>';
+  for(var i=0;i<5;i++){var k=addDays(weekMon,i),hi=ev.filter(function(e){return e.k===k&&e.impact==='High'}).length;
+    h+='<button class="tab'+(k===sel?' on':'')+(k===today?' today':'')+(k<today?' past':'')+'" data-k="'+k+'">'+WD[i]+' '+lab(k)+(hi?'<span class="ds" style="background:#f87171;margin:0"></span>':'')+'</button>'}
+  h+='<span class="sep"></span><button class="flt'+(show.High?'':' off')+'" data-f="High"><span class="ds" style="background:#f87171;margin:0"></span>High</button><button class="flt'+(show.Medium?'':' off')+'" data-f="Medium"><span class="ds" style="background:#fbbf24;margin:0"></span>Medium</button>';
+  $('tabs').innerHTML=h;
+  var b=$('tabs').querySelectorAll('.tab');for(var j=0;j<b.length;j++)b[j].onclick=function(){sel=this.getAttribute('data-k');renderAll()};
+  b=$('tabs').querySelectorAll('.flt');for(j=0;j<b.length;j++)b[j].onclick=function(){var f=this.getAttribute('data-f');show[f]=!show[f];renderAll()};
+  if($('pw')&&hasPrev)$('pw').onclick=function(){weekMon=addDays(weekMon,-7);sel=weekMon;renderAll()};
+  if($('nw')&&hasNext)$('nw').onclick=function(){weekMon=addDays(weekMon,7);sel=weekMon;renderAll()};
+}
+function renderDay(ev){
+  var today=todayET(),nx=nextHigh(ev),rows=ev.filter(function(e){return e.k===sel&&show[e.impact]});
+  var title=parse(sel).toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric',timeZone:'UTC'});
+  var h='<div class="head"><h2 style="margin:0;font-size:18px">'+esc(title)+' <span style="color:#8b93a7;font-weight:500">(ET)</span>'+(sel===today?' &middot; today':sel<today?' &middot; past':'')+'</h2></div>';
+  if(!rows.length){h+='<div class="sm" style="padding:14px 0">'+(ev.some(function(e){return e.k===sel})?'Nothing matches your filters on this day.':'No big US reports this day.')+'</div>';$('day').innerHTML=h;return}
+  h+='<table class="t"><tr><th>Time</th><th class="hide">Impact</th><th>Report</th><th class="n">Actual</th><th class="n">Forecast</th><th class="n hide">Previous</th></tr>';
+  var prev=null;
+  rows.forEach(function(e){
+    var c=e.result==='better'?'bl':e.result==='worse'?'br':'nu',hi=e.impact==='High',dot=hi?'#f87171':'#fbbf24',released=!!e.actual;
+    var grp=e.combined_release&&prev&&prev.combined_release&&prev.time===e.time&&prev.k===e.k;
+    var moves=grp?'<div class="sm">Comes out with the other '+esc(e.time)+' reports. Same move.</div>':'<div>'+fmtLast(e)+'</div>';
+    h+='<tr'+(nx&&e.iso===nx.iso?' class="next"':'')+'><td style="white-space:nowrap">'+esc(e.time)+'</td><td class="hide impc"><span class="ds" style="background:'+dot+'"></span><span style="color:'+dot+';font-weight:600">'+e.impact+'</span></td><td class="evc"><b>'+esc(e.title)+'</b>'+tag(e)+'<div class="sm">'+esc(e.why)+'</div>'+moves+'</td><td class="n '+c+'"><b>'+(released?esc(e.actual):'&mdash;')+'</b></td><td class="n">'+(e.forecast?esc(e.forecast):'&mdash;')+'</td><td class="n hide">'+(e.previous?esc(e.previous):'&mdash;')+'</td></tr>';prev=e});
+  h+='</table>';$('day').innerHTML=h}
+function cd(ms){var s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400);s-=d*86400;var hh=Math.floor(s/3600),m=Math.floor((s%3600)/60),x=s%60,p=function(n){return String(n).padStart(2,'0')};return (d?d+'d ':'')+p(hh)+':'+p(m)+':'+p(x)}
+var nextEv=null;
+function renderNext(ev){
+  nextEv=nextHigh(ev);
+  if(!nextEv){$('next').innerHTML='<div class="sm">NEXT BIG EVENT</div><div style="font-size:18px;font-weight:600;margin-top:6px">No big reports coming up.</div>';return}
+  $('next').innerHTML='<div class="sm">NEXT BIG EVENT</div><div style="font-size:19px;font-weight:700;margin:4px 0 8px">'+esc(nextEv.title)+'</div><div><span class="big" id="clock">--:--:--</span></div><div class="sm" style="margin:2px 0 10px">until '+esc(nextEv.day)+' '+esc(nextEv.time)+' ET</div><div id="nt" style="font-size:14px;font-weight:600"></div><div style="font-size:14px;line-height:1.5;margin-top:8px;color:#c9cfdd">'+esc(nextEv.why)+'</div><div style="margin-top:8px">'+fmtLast(nextEv)+'</div>';
+  tick()}
+function tick(){if(!nextEv||!$('clock'))return;var ms=nextEv.t-Date.now();$('clock').textContent=cd(ms);$('clock').className='big'+(ms<=NO_TRADE_MIN*60000?' hot':'');
+  var n=$('nt');if(n)n.innerHTML=ms<=NO_TRADE_MIN*60000?'<span class="br">No trade window is on (2 hours before).</span>':'<span class="sm">No trade starts 2 hours before.</span>';
+  if(ms<=-15*60000)renderAll()}
+function renderGlance(ev){
+  var today=todayET(),h='';
+  for(var i=0;i<5;i++){var k=addDays(weekMon,i),hi=ev.filter(function(e){return e.k===k&&e.impact==='High'}).length,me=ev.filter(function(e){return e.k===k&&e.impact==='Medium'}).length,dots='';
+    for(var a=0;a<hi;a++)dots+='<i style="background:#f87171"></i>';for(a=0;a<me;a++)dots+='<i style="background:#fbbf24"></i>';
+    h+='<button data-k="'+k+'" class="'+(k===sel?'on':'')+'"><b style="min-width:34px">'+WD[i]+'</b><span class="dots">'+dots+'</span><span class="cnt">'+hi+' high &middot; '+me+' med</span></button>'}
+  $('glance').innerHTML=h;var b=$('glance').querySelectorAll('button');for(var j=0;j<b.length;j++)b[j].onclick=function(){sel=this.getAttribute('data-k');renderAll()}}
+function renderAll(){var ev=events();renderTabs(ev);renderDay(ev);renderNext(ev);renderGlance(ev)}
 function render(d){
-  var now=Date.now(),ev=d.events,next=null;
-  var cut=now-36*3600000;ev=ev.filter(function(e){return new Date(e.iso).getTime()>cut});ev.forEach(function(e){e.t=new Date(e.iso).getTime();if(!next&&e.t>now&&e.impact==='High')next=e});
-  var newsMeta=(window.MNQLivePrice&&MNQLivePrice.newsStatus)?MNQLivePrice.newsStatus(d.updated_et,Date.now(),30):{stale:false,text:'Updated '+d.updated_et+' ET'};
+  D=d;var newsMeta=(window.MNQLivePrice&&MNQLivePrice.newsStatus)?MNQLivePrice.newsStatus(d.updated_et,Date.now(),30):{stale:false};
   $('chips').innerHTML='<span class="chip'+(newsMeta.stale?' warn':'')+'">Updated '+esc(d.updated_et)+' ET</span><span class="chip">'+esc(d.source)+'</span>'+(newsMeta.stale?'<span class="chip warn">Calendar looks stale</span>':'');
-  var h='';
-  if(d.holidays&&d.holidays.length){
-    h+='<div class="card"><div class="sm">US MARKET HOURS</div>'+d.holidays.map(function(x){return '<div style="padding:8px 0;border-bottom:1px solid #1e2533"><b>'+esc(x.name)+'</b> &middot; '+esc(x.day)+' &middot; '+esc(x.time)+' ET<div class="sm">'+esc(x.note)+'</div></div>'}).join('')+'</div>'}
-  if(next){var m=Math.round((next.t-now)/60000),cd=m>=60?Math.floor(m/60)+'h '+(m%60)+'m':m+' min';
-    h+='<div class="card"><div class="sm">NEXT BIG ONE</div><div style="font-size:22px;font-weight:700;margin:4px 0">'+esc(next.title)+' &middot; '+esc(next.day)+' '+esc(next.time)+' ET</div><div style="font-size:15px">In <b>'+cd+'</b>. '+esc(next.why)+'</div><div style="margin-top:8px">'+fmtLast(next)+'</div></div>'}
-  var days={},order=[];ev.forEach(function(e){if(!days[e.day]){days[e.day]=[];order.push(e.day)}days[e.day].push(e)});
-  var today=new Date().toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'America/New_York'}).replace(',','');
-  order.forEach(function(k){
-    var rows=days[k].map(function(e){
-      var c=e.result==='better'?'bl':e.result==='worse'?'br':'';
-      var dot=e.impact==='High'?'#ff6b6b':'#ff9800';
-      return '<tr'+(next&&e.iso===next.iso?' class="next"':'')+'><td style="white-space:nowrap">'+esc(e.time)+(e.combined_release?'<div class="sm">shared '+esc(e.time)+' move</div>':'')+'</td><td><span class="ds" style="background:'+dot+'"></span><b>'+esc(e.title)+'</b><div class="sm">'+esc(e.why)+'</div><div>'+fmtLast(e)+'</div></td><td class="'+c+'"><b>'+(e.actual?esc(e.actual):'&ndash;')+'</b></td><td>'+esc(e.forecast||'')+'</td><td class="hide">'+esc(e.previous||'')+'</td></tr>'}).join('');
-    h+='<div class="card scroll"><div class="head"><h2 style="margin:0;font-size:18px">'+esc(k)+(k===today?' &middot; today':'')+'</h2></div><table class="t"><tr><th>Time (ET)</th><th>Report</th><th>Actual</th><th>Forecast</th><th class="hide">Previous</th></tr>'+rows+'</table></div>'});
-  if(!ev.length)h+='<div class="card"><div class="sm">No big US reports in the next days.</div></div>';
-  h+='<div class="card"><div class="sm"><b>Colors:</b> <span class="bl">green</span> = better than forecast, <span class="br">purple</span> = worse. For inflation and unemployment, lower is better. Red dot = big mover, orange dot = medium. Only US reports shown, because overnight Asia and Europe events do not move MNQ much. Point moves are saved by the bot after every report, so the "last times" line fills in over the next weeks.</div></div>';
-  $('main').innerHTML=h}
-load('calendar.json',render);setInterval(function(){load('calendar.json',render)},300000);
+  $('hol').innerHTML=(d.holidays&&d.holidays.length)?'<div class="card" style="margin-bottom:16px"><div class="sm">US MARKET HOURS</div>'+d.holidays.map(function(x){return '<div style="padding:8px 0;border-bottom:1px solid #1e2533"><b>'+esc(x.name)+'</b> &middot; '+esc(x.day)+' &middot; '+esc(x.time)+' ET<div class="sm">'+esc(x.note)+'</div></div>'}).join('')+'</div>':'';
+  var t=todayET(),dow=(parse(t).getUTCDay()+6)%7;
+  var keep=sel;weekMon=weekMon||(dow>=5?addDays(mondayOf(t),7):mondayOf(t));
+  if(!keep||mondayOf(keep)!==weekMon)sel=(dow<5&&mondayOf(t)===weekMon)?t:weekMon;
+  renderAll()}
+function reload(){load(render)}
+reload();setInterval(reload,300000);setInterval(tick,1000);
 </script><script src="livebar.js"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body></html>

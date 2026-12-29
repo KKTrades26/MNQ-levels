@@ -151,10 +151,25 @@ assert.ok(soon.text.includes("CPI"));
 assert.ok(soon.text.includes("8:30 AM ET"));
 assert.ok(soon.text.includes("no trade"));
 
+const within2h = T.redNewsCountdown([cpi], etMs("2026-12-24T07:00:00"));
+assert.strictEqual(within2h.state, "soon");
+assert.ok(within2h.text.includes("Red news in 1h 30m"));
+assert.ok(within2h.text.includes("no trade"));
+
+const exactly2h = T.redNewsCountdown([cpi], etMs("2026-12-24T06:30:00"));
+assert.strictEqual(exactly2h.state, "soon");
+assert.ok(exactly2h.text.includes("no trade"));
+
 const laterToday = T.redNewsCountdown([cpi], etMs("2026-12-24T06:00:00"));
-assert.strictEqual(laterToday.state, "soon");
-assert.ok(laterToday.text.includes("Red news in"));
+assert.strictEqual(laterToday.state, "calm");
+assert.ok(laterToday.text.includes("Next red news in 2h 30m"));
 assert.ok(laterToday.text.includes("CPI"));
+assert.ok(!laterToday.text.includes("no trade"));
+
+const farAway = T.redNewsCountdown([cpi], etMs("2026-12-23T12:00:00"));
+assert.strictEqual(farAway.state, "calm");
+assert.ok(farAway.text.includes("Next red news in 20h 30m"));
+assert.ok(!farAway.text.includes("no trade"));
 
 const live = T.redNewsCountdown([cpi], etMs("2026-12-24T08:40:00"));
 assert.strictEqual(live.state, "live");
