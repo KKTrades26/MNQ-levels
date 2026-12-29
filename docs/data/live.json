@@ -1,57 +1,6 @@
 {
- "updated_et": "2026-12-29 18:01",
- "sessions": [
-  {
-   "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 135 pts (28,128 to 28,263), net -3 pts. Reached Call Wall, King.",
-   "live": false,
-   "open": 28210.25,
-   "high": 28263.25,
-   "low": 28128.0,
-   "close": 28207.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, King.",
-   "live": false,
-   "open": 28207.75,
-   "high": 28253.5,
-   "low": 28064.5,
-   "close": 28092.0
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts.",
-   "live": false,
-   "open": 28092.5,
-   "high": 28212.5,
-   "low": 28087.75,
-   "close": 28128.5
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 168 pts (27,960 to 28,129), net -144 pts. Reached Call Wall 2.",
-   "live": false,
-   "open": 28128.5,
-   "high": 28128.75,
-   "low": 27960.5,
-   "close": 27984.0
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +26 pts. Reached Call Wall 2.",
-   "live": true,
-   "open": 27984.0,
-   "high": 28037.25,
-   "low": 27977.25,
-   "close": 28009.5
-  }
- ],
+ "updated_et": "2026-12-29 18:10",
+ "sessions": [],
  "headlines": [
   {
    "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
@@ -76,6 +25,14 @@
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798579847.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+   "summary": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+   "ts": 1798579380.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
@@ -185,8 +142,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -207,6 +164,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:59",
+ "last_bar_et": "2026-12-29 18:00",
  "summary_v": 2
 }
