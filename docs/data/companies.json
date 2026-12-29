@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-28 23:10",
+ "updated_et": "2026-12-28 23:21",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-24",
- "mnq_price": 28184.75,
+ "mnq_price": 28223.0,
  "mnq_source": "quote last",
  "total_pts": -11.4,
  "up": 3,
@@ -58,12 +58,12 @@
      "ts": 1798506180.0
     },
     {
-     "title": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html",
-     "source": "Insider Monkey",
-     "tag": "bearish",
-     "published": "Mon 2:38 PM ET",
-     "ts": 1798486728.0
+     "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+     "url": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future",
+     "source": "Barchart",
+     "tag": "neutral",
+     "published": "Mon 5:08 PM ET",
+     "ts": 1798495706.0
     }
    ]
   },
@@ -131,7 +131,7 @@
    "weight": 4.27,
    "price": 404.12,
    "chg": 1.85,
-   "pts": 22.2,
+   "pts": 22.3,
    "prev": 396.79,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798510802.0
     },
     {
-     "title": "SpaceX uncovers troubling details behind its Starlink limits",
-     "url": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine",
+     "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+     "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
      "source": "TheStreet",
      "tag": "neutral",
-     "published": "Mon 9:37 PM ET",
-     "ts": 1798511820.0
+     "published": "Mon 11:07 PM ET",
+     "ts": 1798517220.0
     }
    ]
   },
