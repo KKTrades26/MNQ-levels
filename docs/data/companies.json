@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 15:50",
+ "updated_et": "2026-12-29 16:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28024.75,
+ "mnq_price": 28015.0,
  "mnq_source": "quote last",
- "total_pts": -70.4,
+ "total_pts": -69.1,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.51,
-   "price": 343.62,
-   "chg": -0.03,
-   "pts": -0.6,
+   "price": 343.4,
+   "chg": -0.09,
+   "pts": -1.9,
    "prev": 343.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.18,
-   "price": 461.87,
+   "price": 461.84,
    "chg": -0.63,
-   "pts": -9.1,
+   "pts": -9.2,
    "prev": 464.78,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -58,12 +58,12 @@
      "ts": 1798571464.0
     },
     {
-     "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-     "url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/",
-     "source": "24/7 Wall St.",
+     "title": "Europe's Quantum Rule Puts D-Wave Machine Sales At Risk",
+     "url": "https://www.trefis.com/stock/qbts/articles/639735/europe-s-quantum-rule-puts-d-wave-machine-sales-at-risk/2026-12-29",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Tue 1:47 PM ET",
-     "ts": 1798570022.0
+     "published": "Tue 3:15 PM ET",
+     "ts": 1798575305.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.14,
-   "price": 139.88,
-   "chg": -1.43,
-   "pts": -20.5,
+   "price": 140.11,
+   "chg": -1.27,
+   "pts": -18.3,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -100,7 +100,7 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.46,
-   "price": 273.98,
+   "price": 273.99,
    "chg": 0.02,
    "pts": 0.3,
    "prev": 273.93,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html",
+     "source": "TipRanks",
+     "tag": "neutral",
+     "published": "Tue 3:53 PM ET",
+     "ts": 1798577580.0
+    },
+    {
      "title": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html",
      "source": "Insider Monkey",
      "tag": "neutral",
      "published": "Tue 11:35 AM ET",
      "ts": 1798562133.0
-    },
-    {
-     "title": "Amazon Is the \u2018Best Robotics Play in the Market\u2019 \u2014 \u2018Even Better Than Tesla,\u2019 Says Joseph Carlson",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64481148/joseph-carlson-amazon-tesla-robotics?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
-     "tag": "neutral",
-     "published": "Tue 11:16 AM ET",
-     "ts": 1798561016.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.34,
-   "price": 398.36,
-   "chg": -1.43,
-   "pts": -17.4,
+   "price": 397.98,
+   "chg": -1.53,
+   "pts": -18.6,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.63,
-   "price": 721.45,
-   "chg": -0.9,
-   "pts": -9.1,
+   "price": 722.07,
+   "chg": -0.81,
+   "pts": -8.3,
    "prev": 727.99,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,13 +187,21 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.53,
-   "price": 154.55,
-   "chg": -0.08,
-   "pts": -0.8,
+   "price": 154.5,
+   "chg": -0.12,
+   "pts": -1.2,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html",
+     "source": "MT Newswires",
+     "tag": "bearish",
+     "published": "Tue 3:56 PM ET",
+     "ts": 1798577813.0
+    },
     {
      "title": "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon",
      "url": "https://www.cryptoprowl.com/releases/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-network-around-the-moon-8563",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Tue 3:17 PM ET",
      "ts": 1798575420.0
-    },
-    {
-     "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-stunning-verdict-spacex-anthropic-stocks",
-     "source": "TheStreet",
-     "tag": "bearish",
-     "published": "Tue 3:13 PM ET",
-     "ts": 1798575180.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.48,
-   "price": 476.45,
-   "chg": -1.34,
-   "pts": -13.1,
+   "price": 476.95,
+   "chg": -1.24,
+   "pts": -12.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",

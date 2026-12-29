@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 15:50",
+ "updated_et": "2026-12-29 16:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -16,7 +16,7 @@
    "state": "Initiative selling",
    "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -116 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28207.75,
+   "open": 28208.0,
    "high": 28253.5,
    "low": 28064.5,
    "close": 28092.0
@@ -26,7 +26,7 @@
    "state": "Responsive",
    "text": "Price pushed up, then got rejected and gave it back. Range 125 pts (28,088 to 28,212), net +36 pts. Reached Put Wall 2, G-Flip.",
    "live": false,
-   "open": 28092.5,
+   "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
    "close": 28128.5
@@ -39,17 +39,17 @@
    "open": 28128.5,
    "high": 28128.75,
    "low": 27960.5,
-   "close": 27984.0
+   "close": 27984.5
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 60 pts (27,977 to 28,037), net +39 pts. Reached Put Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +32 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28022.75
+   "close": 28015.75
   }
  ],
  "headlines": [
@@ -75,6 +75,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
    "ts": 1798574355.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+   "ts": 1798574125.0,
    "sentiment": "neutral"
   },
   {
@@ -140,14 +148,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "ts": 1798552477.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
-   "summary": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
-   "ts": 1798551784.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -203,8 +203,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -225,6 +225,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 15:40",
+ "last_bar_et": "2026-12-29 15:50",
  "summary_v": 2
 }
