@@ -28,5 +28,8 @@ assert.ok(stale.text.includes("Last updated"));
 const bias = fs.readFileSync(path.join(__dirname, "..", "docs", "bias.html"), "utf8");
 assert.ok(bias.includes("No market-moving Trump posts right now."));
 assert.ok(bias.includes("Important"));
+assert.ok(bias.includes("Truth Social"));
+assert.ok(!bias.includes("unofficial copy"));
+assert.ok(!bias.includes("<h2>Trump posts"));
 
 console.log("news status tests passed");

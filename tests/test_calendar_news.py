@@ -110,6 +110,36 @@ class TestLiveNewsFilters(unittest.TestCase):
             "Trump says Cuba posed a direct threat after US attacks island",
         ))
 
+    def test_dogs_of_the_dow_is_dropped(self):
+        self.assertFalse(live.us_market_story(
+            "The 'Dogs of the Dow' have lagged the S&P 500 for years. This blue-chip strategy does better."
+        ))
+        self.assertTrue(live.us_market_story(
+            "Trump says Cuba posed a direct threat to our homeland after U.S. attacks island"
+        ))
+        self.assertFalse(live.us_market_story("Hasina's foiled homecoming tests India's gamble on Bangladesh"))
+        self.assertFalse(live.us_market_story("Young American families are moving to these affordable places with good jobs"))
+        self.assertFalse(live.us_market_story("U.S. investors double down on domestic prediction markets after regulatory losses in India"))
+
+    def test_plain_summary_cuba_headline(self):
+        self.assertEqual(
+            live.plain_summary("Trump says Cuba posed a direct threat to our homeland after U.S. attacks island"),
+            "Trump says US attacked Cuba",
+        )
+
+    def test_google_source_split(self):
+        title, src = live.split_google_source(
+            "Trump says Federal Reserve is the biggest enemy of the US - ABC News",
+            "Google News",
+        )
+        self.assertEqual(src, "ABC News")
+        self.assertIn("Federal Reserve", title)
+        title, src = live.split_google_source(
+            "Trump says Federal Reserve is the biggest enemy of the US - ABC News - Breaking News, Latest News and Videos",
+            "Google News",
+        )
+        self.assertEqual(src, "ABC News")
+
 
 class TestTrumpMarketPosts(unittest.TestCase):
     CUBA = (
@@ -129,6 +159,7 @@ class TestTrumpMarketPosts(unittest.TestCase):
 
     def test_cuba_attack_post_passes(self):
         self.assertEqual(live.trump_tag(self.CUBA), "important")
+        self.assertEqual(live.plain_summary(self.CUBA), "Trump says US attacked Cuba")
         statement = (
             "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States "
             "Military and the United States Southern Command have launched a precision strike against Cuba. "

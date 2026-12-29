@@ -2,8 +2,8 @@
 Light update that runs every 5 minutes (no options download).
 Writes docs/data/live.json:
   - session notes (Asia, London, US open, midday, close) built from MNQ 1-minute prices
-  - market headlines (free news feeds, filtered for what moves NQ)
-  - Trump posts (UNOFFICIAL free copy of his feed, may break)
+  - US market headlines in the same spirit as Forex Factory news
+  - Trump Truth Social posts that can move MNQ
   - the biggest recent 5-minute move and any headline that came out just before it
 Every step is wrapped so one broken feed never stops the others.
 """
@@ -14,15 +14,26 @@ from email.utils import parsedate_to_datetime
 DATA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 LIVE = os.path.join(DATA, "live.json")
 
+# Forex Factory news HTML is behind a Cloudflare challenge from GitHub runners
+# and from our Cloudflare Worker, and FF has no public news RSS/JSON. These are
+# the free wire-style sources FF itself aggregates, filtered to US market news.
 FEEDS = [
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
     ("CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
-    ("CNBC World", "https://www.cnbc.com/id/100727362/device/rss/rss.html"),
     ("CNBC Politics", "https://www.cnbc.com/id/10000113/device/rss/rss.html"),
-    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    ("MarketWatch Bulletins", "https://feeds.content.dowjones.io/public/rss/mw_bulletins"),
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines"),
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_bulletins"),
+    ("NPR", "https://feeds.npr.org/1006/rss.xml"),
+    ("BBC", "https://feeds.bbci.co.uk/news/business/rss.xml"),
+    ("BBC", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"),
+    ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
+    ("Google News", "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"),
 ]
-TRUMP_FEED = "https://trumpstruth.org/feed"
+FF_NEWS_URL = "https://www.forexfactory.com/news"
+TRUMP_FEED = "https://www.trumpstruth.org/feed"
+TRUTH_NS = "{https://truthsocial.com/ns}"
+ARCHIVE_NS = "{https://www.trumpstruth.org/rss-extensions}"
 KEYWORDS = ["fed", "federal reserve", "powell", "rate cut", "rate hike", "inflation", "cpi", "jobs report",
             "payroll", "tariff", "trump", "nasdaq", "s&p", "nvidia", "apple", "microsoft", "tesla", "amazon",
             "meta", "alphabet", "google", "treasury", "yield", "yields", "stocks", "wall street",
@@ -264,6 +275,149 @@ def clean(s):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
+DROP_HEADLINE = [
+    "dogs of the dow", "how to read", "candlestick", "psychic", "christmas present",
+    "travel insurance", "investing club", "dividend", "coiled spring", "here's how",
+    "gift guide", "shop slop", "size 10", "return christmas", "what to do first",
+    "3-etf portfolio", "moneyist", "retirement cost", "student-loan", "drugstore",
+    "here's the price", "start buying", "families are moving", "affordable places",
+    "truth social fantasy", "motley fool", "trillion dollar valuation",
+]
+US_HOOKS = [
+    "fed", "federal reserve", "powell", "fomc", "treasury", "nasdaq", "s&p", "dow",
+    "wall street", "stocks", "futures", "tariff", "china", "cuba", "iran", "trump",
+    "oil", "dollar", "inflation", "cpi", "jobs", "payroll", "nvidia", "chip",
+    "shutdown", "sanction", "export control", "white house", "u.s.", "united states",
+]
+STRONG_HOOKS = [
+    "fed", "federal reserve", "powell", "fomc", "treasury", "nasdaq", "s&p", "dow",
+    "wall street", "stocks", "futures", "tariff", "china", "cuba", "iran",
+    "inflation", "cpi", "payroll", "nvidia", "chip", "shutdown", "sanction",
+    "export control", "oil", "dollar",
+]
+FOREIGN_ONLY = [
+    "bank of england", "swiss national", "germany flash", "britain", "uk rail",
+    "boxing day", "kospi", "south korea",
+]
+GOOGLE_SRC_JUNK = ("breaking news", "latest news", "latest headlines")
+
+
+def hook_hit(text, hook):
+    low = " " + (text or "").lower() + " "
+    if " " in hook or "." in hook or "&" in hook:
+        return hook in low
+    return re.search(r"\b" + re.escape(hook) + r"\b", low) is not None
+
+
+def split_google_source(title, default):
+    text = (title or "").strip()
+    parts = [p.strip() for p in text.split(" - ") if p.strip()]
+    while len(parts) > 1 and (
+        len(parts[-1]) > 42
+        or any(j in parts[-1].lower() for j in GOOGLE_SRC_JUNK)
+        or parts[-1].lower().startswith("http")
+    ):
+        parts.pop()
+    if len(parts) > 1 and 2 <= len(parts[-1]) <= 42:
+        return " - ".join(parts[:-1]), parts[-1]
+    return text, default
+
+
+def us_market_story(title):
+    low = " " + (title or "").lower() + " "
+    if any(p in low for p in DROP_HEADLINE):
+        return False
+    if any(p in low for p in FOREIGN_ONLY) and not any(hook_hit(title, h) for h in ("fed", "u.s.", "trump", "nasdaq", "cuba", "china")):
+        return False
+    return any(hook_hit(title, h) for h in STRONG_HOOKS)
+
+
+def plain_summary(text):
+    """Short rule-based line a teen trader can read instantly."""
+    raw = strip_trump_media(text or "")
+    low = raw.lower()
+    if "cuba" in low and any(w in low for w in ("attack", "strike", "bomb", "struck", "military")):
+        return "Trump says US attacked Cuba" if "trump" in low or "president" in low else "US attacked Cuba"
+    if "cuba" in low and "flight" in low:
+        return "US Cuba strike disrupted flights"
+    if ("fed" in low or "federal reserve" in low) and "trump" in low:
+        return "Trump attacked the Fed"
+    if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks", "wall street")) and any(w in low for w in ("fall", "fell", "lower", "drop", "sink")):
+        return "US stocks fell"
+    if any(w in low for w in ("nasdaq", "s&p", "dow", "stocks")) and any(w in low for w in ("rise", "rose", "higher", "rally", "jump")):
+        return "US stocks rose"
+    if "export control" in low or ("chip" in low and "china" in low):
+        return "US chip export fight with China"
+    if "iran" in low and any(w in low for w in ("war", "strike", "nuclear", "military")):
+        return "Iran military news in focus"
+    t = re.sub(r"\s+", " ", raw).strip()
+    t = re.sub(r"\s*(here's why|here is why|live updates?).*$", "", t, flags=re.I).strip(" -:")
+    t = re.sub(r"\s+[—\-]\s+.*$", "", t).strip()
+    if len(t) > 88:
+        t = t[:85].rsplit(" ", 1)[0] + "…"
+    return t or raw[:88]
+
+
+def workers_ai_summary(text):
+    """Optional free-tier Cloudflare Workers AI rewrite. Returns None on any failure."""
+    account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    token = (os.environ.get("CLOUDFLARE_API_TOKEN") or os.environ.get("CLOUDFLARE_AI_TOKEN") or "").strip()
+    if not account or not token or not text:
+        return None
+    body = json.dumps({
+        "messages": [
+            {"role": "system", "content": "Rewrite the news in one short plain English sentence a teen understands. No hype. Max 12 words."},
+            {"role": "user", "content": text[:500]},
+        ]
+    }).encode()
+    req = urllib.request.Request(
+        f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/google/gemma-4-26b-a4b-it",
+        data=body,
+        headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=12) as r:
+            payload = json.loads(r.read().decode())
+        out = (((payload.get("result") or {}).get("response")) or "").strip().strip('"')
+        if 8 <= len(out) <= 110:
+            return out
+    except Exception as ex:
+        print("Workers AI summary skipped:", ex)
+    return None
+
+
+def make_summary(text):
+    return workers_ai_summary(text) or plain_summary(text) or (text or "")[:88]
+
+
+def fetch_ff_news(now_ts):
+    """Try Forex Factory news HTML. Returns None when the page is challenged or unreadable."""
+    try:
+        raw = get(FF_NEWS_URL)
+        html = raw.decode("utf-8", "replace")
+        if "Just a moment" in html or "challenge-platform" in html or len(html) < 2000:
+            print("Forex Factory news blocked by Cloudflare challenge")
+            return None
+        items = []
+        for m in re.finditer(r"<a[^>]+href=\"([^\"]+)\"[^>]*>([^<]{20,180})</a>", html, re.I):
+            title = clean(m.group(2))
+            if not us_market_story(title):
+                continue
+            items.append({
+                "title": title,
+                "summary": make_summary(title),
+                "source": "Forex Factory",
+                "link": m.group(1) if m.group(1).startswith("http") else "https://www.forexfactory.com" + m.group(1),
+                "ts": now_ts,
+                "sentiment": sentiment(title),
+            })
+        return items[:15] or None
+    except Exception as ex:
+        print("Forex Factory news failed:", ex)
+        return None
+
+
 def headline_key(title):
     return re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()[:80]
 
@@ -281,13 +435,16 @@ def similar_headline(a, b):
 
 
 def fetch_headlines(now_ts):
-    items, ok, feed_ok = [], False, {}
+    ff_items = fetch_ff_news(now_ts)
+    if ff_items:
+        return True, ff_items, {"Forex Factory": True}
+    items, ok, feed_ok = [], False, {"Forex Factory": False}
     for src, url in FEEDS:
         try:
             root = ET.fromstring(get(url))
             for it in root.iter("item"):
-                title = clean(it.findtext("title"))
-                if not keyword_hit(title):
+                title, source = split_google_source(clean(it.findtext("title")), src)
+                if not us_market_story(title):
                     continue
                 try:
                     ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
@@ -295,7 +452,14 @@ def fetch_headlines(now_ts):
                     continue
                 if now_ts - ts > 36 * 3600:
                     continue
-                items.append({"title": title, "source": src, "link": it.findtext("link") or "", "ts": ts, "sentiment": sentiment(title)})
+                items.append({
+                    "title": title,
+                    "summary": make_summary(title),
+                    "source": source,
+                    "link": it.findtext("link") or "",
+                    "ts": ts,
+                    "sentiment": sentiment(title),
+                })
             ok = True
             feed_ok[src] = True
         except Exception as ex:
@@ -304,18 +468,24 @@ def fetch_headlines(now_ts):
             continue
     out = []
     for it in sorted(items, key=lambda x: -x["ts"]):
-        if any(similar_headline(it["title"], prev["title"]) for prev in out):
+        key = it.get("summary") or it["title"]
+        if any(similar_headline(key, prev.get("summary") or prev["title"]) or similar_headline(it["title"], prev["title"]) for prev in out):
             continue
         out.append(it)
-    return ok, out[:15], feed_ok
+    return ok, out[:12], feed_ok
 
 
 def fetch_trump(now_ts):
     try:
-        root = ET.fromstring(get(TRUMP_FEED))
+        root = ET.fromstring(get(TRUMP_FEED + "?limit=80"))
         out = []
         for it in root.iter("item"):
+            post_type = (it.findtext(ARCHIVE_NS + "postType") or "original").strip().lower()
+            if post_type and post_type != "original":
+                continue
             text = strip_trump_media(clean(it.findtext("description")) or clean(it.findtext("title")))
+            if "newsmax.com" in text.lower():
+                continue
             try:
                 ts = parsedate_to_datetime(it.findtext("pubDate")).timestamp()
             except Exception:
@@ -325,8 +495,16 @@ def fetch_trump(now_ts):
             tag = trump_tag(text)
             if not tag:
                 continue
-            out.append({"text": text[:280], "link": it.findtext("link") or "", "ts": ts,
-                        "sentiment": sentiment(text), "tag": tag})
+            link = it.findtext(TRUTH_NS + "originalUrl") or it.findtext("link") or ""
+            out.append({
+                "text": text[:280],
+                "summary": make_summary(text),
+                "source": "Truth Social",
+                "link": link,
+                "ts": ts,
+                "sentiment": sentiment(text),
+                "tag": tag,
+            })
         return True, sorted(out, key=lambda x: -x["ts"])[:5]
     except Exception:
         return False, []
@@ -388,6 +566,8 @@ def run(levels_data):
             if tag:
                 post = dict(post)
                 post["tag"] = tag
+                post["source"] = "Truth Social"
+                post["summary"] = post.get("summary") or make_summary(post.get("text", ""))
                 kept.append(post)
         out["trump"] = kept
         print("Trump feed failed; keeping previous market-moving posts")

@@ -25,13 +25,13 @@ assert.ok(!css.includes("display:contents") && !css.includes("display: contents"
 assert.ok(css.includes(".heat.cols-4"), "stylesheet has explicit integer column classes");
 assert.ok(css.includes(".heat .y .mnq"), "MNQ labels are styled for glance reading");
 assert.ok(css.includes(".heat .t .lvl"), "level labels stay on their own line");
-assert.ok(sw.includes("mnq-v10"), "service worker cache version bumped to mnq-v10");
-assert.ok(sw.includes("style.css?v=10"), "service worker precaches the cache-busted stylesheet");
+assert.ok(sw.includes("mnq-v11"), "service worker cache version bumped to mnq-v11");
+assert.ok(sw.includes("style.css?v=11"), "service worker precaches the cache-busted stylesheet");
 assert.ok(/cache:\s*'no-cache'/.test(sw), "service worker revalidates shell files instead of trusting the HTTP cache");
 
 pages.forEach((page) => {
   const html = fs.readFileSync(path.join(docs, page), "utf8");
-  assert.ok(html.includes('href="style.css?v=10"'), page + " cache-busts style.css");
+  assert.ok(html.includes('href="style.css?v=11"'), page + " cache-busts style.css");
   assert.ok(!html.includes('href="style.css"'), page + " does not load unversioned style.css");
 });
 
