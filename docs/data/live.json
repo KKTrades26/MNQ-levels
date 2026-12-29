@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 10:25",
+ "updated_et": "2026-12-29 10:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -23,13 +23,13 @@
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 125 pts (28,088 to 28,212), net +77 pts. Reached Put Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 125 pts (28,088 to 28,212), net +70 pts. Reached Put Wall 2, G-Flip.",
    "live": true,
    "open": 28092.0,
    "high": 28212.5,
    "low": 28087.75,
-   "close": 28169.25
+   "close": 28161.5
   }
  ],
  "headlines": [
@@ -82,19 +82,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "European stocks steady, US futures weaken as AI fears linger",
+   "summary": "European stocks steady, US futures weaken as AI fears linger",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798548703.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "summary": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
    "ts": 1798548108.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
-   "ts": 1798547818.0,
    "sentiment": "neutral"
   },
   {
@@ -104,14 +104,6 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "ts": 1798543170.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "European stocks steady, US futures weaken as AI fears linger",
-   "summary": "European stocks steady, US futures weaken as AI fears linger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798542168.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
@@ -127,6 +119,14 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798538466.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
+   "summary": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
+   "ts": 1798532930.0,
    "sentiment": "neutral"
   }
  ],
@@ -205,6 +205,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 10:15",
+ "last_bar_et": "2026-12-29 10:25",
  "summary_v": 2
 }
