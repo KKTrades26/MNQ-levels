@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 17:35",
+ "updated_et": "2026-12-29 17:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28009.5,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+     "url": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Tue 5:23 PM ET",
+     "ts": 1798582980.0
+    },
+    {
      "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
      "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 12:50 PM ET",
      "ts": 1798566602.0
-    },
-    {
-     "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-     "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 12:13 PM ET",
-     "ts": 1798564424.0
     }
    ]
   },
@@ -58,12 +58,12 @@
      "ts": 1798578512.0
     },
     {
-     "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-     "url": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29",
+     "title": "After 167%, Palo Alto Networks' Upside Starts Small",
+     "url": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
      "source": "Trefis",
      "tag": "neutral",
-     "published": "Tue 5:07 PM ET",
-     "ts": 1798582075.0
+     "published": "Tue 5:23 PM ET",
+     "ts": 1798582999.0
     }
    ]
   },
