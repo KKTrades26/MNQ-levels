@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 16:45",
+ "updated_et": "2026-12-29 16:49",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +22 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 60 pts (27,977 to 28,037), net +30 pts. Reached Put Wall.",
    "live": true,
    "open": 27984.0,
    "high": 28037.25,
    "low": 27977.25,
-   "close": 28005.75
+   "close": 28013.5
   }
  ],
  "headlines": [
@@ -68,14 +68,6 @@
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "ts": 1798579847.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798578780.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
@@ -148,6 +140,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
    "ts": 1798561900.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "How the rivalry between the US and Cuba began",
+   "summary": "The rivalry between the US and Cuba began",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798556568.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -215,6 +215,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 16:35",
+ "last_bar_et": "2026-12-29 16:39",
  "summary_v": 2
 }
