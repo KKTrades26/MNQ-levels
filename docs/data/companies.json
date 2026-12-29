@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 07:06",
+ "updated_et": "2026-12-29 07:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28082.75,
+ "mnq_price": 28087.25,
  "mnq_source": "quote last",
  "total_pts": -3.6,
  "up": 4,
@@ -203,12 +203,12 @@
      "ts": 1798510802.0
     },
     {
-     "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
-     "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html",
-     "source": "LA Times",
+     "title": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
+     "url": "https://www.fool.com/investing/2026/12/29/spacex-is-worth-usd2-1-trillion-here-s-what-has-to-go-right-in-2027-to-justify-that/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 6:00 AM ET",
-     "ts": 1798542000.0
+     "published": "Tue 7:05 AM ET",
+     "ts": 1798545902.0
     }
    ]
   },

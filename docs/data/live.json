@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 07:06",
+ "updated_et": "2026-12-29 07:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 176 pts (28,077 to 28,254), net -125 pts. Reached Call Wall.",
+   "text": "Sellers pushed price down and kept it there. Range 189 pts (28,064 to 28,254), net -120 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28208.0,
+   "open": 28207.75,
    "high": 28253.5,
-   "low": 28077.0,
-   "close": 28082.75
+   "low": 28064.5,
+   "close": 28087.25
   }
  ],
  "headlines": [
@@ -169,7 +169,7 @@
  ],
  "big_move": {
   "time": "Mon 9:39 AM",
-  "points": -85.0,
+  "points": -84.5,
   "possible": []
  },
  "ok": {
@@ -190,5 +190,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 06:56"
+ "last_bar_et": "2026-12-29 07:05"
 }
