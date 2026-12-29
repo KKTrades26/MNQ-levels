@@ -39,6 +39,7 @@ npx wrangler deploy --config worker/wrangler-live-cron.jsonc
 ### 3. Check it
 
 Open the Worker URL. You should see JSON with `updated_et` and `ageMin`.
+The public URL is read-only. Only the cron trigger can call GitHub `workflow_dispatch`.
 If `ageMin` is over 8, the next cron should start **Update live** on GitHub.
 
 Until this Worker is deployed with the token, the site still updates from GitHub's own 24/7 `*/5` cron, which can lag.

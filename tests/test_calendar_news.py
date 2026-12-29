@@ -86,6 +86,45 @@ class TestHealth(unittest.TestCase):
         problems = health.check_news(now, live=live_data, max_age_min=20)
         self.assertTrue(any("stale" in p for p in problems))
 
+    def test_ff_cache_avoids_repeat_fetches(self):
+        now = et(2026, 12, 29, 10, 0)
+        calls = []
+
+        def fake_get(url, hdr=None):
+            calls.append(url)
+            if url.endswith("thisweek.json"):
+                return [{
+                    "title": "FOMC Meeting Minutes",
+                    "country": "USD",
+                    "date": "2026-12-30T14:00:00-05:00",
+                    "impact": "High",
+                    "forecast": "",
+                    "previous": "",
+                }]
+            raise RuntimeError("nextweek missing")
+
+        econ._FF_MEM = None
+        old_cache = econ.FF_CACHE
+        old_get = econ.get
+        tmp = os.path.join(ROOT, "tests", "_ff_cache_test.json")
+        try:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+            econ.FF_CACHE = tmp
+            econ.get = fake_get
+            first = econ.fetch_ff_high(now)
+            second = econ.fetch_ff_high(now)
+            self.assertEqual(len(first), 1)
+            self.assertEqual(first[0]["title"], "FOMC Meeting Minutes")
+            self.assertEqual(second[0]["title"], first[0]["title"])
+            self.assertEqual(calls.count(econ.FF_FEEDS[0]), 1)
+        finally:
+            econ.get = old_get
+            econ.FF_CACHE = old_cache
+            econ._FF_MEM = None
+            if os.path.exists(tmp):
+                os.remove(tmp)
+
     def test_health_ok_when_fresh_and_complete(self):
         now = et(2026, 12, 29, 10, 0)
         cal = {

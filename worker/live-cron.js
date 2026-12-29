@@ -76,13 +76,8 @@ export default {
       ),
     );
   },
-  async fetch(req, env) {
-    const url = new URL(req.url);
+  async fetch() {
     try {
-      if (url.pathname === "/run") {
-        const result = await maybeDispatch(env);
-        return Response.json(result);
-      }
       const info = await liveAgeMin();
       return Response.json({ ok: true, staleMin: STALE_MIN, ...info });
     } catch (e) {

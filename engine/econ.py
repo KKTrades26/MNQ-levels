@@ -218,6 +218,9 @@ FF_FEEDS = (
     "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
     "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
 )
+FF_CACHE = os.path.join(D, "ff_calendar_cache.json")
+FF_CACHE_MIN = 45
+_FF_MEM = None
 TITLE_STOP = {
     "the", "a", "an", "of", "and", "to", "for", "in", "on", "us", "u", "s",
     "mom", "yoy", "qoq", "mm", "m", "index", "rate",
@@ -237,9 +240,90 @@ def _ff_row(e):
     }
 
 
+def _cache_age_min(cache, now):
+    stamp = (cache or {}).get("fetched_at")
+    if not stamp:
+        return None
+    try:
+        fetched = datetime.fromisoformat(stamp)
+        if fetched.tzinfo is None:
+            fetched = fetched.replace(tzinfo=ET)
+        return (now - fetched.astimezone(ET)).total_seconds() / 60.0
+    except Exception:
+        return None
+
+
+def load_ff_cache():
+    global _FF_MEM
+    if _FF_MEM is not None:
+        return _FF_MEM
+    try:
+        with open(FF_CACHE) as f:
+            _FF_MEM = json.load(f)
+        return _FF_MEM
+    except Exception:
+        return None
+
+
+def save_ff_cache(payload):
+    global _FF_MEM
+    _FF_MEM = payload
+    os.makedirs(os.path.dirname(FF_CACHE) or ".", exist_ok=True)
+    with open(FF_CACHE, "w") as f:
+        json.dump(payload, f, indent=1)
+    return payload
+
+
+def fetch_ff_bundle(now, force=False):
+    """Fetch FF thisweek/nextweek at most every FF_CACHE_MIN minutes. Reuse cache on 429/errors."""
+    now = now.astimezone(ET) if getattr(now, "tzinfo", None) else now.replace(tzinfo=ET)
+    cache = load_ff_cache()
+    age = _cache_age_min(cache, now)
+    if not force and cache and cache.get("thisweek") is not None and age is not None and age < FF_CACHE_MIN:
+        return cache
+    thisweek = nextweek = None
+    errors = []
+    try:
+        thisweek = get(FF_FEEDS[0])
+    except Exception as ex:
+        errors.append(f"{FF_FEEDS[0]}: {ex}")
+    try:
+        nextweek = get(FF_FEEDS[1])
+    except Exception as ex:
+        errors.append(f"{FF_FEEDS[1]}: {ex}")
+        nextweek = (cache or {}).get("nextweek")
+    if thisweek is None:
+        if cache and cache.get("thisweek") is not None:
+            print("FF thisweek fetch failed; using cached calendar:", "; ".join(errors))
+            return cache
+        raise RuntimeError("; ".join(errors) or "Forex Factory feeds unavailable")
+    return save_ff_cache({
+        "fetched_at": now.isoformat(),
+        "thisweek": thisweek,
+        "nextweek": nextweek,
+    })
+
+
+def ff_thisweek_raw(now=None):
+    now = now or datetime.now(ET)
+    return fetch_ff_bundle(now).get("thisweek") or []
+
+
+def _rows_from_raw(raw_lists, impacts):
+    out = []
+    for rows in raw_lists:
+        for e in rows or []:
+            if e.get("country") != "USD" or e.get("impact") not in impacts:
+                continue
+            out.append(_ff_row(e))
+    return out
+
+
 def fetch_ff(now, impacts=("High", "Medium"), urls=None):
     """USD Forex Factory events. thisweek is required; nextweek is used when the feed exists."""
-    urls = urls or FF_FEEDS
+    if urls is None:
+        bundle = fetch_ff_bundle(now)
+        return _rows_from_raw([bundle.get("thisweek"), bundle.get("nextweek")], impacts)
     out, errors, fetched = [], [], 0
     for i, url in enumerate(urls):
         try:
@@ -250,10 +334,7 @@ def fetch_ff(now, impacts=("High", "Medium"), urls=None):
                 raise
             continue
         fetched += 1
-        for e in rows:
-            if e.get("country") != "USD" or e.get("impact") not in impacts:
-                continue
-            out.append(_ff_row(e))
+        out.extend(_rows_from_raw([rows], impacts))
     if not fetched:
         raise RuntimeError("; ".join(errors) or "Forex Factory feeds unavailable")
     return out

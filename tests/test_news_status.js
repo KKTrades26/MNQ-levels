@@ -31,5 +31,8 @@ assert.ok(bias.includes("Important"));
 assert.ok(bias.includes("Truth Social"));
 assert.ok(!bias.includes("unofficial copy"));
 assert.ok(!bias.includes("<h2>Trump posts"));
+const cron = fs.readFileSync(path.join(__dirname, "..", "worker", "live-cron.js"), "utf8");
+assert.ok(!cron.includes('pathname === "/run"'), "public /run dispatch route must stay removed");
+assert.ok(cron.includes("scheduled"), "cron trigger still dispatches Update live");
 
 console.log("news status tests passed");

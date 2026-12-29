@@ -63,6 +63,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2026-12-29 — Grok Bot (FF cache + lock cron Worker)
+- Changed: Forex Factory calendar JSON is cached for 45 minutes in `docs/data/ff_calendar_cache.json` and reused by the calendar updater, bias page, and health check, so the 5-minute live job does not poll FF four times per run. On a 429 or fetch error, the last cache is kept. The public `/run` route on `worker/live-cron.js` is removed; only the cron trigger can call `workflow_dispatch`. The Worker URL is read-only status.
+- Files: `engine/econ.py`, `engine/bias.py`, `worker/live-cron.js`, `worker/README.md`, `tests/test_calendar_news.py`, `tests/test_news_status.js`, `HANDOFF.md`
+- Still open: Next live job will write the FF cache. `mnq-live-cron` still needs Keyaan's deploy + `GITHUB_TOKEN`. Do not merge until Claude reviews.
+
 ### 2026-12-29 — Grok Bot (FF-style US news, plain summaries, Truth Social)
 - Changed: Daily bias news now aims at Forex Factory-style US market stories. FF news HTML is Cloudflare-challenged and has no free RSS/JSON, so the updater uses CNBC, MarketWatch realtime/bulletins, NPR, BBC, NYT Business, Fed press, and Google News US Business, then drops lifestyle pieces such as Dogs of the Dow. Headlines and Trump posts get a short plain-English `summary`, with optional Workers AI if Cloudflare secrets exist and a rule-based fallback. Trump posts come from the trumpstruth.org archive of original Truth Social posts, labeled Truth Social, with Newsmax link-spam and retruths dropped. Bullish/Bearish/Important tags stay. Did not edit `docs/data/`.
 - Files: `engine/live.py`, `docs/bias.html`, `docs/sw.js`, site `style.css?v=11` links, `.github/workflows/live.yml`, `tests/test_calendar_news.py`, `tests/test_news_status.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
