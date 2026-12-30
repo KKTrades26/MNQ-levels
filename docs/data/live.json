@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 00:46",
+ "updated_et": "2026-12-30 00:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +151 pts. Reached Call Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +132 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28154.5
+   "close": 28135.75
   }
  ],
  "headlines": [
@@ -70,12 +70,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798585481.0,
-   "sentiment": "bullish"
+   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+   "ts": 1798580100.0,
+   "sentiment": "bearish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 00:36",
+ "last_bar_et": "2026-12-30 00:45",
  "summary_v": 2
 }
