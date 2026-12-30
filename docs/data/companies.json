@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-30 09:25",
+ "updated_et": "2026-12-30 09:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 28156.75,
+ "mnq_price": 28131.0,
  "mnq_source": "quote last",
- "total_pts": -3.0,
- "up": 2,
+ "total_pts": -4.5,
+ "up": 3,
  "down": 5,
- "agree": "Mostly down",
+ "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 343.4,
-   "chg": 0.0,
-   "pts": 0.1,
-   "prev": 343.39,
+   "price": 342.27,
+   "chg": -0.14,
+   "pts": -3.0,
+   "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
+     "url": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 9:11 AM ET",
+     "ts": 1798639886.0
+    },
     {
      "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
      "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Wed 5:42 AM ET",
      "ts": 1798627364.0
-    },
-    {
-     "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
-     "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
-     "source": "Investing.com",
-     "tag": "neutral",
-     "published": "Wed 4:24 AM ET",
-     "ts": 1798622672.0
     }
    ]
   },
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 461.84,
-   "chg": -0.05,
-   "pts": -0.7,
-   "prev": 462.07,
+   "price": 460.87,
+   "chg": -0.01,
+   "pts": -0.1,
+   "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
+     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Wed 9:24 AM ET",
+     "ts": 1798640698.0
+    },
     {
      "title": "Oracle vs Microsoft: comparing AI valuations and investment cases",
      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-microsoft-comparing-ai-131927252.html",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Wed 8:19 AM ET",
      "ts": 1798636767.0
-    },
-    {
-     "title": "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-lift-microsoft-stock-cloud-131100328.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Wed 8:11 AM ET",
-     "ts": 1798636260.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 140.11,
-   "chg": 0.19,
-   "pts": 2.8,
-   "prev": 139.84,
+   "price": 138.57,
+   "chg": -0.82,
+   "pts": -11.7,
+   "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
-     "url": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/",
-     "source": "24/7 Wall St.",
+     "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
+     "url": "https://www.fool.com/investing/2026/12/30/nvidia-stock-could-double-next-year-here-s-why-i-still-wouldn-t-buy-it/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 8:37 AM ET",
-     "ts": 1798637854.0
+     "published": "Wed 9:20 AM ET",
+     "ts": 1798640402.0
     },
     {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
+     "title": "\u2018You Can\u2019t Put the Genie Back in the Bottle,\u2019 Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
+     "url": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
+     "published": "Wed 9:17 AM ET",
+     "ts": 1798640268.0
     }
    ]
   },
@@ -100,10 +100,10 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 273.99,
-   "chg": -0.09,
-   "pts": -1.1,
-   "prev": 274.24,
+   "price": 273.56,
+   "chg": -0.11,
+   "pts": -1.4,
+   "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -129,10 +129,10 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 397.98,
-   "chg": -0.26,
-   "pts": -3.1,
-   "prev": 399.01,
+   "price": 399.61,
+   "chg": 0.53,
+   "pts": 6.5,
+   "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -158,13 +158,21 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 722.07,
-   "chg": 0.16,
-   "pts": 1.7,
-   "prev": 720.9,
+   "price": 713.09,
+   "chg": -0.88,
+   "pts": -8.9,
+   "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Snap joins Meta in striking historic social media settlement over child safety",
+     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+     "source": "Axios",
+     "tag": "neutral",
+     "published": "Wed 9:17 AM ET",
+     "ts": 1798640260.0
+    },
     {
      "title": "'Humans are so stupid': Meta's AI chief on the future of business",
      "url": "https://finance.yahoo.com/video/humans-are-so-stupid-metas-ai-chief-on-the-future-of-business-134647309.html",
@@ -172,14 +180,6 @@
      "tag": "neutral",
      "published": "Wed 8:46 AM ET",
      "ts": 1798638407.0
-    },
-    {
-     "title": "Meta\u2019s S&P Warning vs. Oracle\u2019s Downgrade Risk: Which AI Spender Hits the Credit Wall First?",
-     "url": "https://247wallst.com/investing/2026/12/30/metas-sp-warning-vs-oracles-downgrade-risk-which-ai-spender-hits-the-credit-wall-first/",
-     "source": "24/7 Wall St.",
-     "tag": "bearish",
-     "published": "Wed 8:34 AM ET",
-     "ts": 1798637662.0
     }
    ]
   },
@@ -187,10 +187,10 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 154.5,
-   "chg": -0.12,
-   "pts": -1.2,
-   "prev": 154.68,
+   "price": 154.53,
+   "chg": 0.04,
+   "pts": 0.4,
+   "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
@@ -203,12 +203,12 @@
      "ts": 1798624800.0
     },
     {
-     "title": "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
-     "url": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/",
+     "title": "\u2018That Could Be Very Bad for Anthropic,\u2019 Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here\u2019s the New Threat He Sees",
+     "url": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 8:27 AM ET",
-     "ts": 1798637275.0
+     "published": "Wed 9:17 AM ET",
+     "ts": 1798640270.0
     }
    ]
   },
@@ -216,10 +216,10 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 476.95,
-   "chg": -0.14,
-   "pts": -1.3,
-   "prev": 477.6,
+   "price": 482.88,
+   "chg": 1.42,
+   "pts": 13.8,
+   "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [

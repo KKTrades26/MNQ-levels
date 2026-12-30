@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 09:25",
+ "updated_et": "2026-12-30 09:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +66 pts.",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +41 pts.",
    "live": true,
-   "open": 28092.0,
+   "open": 28091.0,
    "high": 28197.75,
-   "low": 28045.0,
-   "close": 28157.5
+   "low": 28044.75,
+   "close": 28131.75
   }
  ],
  "headlines": [
+  {
+   "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
+   "summary": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
+   "ts": 1798641145.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
    "summary": "Economic calendar: We'll learn at 2 p.m.",
@@ -51,7 +59,7 @@
    "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
    "summary": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr?oc=5",
    "ts": 1798638123.0,
    "sentiment": "bullish"
   },
@@ -110,14 +118,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "ts": 1798616068.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "summary": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798611002.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -163,8 +163,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -185,6 +185,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 09:15",
+ "last_bar_et": "2026-12-30 09:25",
  "summary_v": 2
 }
