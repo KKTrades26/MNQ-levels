@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 13:51",
+ "updated_et": "2026-12-30 14:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27792.5,
  "mnq_source": "quote last",
- "total_pts": -150.1,
+ "total_pts": -159.3,
  "up": 0,
  "down": 8,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 338.76,
-   "chg": -1.17,
-   "pts": -24.5,
+   "price": 338.67,
+   "chg": -1.19,
+   "pts": -25.0,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 460.4,
-   "chg": -0.11,
-   "pts": -1.6,
+   "price": 459.89,
+   "chg": -0.22,
+   "pts": -3.2,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 136.48,
-   "chg": -2.31,
-   "pts": -32.8,
+   "price": 136.11,
+   "chg": -2.58,
+   "pts": -36.6,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -87,12 +87,12 @@
      "ts": 1798655137.0
     },
     {
-     "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html",
-     "source": "GuruFocus.com",
+     "title": "The China Bill \u201cStops Almost Any Export of Any Advanced Microchip.\u201d Nvidia Holders Should Model China at Zero",
+     "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Wed 1:15 PM ET",
-     "ts": 1798654551.0
+     "published": "Wed 1:24 PM ET",
+     "ts": 1798655075.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 270.99,
-   "chg": -1.05,
-   "pts": -13.1,
+   "price": 271.04,
+   "chg": -1.03,
+   "pts": -12.8,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 393.96,
-   "chg": -0.89,
-   "pts": -10.6,
+   "price": 392.98,
+   "chg": -1.14,
+   "pts": -13.6,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom\u2019s Own Chips",
+     "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss",
+     "source": "Moby",
+     "tag": "neutral",
+     "published": "Wed 1:19 PM ET",
+     "ts": 1798654745.0
+    },
     {
      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Wed 1:15 PM ET",
      "ts": 1798654551.0
-    },
-    {
-     "title": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
-     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-eyes-15-7-billion-181105679.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 1:11 PM ET",
-     "ts": 1798654265.0
     }
    ]
   },
@@ -158,7 +158,7 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 701.84,
+   "price": 701.89,
    "chg": -2.44,
    "pts": -24.5,
    "prev": 719.41,
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 148.81,
-   "chg": -3.67,
-   "pts": -36.2,
+   "price": 148.84,
+   "chg": -3.65,
+   "pts": -36.0,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 472.72,
-   "chg": -0.71,
-   "pts": -6.8,
+   "price": 472.32,
+   "chg": -0.79,
+   "pts": -7.6,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "The China Bill \u201cStops Almost Any Export of Any Advanced Microchip.\u201d Nvidia Holders Should Model China at Zero",
+     "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 1:24 PM ET",
+     "ts": 1798655075.0
+    },
     {
      "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
      "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Wed 11:35 AM ET",
      "ts": 1798648501.0
-    },
-    {
-     "title": "Did The Market Get Marvell Stock Right?",
-     "url": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Wed 1:10 PM ET",
-     "ts": 1798654204.0
     }
    ]
   }

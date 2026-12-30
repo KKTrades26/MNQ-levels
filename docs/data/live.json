@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 13:51",
+ "updated_et": "2026-12-30 14:00",
  "sessions": [],
  "headlines": [
   {
@@ -25,6 +25,14 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
    "ts": 1798653240.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
+   "ts": 1798652580.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
@@ -88,14 +96,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
    "ts": 1798638533.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798638515.0,
    "sentiment": "neutral"
   }
  ],
