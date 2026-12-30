@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 05:40",
+ "updated_et": "2026-12-30 05:51",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28102.0,
+ "mnq_price": 28094.0,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
+     "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 5:42 AM ET",
+     "ts": 1798627364.0
+    },
+    {
      "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
      "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
      "source": "Investing.com",
      "tag": "neutral",
      "published": "Wed 4:24 AM ET",
      "ts": 1798622672.0
-    },
-    {
-     "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 10:47 PM ET",
-     "ts": 1798602443.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park \u2014 But Crypto Is Set For A \u2018Great Comeback\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 5:30 AM ET",
+     "ts": 1798626654.0
+    },
+    {
      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
      "url": "https://www.fool.com/investing/2026/12/30/jim-cramer-just-called-these-2-artificial-intelligence-ai-stocks-generational-companies-nvidia-wasn-t-one-of-them/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 5:26 AM ET",
      "ts": 1798626361.0
-    },
-    {
-     "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-nvidia-stock-before-jan-5/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 4:22 AM ET",
-     "ts": 1798622522.0
     }
    ]
   },
