@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 20:05",
+ "updated_et": "2026-12-29 20:16",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28055.0,
+ "mnq_price": 28009.75,
  "mnq_source": "quote last",
- "total_pts": -69.2,
+ "total_pts": -69.1,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -203,12 +203,12 @@
      "ts": 1798584805.0
     },
     {
-     "title": "Kratos vs Rocket Lab: how the two space stocks compare",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-vs-rocket-lab-two-211054990.html",
-     "source": "Investing.com",
+     "title": "Elon Musk sends Trump Account parents a $310 SpaceX message",
+     "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message",
+     "source": "TheStreet",
      "tag": "neutral",
-     "published": "Tue 4:10 PM ET",
-     "ts": 1798578654.0
+     "published": "Tue 8:03 PM ET",
+     "ts": 1798592580.0
     }
    ]
   },
