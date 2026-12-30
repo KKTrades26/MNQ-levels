@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 17:42",
+ "updated_et": "2026-12-30 17:51",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -62,11 +62,11 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Wall Street\u2019s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
-   "summary": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
-   "ts": 1798665540.0,
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798665859.0,
    "sentiment": "bearish"
   },
   {
@@ -92,14 +92,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
    "ts": 1798664160.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "ts": 1798663841.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -148,6 +140,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
+   "summary": "Watch the Fed minutes for insight into the last rate decision.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
+   "ts": 1798649758.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -210,7 +210,7 @@
  "sessions_updated_et": "2026-12-30 16:59",
  "sessions_kept": false,
  "last_price": 27801.5,
- "last_price_ts": 1798667999.0,
+ "last_price_ts": 1798667940.0,
  "last_price_et": "2026-12-30 16:59",
  "last_price_source": "cnbc",
  "summary_v": 3
