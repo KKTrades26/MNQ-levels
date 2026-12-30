@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:55",
+ "updated_et": "2026-12-30 09:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +61 pts.",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +60 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28197.75,
    "low": 28044.75,
-   "close": 28152.25
+   "close": 28151.25
   }
  ],
  "headlines": [
@@ -48,12 +48,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "ts": 1798637357.0,
-   "sentiment": "neutral"
+   "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798638123.0,
+   "sentiment": "bullish"
   },
   {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
@@ -185,6 +185,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 08:45",
+ "last_bar_et": "2026-12-30 08:55",
  "summary_v": 2
 }

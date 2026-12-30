@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 08:55",
+ "updated_et": "2026-12-30 09:05",
  "weights_source": "Invesco official holdings",
- "weights_date": "2026-12-28",
- "mnq_price": 28152.0,
+ "weights_date": "2026-12-29",
+ "mnq_price": 28153.5,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -12,7 +12,7 @@
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 7.51,
+   "weight": 7.55,
    "price": 343.4,
    "chg": 0.0,
    "pts": 0.1,
@@ -41,7 +41,7 @@
   {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 5.18,
+   "weight": 5.19,
    "price": 461.84,
    "chg": -0.05,
    "pts": -0.7,
@@ -70,7 +70,7 @@
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "weight": 5.14,
+   "weight": 5.11,
    "price": 140.11,
    "chg": 0.19,
    "pts": 2.8,
@@ -99,7 +99,7 @@
   {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.46,
+   "weight": 4.48,
    "price": 273.99,
    "chg": -0.09,
    "pts": -1.1,
@@ -128,7 +128,7 @@
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
-   "weight": 4.34,
+   "weight": 4.3,
    "price": 397.98,
    "chg": -0.26,
    "pts": -3.1,
@@ -137,27 +137,27 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Why Broadcom Bankrolling Oracle\u2019s Chip Purchases for OpenAI Would Matter",
-     "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/",
-     "source": "24/7 Wall St.",
+     "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalape\u00f1o chips",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html",
+     "source": "Proactive",
      "tag": "neutral",
-     "published": "Wed 8:11 AM ET",
-     "ts": 1798636261.0
+     "published": "Wed 8:57 AM ET",
+     "ts": 1798639020.0
     },
     {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
+     "title": "Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-takes-center-stage-135004774.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
+     "published": "Wed 8:50 AM ET",
+     "ts": 1798638604.0
     }
    ]
   },
   {
    "ticker": "META",
    "name": "Meta Platforms Inc",
-   "weight": 3.63,
+   "weight": 3.61,
    "price": 722.07,
    "chg": 0.16,
    "pts": 1.7,
@@ -186,7 +186,7 @@
   {
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
-   "weight": 3.53,
+   "weight": 3.55,
    "price": 154.5,
    "chg": -0.12,
    "pts": -1.2,
@@ -215,7 +215,7 @@
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
-   "weight": 3.48,
+   "weight": 3.45,
    "price": 476.95,
    "chg": -0.14,
    "pts": -1.3,
