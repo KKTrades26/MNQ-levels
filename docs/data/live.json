@@ -1,6 +1,27 @@
 {
- "updated_et": "2026-12-30 07:40",
- "sessions": [],
+ "updated_et": "2026-12-30 07:43",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 130 pts (28,045 to 28,175), net +70 pts.",
+   "live": true,
+   "open": 28092.0,
+   "high": 28174.75,
+   "low": 28045.0,
+   "close": 28162.0
+  }
+ ],
  "headlines": [
   {
    "title": "The Fed, A.I. and Other Big Questions for 2027",
@@ -24,6 +45,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798631024.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "ts": 1798626812.0,
    "sentiment": "neutral"
   },
   {
@@ -89,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "ts": 1798598940.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-   "summary": "Cuba backlash at UN meeting puts distance between US and European allies",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798594391.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -131,9 +152,14 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -149,5 +175,6 @@
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 07:33",
  "summary_v": 2
 }
