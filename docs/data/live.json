@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 19:36",
+ "updated_et": "2026-12-29 19:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 53 pts (27,970 to 28,023), net -16 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 53 pts (27,970 to 28,023), net +6 pts.",
    "live": true,
    "open": 28003.5,
    "high": 28023.0,
    "low": 27970.0,
-   "close": 27988.0
+   "close": 28009.5
   }
  ],
  "headlines": [
@@ -27,14 +27,6 @@
    "source": "MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
    "ts": 1798584360.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
-   "summary": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798581540.0,
    "sentiment": "bearish"
   },
   {
@@ -108,6 +100,14 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
    "ts": 1798568880.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+   "ts": 1798565460.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 19:26",
+ "last_bar_et": "2026-12-29 19:35",
  "summary_v": 2
 }

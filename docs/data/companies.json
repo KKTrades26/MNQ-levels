@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 19:36",
+ "updated_et": "2026-12-29 19:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 27985.75,
+ "mnq_price": 28010.5,
  "mnq_source": "quote last",
- "total_pts": -69.0,
+ "total_pts": -69.1,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -73,19 +73,11 @@
    "weight": 5.14,
    "price": 140.11,
    "chg": -1.27,
-   "pts": -18.2,
+   "pts": -18.3,
    "prev": 141.91,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Scott Bessent: America\u2019s \u201cInvestment Supercycle Is in Full Swing.\u201d Dell and Nvidia Are Cashing the Checks",
-     "url": "https://www.tikr.com/blog/scott-bessent-americas-investment-supercycle-is-in-full-swing-dell-and-nvidia-are-cashing-the-checks?ref=yahoofinance&tlnk=yf-261229-g37cv6c5",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Tue 6:48 PM ET",
-     "ts": 1798588127.0
-    },
     {
      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
@@ -93,6 +85,14 @@
      "tag": "neutral",
      "published": "Tue 12:58 PM ET",
      "ts": 1798567135.0
+    },
+    {
+     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Tue 7:36 AM ET",
+     "ts": 1798547818.0
     }
    ]
   },
@@ -145,12 +145,12 @@
      "ts": 1798577616.0
     },
     {
-     "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
-     "source": "TipRanks",
+     "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Tue 2:47 PM ET",
-     "ts": 1798573645.0
+     "published": "Tue 7:35 PM ET",
+     "ts": 1798590900.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.53,
    "price": 154.5,
    "chg": -0.12,
-   "pts": -1.1,
+   "pts": -1.2,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -218,7 +218,7 @@
    "weight": 3.48,
    "price": 476.95,
    "chg": -1.24,
-   "pts": -12.0,
+   "pts": -12.1,
    "prev": 482.92,
    "price_source": "quote last",
    "prev_source": "quote previous close",
