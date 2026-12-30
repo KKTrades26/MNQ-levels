@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 16:59",
+ "updated_et": "2026-12-30 17:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +79 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +82 pts. Reached Put Wall.",
    "live": true,
    "open": 27719.5,
    "high": 27866.0,
    "low": 27666.5,
-   "close": 27798.75
+   "close": 27801.5
   }
  ],
  "headlines": [
@@ -102,6 +102,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "summary": "Watch: On the ground in Cuba after US strikes",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "ts": 1798660743.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
    "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
    "source": "New York Times",
@@ -139,14 +147,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "summary": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "ts": 1798647132.0,
    "sentiment": "neutral"
   }
  ],
@@ -206,12 +206,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 16:58",
- "sessions_updated_et": "2026-12-30 16:58",
+ "last_bar_et": "2026-12-30 16:59",
+ "sessions_updated_et": "2026-12-30 16:59",
  "sessions_kept": false,
- "last_price": 27798.75,
- "last_price_ts": 1798667880.0,
- "last_price_et": "2026-12-30 16:58",
+ "last_price": 27801.5,
+ "last_price_ts": 1798667999.0,
+ "last_price_et": "2026-12-30 16:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
