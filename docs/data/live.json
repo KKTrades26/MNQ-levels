@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 10:30",
+ "updated_et": "2026-12-30 10:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,22 +14,22 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -2 pts.",
    "live": false,
-   "open": 28092.0,
+   "open": 28091.0,
    "high": 28197.75,
-   "low": 28045.0,
+   "low": 28044.75,
    "close": 28088.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 127 pts (28,024 to 28,150), net -3 pts. Reached Call Wall.",
+   "text": "Two-sided trade, no side in control. Range 132 pts (28,019 to 28,150), net -66 pts. Reached Call Wall.",
    "live": true,
-   "open": 28089.0,
+   "open": 28088.0,
    "high": 28150.5,
-   "low": 28023.5,
-   "close": 28085.75
+   "low": 28018.75,
+   "close": 28022.0
   }
  ],
  "headlines": [
@@ -40,22 +40,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
    "ts": 1798643537.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on to gains, with investors on edge ahead of release of Fed minutes \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "ts": 1798643220.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "summary": "Stock market today: Dow slips, S&P 500 and Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798643196.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
@@ -128,6 +112,22 @@
    "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
    "ts": 1798633006.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "summary": "What reasons are US leaders giving for Cuba strikes?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798631024.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "ts": 1798625907.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -197,6 +197,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 10:20",
+ "last_bar_et": "2026-12-30 10:30",
  "summary_v": 2
 }
