@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 07:01",
+ "updated_et": "2026-12-30 07:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28111.75,
+ "mnq_price": 28133.0,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-predicts-100-115428595.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 6:54 AM ET",
+     "ts": 1798631668.0
+    },
+    {
      "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
      "url": "https://beincrypto.com/microsoft-leaders-ai-concerns-spending/?utm_source=yahoo&utm_medium=syndication",
      "source": "BeInCrypto",
      "tag": "neutral",
      "published": "Tue 11:28 PM ET",
      "ts": 1798604918.0
-    },
-    {
-     "title": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-azures-lead-over-210832117.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Tue 4:08 PM ET",
-     "ts": 1798578512.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park \u2014 But Crypto Is Set For A \u2018Great Comeback\u2019",
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Wed 5:30 AM ET",
-     "ts": 1798626654.0
-    },
-    {
-     "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-     "url": "https://www.fool.com/investing/2026/12/30/jim-cramer-just-called-these-2-artificial-intelligence-ai-stocks-generational-companies-nvidia-wasn-t-one-of-them/",
+     "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+     "url": "https://www.fool.com/investing/2026/12/30/better-quantum-computing-stock-nvidia-vs-alphabet/",
      "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 5:26 AM ET",
-     "ts": 1798626361.0
+     "published": "Wed 6:57 AM ET",
+     "ts": 1798631821.0
+    },
+    {
+     "title": "Should You Buy Anthropic Stock Before Jan. 5?",
+     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-anthropic-stock-before-jan-5/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 6:57 AM ET",
+     "ts": 1798631821.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Faces Potential $12.6 Billion Blow in California Trial",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 6:50 AM ET",
+     "ts": 1798631414.0
+    },
+    {
      "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 6:28 AM ET",
      "ts": 1798630139.0
-    },
-    {
-     "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-     "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 6:17 AM ET",
-     "ts": 1798629453.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.53,
    "price": 154.5,
    "chg": -0.12,
-   "pts": -1.1,
+   "pts": -1.2,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",

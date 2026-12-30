@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 07:01",
+ "updated_et": "2026-12-30 07:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +20 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 114 pts (28,045 to 28,159), net +42 pts.",
    "live": true,
-   "open": 28092.0,
-   "high": 28125.25,
-   "low": 28045.0,
-   "close": 28111.75
+   "open": 28091.0,
+   "high": 28159.25,
+   "low": 28044.75,
+   "close": 28133.0
   }
  ],
  "headlines": [
@@ -32,11 +32,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-   "ts": 1798629217.0,
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "summary": "What reasons are US leaders giving for Cuba strikes?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798631024.0,
    "sentiment": "neutral"
   },
   {
@@ -80,6 +80,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+   "summary": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "ts": 1798614600.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
    "summary": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
    "source": "BBC",
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "ts": 1798598940.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-   "summary": "Cuba backlash at UN meeting puts distance between US and European allies",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798594391.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 06:51",
+ "last_bar_et": "2026-12-30 07:00",
  "summary_v": 2
 }
