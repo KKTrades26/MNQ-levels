@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 21:26",
+ "updated_et": "2026-12-29 21:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28083.25,
+ "mnq_price": 28092.75,
  "mnq_source": "quote last",
  "total_pts": -69.3,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Tue 9:11 PM ET",
+     "ts": 1798596669.0
+    },
+    {
      "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
      "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Tue 9:05 PM ET",
      "ts": 1798596334.0
-    },
-    {
-     "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-     "url": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 8:32 PM ET",
-     "ts": 1798594321.0
     }
    ]
   },
