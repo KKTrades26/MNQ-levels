@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 18:30",
+ "updated_et": "2026-12-30 18:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 70 pts (27,764 to 27,835), net -34 pts. Reached Call Wall 2.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 79 pts (27,764 to 27,844), net +8 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
-   "high": 27835.0,
+   "high": 27843.75,
    "low": 27764.5,
-   "close": 27776.5
+   "close": 27819.0
   }
  ],
  "headlines": [
@@ -20,14 +20,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
    "ts": 1798669500.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Stocks drop as AI uncertainty mounts",
-   "summary": "Stocks drop as AI uncertainty mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "ts": 1798668324.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -43,6 +35,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798664501.0,
    "sentiment": "bearish"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 18:29",
- "sessions_updated_et": "2026-12-30 18:29",
+ "last_bar_et": "2026-12-30 18:39",
+ "sessions_updated_et": "2026-12-30 18:39",
  "sessions_kept": false,
- "last_price": 27776.5,
- "last_price_ts": 1798673340.0,
- "last_price_et": "2026-12-30 18:29",
+ "last_price": 27819.0,
+ "last_price_ts": 1798673940.0,
+ "last_price_et": "2026-12-30 18:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
