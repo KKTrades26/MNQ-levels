@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 17:51",
+ "updated_et": "2026-12-30 18:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -188,8 +188,7 @@
   "possible": []
  },
  "ok": {
-  "prices": true,
-  "score": true,
+  "prices": false,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -205,13 +204,12 @@
   },
   "trump": true
  },
- "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 16:59",
- "sessions_updated_et": "2026-12-30 16:59",
- "sessions_kept": false,
- "last_price": 27801.5,
- "last_price_ts": 1798667940.0,
- "last_price_et": "2026-12-30 16:59",
+ "last_price": 27819.25,
+ "last_price_ts": 1798606800.0,
+ "last_price_et": "2026-12-30 00:00",
  "last_price_source": "cnbc",
+ "last_bar_et": "2026-12-30 16:59",
+ "sessions_kept": true,
+ "sessions_updated_et": "2026-12-30 16:59",
  "summary_v": 3
 }
