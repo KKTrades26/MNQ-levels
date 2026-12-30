@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 02:45",
+ "updated_et": "2026-12-30 02:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28092.25,
+ "mnq_price": 28087.75,
  "mnq_source": "quote last",
  "total_pts": -69.3,
  "up": 1,
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta AI chief apologizes for using a slur to describe humans, says comments \u2018taken out of context\u2019",
+     "url": "https://www.cnn.com/2026/12/30/business/video/meta-ai-chief-alexandr-wang-apology-after-using-slur-to-describe-humans?cid=external-feeds_iluminar_yahoo",
+     "source": "CNN Business",
+     "tag": "neutral",
+     "published": "Wed 2:15 AM ET",
+     "ts": 1798614917.0
+    },
+    {
      "title": "\u2018Totally Dumb and Wrong\u2019: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
      "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html",
      "source": "Benzinga",
      "tag": "neutral",
      "published": "Tue 10:20 PM ET",
      "ts": 1798600837.0
-    },
-    {
-     "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-     "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Tue 10:08 PM ET",
-     "ts": 1798600128.0
     }
    ]
   },
