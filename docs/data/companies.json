@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 22:16",
+ "updated_et": "2026-12-29 22:23",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28072.5,
+ "mnq_price": 28094.0,
  "mnq_source": "quote last",
- "total_pts": -69.2,
+ "total_pts": -69.3,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -29,12 +29,12 @@
      "ts": 1798582980.0
     },
     {
-     "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/",
-     "source": "Motley Fool",
+     "title": "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+     "url": "https://www.barchart.com/story/news/9470445/why-yorkville-ives-is-still-bullish-on-apple-stock-for-2027",
+     "source": "Barchart",
      "tag": "neutral",
-     "published": "Tue 12:50 PM ET",
-     "ts": 1798566602.0
+     "published": "Tue 4:14 PM ET",
+     "ts": 1798578848.0
     }
    ]
   },

@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 22:15",
+ "updated_et": "2026-12-29 22:23",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +68 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +90 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28071.5
+   "close": 28094.0
   }
  ],
  "headlines": [
@@ -54,6 +54,22 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "ts": 1798587025.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798582906.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
    "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
    "source": "CNBC",
@@ -91,22 +107,6 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "ts": 1798572703.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798572398.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks little changed in US, Europe a day after Cuba strike",
-   "summary": "Stocks little changed in US, Europe a day after Cuba strike",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798570530.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 22:05",
+ "last_bar_et": "2026-12-29 22:13",
  "summary_v": 2
 }
