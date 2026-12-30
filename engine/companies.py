@@ -47,6 +47,12 @@ COMPANY_NAMES = {
     "PEP": ["pepsi", "pepsico"],
     "HON": ["honeywell"],
     "SBUX": ["starbucks"],
+    "SPCX": ["spacex", "space exploration"],
+}
+GENERIC_NAME_WORDS = {
+    "inc", "corp", "corporation", "company", "companies", "platforms",
+    "technologies", "technology", "holdings", "group", "the", "class",
+    "ltd", "limited", "plc", "space", "advanced", "micro", "american",
 }
 OTHER_COMPANIES = {
     "intel": "INTC", "intc": "INTC",
@@ -92,6 +98,39 @@ def tag(text):
         return "neutral"
 
 
+def _live():
+    try:
+        import live
+        return live
+    except Exception:
+        return None
+
+
+def reliable_company_news(title="", source="", link=""):
+    """Keep wire / major-outlet company news. Same exact-name and host matching as live.py."""
+    live = _live()
+    src = source or ""
+    url = link or ""
+    low_src = src.lower()
+    low_url = url.lower()
+    if "reddit.com" in low_url or low_src.strip() in ("reddit", "r/"):
+        return False
+    if "video" in low_src or "prediction market" in low_src:
+        return False
+    if live is None:
+        return False
+    try:
+        if live.opinion_source(src, url, title):
+            return False
+        if not live.reliable_source(src, url):
+            return False
+        if live.clickbait_headline(title) and not live.hard_reported_news(title):
+            return False
+        return True
+    except Exception:
+        return False
+
+
 def _news_fields(it):
     c = it.get("content", it) if isinstance(it, dict) else {}
     title = c.get("title") or it.get("title") or ""
@@ -121,7 +160,7 @@ def headline_score(title, ticker, name=""):
     names = list(COMPANY_NAMES.get(ticker, []))
     if name:
         first = re.sub(r"[^a-z0-9 ]", " ", name.lower()).split()
-        if first:
+        if first and first[0] not in GENERIC_NAME_WORDS and len(first[0]) >= 4:
             names.append(first[0])
     own = False
     if tick and f" {tick} " in t:
@@ -144,30 +183,36 @@ def headline_score(title, ticker, name=""):
 
 
 def news_for(t, ticker="", name="", n=2, items=None):
-    """Keep on-ticker headlines, drop off-ticker ones, and stamp publish times."""
-    raw = items if items is not None else []
-    if items is None:
-        try:
-            raw = list(t.news or [])
-        except Exception:
-            raw = []
-    scored = []
-    for it in raw[:12]:
-        title, url, pub, ts, published = _news_fields(it if isinstance(it, dict) else {})
-        if not title:
-            continue
-        score = headline_score(title, ticker, name)
-        if score < 0:
-            continue
-        scored.append((score, ts or 0, {
-            "title": title, "url": url, "source": pub, "tag": tag(title),
-            "published": published, "ts": ts,
-        }))
-    scored.sort(key=lambda x: (-x[0], -x[1]))
-    on_ticker = [row[2] for row in scored if row[0] >= 5]
-    generic = [row[2] for row in scored if row[0] == 1]
-    picked = (on_ticker + generic)[:n]
-    return picked
+    """Keep on-ticker headlines from reliable sources, and stamp publish times."""
+    try:
+        raw = items if items is not None else []
+        if items is None:
+            try:
+                raw = list(t.news or [])
+            except Exception:
+                raw = []
+        scored = []
+        for it in raw[:30]:
+            try:
+                title, url, pub, ts, published = _news_fields(it if isinstance(it, dict) else {})
+                if not title:
+                    continue
+                if not reliable_company_news(title, pub, url):
+                    continue
+                score = headline_score(title, ticker, name)
+                if score < 5:
+                    continue
+                scored.append((score, ts or 0, {
+                    "title": title, "url": url, "source": pub, "tag": tag(title),
+                    "published": published, "ts": ts,
+                }))
+            except Exception:
+                continue
+        scored.sort(key=lambda x: (-x[0], -x[1]))
+        return [row[2] for row in scored[:n]]
+    except Exception as ex:
+        print("company news skipped:", ticker, ex)
+        return []
 
 
 def earnings_soon(tickers, now):

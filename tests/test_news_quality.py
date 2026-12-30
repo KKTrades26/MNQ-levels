@@ -92,7 +92,8 @@ class TestObservedNewsBugs(unittest.TestCase):
         title, source, link = live.parse_feed_item(item, "BBC")
         self.assertEqual(source, "BBC")
         self.assertIn("what do analysts believe?", title)
-        self.assertTrue(live.us_market_story(title, source, link))
+        self.assertTrue(live.explainer_headline(title))
+        self.assertFalse(live.us_market_story(title, source, link))
         repaired_title, repaired_source = live.repair_cached_source(
             "Trump said Cuba's drones and weapons were a threat",
             "what do analysts believe?",
@@ -206,6 +207,141 @@ class TestQualitySafeguards(unittest.TestCase):
         self.assertIsInstance(live.summary_quality_problems(None, None, None), list)
         self.assertEqual(live.polish_headline({})["summary"], "")
         self.assertEqual(live.polish_trump({})["source"], "Truth Social")
+
+
+CUBA_RIVALRY = "How the rivalry between the US and Cuba began"
+TECH_LOWS = "Tech stocks hit day's lows as Congress seeks testimony from AI leaders"
+WHY_CUBA = "Why has the US struck Cuba and what do we know so far?"
+PUTIN_PRISONERS = (
+    "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. "
+    "He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of "
+    "1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior "
+    "to the New Year, so that everyone, who has suffered so much, can be home with their families. "
+    "It will take place tomorrow. President DONALD J. TRUMP"
+)
+POW_EXCHANGE = (
+    "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi "
+    "between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on "
+    "December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete "
+    "the LARGEST Prisoner Exchange of this terrible War."
+)
+DOW_MINUTES = (
+    "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge "
+    "ahead of the release of Fed minutes — live updates"
+)
+FED_CALENDAR = "Economic calendar: We'll learn at 2 p.m. what's been on Fed minds"
+
+
+class TestDec29NewsQuality(unittest.TestCase):
+    def test_cuba_rivalry_explainer_is_dropped_and_not_rewritten_as_fact(self):
+        self.assertTrue(live.explainer_headline(CUBA_RIVALRY))
+        self.assertFalse(live.us_market_story(CUBA_RIVALRY, "BBC"))
+        summary = live.make_summary(CUBA_RIVALRY)
+        self.assertNotEqual(summary, "The rivalry between the US and Cuba began")
+        self.assertTrue(summary.lower().startswith("how "))
+        self.assertEqual(live.summary_quality_problems(summary, CUBA_RIVALRY, "BBC"), [])
+
+    def test_why_and_what_we_know_explainers_are_dropped(self):
+        self.assertFalse(live.us_market_story(WHY_CUBA, "BBC"))
+        self.assertFalse(live.us_market_story("How Trump is wielding Venezuela's oil to push for regime change in Cuba", "CNBC"))
+        self.assertTrue(live.us_market_story(
+            "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+            "CNBC",
+        ))
+
+    def test_prisoner_exchange_posts_keep_the_release(self):
+        putin = live.make_summary(PUTIN_PRISONERS)
+        self.assertIn("prisoner", putin.lower())
+        self.assertTrue("released" in putin.lower() or "swap" in putin.lower())
+        self.assertNotEqual(putin, "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine.")
+        self.assertEqual(live.summary_quality_problems(putin, PUTIN_PRISONERS, "Truth Social"), [])
+
+        pow_line = live.make_summary(POW_EXCHANGE)
+        self.assertIn("released", pow_line.lower())
+        self.assertNotEqual(
+            pow_line,
+            "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine",
+        )
+        self.assertEqual(live.summary_quality_problems(pow_line, POW_EXCHANGE, "Truth Social"), [])
+
+    def test_live_updates_and_pm_headlines_stay_complete(self):
+        dow = live.make_summary(DOW_MINUTES)
+        self.assertFalse(dow.endswith("—") or dow.endswith("-") or dow.endswith("minutes —"))
+        self.assertIn("Fed minutes", dow)
+        self.assertEqual(live.summary_quality_problems(dow, DOW_MINUTES, "MarketWatch"), [])
+
+        cal = live.make_summary(FED_CALENDAR)
+        self.assertIn("Fed minds", cal)
+        self.assertNotEqual(cal, "Economic calendar: We'll learn at 2 p.m.")
+        self.assertEqual(live.summary_quality_problems(cal, FED_CALENDAR, "MarketWatch"), [])
+
+    def test_tech_stocks_day_lows_are_bearish(self):
+        self.assertEqual(live.sentiment(TECH_LOWS), "bearish")
+        self.assertEqual(
+            live.sentiment("Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes"),
+            "bearish",
+        )
+        self.assertEqual(
+            live.sentiment("Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"),
+            "bearish",
+        )
+        self.assertEqual(live.sentiment("S&P and Nasdaq open higher as chip and cybersecurity stocks rally"), "bullish")
+
+    def test_cached_cutoff_items_are_repaired_on_refresh(self):
+        stale = {
+            "title": CUBA_RIVALRY,
+            "summary": "The rivalry between the US and Cuba began",
+            "source": "BBC",
+            "link": "https://www.bbc.co.uk/news/articles/cuba-rivalry",
+            "sentiment": "neutral",
+        }
+        polished = live.polish_headline(stale)
+        self.assertNotEqual(polished["summary"], "The rivalry between the US and Cuba began")
+        self.assertFalse(live.us_market_story(polished["title"], polished["source"], polished["link"]))
+
+        stale_post = {
+            "text": POW_EXCHANGE[:280],
+            "full_text": POW_EXCHANGE,
+            "summary": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine",
+            "source": "Truth Social",
+            "tag": "bullish",
+        }
+        polished_post = live.polish_trump(stale_post)
+        self.assertIn("released", polished_post["summary"].lower())
+        self.assertEqual(
+            live.summary_quality_problems(polished_post["summary"], POW_EXCHANGE, "Truth Social"),
+            [],
+        )
+
+    def test_company_news_keeps_reuters_and_drops_opinion_and_reddit(self):
+        import companies
+        items = [
+            {"title": "Is Reddit Stock's Next Big Thing Already Here?", "publisher": "Trefis", "link": "https://www.trefis.com/meta"},
+            {"title": "Nvidia Just Hit a Reality Check", "publisher": "24/7 Wall St.", "link": "https://247wallst.com/nvidia"},
+            {"title": "Why Does Nightview Capital Believe Microsoft's AI Advantage Is Difficult to Replicate?", "publisher": "Insider Monkey", "link": "https://www.insidermonkey.com/msft"},
+            {"title": "A Reddit thread about Meta ads", "publisher": "Reddit", "link": "https://www.reddit.com/r/stocks/comments/meta"},
+            {"title": "Nvidia's grip on AI market loosens as Huang's troubles persist", "publisher": "Reuters", "link": "https://www.reuters.com/technology/nvidia"},
+            {"title": "Meta Platforms faces advertiser questions from Wall Street", "publisher": "CNBC", "link": "https://www.cnbc.com/meta"},
+            {"title": "Apple and Amazon Went From Worst to First", "publisher": "Motley Fool", "link": "https://www.fool.com/apple"},
+            {"title": "Capital Wire says Apple suppliers cut output", "publisher": "Capital Wire", "link": "https://capitalwire.example/apple"},
+        ]
+        nvda = companies.news_for(None, ticker="NVDA", name="NVIDIA", items=items, n=3)
+        self.assertEqual([n["source"] for n in nvda], ["Reuters"])
+        meta = companies.news_for(None, ticker="META", name="Meta Platforms", items=items, n=3)
+        self.assertEqual([n["source"] for n in meta], ["CNBC"])
+        self.assertFalse(any("Reddit" in (n["title"] + n["source"]) for n in meta))
+        aapl = companies.news_for(None, ticker="AAPL", name="Apple", items=items, n=3)
+        self.assertEqual(aapl, [])
+        self.assertFalse(live.reliable_source("Capital Wire"))
+        self.assertFalse(companies.reliable_company_news("Apple suppliers cut output", "Capital Wire", "https://capitalwire.example/apple"))
+        self.assertTrue(companies.reliable_company_news("Nvidia earnings beat estimates", "Reuters", "https://www.reuters.com/nvidia"))
+        self.assertTrue(companies.reliable_company_news("Unknown", "AP", "https://apnews.com/article/nvidia"))
+
+    def test_company_news_filter_degrades_instead_of_raising(self):
+        import companies
+        self.assertEqual(companies.news_for(None, ticker="NVDA", name="NVIDIA", items=[{"bad": True}], n=2), [])
+        self.assertFalse(companies.reliable_company_news(None, None, None))
+        self.assertEqual(companies.news_for(None, ticker="", name="", items=None, n=2), [])
 
 
 if __name__ == "__main__":

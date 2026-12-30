@@ -68,8 +68,10 @@ BULL_FIX = ["tariff relief", "tariffs paused", "pause tariffs", "tariffs lifted"
 
 
 RELIEF = re.compile(r"\b(paus|delay|lift|drop|end|suspend|scrap|cancel)\w* (the |new |all )?tariff")
-YIELD_UP = re.compile(r"\b(yield|yields|treasury)\b.{0,40}\b(rise|rises|rising|rose|jump|jumps|climb|climbs|above|high)\b")
-YIELD_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|climb|climbs)\b.{0,40}\b(yield|yields|treasury)\b")
+YIELD_UP = re.compile(r"\b(yield|yields|treasury)\b.{0,40}\b(rise|rises|rising|rose|jump|jumps|climb|climbs|above|high|higher)\b")
+YIELD_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|climb|climbs|higher)\b.{0,40}\b(yield|yields|treasury)\b")
+YIELD_DOWN = re.compile(r"\b(yield|yields|treasury)\b.{0,40}\b(fall|falls|falling|fell|drop|drops|slide|slides|ease|eases|easing|lower|retreat|retreats)\b")
+YIELD_DOWN_REV = re.compile(r"\b(fall|falls|falling|fell|drop|drops|slide|slides|ease|eases|lower|retreat|retreats)\b.{0,40}\b(yield|yields|treasury)\b")
 INFLATION_HOT = re.compile(r"\binflation\b.{0,40}\b(elevated|hot|hotter|rise|rises|rising|high|sticky|accelerat\w*)\b")
 INFLATION_HOT_REV = re.compile(r"\b(elevated|hot|hotter|sticky|high)\b.{0,20}\binflation\b")
 OIL_UP = re.compile(r"\b(oil|crude|brent|wti)\b.{0,48}\b(rise|rises|rising|rose|jump|jumps|surge|surges|soar|soars|climb|climbs|gain|gains|higher|rally|rallies)\b")
@@ -77,6 +79,22 @@ OIL_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|surge|surges|soar
 OIL_DOWN = re.compile(r"\b(oil|crude|brent|wti)\b.{0,48}\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b")
 OIL_DOWN_REV = re.compile(r"\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b.{0,48}\b(oil|crude|brent|wti)\b")
 MARKET_BAN = re.compile(r"\b(export ban|chip ban|flight ban|faa ban|trading ban|oil ban)\b")
+STOCK_WORDS = r"(?:stocks?|nasdaq|s&p|dow|tech|futures|equities|shares)"
+DOWN_WORDS = r"(?:down|lower|fall|falls|fell|drop|drops|slide|slides|slump|slumps|selloff|sell-off|tumble|tumbles|plunge|plunges|sink|sinks|sank|lows)"
+UP_WORDS = r"(?:up|higher|rise|rises|rose|rally|rallies|gain|gains|jump|jumps|rebound|rebounds|soar|soars|surge|surges|climb|climbs)"
+MARKET_DOWN = re.compile(
+    rf"\b{STOCK_WORDS}\b.{{0,48}}\b{DOWN_WORDS}\b"
+    rf"|\b{DOWN_WORDS}\b.{{0,48}}\b{STOCK_WORDS}\b"
+    r"|\bhit (?:the )?(?:day s |session |intraday )?lows\b"
+    r"|\bday s lows\b"
+    r"|\bdown sharply\b"
+)
+MARKET_UP = re.compile(
+    rf"\b{STOCK_WORDS}\b.{{0,48}}\b{UP_WORDS}\b"
+    rf"|\b{UP_WORDS}\b.{{0,48}}\b{STOCK_WORDS}\b"
+    r"|\bopen(?:ed)? higher\b"
+    r"|\bup sharply\b"
+)
 
 
 def keyword_hit(title, keywords=None):
@@ -97,18 +115,28 @@ def keyword_hit(title, keywords=None):
 
 def sentiment(text):
     """Rule-based guess from the words only. Not AI. Returns bullish, bearish or neutral."""
-    t = " " + re.sub(r"[^a-z0-9&\- ]", " ", text.lower()) + " "
+    t = " " + re.sub(r"[^a-z0-9&\- ]", " ", (text or "").lower()) + " "
     b_fix = sum(1 for w in BULL_FIX if w in t) + len(RELIEF.findall(t))
     b = sum(1 for w in BULL if " " + w + " " in t) + 2 * b_fix
     r = sum(1 for w in BEAR if " " + w + " " in t)
     if b_fix:
         r = max(0, r - 1)
+    # Clear index / tech tape moves, including "hit day's lows" and "down sharply".
+    if MARKET_DOWN.search(t):
+        r += 2
+    if MARKET_UP.search(t):
+        b += 2
     # Rising yields / sticky inflation are cautious for Nasdaq, even if the verb is "rises".
     if YIELD_UP.search(t) or YIELD_UP_REV.search(t) or INFLATION_HOT.search(t) or INFLATION_HOT_REV.search(t):
         r += 2
-        for w in ("rise", "rises", "rising", "jump", "jumps", "climb", "climbs"):
+        for w in ("rise", "rises", "rising", "jump", "jumps", "climb", "climbs", "higher"):
             if " " + w + " " in t:
                 b = max(0, b - 1)
+    if YIELD_DOWN.search(t) or YIELD_DOWN_REV.search(t):
+        b += 2
+        for w in ("fall", "falls", "drop", "drops", "slide", "slides", "lower"):
+            if " " + w + " " in t:
+                r = max(0, r - 1)
     # Rising oil is usually a cost shock for Nasdaq / MNQ, even when the verb is "rise".
     if OIL_UP.search(t) or OIL_UP_REV.search(t):
         r += 2
@@ -365,6 +393,8 @@ RELIABLE_SOURCES = (
     "yahoo finance", "politico", "axios", "washington post", "fox business",
     "barron's", "barrons", "the economist", "economist", "nikkei", "dow jones",
     "the hill", "semafor", "kitco", "pbs", "npr news",
+    "business wire", "businesswire", "pr newswire", "prnewswire",
+    "globe newswire", "globenewswire", "accesswire", "access wire",
 )
 HOST_SOURCES = (
     ("cnbc.com", "CNBC"),
@@ -381,12 +411,29 @@ HOST_SOURCES = (
     ("ft.com", "Financial Times"),
     ("abcnews.go.com", "ABC News"),
     ("abcnews.com", "ABC News"),
+    ("marketwatch.com", "MarketWatch"),
+    ("dowjones.com", "Dow Jones"),
+    ("washingtonpost.com", "Washington Post"),
+    ("politico.com", "Politico"),
+    ("axios.com", "Axios"),
+    ("barrons.com", "Barron's"),
+    ("businesswire.com", "Business Wire"),
+    ("prnewswire.com", "PR Newswire"),
+    ("globenewswire.com", "Globe Newswire"),
+    ("accesswire.com", "Accesswire"),
 )
 LOW_RELEVANCE = (
     "mining co", "canadian mining", "cobalt industry", "seeks control of",
     "firm sells", "global stocks",
 )
 SUMMARY_LIMIT = 120
+SUMMARY_MAX = 220
+DANGLING_END = {
+    "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
+    "with", "in", "on", "into", "over", "after", "before", "than", "that",
+    "which", "who", "whom", "whose", "will", "would", "can", "could", "is",
+    "are", "was", "were", "be", "been", "being", "has", "have", "had", "its",
+}
 SUMMARY_STOP = {
     "a", "an", "the", "of", "to", "in", "on", "for", "and", "or", "as", "at", "by",
     "from", "with", "is", "are", "was", "were", "be", "been", "being", "that", "this",
@@ -550,6 +597,29 @@ def clickbait_headline(title):
     return LISTICLE.search(low) is not None
 
 
+EXPLAINER = re.compile(
+    r"^(how|why)\b"
+    r"|\bwhat (?:do )?we know\b"
+    r"|\bwhat to know\b"
+    r"|\bhow .{0,80} began\b"
+    r"|^analysis\s*:"
+    r"|:\s+(how|why)\b"
+    r"|\bbackgrounder\b"
+    r"|\bexplainer\b"
+    r"|\bwhat do analysts\b"
+    r"|\bthe unlikely driver\b",
+    re.I,
+)
+
+
+def explainer_headline(title):
+    """Low-value backgrounders and How/Why explainers, not event reports."""
+    t = _plain_punct(title or "").strip()
+    if not t:
+        return False
+    return EXPLAINER.search(t) is not None
+
+
 def hard_reported_news(title):
     """Keep wire-style event reports even when the headline is phrased as a question."""
     low = _plain_punct(title).lower()
@@ -588,6 +658,8 @@ def us_market_story(title, source="", link=""):
         return False
     low = " " + _plain_punct(title).lower() + " "
     if any(p in low for p in DROP_HEADLINE):
+        return False
+    if explainer_headline(title):
         return False
     if clickbait_headline(title) and not hard_reported_news(title):
         return False
@@ -647,6 +719,75 @@ def summary_invents_facts(summary, source):
     return missing
 
 
+SETUP_START = re.compile(
+    r"^(i just spoke|i spoke|i just talked|i talked with|i am happy to report|"
+    r"thank you for your attention|ladies and gentlemen)\b",
+    re.I,
+)
+NEWS_ACTION = re.compile(
+    r"\b(releas\w*|swap|exchang\w*|prisoners?|signed?|strike|struck|attack\w*|"
+    r"tariffs?|cut|hike|deal|ceasefire|sanction\w*|hostage|hostages)\b",
+    re.I,
+)
+ABBREV_END = re.compile(
+    r"(?:U\.S|U\.K|E\.U|a\.m|p\.m|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|"
+    r"Mr|Mrs|Ms|Dr|Inc|Ltd|Corp|vs|etc|No|St)\.$",
+    re.I,
+)
+CLAUSE_SEPS = (
+    ", following ", ", after ", " after ", ", amid ", " as ", " because ", " while ", "; ",
+)
+
+
+def _last_word(text):
+    parts = re.findall(r"[A-Za-z0-9']+", text or "")
+    return (parts[-1] if parts else "").lower()
+
+
+def _looks_complete_clause(text):
+    t = (text or "").strip()
+    if len(t) < 12:
+        return False
+    if t[-1] in ",;:—–-":
+        return False
+    if _last_word(t) in DANGLING_END:
+        return False
+    return True
+
+
+def summary_incomplete(summary, source=""):
+    """True when the line ends mid-thought or drops the actual news."""
+    text = (summary or "").strip()
+    if not text:
+        return True
+    if text[-1] in ",;:—–-":
+        return True
+    if _last_word(text) in DANGLING_END:
+        return True
+    src_raw = _plain_punct(source or "").strip()
+    if re.match(r"^(how|why)\b", src_raw, re.I) and not re.match(r"^(how|why)\b", text, re.I):
+        return True
+    if SETUP_START.search(text) and NEWS_ACTION.search(src_raw) and not NEWS_ACTION.search(text):
+        return True
+    src_n = re.sub(r"\s+", " ", src_raw).strip()
+    sum_n = re.sub(r"\s+", " ", _plain_punct(text)).strip()
+    sum_core = sum_n.rstrip(".!?")
+    if src_n.lower().startswith(sum_core.lower()) and len(src_n) > len(sum_core) + 8:
+        rest = src_n[len(sum_core):].lstrip()
+        if sum_n[-1:] in ".!?":
+            return False
+        rest_low = rest.lstrip(" ,;:—–-").lower()
+        if rest_low.startswith(("live update", "follow live", "what ")):
+            return False
+        if _looks_complete_clause(text) and re.match(
+            r"^(as|after|following|amid|because|while)\b", rest_low
+        ):
+            return False
+        if rest_low:
+            return True
+    return False
+
+
 def summary_quality_problems(summary, source, source_name=""):
     problems = []
     text = (summary or "").strip()
@@ -659,6 +800,8 @@ def summary_quality_problems(summary, source, source_name=""):
     invented = summary_invents_facts(text, source)
     if invented:
         problems.append("invented words: " + ", ".join(invented[:6]))
+    if text and summary_incomplete(text, source):
+        problems.append("incomplete summary")
     return problems
 
 
@@ -666,11 +809,10 @@ def _clean_summary_source(text):
     t = strip_trump_media(_plain_punct(text or ""))
     t = re.sub(r"https?://\S+", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"\s*[—–-]\s*(?:live updates?|follow live)\.?$", "", t, flags=re.I).strip()
     t = re.sub(r"\s*[:\-]\s*Live updates?\.?$", "", t, flags=re.I).strip()
     t = re.sub(r"\s+Live updates?\.?$", "", t, flags=re.I).strip(" -:,")
     t = re.sub(r"\s+[—-]\s+what .+\?$", "", t, flags=re.I).strip()
-    t = re.sub(r"^(how|why)\s+(?!(has|have|is|are|was|were|did|do|does|can|could)\b)", "", t, flags=re.I).strip()
-    t = re.sub(r":\s+(how|why)\s+", ": ", t, flags=re.I).strip()
     if t:
         t = t[0].upper() + t[1:]
     t = re.sub(r"\s+President DJT\.?$", "", t, flags=re.I).strip()
@@ -679,60 +821,99 @@ def _clean_summary_source(text):
     return t
 
 
-def _first_sentence(text):
-    for m in re.finditer(r"[.!?][\"']?(?:\s+|$)", text or ""):
-        chunk = text[: m.end()].strip()
-        last = (chunk.rstrip("\"'").split() or [""])[-1]
-        if re.search(r"(?:U\.S|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|Inc|Ltd|vs)\.$", last, re.I):
-            continue
-        if chunk.rstrip("\"'").endswith("U.S."):
-            continue
-        return chunk
-    return (text or "").strip()
+def _is_abbrev_end(chunk):
+    last = ((chunk or "").rstrip("\"'").split() or [""])[-1]
+    if ABBREV_END.search(last):
+        return True
+    if (chunk or "").rstrip("\"'").endswith(("U.S.", "U.K.", "p.m.", "a.m.", "P.M.", "A.M.")):
+        return True
+    return False
 
 
-def _trim_clause(text, limit=SUMMARY_LIMIT):
+def _split_sentences(text):
     t = (text or "").strip()
-    sentence = _first_sentence(t)
-    if sentence and 24 <= len(sentence) <= max(limit, 140):
-        t = sentence
-    seps = [", following "]
-    if len(t) > 88:
-        seps.extend([", after ", " after ", ", amid ", " as ", " because ", " while ", "; "])
-    if len(t) > limit:
-        seps.extend([" to ", " which ", " that "])
-    for sep in seps:
+    if not t:
+        return []
+    out, start = [], 0
+    for m in re.finditer(r"[.!?][\"']?(?:\s+|$)", t):
+        chunk = t[start:m.end()].strip()
+        if _is_abbrev_end(chunk):
+            continue
+        if chunk:
+            out.append(chunk)
+        start = m.end()
+    tail = t[start:].strip()
+    if tail:
+        out.append(tail)
+    return out or [t]
+
+
+def _first_sentence(text):
+    sents = _split_sentences(text)
+    return sents[0] if sents else (text or "").strip()
+
+
+def _pick_summary_text(text):
+    """Keep the news, not just a setup sentence, and never cut mid-thought."""
+    cleaned = (text or "").strip()
+    sents = _split_sentences(cleaned)
+    if not sents:
+        return cleaned
+    first = sents[0]
+    picked = [first]
+    later = " ".join(sents[1:3])
+    needs_more = bool(
+        SETUP_START.search(first)
+        or (later and not NEWS_ACTION.search(first) and NEWS_ACTION.search(later))
+    )
+    if needs_more:
+        for sent in sents[1:]:
+            picked.append(sent)
+            joined = " ".join(picked)
+            if NEWS_ACTION.search(joined) and _looks_complete_clause(joined):
+                break
+            if len(joined) >= SUMMARY_MAX:
+                break
+    return " ".join(picked).strip()
+
+
+def _shorten_complete(text, limit=SUMMARY_LIMIT):
+    t = (text or "").strip().rstrip(" ,;:—–-")
+    if not t:
+        return ""
+    if len(t) <= limit and _looks_complete_clause(t):
+        return t
+    for sep in CLAUSE_SEPS:
         idx = t.lower().find(sep)
         if idx >= 24:
             left = t[:idx].strip(" ,;:-")
-            if 24 <= len(left) <= max(limit, 140):
-                t = left
-                break
-    if len(t) <= max(limit, 140) and (t == sentence or len(t) <= limit or "Cuba" in t or "Fed" in t):
-        return t.rstrip(" ,;:-")
-    if len(t) <= limit:
-        return t.rstrip(" ,;:-")
-    cut = t[:limit]
-    if "," in cut:
-        left = cut.rsplit(",", 1)[0].strip(" ,;:-")
-        if len(left) >= 40:
-            return left
-    left = cut.rsplit(" ", 1)[0].strip(" ,;:-")
-    left = re.sub(r"\b\w+'s$", "", left).strip(" ,;:-")
-    return left or t[:limit].strip()
+            if 24 <= len(left) <= max(limit, SUMMARY_MAX) and _looks_complete_clause(left):
+                return left
+    # Completeness beats the preferred short length. Never slice mid-sentence.
+    return t
+
+
+def _trim_clause(text, limit=SUMMARY_LIMIT):
+    return _shorten_complete(_pick_summary_text(text), limit)
 
 
 def plain_summary(text):
     """Faithful short line. Never invents a topic that is not in the source."""
-    cleaned = _clean_summary_source(text)
-    short = _trim_clause(cleaned)
-    short = short.replace("…", "").replace("...", "").strip(" ,;:-")
-    if not short:
-        short = cleaned[:SUMMARY_LIMIT].rsplit(" ", 1)[0].strip()
-    if summary_invents_facts(short, text):
-        fallback = _trim_clause(_clean_summary_source(text), SUMMARY_LIMIT)
-        return fallback.replace("…", "").replace("...", "").strip(" ,;:-")
-    return short
+    try:
+        cleaned = _clean_summary_source(text)
+        picked = _pick_summary_text(cleaned)
+        short = _shorten_complete(picked).replace("…", "").replace("...", "").strip()
+        if not short:
+            short = cleaned
+        if summary_quality_problems(short, text):
+            fallback = picked.replace("…", "").replace("...", "").strip() or cleaned
+            if not summary_quality_problems(fallback, text):
+                return fallback
+            return cleaned or fallback
+        return short
+    except Exception as ex:
+        print("plain summary fallback:", ex)
+        return _clean_summary_source(text) or (text or "").strip()
 
 
 def workers_ai_summary(text):
@@ -762,7 +943,7 @@ def workers_ai_summary(text):
             payload = json.loads(r.read().decode())
         out = (((payload.get("result") or {}).get("response")) or "").strip().strip('"')
         out = out.replace("…", "").replace("...", "").strip()
-        if 8 <= len(out) <= 120 and not summary_quality_problems(out, text):
+        if 8 <= len(out) <= SUMMARY_MAX and not summary_quality_problems(out, text):
             return out
     except Exception as ex:
         print("Workers AI summary skipped:", ex)
@@ -774,34 +955,51 @@ def make_summary(text):
         ai = workers_ai_summary(text)
         if ai and not summary_quality_problems(ai, text):
             return ai
-        return plain_summary(text) or _clean_summary_source(text)[:SUMMARY_LIMIT]
+        return plain_summary(text) or _clean_summary_source(text) or (text or "").strip()
     except Exception as ex:
         print("summary fallback:", ex)
-        return _clean_summary_source(text)[:SUMMARY_LIMIT]
+        try:
+            return _clean_summary_source(text) or (text or "").strip()
+        except Exception:
+            return (text or "").strip()
 
 
 def polish_headline(item):
-    item = dict(item or {})
-    title, source = repair_cached_source(item.get("title", ""), item.get("source", ""), item.get("link", ""))
-    item["title"] = title
-    item["source"] = source
-    item["summary"] = make_summary(title)
-    item["sentiment"] = sentiment(title)
-    return item
+    try:
+        item = dict(item or {})
+        title, source = repair_cached_source(item.get("title", ""), item.get("source", ""), item.get("link", ""))
+        item["title"] = title
+        item["source"] = source
+        item["summary"] = make_summary(title)
+        item["sentiment"] = sentiment(title)
+        return item
+    except Exception as ex:
+        print("headline polish skipped:", ex)
+        item = dict(item or {})
+        item["summary"] = item.get("summary") or item.get("title") or ""
+        item["sentiment"] = item.get("sentiment") or "neutral"
+        return item
 
 
 def polish_trump(item):
-    item = dict(item or {})
-    text = strip_trump_media(item.get("full_text") or item.get("text") or "")
-    item["full_text"] = text
-    item["text"] = text[:280]
-    item["source"] = "Truth Social"
-    item["summary"] = make_summary(text)
-    item["sentiment"] = sentiment(text)
-    tag = trump_tag(text)
-    if tag:
-        item["tag"] = tag
-    return item
+    try:
+        item = dict(item or {})
+        text = strip_trump_media(item.get("full_text") or item.get("text") or "")
+        item["full_text"] = text
+        item["text"] = text[:280]
+        item["source"] = "Truth Social"
+        item["summary"] = make_summary(text)
+        item["sentiment"] = sentiment(text)
+        tag = trump_tag(text)
+        if tag:
+            item["tag"] = tag
+        return item
+    except Exception as ex:
+        print("trump polish skipped:", ex)
+        item = dict(item or {})
+        item["source"] = "Truth Social"
+        item["summary"] = item.get("summary") or item.get("text") or ""
+        return item
 
 
 def fetch_ff_news(now_ts):
@@ -1015,7 +1213,7 @@ def run(levels_data):
                 kept.append(post)
         out["trump"] = dedupe_items(kept, "text", 5)
         print("Trump feed failed; keeping previous market-moving posts")
-    out["summary_v"] = 2
+    out["summary_v"] = 3
     if df is not None:
         out["big_move"] = big_move(df, out["headlines"])
     os.makedirs(DATA, exist_ok=True)

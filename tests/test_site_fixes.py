@@ -138,6 +138,18 @@ class TestCompanyNews(unittest.TestCase):
     def test_headline_score_prefers_own_name(self):
         self.assertGreater(companies.headline_score("NVIDIA rallies on chip demand", "NVDA", "NVIDIA"), 0)
         self.assertLess(companies.headline_score("Intel stock is too concentrated", "MU", "Micron"), 0)
+        self.assertLess(
+            companies.headline_score(
+                "Space Capital CEO: 10 predictions for the space economy in 2027",
+                "SPCX",
+                "Space Exploration Technologies Corp",
+            ),
+            5,
+        )
+        self.assertGreaterEqual(
+            companies.headline_score("SpaceX files for a lunar internet license", "SPCX", "Space Exploration Technologies Corp"),
+            5,
+        )
 
 
 class TestBiasFixes(unittest.TestCase):
