@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 23:55",
+ "updated_et": "2026-12-30 00:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28040.75,
+ "mnq_price": 28052.75,
  "mnq_source": "quote last",
- "total_pts": -69.1,
+ "total_pts": -69.2,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
