@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 04:15",
+ "updated_et": "2026-12-30 04:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28083.5,
+ "mnq_price": 28094.5,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Indonesia says it does not re-export Nvidia chips",
-     "url": "https://finance.yahoo.com/technology/articles/indonesia-says-does-not-export-083339861.html",
-     "source": "Reuters",
+     "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-nvidia-stock-before-jan-5/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 3:33 AM ET",
-     "ts": 1798619619.0
+     "published": "Wed 4:22 AM ET",
+     "ts": 1798622522.0
     },
     {
-     "title": "NVDA, INTC, MU Face Emboldened China In 2027 \u2014 Huawei Touts Record $150B Sales This Year, More Investment",
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP",
-     "source": "Stocktwits",
+     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 3:26 AM ET",
-     "ts": 1798619197.0
+     "published": "Tue 12:58 PM ET",
+     "ts": 1798567135.0
     }
    ]
   },

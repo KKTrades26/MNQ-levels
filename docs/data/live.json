@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 04:15",
+ "updated_et": "2026-12-30 04:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 52 pts (28,045 to 28,096), net -8 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 54 pts (28,045 to 28,098), net +4 pts.",
    "live": true,
-   "open": 28092.0,
-   "high": 28096.5,
-   "low": 28045.0,
-   "close": 28083.5
+   "open": 28091.0,
+   "high": 28098.25,
+   "low": 28044.75,
+   "close": 28094.5
   }
  ],
  "headlines": [
@@ -45,14 +45,6 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
    "ts": 1798613343.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr?oc=5",
-   "ts": 1798612609.0,
    "sentiment": "bullish"
   },
   {
@@ -118,6 +110,14 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
    "ts": 1798580100.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+   "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+   "ts": 1798579907.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 04:05",
+ "last_bar_et": "2026-12-30 04:15",
  "summary_v": 2
 }
