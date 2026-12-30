@@ -1,13 +1,34 @@
 {
- "updated_et": "2026-12-30 08:44",
- "sessions": [],
+ "updated_et": "2026-12-30 08:45",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +61 pts.",
+   "live": true,
+   "open": 28091.0,
+   "high": 28197.75,
+   "low": 28044.75,
+   "close": 28151.75
+  }
+ ],
  "headlines": [
   {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-   "ts": 1798637361.0,
+   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "ts": 1798637357.0,
    "sentiment": "neutral"
   },
   {
@@ -51,28 +72,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-   "ts": 1798629217.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "ts": 1798626812.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798625907.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798625847.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
@@ -96,6 +109,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "ts": 1798611002.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+   "summary": "China's stock market is headed for its worst year since 2022.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "ts": 1798606287.0,
    "sentiment": "neutral"
   }
  ],
@@ -131,9 +152,14 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -149,5 +175,6 @@
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 08:35",
  "summary_v": 2
 }
