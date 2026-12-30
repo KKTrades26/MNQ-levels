@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 20:30",
+ "updated_et": "2026-12-29 20:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28020.75,
+ "mnq_price": 28039.75,
  "mnq_source": "quote last",
  "total_pts": -69.1,
  "up": 1,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
+     "url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
+     "source": "Benzinga",
+     "tag": "bearish",
+     "published": "Tue 7:30 PM ET",
+     "ts": 1798590606.0
+    },
+    {
      "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
      "url": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Tue 7:20 PM ET",
      "ts": 1798590002.0
-    },
-    {
-     "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
-     "source": "Simply Wall St.",
-     "tag": "neutral",
-     "published": "Tue 7:12 PM ET",
-     "ts": 1798589528.0
     }
    ]
   },
