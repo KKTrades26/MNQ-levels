@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-30 07:01",
- "price": 27793.25,
+ "price": 27796.5,
  "price_source": "cnbc",
  "levels_price": 28020.25,
  "bias": "Bearish",
  "expected_day": "Balanced",
  "confidence": "High",
  "score": -3,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 165 pts above price, and it decides which way this leans. Options expect about \u00b1379 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 162 pts above price, and it decides which way this leans. Options expect about \u00b1379 pts today.",
  "why": [
-  "Gamma is positive and price is 165 pts below the gamma flip.",
+  "Gamma is positive and price is 162 pts below the gamma flip.",
   "Last 5 sessions: -0.4%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 16.9 (+8.6% on the day), rising, which is cautious."
+  "VIX is 16.9 (+8.5% on the day), rising, which is cautious."
  ],
  "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -33,7 +33,7 @@
   "net_gex_billion": 0.98,
   "vix": {
    "level": 16.9,
-   "change_pct": 8.6
+   "change_pct": 8.5
   },
   "auction": "Imbalanced",
   "auction_sub": "Initiative selling \u00b7 closed below the prior range",
