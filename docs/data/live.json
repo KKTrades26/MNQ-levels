@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 10:50",
+ "updated_et": "2026-12-30 11:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,22 +14,22 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -2 pts.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
    "live": false,
-   "open": 28091.0,
+   "open": 28092.0,
    "high": 28197.75,
-   "low": 28044.75,
+   "low": 28045.0,
    "close": 28088.75
   },
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 260 pts (27,890 to 28,150), net -134 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 260 pts (27,890 to 28,150), net -122 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
-   "open": 28088.0,
+   "open": 28089.0,
    "high": 28150.5,
    "low": 27890.25,
-   "close": 27954.0
+   "close": 27966.5
   }
  ],
  "headlines": [
@@ -90,6 +90,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+   "ts": 1798635766.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
    "summary": "U.S. dollar hits 2026 high \u2014 follow MarketWatch's live markets coverage",
    "source": "MarketWatch",
@@ -104,14 +112,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
    "ts": 1798635081.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798634130.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
@@ -197,6 +197,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 10:40",
+ "last_bar_et": "2026-12-30 10:50",
  "summary_v": 2
 }
