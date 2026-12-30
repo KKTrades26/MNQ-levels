@@ -1,55 +1,15 @@
 {
- "updated_et": "2026-12-30 18:00",
+ "updated_et": "2026-12-30 18:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 196 pts (27,974 to 28,170), net +91 pts. Reached Call Wall 3.",
-   "live": false,
-   "open": 28001.0,
-   "high": 28169.5,
-   "low": 27973.5,
-   "close": 28091.75
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 151 pts (28,045 to 28,196), net -3 pts.",
-   "live": false,
-   "open": 28092.0,
-   "high": 28196.0,
-   "low": 28044.75,
-   "close": 28088.75
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 308 pts (27,842 to 28,150), net -214 pts. Reached Call Wall 3, G-Flip.",
-   "live": false,
-   "open": 28088.75,
-   "high": 28150.25,
-   "low": 27842.5,
-   "close": 27875.25
-  },
-  {
-   "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 274 pts (27,631 to 27,905), net -157 pts. Reached Call Wall 2, G-Flip.",
-   "live": false,
-   "open": 27876.5,
-   "high": 27905.0,
-   "low": 27631.0,
-   "close": 27719.5
-  },
-  {
-   "label": "3:00 PM \u00b7 Close",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +82 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Quiet, tight range. Range 31 pts (27,804 to 27,835), net -3 pts. Reached Call Wall 2.",
    "live": true,
-   "open": 27719.5,
-   "high": 27866.0,
-   "low": 27666.5,
-   "close": 27801.5
+   "open": 27810.5,
+   "high": 27835.0,
+   "low": 27803.75,
+   "close": 27807.25
   }
  ],
  "headlines": [
@@ -58,7 +18,7 @@
    "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
    "source": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798668180.0,
+   "ts": 1798669500.0,
    "sentiment": "bullish"
   },
   {
@@ -188,7 +148,8 @@
   "possible": []
  },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -204,12 +165,13 @@
   },
   "trump": true
  },
- "last_price": 27819.25,
- "last_price_ts": 1798606800.0,
- "last_price_et": "2026-12-30 00:00",
+ "bar_source": "cnbc",
+ "last_bar_et": "2026-12-30 18:04",
+ "sessions_updated_et": "2026-12-30 18:04",
+ "sessions_kept": false,
+ "last_price": 27807.25,
+ "last_price_ts": 1798671840.0,
+ "last_price_et": "2026-12-30 18:04",
  "last_price_source": "cnbc",
- "last_bar_et": "2026-12-30 16:59",
- "sessions_kept": true,
- "sessions_updated_et": "2026-12-30 16:59",
  "summary_v": 3
 }
