@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 04:50",
+ "updated_et": "2026-12-30 05:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 65 pts (28,045 to 28,110), net +6 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (28,045 to 28,123), net +28 pts.",
    "live": true,
    "open": 28091.0,
-   "high": 28109.5,
+   "high": 28123.25,
    "low": 28044.75,
-   "close": 28096.75
+   "close": 28119.25
   }
  ],
  "headlines": [
@@ -40,12 +40,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Asian shares rise, dollar steady ahead of Fed minutes",
-   "summary": "Asian shares rise, dollar steady ahead of Fed minutes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "ts": 1798613343.0,
-   "sentiment": "bullish"
+   "title": "Asian stocks mixed as traders weigh AI outlook, Cuba and Fed",
+   "summary": "Asian stocks mixed as traders weigh AI outlook, Cuba and Fed",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
+   "ts": 1798615020.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 04:40",
+ "last_bar_et": "2026-12-30 04:50",
  "summary_v": 2
 }

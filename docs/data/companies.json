@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 04:50",
+ "updated_et": "2026-12-30 05:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28096.75,
+ "mnq_price": 28120.5,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -87,12 +87,12 @@
      "ts": 1798622522.0
     },
     {
-     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
-     "source": "Yahoo Finance",
+     "title": "If You'd Invested $5,000 in VGT 10 Years Ago, Here's What It Would Be Worth Today",
+     "url": "https://www.fool.com/investing/2026/12/30/if-you-d-invested-usd5-000-in-vgt-10-years-ago-here-s-what-it-would-be-worth-today/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 12:58 PM ET",
-     "ts": 1798567135.0
+     "published": "Wed 4:50 AM ET",
+     "ts": 1798624202.0
     }
    ]
   },
@@ -189,7 +189,7 @@
    "weight": 3.53,
    "price": 154.5,
    "chg": -0.12,
-   "pts": -1.1,
+   "pts": -1.2,
    "prev": 154.68,
    "price_source": "quote last",
    "prev_source": "quote previous close",
