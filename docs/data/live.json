@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 14:30",
+ "updated_et": "2026-12-30 14:40",
  "sessions": [],
  "headlines": [
   {
@@ -25,6 +25,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall as investors react to release of Fed minutes \u2014 live updates",
+   "summary": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
+   "ts": 1798658280.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -89,14 +97,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "ts": 1798638726.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "ts": 1798638533.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -145,7 +145,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
