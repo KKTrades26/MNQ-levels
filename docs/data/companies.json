@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 07:55",
+ "updated_et": "2026-12-30 08:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28147.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-stark-message-nvidia-121155400.html",
-     "source": "GuruFocus.com",
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 7:11 AM ET",
-     "ts": 1798632715.0
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
     },
     {
-     "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-     "source": "Reuters",
+     "title": "Opinion: The March Quarter Is the One to Be \u201cSo Scared About,\u201d per Dan Niles. Nvidia\u2019s Dip Isn\u2019t Done",
+     "url": "https://www.tikr.com/blog/opinion-the-march-quarter-is-the-one-to-be-so-scared-about-per-dan-niles-nvidias-dip-isnt-done?ref=yahoofinance&tlnk=yf-261230-mpgq47fh",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Wed 7:45 AM ET",
-     "ts": 1798634752.0
+     "published": "Wed 7:20 AM ET",
+     "ts": 1798633249.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
+    },
+    {
      "title": "How Far Could Broadcom Stock Fall Next Year?",
      "url": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30",
      "source": "Trefis",
      "tag": "bearish",
      "published": "Wed 7:40 AM ET",
      "ts": 1798634409.0
-    },
-    {
-     "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
-     "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
-     "source": "Verdict",
-     "tag": "neutral",
-     "published": "Wed 5:58 AM ET",
-     "ts": 1798628324.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798632388.0
     },
     {
-     "title": "Meta AI chief apologizes for using a slur to describe humans, says comments \u2018taken out of context\u2019",
-     "url": "https://www.cnn.com/2026/12/30/business/video/meta-ai-chief-alexandr-wang-apology-after-using-slur-to-describe-humans?cid=external-feeds_iluminar_yahoo",
-     "source": "CNN Business",
+     "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+     "source": "Reuters",
      "tag": "neutral",
-     "published": "Wed 2:15 AM ET",
-     "ts": 1798614917.0
+     "published": "Wed 7:45 AM ET",
+     "ts": 1798634752.0
     }
    ]
   },

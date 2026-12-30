@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 07:55",
+ "updated_et": "2026-12-30 08:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,22 +14,22 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 143 pts (28,045 to 28,188), net +92 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 153 pts (28,045 to 28,198), net +97 pts.",
    "live": true,
-   "open": 28092.0,
-   "high": 28188.0,
-   "low": 28045.0,
-   "close": 28184.0
+   "open": 28091.0,
+   "high": 28197.75,
+   "low": 28044.75,
+   "close": 28188.0
   }
  ],
  "headlines": [
   {
-   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798633382.0,
-   "sentiment": "bullish"
+   "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
+   "summary": "U.S. dollar hits 2026 high \u2014 follow MarketWatch's live markets coverage",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
+   "ts": 1798635370.0,
+   "sentiment": "neutral"
   },
   {
    "title": "The Fed, A.I. and Other Big Questions for 2027",
@@ -53,6 +53,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798631024.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "ts": 1798626812.0,
    "sentiment": "neutral"
   },
   {
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
    "ts": 1798599600.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
-   "summary": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
-   "ts": 1798598940.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 07:45",
+ "last_bar_et": "2026-12-30 07:55",
  "summary_v": 2
 }
