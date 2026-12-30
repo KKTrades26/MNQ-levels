@@ -43,7 +43,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 ## Current known issues / next up
 
 - Cloudflare Worker `mnq-live-cron` (`worker/live-cron.js`) still needs Keyaan to deploy it and add a `GITHUB_TOKEN` secret. Until then, live updates rely on GitHub's `*/5 * * * *` cron, which can lag. Setup steps are in `worker/README.md`.
-- Forex Factory news (`forexfactory.com/news`) has no public RSS/JSON and is blocked by a Cloudflare challenge from GitHub runners and from a Worker fetch. Daily bias headlines therefore use the free wire-style sources FF aggregates, filtered to US market-moving stories. GitHub Models was retired on 2026-07-30, so summaries are faithful shortened originals, with optional Workers AI only if Cloudflare secrets already exist. A summary that invents facts, ends in an ellipsis, or has a junk source label is replaced or dropped. Cached `live.json` items are re-summarized on the next refresh. Do not bypass Forex Factory.
+- Forex Factory news (`forexfactory.com/news`) has no public RSS/JSON and is blocked by a Cloudflare challenge from GitHub runners and from a Worker fetch. Daily bias headlines therefore use the free wire-style sources FF aggregates, filtered to US market-moving stories. GitHub Models was retired on 2026-07-30, so summaries are faithful shortened originals, with optional Workers AI only if Cloudflare secrets already exist. A summary that invents facts, ends in an ellipsis, cuts off mid-thought, or has a junk source label is replaced or dropped. Cached `live.json` items are re-summarized on the next refresh. Do not bypass Forex Factory.
 - Open PRs #13 and #14 also edit `HANDOFF.md`. If those land with this change, keep every note.
 - **(FIXED 2026-12-23) GEX audit bugs.** Spot fetch now drops NaN daily rows and falls back to 1m/5m bars, quotes, and the last valid close. Junk flat-IV pre-market chains are rejected and the previous `levels.json` is kept. 0DTE uses America/New_York time, hours-to-16:15 ET, post-close exclusion, and symmetric IV. The site warns when levels are from a prior session, and the heatmap / $2 bucket labels match what is plotted.
 - After the 2026-12-23 morning failure, `docs/data/levels.json` was still stamped `2026-12-22 18:02` ET. The next successful **Update levels** run should refresh it.
@@ -62,6 +62,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-30 — Grok Bot (complete summaries, tags, explainers, company news sources)
+- Changed: Daily bias summaries stay complete: no mid-thought cuts, no `p.m.` sentence splits, no trailing live-update dashes, and How/Why explainers are not rewritten as facts. Trump prisoner-exchange posts keep the release/swap. Clear tape moves such as "Tech stocks hit day's lows" and "Nasdaq down sharply" are tagged bearish; rising yields stay bearish and easing yields can tag bullish. Low-value explainers ("How X began", "What we know", "Why has...", Analysis/backgrounders) are dropped from headlines. Company news and Research news keep reliable sources only, using the same exact-name / URL-host matching as `live.py`. Opinion sites, Reddit, and off-ticker filler are dropped. Cached items are corrected on the next refresh. Did not edit `docs/data/`. No Worker redeploy.
+- Files: `engine/live.py`, `engine/companies.py`, `docs/research.html`, `docs/research-utils.js`, `docs/companies.html`, `docs/sw.js`, `tests/test_news_quality.py`, `tests/test_calendar_news.py`, `tests/test_site_fixes.py`, `tests/test_research_utils.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Next live job must rewrite `live.json` and `companies.json`. Do not merge until Claude reviews.
 
 ### 2026-12-29 — Grok Bot (reliable source name matching)
 - Changed: `reliable_source()` no longer substring-matches short publisher tokens such as `ap` and `ft` against the source name plus URL. Publisher names now match exactly or as whole words, and link fallback uses the URL host (`apnews.com`, `ft.com`). Names like Capital Wire, Apple Insider, The Paper, and Google News URLs that merely contain those letters stay dropped. Did not edit `docs/data/`.

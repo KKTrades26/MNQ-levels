@@ -207,21 +207,24 @@ class TestLiveNewsFilters(unittest.TestCase):
 
     def test_hard_us_market_news_from_2026_12_28_is_kept(self):
         keep = [
-            ("Why has the US struck Cuba and what do we know so far?", "BBC"),
             ("Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US", "ABC News"),
             ("Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks", "MarketWatch"),
-            ("Not just chips: How new controls on China exports could hit the broader AI trade", "MarketWatch"),
             ("Gold slides over 1% as strong dollar, Fed hike bets weigh", "Reuters"),
+            ("American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA", "CNBC"),
         ]
         for title, source in keep:
             self.assertTrue(live.us_market_story(title, source), title)
+        self.assertFalse(live.us_market_story("Why has the US struck Cuba and what do we know so far?", "BBC"))
+        self.assertFalse(live.us_market_story(
+            "Not just chips: How new controls on China exports could hit the broader AI trade",
+            "MarketWatch",
+        ))
 
     def test_existing_summaries_stay_for_kept_news(self):
         kept = [
-            "Why has the US struck Cuba and what do we know so far?",
             "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
             "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-            "Not just chips: How new controls on China exports could hit the broader AI trade",
+            "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
         ]
         for title in kept:
             summary = live.plain_summary(title)
