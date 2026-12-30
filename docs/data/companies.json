@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:45",
+ "updated_et": "2026-12-30 08:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28152.0,
@@ -58,12 +58,12 @@
      "ts": 1798636767.0
     },
     {
-     "title": "Should You Buy Microsoft Stock Before Jan. 27?",
-     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-microsoft-stock-before-jan-27/",
-     "source": "Motley Fool",
+     "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
+     "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 7:06 AM ET",
-     "ts": 1798632361.0
+     "published": "Wed 8:28 AM ET",
+     "ts": 1798637328.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
+     "url": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 8:37 AM ET",
+     "ts": 1798637854.0
+    },
+    {
      "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
      "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
      "source": " TheStreet",
      "tag": "neutral",
      "published": "Wed 8:25 AM ET",
      "ts": 1798637100.0
-    },
-    {
-     "title": "Musk: SpaceX Has \u201cPlenty of Excess Compute\u201d; the Bottleneck Is NVLink and Ethernet. That\u2019s Where Nvidia\u2019s Next Edge Is",
-     "url": "https://www.tikr.com/blog/musk-spacex-has-plenty-of-excess-compute-the-bottleneck-is-nvlink-and-ethernet-thats-where-nvidias-next-edge-is?ref=yahoofinance&tlnk=yf-261230-6r2cq8ww",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 8:06 AM ET",
-     "ts": 1798635992.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
-     "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html",
-     "source": "GuruFocus.com",
+     "title": "'Humans are so stupid': Meta's AI chief on the future of business",
+     "url": "https://finance.yahoo.com/video/humans-are-so-stupid-metas-ai-chief-on-the-future-of-business-134647309.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Wed 8:28 AM ET",
-     "ts": 1798637328.0
+     "published": "Wed 8:46 AM ET",
+     "ts": 1798638407.0
     },
     {
-     "title": "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
-     "url": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/",
+     "title": "Meta\u2019s S&P Warning vs. Oracle\u2019s Downgrade Risk: Which AI Spender Hits the Credit Wall First?",
+     "url": "https://247wallst.com/investing/2026/12/30/metas-sp-warning-vs-oracles-downgrade-risk-which-ai-spender-hits-the-credit-wall-first/",
      "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 8:27 AM ET",
-     "ts": 1798637275.0
+     "tag": "bearish",
+     "published": "Wed 8:34 AM ET",
+     "ts": 1798637662.0
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:45",
+ "updated_et": "2026-12-30 08:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -19,16 +19,16 @@
    "open": 28091.0,
    "high": 28197.75,
    "low": 28044.75,
-   "close": 28151.75
+   "close": 28152.25
   }
  ],
  "headlines": [
   {
-   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-   "ts": 1798637357.0,
+   "title": "Economic calendar: We\u2019ll learn at 2 what was said at this month\u2019s Fed meeting",
+   "summary": "Economic calendar: We'll learn at 2 what was said at this month's Fed meeting",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
+   "ts": 1798638726.0,
    "sentiment": "neutral"
   },
   {
@@ -36,7 +36,23 @@
    "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "ts": 1798636363.0,
+   "ts": 1798638533.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798638515.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "ts": 1798637357.0,
    "sentiment": "neutral"
   },
   {
@@ -88,14 +104,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798625702.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "summary": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "source": "BBC",
@@ -110,17 +118,19 @@
    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "ts": 1798611002.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-   "summary": "China's stock market is headed for its worst year since 2022.",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "ts": 1798606287.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
+   "full_text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace \u2014 That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "summary": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine.",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
+   "ts": 1798638593.0,
+   "sentiment": "bullish",
+   "tag": "bullish"
+  },
   {
    "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disuni",
    "full_text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \u201cHope Certificate\u201d that will make a Deal impossible to get until that \u201chope\u201d is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone \u2014 The only thing that isn\u2019t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
@@ -175,6 +185,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 08:35",
+ "last_bar_et": "2026-12-30 08:45",
  "summary_v": 2
 }
