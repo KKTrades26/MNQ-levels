@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-30 11:45",
+ "updated_et": "2026-12-30 11:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27931.75,
  "mnq_source": "quote last",
- "total_pts": -94.1,
- "up": 1,
- "down": 7,
+ "total_pts": -86.8,
+ "up": 2,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 340.07,
-   "chg": -0.78,
-   "pts": -16.5,
+   "price": 339.89,
+   "chg": -0.84,
+   "pts": -17.7,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 462.48,
-   "chg": 0.34,
-   "pts": 4.9,
+   "price": 463.45,
+   "chg": 0.55,
+   "pts": 8.0,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -58,12 +58,12 @@
      "ts": 1798646404.0
     },
     {
-     "title": "Opinion: \u201cDon\u2019t Hesitate. It\u2019s Go Time,\u201d per Morgan Stanley\u2019s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
-     "url": "https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w",
-     "source": "TIKR",
+     "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
+     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Wed 9:51 AM ET",
-     "ts": 1798642285.0
+     "published": "Wed 9:24 AM ET",
+     "ts": 1798640698.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 136.99,
-   "chg": -1.95,
-   "pts": -27.8,
+   "price": 137.11,
+   "chg": -1.86,
+   "pts": -26.6,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 273.16,
-   "chg": -0.26,
-   "pts": -3.2,
+   "price": 273.38,
+   "chg": -0.18,
+   "pts": -2.2,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Amazon keeps raising the rent on Nvidia\u2019s chips, but not on its own",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Wed 11:51 AM ET",
+     "ts": 1798649471.0
+    },
     {
      "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
      "url": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Wed 11:20 AM ET",
      "ts": 1798647602.0
-    },
-    {
-     "title": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
-     "url": "https://www.tikr.com/blog/tesla-is-down-11-in-2026-while-amazon-is-up-21-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rgm77h46",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 10:09 AM ET",
-     "ts": 1798643342.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 396.39,
-   "chg": -0.28,
-   "pts": -3.3,
+   "price": 396.59,
+   "chg": -0.23,
+   "pts": -2.7,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 707.54,
-   "chg": -1.65,
-   "pts": -16.7,
+   "price": 707.31,
+   "chg": -1.68,
+   "pts": -17.0,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,21 +187,13 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 149.76,
-   "chg": -3.05,
-   "pts": -30.3,
+   "price": 149.69,
+   "chg": -3.1,
+   "pts": -30.7,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
-     "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 11:17 AM ET",
-     "ts": 1798647424.0
-    },
     {
      "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
      "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
@@ -209,6 +201,14 @@
      "tag": "neutral",
      "published": "Wed 5:00 AM ET",
      "ts": 1798624800.0
+    },
+    {
+     "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
+     "url": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
+     "tag": "bearish",
+     "published": "Wed 11:47 AM ET",
+     "ts": 1798649227.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 475.51,
-   "chg": -0.12,
-   "pts": -1.2,
+   "price": 477.1,
+   "chg": 0.21,
+   "pts": 2.0,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -232,12 +232,12 @@
      "ts": 1798648501.0
     },
     {
-     "title": "AMD Has Ripped 121% in a Year: Is It Too Late to Buy?",
-     "url": "https://www.tikr.com/blog/amd-has-ripped-121-in-a-year-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-3rw9379r",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 9:04 AM ET",
-     "ts": 1798639492.0
+     "title": "How Much Should Cerebras Stock's Fall Change Your View?",
+     "url": "https://www.trefis.com/stock/cbrs/articles/640150/how-much-should-cerebras-stock-s-fall-change-your-view/2026-12-30",
+     "source": "Trefis",
+     "tag": "bearish",
+     "published": "Wed 11:28 AM ET",
+     "ts": 1798648131.0
     }
    ]
   }
