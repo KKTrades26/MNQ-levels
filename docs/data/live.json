@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 09:15",
+ "updated_et": "2026-12-30 09:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,18 +14,18 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +67 pts.",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +66 pts.",
    "live": true,
-   "open": 28091.0,
+   "open": 28092.0,
    "high": 28197.75,
-   "low": 28044.75,
-   "close": 28158.25
+   "low": 28045.0,
+   "close": 28157.5
   }
  ],
  "headlines": [
   {
-   "title": "Economic calendar: We\u2019ll learn at 2 what was said at this month\u2019s Fed meeting",
-   "summary": "Economic calendar: We'll learn at 2 what was said at this month's Fed meeting",
+   "title": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
+   "summary": "Economic calendar: We'll learn at 2 p.m.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "ts": 1798638726.0,
@@ -163,8 +163,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -185,6 +185,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 09:05",
+ "last_bar_et": "2026-12-30 09:15",
  "summary_v": 2
 }

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 09:15",
+ "updated_et": "2026-12-30 09:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 28158.75,
+ "mnq_price": 28156.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -58,12 +58,12 @@
      "ts": 1798636767.0
     },
     {
-     "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
-     "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html",
-     "source": "GuruFocus.com",
+     "title": "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/azure-lift-microsoft-stock-cloud-131100328.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Wed 8:28 AM ET",
-     "ts": 1798637328.0
+     "published": "Wed 8:11 AM ET",
+     "ts": 1798636260.0
     }
    ]
   },
@@ -87,12 +87,12 @@
      "ts": 1798637854.0
     },
     {
-     "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
-     "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
-     "source": " TheStreet",
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 8:25 AM ET",
-     "ts": 1798637100.0
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalape\u00f1o chips",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html",
-     "source": "Proactive",
+     "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+     "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html",
+     "source": "Yahoo Finance Video",
      "tag": "neutral",
-     "published": "Wed 8:57 AM ET",
-     "ts": 1798639020.0
+     "published": "Wed 9:18 AM ET",
+     "ts": 1798640326.0
     },
     {
-     "title": "Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-takes-center-stage-135004774.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 8:50 AM ET",
-     "ts": 1798638604.0
+     "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here\u2019s My Price Prediction",
+     "url": "https://247wallst.com/investing/2026/12/30/broadcom-stock-could-have-another-50-rally-ahead-heres-my-price-prediction/",
+     "source": "24/7 Wall St.",
+     "tag": "bullish",
+     "published": "Wed 9:04 AM ET",
+     "ts": 1798639488.0
     }
    ]
   },
