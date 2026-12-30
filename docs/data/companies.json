@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 23:15",
+ "updated_et": "2026-12-29 23:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28039.75,
+ "mnq_price": 28053.0,
  "mnq_source": "quote last",
- "total_pts": -69.1,
+ "total_pts": -69.2,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "\u2018Totally Dumb and Wrong\u2019: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
+     "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html",
+     "source": "Benzinga",
+     "tag": "neutral",
+     "published": "Tue 10:20 PM ET",
+     "ts": 1798600837.0
+    },
+    {
      "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
      "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Tue 10:08 PM ET",
      "ts": 1798600128.0
-    },
-    {
-     "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
-     "source": "Zacks",
-     "tag": "bearish",
-     "published": "Tue 4:45 PM ET",
-     "ts": 1798580704.0
     }
    ]
   },
