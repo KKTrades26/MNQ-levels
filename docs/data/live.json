@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 23:35",
+ "updated_et": "2026-12-29 23:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +49 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +44 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28052.5
+   "close": 28047.75
   }
  ],
  "headlines": [
@@ -70,14 +70,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-   "ts": 1798580100.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
    "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
    "source": "CNBC",
@@ -107,6 +99,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
    "ts": 1798576407.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Why has the US struck Cuba and what do we know so far?",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798572398.0,
    "sentiment": "neutral"
   }
  ],
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 23:25",
+ "last_bar_et": "2026-12-29 23:35",
  "summary_v": 2
 }
