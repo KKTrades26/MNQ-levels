@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 21:10",
+ "updated_et": "2026-12-29 21:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +79 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +76 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28082.25
+   "close": 28079.25
   }
  ],
  "headlines": [
@@ -19,14 +19,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "ts": 1798594391.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
-   "ts": 1798594380.0,
    "sentiment": "neutral"
   },
   {
@@ -44,6 +36,14 @@
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "ts": 1798588789.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "ts": 1798584360.0,
+   "sentiment": "bearish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -78,6 +78,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
+   "ts": 1798574355.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "summary": "Why has the US struck Cuba and what do we know so far?",
    "source": "BBC",
@@ -99,14 +107,6 @@
    "source": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
    "ts": 1798568880.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "ts": 1798565460.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 21:00",
+ "last_bar_et": "2026-12-29 21:10",
  "summary_v": 2
 }
