@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 18:40",
+ "updated_et": "2026-12-30 18:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 79 pts (27,764 to 27,844), net +8 pts. Reached Call Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -28 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27819.0
+   "close": 27782.75
   }
  ],
  "headlines": [
@@ -18,8 +18,16 @@
    "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
    "source": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798669500.0,
+   "ts": 1798673160.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798665960.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -35,14 +43,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks drop as AI uncertainty mounts",
-   "summary": "Stocks drop as AI uncertainty mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "ts": 1798664501.0,
    "sentiment": "bearish"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 18:39",
- "sessions_updated_et": "2026-12-30 18:39",
+ "last_bar_et": "2026-12-30 18:49",
+ "sessions_updated_et": "2026-12-30 18:49",
  "sessions_kept": false,
- "last_price": 27819.0,
- "last_price_ts": 1798673940.0,
- "last_price_et": "2026-12-30 18:39",
+ "last_price": 27782.75,
+ "last_price_ts": 1798674540.0,
+ "last_price_et": "2026-12-30 18:49",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
