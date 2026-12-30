@@ -440,8 +440,10 @@ def reactions(events, now):
     path = os.path.join(D, "reactions.json")
     hist = json.load(open(path)) if os.path.exists(path) else {}
     try:
-        import yfinance as yf
-        df = yf.Ticker("MNQ=F").history(period="7d", interval="1m")
+        import mnq_feed
+        df, _src = mnq_feed.load_bars()
+        if df is None or len(df) == 0:
+            raise RuntimeError("no MNQ/NQ 1-minute bars")
         df.index = df.index.tz_convert(ET)
         c = df["Close"]
         for e in events:

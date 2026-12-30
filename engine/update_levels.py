@@ -25,8 +25,8 @@ def get_mnq():
     global LAST_MNQ_BARS
     LAST_MNQ_BARS = None
     try:
-        import yfinance as yf
-        df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
+        import mnq_feed
+        df, bar_src = mnq_feed.load_bars()
         df = gex.clean_close_series(df)
         if df is None or len(df) == 0:
             return None, "no MNQ data"

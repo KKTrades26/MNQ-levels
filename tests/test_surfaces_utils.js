@@ -265,7 +265,10 @@ async function runPollerTests() {
   const livebar = fs.readFileSync(path.join(__dirname, "..", "docs", "livebar.js"), "utf8");
   assert.ok(livebar.indexOf("127.0.0.1:8765/price") > -1);
   assert.ok(livebar.indexOf("LIVE · MotiveWave") > -1);
-  assert.ok(livebar.indexOf("Yahoo (~10m delay)") > -1);
+  assert.ok(livebar.indexOf("Yahoo delayed") > -1);
+  assert.ok(livebar.indexOf("quoted ") > -1);
+  assert.ok(livebar.indexOf("STALE PRICE") > -1);
+  assert.ok(livebar.indexOf("quote.cnbc.com") > -1);
   assert.ok(livebar.indexOf("source === \"motivewave\" || source === \"yahoo\"") === -1);
   assert.ok(html.indexOf("paintScenario(+this.value,LIVE)") > -1);
   assert.ok(html.indexOf("U.prepareChain(CHAIN)") > -1);

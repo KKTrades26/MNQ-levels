@@ -22,3 +22,4 @@ jobs:
       - run: node tests/test_gamma_map.js
       - run: node tests/test_surfaces_utils.js
       - run: node tests/test_news_status.js
+      - run: node tests/test_live_price.js

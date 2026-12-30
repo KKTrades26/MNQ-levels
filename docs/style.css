@@ -139,9 +139,13 @@ tr.price th,tr.price td{background:#1a2030;color:var(--text)}
 .donow{background:#151a24;border:1px solid #3a4358;display:flex;flex-direction:column;gap:6px}
 .donow .k,.biascall .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--mute)}
 .donow .t{font-size:16px;font-weight:600;color:var(--text)}
+.donow .s{font-size:12px;color:var(--mute)}
+.donow .w,.donow.stale .w{font-size:13px;font-weight:700;color:var(--amber)}
+.donow.stale{background:#2a2111;border-color:#5c4515}
 .donow.balance{border-color:#5c4515}
 .donow.bullish{border-color:#0b4d27}
 .donow.bearish{border-color:#4a2a70}
+.rightnow.stale,.note.stale{background:#2a2111;border-color:#5c4515;color:var(--amber)}
 .biascall{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
 .biascall .v{font-size:36px;font-weight:700;letter-spacing:-.02em}
 .biascall .t{font-size:16px;color:var(--soft)}

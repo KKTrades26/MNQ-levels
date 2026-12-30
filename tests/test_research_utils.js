@@ -49,7 +49,8 @@ assert.ok(/retried/.test(worker));
 
 const livebar = fs.readFileSync(path.join(__dirname, "..", "docs", "livebar.js"), "utf8");
 assert.ok(livebar.includes("America/New_York"));
-assert.ok(livebar.includes("~10m delayed"));
+assert.ok(livebar.includes("quoted "));
+assert.ok(livebar.includes("delayed"));
 assert.ok(livebar.includes(" ET"));
 
 ["index.html", "bias.html", "surfaces.html", "calendar.html", "companies.html", "research.html"].forEach((f) => {

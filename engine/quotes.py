@@ -235,8 +235,28 @@ def live_price(symbol, fallback=None, now=None, ticker=None):
         import yfinance as yf
         ticker = yf.Ticker(symbol)
     snap = session_change(ticker, now=now)
-    if snap["price"] is not None:
-        return snap["price"], snap["price_source"] or symbol
+    yahoo_px = snap["price"]
+    yahoo_src = snap["price_source"] or symbol
+    if symbol in ("MNQ=F", "NQ=F"):
+        try:
+            import mnq_feed
+            yahoo_quote = None
+            if yahoo_px is not None:
+                yahoo_quote = {"price": yahoo_px, "source": "yahoo", "ts": None}
+                bars = mnq_feed.yahoo_bars(ticker)
+                ts = mnq_feed.last_bar_time(bars)
+                if ts is not None:
+                    yahoo_quote["ts"] = ts
+            picked = mnq_feed.best_quote(now=now, yahoo_quote=yahoo_quote)
+            if picked and picked.get("price") is not None:
+                src = picked.get("source") or "quote"
+                if src == "yahoo" and yahoo_src:
+                    src = yahoo_src
+                return picked["price"], src
+        except Exception as ex:
+            print("MNQ fallback quote skipped:", ex)
+    if yahoo_px is not None:
+        return yahoo_px, yahoo_src
     if fallback is not None:
         px = finite_price(fallback)
         if px is not None:
