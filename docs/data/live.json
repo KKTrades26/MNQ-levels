@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-29 20:15",
+ "updated_et": "2026-12-29 20:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 88 pts (27,970 to 28,058), net +6 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 88 pts (27,970 to 28,058), net +33 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28058.25,
    "low": 27970.0,
-   "close": 28010.0
+   "close": 28036.5
   }
  ],
  "headlines": [
+  {
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "US defends attack on Cuba",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798593688.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
    "summary": "China's stock market is headed for its worst year since 2022.",
@@ -51,14 +59,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "US defends attack on Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798576858.0,
    "sentiment": "neutral"
   },
   {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 20:05",
+ "last_bar_et": "2026-12-29 20:15",
  "summary_v": 2
 }
