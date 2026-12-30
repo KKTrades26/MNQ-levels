@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 15:50",
+ "updated_et": "2026-12-30 16:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -43,16 +43,24 @@
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 157 pts (27,666 to 27,824), net +99 pts. Reached Put Wall.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +78 pts. Reached Put Wall.",
    "live": true,
    "open": 27719.5,
-   "high": 27823.75,
+   "high": 27866.0,
    "low": 27666.5,
-   "close": 27818.75
+   "close": 27797.0
   }
  ],
  "headlines": [
+  {
+   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
+   "ts": 1798662180.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
    "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -100,14 +108,6 @@
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "ts": 1798659821.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798659600.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
@@ -206,12 +206,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 15:49",
- "sessions_updated_et": "2026-12-30 15:49",
+ "last_bar_et": "2026-12-30 15:59",
+ "sessions_updated_et": "2026-12-30 15:59",
  "sessions_kept": false,
- "last_price": 27818.75,
- "last_price_ts": 1798663740.0,
- "last_price_et": "2026-12-30 15:49",
+ "last_price": 27797.0,
+ "last_price_ts": 1798664340.0,
+ "last_price_et": "2026-12-30 15:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
