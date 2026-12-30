@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 05:20",
+ "updated_et": "2026-12-30 05:22",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,32 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +3 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 80 pts (28,045 to 28,125), net -2 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28125.25,
    "low": 28044.75,
-   "close": 28094.0
+   "close": 28089.5
   }
  ],
  "headlines": [
+  {
+   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "ts": 1798625907.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798625847.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
    "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
@@ -30,14 +46,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798625702.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798624938.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
    "ts": 1798587025.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-   "ts": 1798580100.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 05:10",
+ "last_bar_et": "2026-12-30 05:12",
  "summary_v": 2
 }

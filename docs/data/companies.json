@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 05:20",
+ "updated_et": "2026-12-30 05:22",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28094.5,
+ "mnq_price": 28088.25,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -145,12 +145,12 @@
      "ts": 1798601047.0
     },
     {
-     "title": "Broadcom Customers Must Answer This 1 Question. If Not, They Don\u2019t Get Any AI Chips.",
-     "url": "https://www.barchart.com/story/news/9470598/broadcom-customers-must-answer-this-1-question-if-not-they-dont-get-any-ai-chips",
-     "source": "Barchart",
+     "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
+     "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Tue 4:28 PM ET",
-     "ts": 1798579708.0
+     "published": "Wed 4:34 AM ET",
+     "ts": 1798623279.0
     }
    ]
   },
