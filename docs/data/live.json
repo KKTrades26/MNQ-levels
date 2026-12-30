@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 05:11",
+ "updated_et": "2026-12-30 05:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +16 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +3 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28125.25,
    "low": 28044.75,
-   "close": 28106.5
+   "close": 28094.0
   }
  ],
  "headlines": [
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798625702.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
@@ -30,14 +38,6 @@
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798624938.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798616983.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 05:00",
+ "last_bar_et": "2026-12-30 05:10",
  "summary_v": 2
 }
