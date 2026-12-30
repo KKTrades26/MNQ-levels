@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 14:10",
+ "updated_et": "2026-12-30 14:20",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -337,8 +337,10 @@
    "forecast": "",
    "previous": "",
    "result": "",
-   "last": [],
-   "last_n": 0,
+   "last": [
+    -9.5
+   ],
+   "last_n": 1,
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""
