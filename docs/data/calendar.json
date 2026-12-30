@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:25",
+ "updated_et": "2026-12-30 08:35",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -446,6 +446,26 @@
    "result": "",
    "last": [],
    "last_n": 0,
+   "same_minute_count": 1,
+   "combined_release": false,
+   "combined_note": ""
+  },
+  {
+   "iso": "2027-01-07T08:30:00-05:00",
+   "day": "Thu Jan 7",
+   "time": "8:30 AM",
+   "title": "Initial Jobless Claims",
+   "impact": "Medium",
+   "why": "Weekly jobs number. Small unless it surprises.",
+   "actual": "",
+   "forecast": "",
+   "previous": "",
+   "result": "",
+   "last": [
+    -52.0,
+    -42.0
+   ],
+   "last_n": 2,
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 08:25",
+ "updated_et": "2026-12-30 08:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28184.75,
+ "mnq_price": 28153.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Oracle vs Microsoft: comparing AI valuations and investment cases",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-microsoft-comparing-ai-131927252.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Wed 8:19 AM ET",
+     "ts": 1798636767.0
+    },
+    {
      "title": "Should You Buy Microsoft Stock Before Jan. 27?",
      "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-microsoft-stock-before-jan-27/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 7:06 AM ET",
      "ts": 1798632361.0
-    },
-    {
-     "title": "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-predicts-100-115428595.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 6:54 AM ET",
-     "ts": 1798631668.0
     }
    ]
   },
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
+     "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
+     "source": " TheStreet",
+     "tag": "neutral",
+     "published": "Wed 8:25 AM ET",
+     "ts": 1798637100.0
+    },
+    {
      "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant\u2019s \u20ac3.3 Billion Service Business in the Spotlight",
      "url": "https://247wallst.com/investing/2026/12/30/everyone-is-investing-in-nvidia-washington-just-put-another-ai-giants-e3-3-billion-service-business-in-the-spotlight/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Wed 8:03 AM ET",
      "ts": 1798635833.0
-    },
-    {
-     "title": "Prediction: Nvidia Will Be Worth This Much by Year-End 2027",
-     "url": "https://www.fool.com/investing/2026/12/30/nvidia-will-be-worth-this-much-by-year-end-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 8:03 AM ET",
-     "ts": 1798635781.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Why Broadcom Bankrolling Oracle\u2019s Chip Purchases for OpenAI Would Matter",
+     "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 8:11 AM ET",
+     "ts": 1798636261.0
+    },
+    {
      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
      "source": "Yahoo Finance",
      "tag": "neutral",
      "published": "Wed 7:59 AM ET",
      "ts": 1798635598.0
-    },
-    {
-     "title": "How Far Could Broadcom Stock Fall Next Year?",
-     "url": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30",
-     "source": "Trefis",
-     "tag": "bearish",
-     "published": "Wed 7:40 AM ET",
-     "ts": 1798634409.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798632388.0
     },
     {
-     "title": "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html",
-     "source": "MT Newswires",
-     "tag": "bullish",
-     "published": "Wed 8:06 AM ET",
-     "ts": 1798635967.0
+     "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
+     "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 8:28 AM ET",
+     "ts": 1798637328.0
     }
    ]
   },

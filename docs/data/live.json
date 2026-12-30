@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:25",
+ "updated_et": "2026-12-30 08:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,24 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 153 pts (28,045 to 28,198), net +93 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +63 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28197.75,
    "low": 28044.75,
-   "close": 28184.0
+   "close": 28153.75
   }
  ],
  "headlines": [
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798637361.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
    "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
@@ -37,6 +45,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
    "ts": 1798635370.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "summary": "New Dune film to be released in China despite cancellation of premiere",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798635081.0,
    "sentiment": "neutral"
   },
   {
@@ -56,6 +72,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "ts": 1798629217.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
    "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
    "source": "Bloomberg.com",
@@ -70,14 +94,6 @@
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798625907.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798625847.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
@@ -101,22 +117,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "ts": 1798611002.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-   "summary": "China's stock market is headed for its worst year since 2022.",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "ts": 1798606287.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
-   "summary": "This Analyst Nailed the Iran War's Impact on Oil.",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
-   "ts": 1798599600.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 08:15",
+ "last_bar_et": "2026-12-30 08:25",
  "summary_v": 2
 }
