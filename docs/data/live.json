@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 02:20",
+ "updated_et": "2026-12-30 02:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +105 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +92 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28108.75
+   "close": 28095.5
   }
  ],
  "headlines": [
@@ -30,14 +30,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798608203.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
    "summary": "China's stock market is headed for its worst year since 2022.",
    "source": "CNBC",
@@ -52,6 +44,14 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
    "ts": 1798599600.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798599371.0,
+   "sentiment": "bullish"
   },
   {
    "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
@@ -143,8 +143,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -165,6 +165,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 02:10",
+ "last_bar_et": "2026-12-30 02:20",
  "summary_v": 2
 }
