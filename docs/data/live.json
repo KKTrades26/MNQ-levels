@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 22:45",
+ "updated_et": "2026-12-29 22:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +69 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +62 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28072.25
+   "close": 28065.75
   }
  ],
  "headlines": [
@@ -27,6 +27,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "ts": 1798594391.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+   "ts": 1798594380.0,
    "sentiment": "neutral"
   },
   {
@@ -54,12 +62,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
-   "ts": 1798584360.0,
-   "sentiment": "bearish"
+   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798584504.0,
+   "sentiment": "bullish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -91,14 +99,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
    "ts": 1798576407.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
-   "ts": 1798574355.0,
    "sentiment": "neutral"
   },
   {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 22:35",
+ "last_bar_et": "2026-12-29 22:45",
  "summary_v": 2
 }
