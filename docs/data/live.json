@@ -1,7 +1,15 @@
 {
- "updated_et": "2026-12-30 12:35",
+ "updated_et": "2026-12-30 12:45",
  "sessions": [],
  "headlines": [
+  {
+   "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+   "summary": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "ts": 1798652151.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
    "summary": "Stocks fall for a third day",
@@ -88,14 +96,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
    "ts": 1798635370.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "New Dune film to be released in China despite cancellation of premiere",
-   "summary": "New Dune film to be released in China despite cancellation of premiere",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798635081.0,
    "sentiment": "neutral"
   }
  ],
