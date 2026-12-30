@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 03:37",
+ "updated_et": "2026-12-30 03:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 49 pts (28,045 to 28,094), net -44 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 49 pts (28,045 to 28,094), net -29 pts.",
    "live": true,
-   "open": 28092.0,
+   "open": 28091.0,
    "high": 28094.0,
-   "low": 28045.0,
-   "close": 28048.0
+   "low": 28044.75,
+   "close": 28062.0
   }
  ],
  "headlines": [
@@ -80,6 +80,14 @@
    "sentiment": "bullish"
   },
   {
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "ts": 1798594875.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba backlash puts distance between US and European allies",
    "summary": "Cuba backlash puts distance between US and European allies",
    "source": "BBC",
@@ -102,14 +110,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
    "ts": 1798587025.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-   "ts": 1798580100.0,
-   "sentiment": "bearish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 03:27",
+ "last_bar_et": "2026-12-30 03:35",
  "summary_v": 2
 }

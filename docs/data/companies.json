@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 03:37",
+ "updated_et": "2026-12-30 03:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28046.5,
+ "mnq_price": 28065.5,
  "mnq_source": "quote last",
  "total_pts": -69.2,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "China Says US Chip Curbs Could Hurt Taiwan\u2019s Chip Supply Chain \u2014 TSM, NVDA Gain Overnight In Relief Pump",
-     "url": "https://stocktwits.com/news-articles/markets/equity/china-says-us-chip-curbs-could-hurt-taiwan-s-chip-supply-chain-tsm-nvda-gain-overnight-in-relief-pump/cNdyromRaQT",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Wed 2:41 AM ET",
-     "ts": 1798616499.0
+     "title": "Indonesia says it does not re-export Nvidia chips",
+     "url": "https://finance.yahoo.com/technology/articles/indonesia-says-does-not-export-083339861.html",
+     "source": "Reuters",
+     "tag": "neutral",
+     "published": "Wed 3:33 AM ET",
+     "ts": 1798619619.0
     },
     {
-     "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
-     "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/",
-     "source": "Motley Fool",
+     "title": "NVDA, INTC, MU Face Emboldened China In 2027 \u2014 Huawei Touts Record $150B Sales This Year, More Investment",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Wed 1:20 AM ET",
-     "ts": 1798611602.0
+     "published": "Wed 3:26 AM ET",
+     "ts": 1798619197.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
+     "url": "https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 3:33 AM ET",
+     "ts": 1798619581.0
+    },
+    {
      "title": "AMZN, VZ, T Lead US Companies\u2019 Debt Ranking \u2014 AI Spending Pushes Amazon Past Telecom Giants",
      "url": "https://stocktwits.com/news-articles/markets/equity/amzn-vz-t-lead-us-companies-debt-ranking-ai-spending-amazon-telecom-giants/cNdyA8SRaQG",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Wed 2:02 AM ET",
      "ts": 1798614149.0
-    },
-    {
-     "title": "Amazon sends a surprising signal to SpaceX stock investors",
-     "url": "https://www.thestreet.com/technology/amazon-leo-falls-behind-spacex-starlink",
-     "source": "TheStreet",
-     "tag": "neutral",
-     "published": "Wed 12:03 AM ET",
-     "ts": 1798606980.0
     }
    ]
   },
