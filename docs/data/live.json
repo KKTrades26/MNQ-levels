@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 16:35",
+ "updated_et": "2026-12-30 16:46",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,21 +44,21 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +84 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +80 pts. Reached Put Wall.",
    "live": true,
    "open": 27719.5,
    "high": 27866.0,
    "low": 27666.5,
-   "close": 27803.5
+   "close": 27799.75
   }
  ],
  "headlines": [
   {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates",
+   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
    "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798665960.0,
+   "ts": 1798666380.0,
    "sentiment": "bearish"
   },
   {
@@ -206,12 +206,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 16:34",
- "sessions_updated_et": "2026-12-30 16:34",
+ "last_bar_et": "2026-12-30 16:44",
+ "sessions_updated_et": "2026-12-30 16:44",
  "sessions_kept": false,
- "last_price": 27803.5,
- "last_price_ts": 1798666440.0,
- "last_price_et": "2026-12-30 16:34",
+ "last_price": 27799.75,
+ "last_price_ts": 1798667040.0,
+ "last_price_et": "2026-12-30 16:44",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
