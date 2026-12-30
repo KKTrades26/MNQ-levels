@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 22:23",
+ "updated_et": "2026-12-29 22:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28094.0,
+ "mnq_price": 28074.5,
  "mnq_source": "quote last",
- "total_pts": -69.3,
+ "total_pts": -69.2,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Tue 10:24 PM ET",
+     "ts": 1798601047.0
+    },
+    {
      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
      "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
      "source": "Simply Wall St.",
      "tag": "neutral",
      "published": "Tue 9:11 PM ET",
      "ts": 1798596669.0
-    },
-    {
-     "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
-     "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 9:05 PM ET",
-     "ts": 1798596334.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Tue 10:24 PM ET",
+     "ts": 1798601047.0
+    },
+    {
      "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
      "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-stock-buy-205336179.html",
      "source": "GuruFocus.com",
      "tag": "bullish",
      "published": "Tue 3:53 PM ET",
      "ts": 1798577616.0
-    },
-    {
-     "title": "Michael Burry Says Broadcom Is \u2018A Natural Winner as Nvidia\u2019s Reign Fades.\u2019 Should You Follow Him Into AVGO Stock?",
-     "url": "https://www.barchart.com/story/news/9470183/michael-burry-says-broadcom-is-a-natural-winner-as-nvidias-reign-fades-should-you-follow-him-into-avgo-stock",
-     "source": "Barchart",
-     "tag": "neutral",
-     "published": "Tue 3:50 PM ET",
-     "ts": 1798577453.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html",
+     "source": "Simply Wall St.",
+     "tag": "neutral",
+     "published": "Tue 10:08 PM ET",
+     "ts": 1798600128.0
+    },
+    {
      "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
      "source": "Zacks",
      "tag": "bearish",
      "published": "Tue 4:45 PM ET",
      "ts": 1798580704.0
-    },
-    {
-     "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Tue 3:06 PM ET",
-     "ts": 1798574776.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798584805.0
     },
     {
-     "title": "Elon Musk sends Trump Account parents a $310 SpaceX message",
-     "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message",
-     "source": "TheStreet",
+     "title": "Trump Accounts Get Fresh Backing From Brad Gerstner With $50 Match \u2014 15,000 Children Already Qualify",
+     "url": "https://finance.yahoo.com/small-business/articles/trump-accounts-fresh-backing-brad-023005736.html",
+     "source": "Benzinga",
      "tag": "neutral",
-     "published": "Tue 8:03 PM ET",
-     "ts": 1798592580.0
+     "published": "Tue 9:30 PM ET",
+     "ts": 1798597805.0
     }
    ]
   },
