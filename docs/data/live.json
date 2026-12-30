@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 09:05",
+ "updated_et": "2026-12-30 09:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +60 pts.",
+   "text": "Two-sided trade, no side in control. Range 153 pts (28,045 to 28,198), net +67 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28197.75,
    "low": 28044.75,
-   "close": 28151.25
+   "close": 28158.25
   }
  ],
  "headlines": [
@@ -185,6 +185,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 08:55",
+ "last_bar_et": "2026-12-30 09:05",
  "summary_v": 2
 }

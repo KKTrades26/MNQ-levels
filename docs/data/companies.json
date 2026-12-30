@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 09:05",
+ "updated_et": "2026-12-30 09:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 28153.5,
+ "mnq_price": 28158.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Can AWS Growth Keep Driving Amazon Stock as AI Demand Climbs?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/aws-growth-keep-driving-amazon-130700026.html",
+     "source": "Zacks",
+     "tag": "bullish",
+     "published": "Wed 8:07 AM ET",
+     "ts": 1798636020.0
+    },
+    {
      "title": "Think Amazon Is an AI Company? Not So Fast.",
      "url": "https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 7:40 AM ET",
      "ts": 1798634402.0
-    },
-    {
-     "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here\u2019s the Stock to Research Before Investing More in AMZN",
-     "url": "https://247wallst.com/investing/2026/12/30/amazon-just-locked-up-20-years-of-nuclear-power-heres-the-stock-to-research-before-investing-more-in-amzn/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 7:33 AM ET",
-     "ts": 1798634037.0
     }
    ]
   },
