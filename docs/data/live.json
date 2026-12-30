@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 02:10",
+ "updated_et": "2026-12-30 02:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +115 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +105 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28118.5
+   "close": 28108.75
   }
  ],
  "headlines": [
@@ -28,6 +28,14 @@
    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "ts": 1798611002.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798608203.0,
+   "sentiment": "bullish"
   },
   {
    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
@@ -100,14 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "summary": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
-   "ts": 1798576407.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -143,8 +143,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -165,6 +165,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 02:00",
+ "last_bar_et": "2026-12-30 02:10",
  "summary_v": 2
 }
