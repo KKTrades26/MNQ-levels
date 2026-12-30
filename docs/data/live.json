@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 16:46",
+ "updated_et": "2026-12-30 16:56",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +80 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +78 pts. Reached Put Wall.",
    "live": true,
    "open": 27719.5,
    "high": 27866.0,
    "low": 27666.5,
-   "close": 27799.75
+   "close": 27797.0
   }
  ],
  "headlines": [
@@ -78,20 +78,28 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
-   "ts": 1798661756.0,
-   "sentiment": "bearish"
+   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+   "ts": 1798664160.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
    "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "ts": 1798660956.0,
+   "ts": 1798663841.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
+   "ts": 1798661756.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -140,14 +148,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
    "ts": 1798647132.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
-   "summary": "Treasury yields ease as market waits to learn what's been on Fed minds",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
-   "ts": 1798642355.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -206,12 +206,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 16:44",
- "sessions_updated_et": "2026-12-30 16:44",
+ "last_bar_et": "2026-12-30 16:54",
+ "sessions_updated_et": "2026-12-30 16:54",
  "sessions_kept": false,
- "last_price": 27799.75,
- "last_price_ts": 1798667040.0,
- "last_price_et": "2026-12-30 16:44",
+ "last_price": 27797.0,
+ "last_price_ts": 1798667640.0,
+ "last_price_et": "2026-12-30 16:54",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
