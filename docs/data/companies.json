@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 01:21",
+ "updated_et": "2026-12-30 01:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28155.75,
+ "mnq_price": 28158.5,
  "mnq_source": "quote last",
  "total_pts": -69.4,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 1:20 AM ET",
+     "ts": 1798611602.0
+    },
+    {
      "title": "BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES",
      "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD",
      "source": "Stocktwits",
      "tag": "bullish",
      "published": "Wed 1:06 AM ET",
      "ts": 1798610767.0
-    },
-    {
-     "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic \u2014 Says Wall Street\u2019s Bearish Mood Is Bullish For 2027",
-     "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Wed 1:00 AM ET",
-     "ts": 1798610447.0
     }
    ]
   },
