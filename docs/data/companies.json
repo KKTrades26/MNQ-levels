@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 07:31",
+ "updated_et": "2026-12-30 07:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28159.0,
+ "mnq_price": 28158.25,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -224,20 +224,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+     "url": "https://www.tikr.com/blog/amd-is-up-123-this-year-while-intel-is-only-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rq975f8r",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 7:06 AM ET",
+     "ts": 1798632395.0
+    },
+    {
      "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
      "url": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-000-investment-in-amd-stock-will-be-worth-this-much-in-5-years/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 5:26 AM ET",
      "ts": 1798626361.0
-    },
-    {
-     "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-     "url": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 6:25 PM ET",
-     "ts": 1798586702.0
     }
    ]
   }

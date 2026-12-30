@@ -1,36 +1,7 @@
 {
- "updated_et": "2026-12-30 07:30",
- "sessions": [
-  {
-   "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
-   "live": false,
-   "open": 28003.5,
-   "high": 28169.0,
-   "low": 27970.0,
-   "close": 28091.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 126 pts (28,045 to 28,172), net +65 pts.",
-   "live": true,
-   "open": 28092.0,
-   "high": 28171.5,
-   "low": 28045.0,
-   "close": 28157.0
-  }
- ],
+ "updated_et": "2026-12-30 07:40",
+ "sessions": [],
  "headlines": [
-  {
-   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798633350.0,
-   "sentiment": "bullish"
-  },
   {
    "title": "The Fed, A.I. and Other Big Questions for 2027",
    "summary": "The Fed, A.I. and Other Big Questions for 2027",
@@ -118,6 +89,14 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "ts": 1798598940.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+   "summary": "Cuba backlash at UN meeting puts distance between US and European allies",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798594391.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -152,14 +131,9 @@
    "tag": "important"
   }
  ],
- "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
-  "possible": []
- },
+ "big_move": null,
  "ok": {
-  "prices": true,
-  "score": true,
+  "prices": false,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -175,6 +149,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 07:20",
  "summary_v": 2
 }
