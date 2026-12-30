@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 03:15",
+ "updated_et": "2026-12-30 03:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Quiet, tight range. Range 24 pts (28,070 to 28,094), net -17 pts.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 49 pts (28,045 to 28,094), net -32 pts.",
    "live": true,
-   "open": 28091.0,
+   "open": 28092.0,
    "high": 28094.0,
-   "low": 28070.5,
-   "close": 28074.0
+   "low": 28045.0,
+   "close": 28060.5
   }
  ],
  "headlines": [
@@ -40,6 +40,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Asian shares rise, dollar steady ahead of Fed minutes",
+   "summary": "Asian shares rise, dollar steady ahead of Fed minutes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "ts": 1798613343.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
    "summary": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
    "source": "BBC",
@@ -56,6 +64,30 @@
    "sentiment": "neutral"
   },
   {
+   "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
+   "summary": "This Analyst Nailed the Iran War's Impact on Oil.",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+   "ts": 1798599600.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
+   "summary": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
+   "ts": 1798598940.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "ts": 1798594875.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba backlash puts distance between US and European allies",
    "summary": "Cuba backlash puts distance between US and European allies",
    "source": "BBC",
@@ -64,60 +96,28 @@
    "sentiment": "neutral"
   },
   {
-   "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-   "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "ts": 1798579907.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798579847.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
-   "summary": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
+   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
-   "ts": 1798578428.0,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+   "ts": 1798594380.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "summary": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
-   "ts": 1798576407.0,
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "ts": 1798587025.0,
    "sentiment": "neutral"
   },
   {
-   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
-   "ts": 1798574355.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798572398.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "ts": 1798565460.0,
-   "sentiment": "neutral"
+   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+   "ts": 1798580100.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -171,10 +171,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 03:05",
+ "last_bar_et": "2026-12-30 03:15",
  "summary_v": 2
 }
