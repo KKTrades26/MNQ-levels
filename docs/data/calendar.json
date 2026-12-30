@@ -1,26 +1,7 @@
 {
- "updated_et": "2026-12-30 09:55",
+ "updated_et": "2026-12-30 10:05",
  "source": "TradingView + Forex Factory",
  "events": [
-  {
-   "iso": "2026-12-22T10:00:00-05:00",
-   "day": "Tue Dec 22",
-   "time": "10:00 AM",
-   "title": "CB Consumer Confidence",
-   "impact": "Medium",
-   "why": "How people feel about spending.",
-   "actual": "92.2",
-   "forecast": "102",
-   "previous": "102.4",
-   "result": "worse",
-   "last": [
-    -45.8
-   ],
-   "last_n": 1,
-   "same_minute_count": 1,
-   "combined_release": false,
-   "combined_note": ""
-  },
   {
    "iso": "2026-12-23T08:30:00-05:00",
    "day": "Wed Dec 23",
@@ -469,6 +450,40 @@
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""
+  },
+  {
+   "iso": "2027-01-07T10:00:00-05:00",
+   "day": "Thu Jan 7",
+   "time": "10:00 AM",
+   "title": "Durable Goods Orders Ex Transp MoM Final",
+   "impact": "Medium",
+   "why": "US economic report. It can move price at the release.",
+   "actual": "",
+   "forecast": "",
+   "previous": "0.5%",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 2,
+   "combined_release": true,
+   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
+  },
+  {
+   "iso": "2027-01-07T10:00:00-05:00",
+   "day": "Thu Jan 7",
+   "time": "10:00 AM",
+   "title": "ISM Services PMI",
+   "impact": "High",
+   "why": "Business health survey. Can move price on a surprise.",
+   "actual": "",
+   "forecast": "55.2",
+   "previous": "55.8",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 2,
+   "combined_release": true,
+   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
   }
  ],
  "holidays": [

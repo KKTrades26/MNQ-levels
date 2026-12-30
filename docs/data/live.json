@@ -1,37 +1,6 @@
 {
- "updated_et": "2026-12-30 09:55",
- "sessions": [
-  {
-   "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
-   "live": false,
-   "open": 28003.5,
-   "high": 28169.0,
-   "low": 27970.0,
-   "close": 28091.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
-   "live": false,
-   "open": 28092.0,
-   "high": 28197.75,
-   "low": 28045.0,
-   "close": 28088.75
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 106 pts (28,024 to 28,130), net +6 pts. Reached Call Wall.",
-   "live": true,
-   "open": 28089.0,
-   "high": 28129.5,
-   "low": 28023.5,
-   "close": 28094.5
-  }
- ],
+ "updated_et": "2026-12-30 10:05",
+ "sessions": [],
  "headlines": [
   {
    "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
@@ -48,6 +17,14 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
    "ts": 1798641439.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+   "ts": 1798641363.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
@@ -120,14 +97,6 @@
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798631024.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-   "ts": 1798629217.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -172,17 +141,9 @@
    "tag": "important"
   }
  ],
- "big_move": {
-  "time": "Wed 9:36 AM",
-  "points": -78.5,
-  "possible": [
-   "Stocks seesaw as traders brace for Fed minutes: Live updates",
-   "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live"
-  ]
- },
+ "big_move": null,
  "ok": {
-  "prices": true,
-  "score": true,
+  "prices": false,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -198,6 +159,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 09:45",
  "summary_v": 2
 }
