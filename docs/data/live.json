@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-29 23:45",
+ "updated_et": "2026-12-29 23:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +44 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +38 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28047.75
+   "close": 28041.0
   }
  ],
  "headlines": [
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+   "summary": "China's stock market is headed for its worst year since 2022.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "ts": 1798606287.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
    "summary": "This Analyst Nailed the Iran War's Impact on Oil.",
@@ -51,14 +59,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "ts": 1798593688.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-   "summary": "China's stock market is headed for its worst year since 2022.",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "ts": 1798588789.0,
    "sentiment": "neutral"
   },
   {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 23:35",
+ "last_bar_et": "2026-12-29 23:45",
  "summary_v": 2
 }

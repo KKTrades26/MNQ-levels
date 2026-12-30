@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-29 23:45",
+ "updated_et": "2026-12-29 23:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28047.75,
+ "mnq_price": 28040.75,
  "mnq_source": "quote last",
- "total_pts": -69.2,
+ "total_pts": -69.1,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+     "url": "https://beincrypto.com/microsoft-leaders-ai-concerns-spending/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
+     "tag": "neutral",
+     "published": "Tue 11:28 PM ET",
+     "ts": 1798604918.0
+    },
+    {
      "title": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-azures-lead-over-210832117.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Tue 4:08 PM ET",
      "ts": 1798578512.0
-    },
-    {
-     "title": "After 167%, Palo Alto Networks' Upside Starts Small",
-     "url": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Tue 5:23 PM ET",
-     "ts": 1798582999.0
     }
    ]
   },
