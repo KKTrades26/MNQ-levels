@@ -1,7 +1,15 @@
 {
- "updated_et": "2026-12-30 14:50",
+ "updated_et": "2026-12-30 15:00",
  "sessions": [],
  "headlines": [
+  {
+   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+   "ts": 1798660174.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
    "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
@@ -88,14 +96,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "ts": 1798638726.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "ts": 1798638533.0,
    "sentiment": "neutral"
   }
  ],
