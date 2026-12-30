@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 21:35",
+ "updated_et": "2026-12-29 21:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28092.75,
+ "mnq_price": 28095.75,
  "mnq_source": "quote last",
  "total_pts": -69.3,
  "up": 1,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+     "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Tue 9:26 PM ET",
+     "ts": 1798597587.0
+    },
+    {
      "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
      "url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
      "source": "Benzinga",
      "tag": "bearish",
      "published": "Tue 7:30 PM ET",
      "ts": 1798590606.0
-    },
-    {
-     "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-     "url": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Tue 7:20 PM ET",
-     "ts": 1798590002.0
     }
    ]
   },
