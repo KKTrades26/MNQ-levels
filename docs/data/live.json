@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 11:00",
+ "updated_et": "2026-12-30 11:11",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 260 pts (27,890 to 28,150), net -122 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 260 pts (27,890 to 28,150), net -134 pts. Reached Call Wall, Put Wall 2, G-Flip.",
    "live": true,
    "open": 28089.0,
    "high": 28150.5,
    "low": 27890.25,
-   "close": 27966.5
+   "close": 27954.5
   }
  ],
  "headlines": [
@@ -42,12 +42,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-   "summary": "Stocks seesaw as traders brace for Fed minutes",
+   "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+   "summary": "Stocks fall as traders brace for Fed minutes",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
    "ts": 1798643537.0,
-   "sentiment": "neutral"
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on to gains, with investors on edge ahead of release of Fed minutes \u2014 live updates",
+   "summary": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
+   "ts": 1798643220.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
@@ -120,14 +128,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0czRnAzbE45SFJDR2dQbjY4U1RKZ05KM3dHazRDcE9scEtRYTRjNjdUY1l6TTJCeHIyZk9YSkJmVWdya2gyYVZsZ0lWaWJLY04zNjlHUW1kQTJUNVVlcjU2cXI0dDYyV2lfX1hmbXVqQTl0T2JveTlpanA4czRYaS0tTWxFbld5MFhXMUhjb19xdHZINXp3SVhnUmJEemxIMk9wSWJn?oc=5",
    "ts": 1798633491.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "The Fed, A.I. and Other Big Questions for 2027",
-   "summary": "The Fed, A.I. and Other Big Questions for 2027",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-   "ts": 1798633006.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -176,7 +176,7 @@
   "time": "Wed 10:36 AM",
   "points": -93.2,
   "possible": [
-   "Stocks seesaw as traders brace for Fed minutes: Live updates"
+   "Stocks fall as traders brace for Fed minutes: Live updates"
   ]
  },
  "ok": {
@@ -197,6 +197,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 10:50",
+ "last_bar_et": "2026-12-30 11:01",
  "summary_v": 2
 }
