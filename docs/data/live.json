@@ -1,6 +1,27 @@
 {
- "updated_et": "2026-12-30 08:15",
- "sessions": [],
+ "updated_et": "2026-12-30 08:25",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 153 pts (28,045 to 28,198), net +93 pts.",
+   "live": true,
+   "open": 28091.0,
+   "high": 28197.75,
+   "low": 28044.75,
+   "close": 28184.0
+  }
+ ],
  "headlines": [
   {
    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
@@ -131,9 +152,14 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -149,5 +175,6 @@
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 08:15",
  "summary_v": 2
 }

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 08:15",
+ "updated_et": "2026-12-30 08:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28147.5,
+ "mnq_price": 28184.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -203,12 +203,12 @@
      "ts": 1798624800.0
     },
     {
-     "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX\u2019s 4.3 GW Permit Filing Really That Good?",
-     "url": "https://www.tikr.com/blog/bloom-energy-is-up-28-in-a-month-is-spacexs-4-3-gw-permit-filing-really-that-good?ref=yahoofinance&tlnk=yf-261230-97crq24p",
-     "source": "TIKR",
+     "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined",
+     "url": "https://247wallst.com/investing/2026/12/30/spacex-now-makes-more-from-ai-than-from-rockets-and-starlink-combined/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 7:16 AM ET",
-     "ts": 1798632983.0
+     "published": "Wed 8:07 AM ET",
+     "ts": 1798636077.0
     }
    ]
   },
