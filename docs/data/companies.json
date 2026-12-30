@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-30 11:25",
+ "updated_et": "2026-12-30 11:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27931.75,
  "mnq_source": "quote last",
- "total_pts": -95.2,
- "up": 1,
- "down": 7,
+ "total_pts": -79.0,
+ "up": 2,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 339.95,
-   "chg": -0.82,
-   "pts": -17.3,
+   "price": 339.9,
+   "chg": -0.83,
+   "pts": -17.6,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+     "url": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 11:20 AM ET",
+     "ts": 1798647602.0
+    },
     {
      "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
      "url": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Wed 9:35 AM ET",
      "ts": 1798641302.0
-    },
-    {
-     "title": "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
-     "url": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 9:11 AM ET",
-     "ts": 1798639886.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 462.72,
-   "chg": 0.39,
-   "pts": 5.7,
+   "price": 463.14,
+   "chg": 0.49,
+   "pts": 7.0,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 137.01,
-   "chg": -1.93,
-   "pts": -27.6,
+   "price": 137.31,
+   "chg": -1.72,
+   "pts": -24.5,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China",
-     "url": "https://www.fool.com/investing/2026/12/30/prediction-here-s-where-nvidia-stock-will-be-at-the-end-of-2028-if-its-best-ai-chips-stay-off-limits-to-china/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 11:03 AM ET",
-     "ts": 1798646582.0
+     "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
+     "url": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears",
+     "source": "TheStreet",
+     "tag": "bearish",
+     "published": "Wed 11:25 AM ET",
+     "ts": 1798647900.0
     },
     {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
+     "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here\u2019s the Catch for NVDA Stock.",
+     "url": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
+     "published": "Wed 11:19 AM ET",
+     "ts": 1798647586.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 273.23,
-   "chg": -0.23,
-   "pts": -2.9,
+   "price": 273.39,
+   "chg": -0.17,
+   "pts": -2.2,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+     "url": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 11:20 AM ET",
+     "ts": 1798647602.0
+    },
     {
      "title": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
      "url": "https://www.tikr.com/blog/tesla-is-down-11-in-2026-while-amazon-is-up-21-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rgm77h46",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Wed 10:09 AM ET",
      "ts": 1798643342.0
-    },
-    {
-     "title": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
-     "url": "https://247wallst.com/investing/2026/12/30/morgan-stanley-says-oracle-would-crack-first-if-ai-spending-stops-our-model-still-sees-44-upside/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 10:34 AM ET",
-     "ts": 1798644879.0
     }
    ]
   },
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 395.49,
-   "chg": -0.5,
-   "pts": -6.0,
+   "price": 396.92,
+   "chg": -0.14,
+   "pts": -1.7,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
+     "url": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears",
+     "source": "TheStreet",
+     "tag": "bearish",
+     "published": "Wed 11:25 AM ET",
+     "ts": 1798647900.0
+    },
     {
      "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
      "url": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Wed 11:00 AM ET",
      "ts": 1798646404.0
-    },
-    {
-     "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-     "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Wed 9:18 AM ET",
-     "ts": 1798640326.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 708.26,
-   "chg": -1.55,
-   "pts": -15.7,
+   "price": 708.5,
+   "chg": -1.52,
+   "pts": -15.3,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,13 +187,21 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 149.62,
-   "chg": -3.14,
-   "pts": -31.1,
+   "price": 150.13,
+   "chg": -2.81,
+   "pts": -27.9,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
+     "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 11:17 AM ET",
+     "ts": 1798647424.0
+    },
     {
      "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
      "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
@@ -201,14 +209,6 @@
      "tag": "neutral",
      "published": "Wed 5:00 AM ET",
      "ts": 1798624800.0
-    },
-    {
-     "title": "4 Million More Children Are Getting Free SpaceX Stock Today. Here\u2019s What It Could Be Worth When They Turn 18.",
-     "url": "https://247wallst.com/personal-finance/2026/12/30/4-million-more-children-are-getting-free-spacex-stock-today-heres-what-it-could-be-worth-when-they-turn-18/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 10:02 AM ET",
-     "ts": 1798642945.0
     }
    ]
   },
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 475.95,
-   "chg": -0.03,
-   "pts": -0.3,
+   "price": 477.67,
+   "chg": 0.33,
+   "pts": 3.2,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",

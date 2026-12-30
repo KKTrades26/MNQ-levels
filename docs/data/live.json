@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 11:25",
+ "updated_et": "2026-12-30 11:35",
  "sessions": [],
  "headlines": [
   {
@@ -83,19 +83,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798635766.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
    "summary": "U.S. dollar hits 2026 high \u2014 follow MarketWatch's live markets coverage",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
    "ts": 1798635370.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "summary": "New Dune film to be released in China despite cancellation of premiere",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798635081.0,
    "sentiment": "neutral"
   }
  ],
