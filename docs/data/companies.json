@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 19:17",
+ "updated_et": "2026-12-29 19:26",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 27987.25,
+ "mnq_price": 27979.25,
  "mnq_source": "quote last",
  "total_pts": -69.0,
  "up": 1,
@@ -116,12 +116,12 @@
      "ts": 1798577580.0
     },
     {
-     "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
-     "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
-     "source": "Trefis",
+     "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html",
+     "source": "Simply Wall St.",
      "tag": "neutral",
-     "published": "Tue 4:58 PM ET",
-     "ts": 1798581514.0
+     "published": "Tue 7:12 PM ET",
+     "ts": 1798589528.0
     }
    ]
   },
@@ -131,7 +131,7 @@
    "weight": 4.34,
    "price": 397.98,
    "chg": -1.53,
-   "pts": -18.6,
+   "pts": -18.5,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
