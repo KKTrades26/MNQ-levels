@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-29 22:35",
+ "updated_et": "2026-12-29 22:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +73 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +69 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28076.5
+   "close": 28072.25
   }
  ],
  "headlines": [
@@ -30,14 +30,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
-   "ts": 1798594380.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
    "summary": "US defends attack on Cuba",
    "source": "BBC",
@@ -52,6 +44,22 @@
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "ts": 1798588789.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "ts": 1798587025.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "ts": 1798584360.0,
+   "sentiment": "bearish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -86,27 +94,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
+   "ts": 1798574355.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Dollar reaches 22-month high as Fed minutes loom",
    "summary": "Dollar reaches 22-month high as Fed minutes loom",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "ts": 1798572703.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798572398.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks little changed in US, Europe a day after Cuba strike",
-   "summary": "Stocks little changed in US, Europe a day after Cuba strike",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-   "ts": 1798570530.0,
    "sentiment": "neutral"
   }
  ],
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 22:25",
+ "last_bar_et": "2026-12-29 22:35",
  "summary_v": 2
 }

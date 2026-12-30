@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 22:35",
+ "updated_et": "2026-12-29 22:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28074.5,
+ "mnq_price": 28072.25,
  "mnq_source": "quote last",
  "total_pts": -69.2,
  "up": 1,
@@ -145,12 +145,12 @@
      "ts": 1798601047.0
     },
     {
-     "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-stock-buy-205336179.html",
-     "source": "GuruFocus.com",
-     "tag": "bullish",
-     "published": "Tue 3:53 PM ET",
-     "ts": 1798577616.0
+     "title": "Broadcom Customers Must Answer This 1 Question. If Not, They Don\u2019t Get Any AI Chips.",
+     "url": "https://www.barchart.com/story/news/9470598/broadcom-customers-must-answer-this-1-question-if-not-they-dont-get-any-ai-chips",
+     "source": "Barchart",
+     "tag": "neutral",
+     "published": "Tue 4:28 PM ET",
+     "ts": 1798579708.0
     }
    ]
   },
