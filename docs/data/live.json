@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 12:25",
+ "updated_et": "2026-12-30 12:35",
  "sessions": [],
  "headlines": [
   {
@@ -40,14 +40,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=009271b0-0459-4c9f-af6a-85bb1f4bcc89&mod=mw_rss_bulletins",
    "ts": 1798645398.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source",
-   "summary": "The secret to value stocks' blowout success in 2026 came from an unlikely source",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
-   "ts": 1798644780.0,
    "sentiment": "neutral"
   },
   {
@@ -96,6 +88,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
    "ts": 1798635370.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "summary": "New Dune film to be released in China despite cancellation of premiere",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798635081.0,
    "sentiment": "neutral"
   }
  ],
