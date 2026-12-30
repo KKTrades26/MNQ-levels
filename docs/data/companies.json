@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-30 11:35",
+ "updated_et": "2026-12-30 11:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27931.75,
  "mnq_source": "quote last",
- "total_pts": -79.0,
- "up": 2,
- "down": 6,
+ "total_pts": -94.1,
+ "up": 1,
+ "down": 7,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 339.9,
-   "chg": -0.83,
-   "pts": -17.6,
+   "price": 340.07,
+   "chg": -0.78,
+   "pts": -16.5,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -29,12 +29,12 @@
      "ts": 1798647602.0
     },
     {
-     "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
-     "url": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
-     "source": "Motley Fool",
+     "title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
+     "url": "https://www.tikr.com/blog/alphabet-is-down-11-in-2026-while-apple-is-up-26-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-97j4f5wg",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Wed 9:35 AM ET",
-     "ts": 1798641302.0
+     "published": "Wed 11:10 AM ET",
+     "ts": 1798647035.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 463.14,
-   "chg": 0.49,
-   "pts": 7.0,
+   "price": 462.48,
+   "chg": 0.34,
+   "pts": 4.9,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,13 +71,21 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 137.31,
-   "chg": -1.72,
-   "pts": -24.5,
+   "price": 136.99,
+   "chg": -1.95,
+   "pts": -27.8,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+     "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 11:35 AM ET",
+     "ts": 1798648501.0
+    },
     {
      "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
      "url": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears",
@@ -85,14 +93,6 @@
      "tag": "bearish",
      "published": "Wed 11:25 AM ET",
      "ts": 1798647900.0
-    },
-    {
-     "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here\u2019s the Catch for NVDA Stock.",
-     "url": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 11:19 AM ET",
-     "ts": 1798647586.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 273.39,
-   "chg": -0.17,
-   "pts": -2.2,
+   "price": 273.16,
+   "chg": -0.26,
+   "pts": -3.2,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 396.92,
-   "chg": -0.14,
-   "pts": -1.7,
+   "price": 396.39,
+   "chg": -0.28,
+   "pts": -3.3,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,21 +158,13 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 708.5,
-   "chg": -1.52,
-   "pts": -15.3,
+   "price": 707.54,
+   "chg": -1.65,
+   "pts": -16.7,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Meta Faces New Scrutiny Ahead of Crucial Hearing",
-     "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-scrutiny-ahead-crucial-154340401.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 10:43 AM ET",
-     "ts": 1798645420.0
-    },
     {
      "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
      "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
@@ -180,6 +172,14 @@
      "tag": "neutral",
      "published": "Wed 10:21 AM ET",
      "ts": 1798644078.0
+    },
+    {
+     "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+     "url": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
+     "source": "Yahoo Finance Video",
+     "tag": "neutral",
+     "published": "Wed 10:05 AM ET",
+     "ts": 1798643110.0
     }
    ]
   },
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 150.13,
-   "chg": -2.81,
-   "pts": -27.9,
+   "price": 149.76,
+   "chg": -3.05,
+   "pts": -30.3,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,13 +216,21 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 477.67,
-   "chg": 0.33,
-   "pts": 3.2,
+   "price": 475.51,
+   "chg": -0.12,
+   "pts": -1.2,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+     "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 11:35 AM ET",
+     "ts": 1798648501.0
+    },
     {
      "title": "AMD Has Ripped 121% in a Year: Is It Too Late to Buy?",
      "url": "https://www.tikr.com/blog/amd-has-ripped-121-in-a-year-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-3rw9379r",
@@ -230,14 +238,6 @@
      "tag": "neutral",
      "published": "Wed 9:04 AM ET",
      "ts": 1798639492.0
-    },
-    {
-     "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
-     "url": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 11:03 AM ET",
-     "ts": 1798646584.0
     }
    ]
   }
