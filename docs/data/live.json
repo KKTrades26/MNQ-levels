@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 18:19",
+ "updated_et": "2026-12-30 18:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 70 pts (27,766 to 27,835), net -39 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 70 pts (27,764 to 27,835), net -34 pts. Reached Call Wall 2.",
    "live": true,
    "open": 27810.5,
    "high": 27835.0,
-   "low": 27765.5,
-   "close": 27771.5
+   "low": 27764.5,
+   "close": 27776.5
   }
  ],
  "headlines": [
@@ -22,11 +22,11 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798665960.0,
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798668324.0,
    "sentiment": "bearish"
   },
   {
@@ -86,14 +86,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "ts": 1798659821.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
    "summary": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
    "source": "MarketWatch",
@@ -107,6 +99,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+   "summary": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "ts": 1798647132.0,
    "sentiment": "neutral"
   }
  ],
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 18:17",
- "sessions_updated_et": "2026-12-30 18:17",
+ "last_bar_et": "2026-12-30 18:29",
+ "sessions_updated_et": "2026-12-30 18:29",
  "sessions_kept": false,
- "last_price": 27771.5,
- "last_price_ts": 1798672620.0,
- "last_price_et": "2026-12-30 18:17",
+ "last_price": 27776.5,
+ "last_price_ts": 1798673340.0,
+ "last_price_et": "2026-12-30 18:29",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
