@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 02:55",
+ "updated_et": "2026-12-30 03:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28087.75,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "China Says US Chip Curbs Could Hurt Taiwan\u2019s Chip Supply Chain \u2014 TSM, NVDA Gain Overnight In Relief Pump",
+     "url": "https://stocktwits.com/news-articles/markets/equity/china-says-us-chip-curbs-could-hurt-taiwan-s-chip-supply-chain-tsm-nvda-gain-overnight-in-relief-pump/cNdyromRaQT",
+     "source": "Stocktwits",
+     "tag": "bullish",
+     "published": "Wed 2:41 AM ET",
+     "ts": 1798616499.0
+    },
+    {
      "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
      "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 1:20 AM ET",
      "ts": 1798611602.0
-    },
-    {
-     "title": "BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES",
-     "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD",
-     "source": "Stocktwits",
-     "tag": "bullish",
-     "published": "Wed 1:06 AM ET",
-     "ts": 1798610767.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798584805.0
     },
     {
-     "title": "Trump Accounts Get Fresh Backing From Brad Gerstner With $50 Match \u2014 15,000 Children Already Qualify",
-     "url": "https://finance.yahoo.com/small-business/articles/trump-accounts-fresh-backing-brad-023005736.html",
-     "source": "Benzinga",
+     "title": "Starlink, Explained: The Engine Behind SpaceX Stock",
+     "url": "https://www.fool.com/investing/2026/12/30/starlink-explained-the-engine-behind-spacex-stock/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Tue 9:30 PM ET",
-     "ts": 1798597805.0
+     "published": "Wed 2:50 AM ET",
+     "ts": 1798617002.0
     }
    ]
   },

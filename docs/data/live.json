@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 02:55",
+ "updated_et": "2026-12-30 03:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,7 +9,7 @@
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28087.25
+   "close": 28087.0
   }
  ],
  "headlines": [
@@ -143,8 +143,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -165,6 +165,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 02:45",
+ "last_bar_et": "2026-12-30 02:55",
  "summary_v": 2
 }
