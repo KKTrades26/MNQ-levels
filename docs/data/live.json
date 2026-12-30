@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 03:35",
+ "updated_et": "2026-12-30 03:37",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 49 pts (28,045 to 28,094), net -27 pts.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 49 pts (28,045 to 28,094), net -44 pts.",
    "live": true,
-   "open": 28091.0,
+   "open": 28092.0,
    "high": 28094.0,
-   "low": 28044.75,
-   "close": 28064.25
+   "low": 28045.0,
+   "close": 28048.0
   }
  ],
  "headlines": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 03:25",
+ "last_bar_et": "2026-12-30 03:27",
  "summary_v": 2
 }
