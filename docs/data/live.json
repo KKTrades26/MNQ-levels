@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-29 20:40",
+ "updated_et": "2026-12-29 20:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 88 pts (27,970 to 28,058), net +36 pts. Reached Call Wall 2.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 128 pts (27,970 to 28,098), net +88 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
-   "high": 28058.25,
+   "high": 28097.5,
    "low": 27970.0,
-   "close": 28039.75
+   "close": 28091.0
   }
  ],
  "headlines": [
+  {
+   "title": "Cuba backlash puts distance between US and European allies",
+   "summary": "Cuba backlash puts distance between US and European allies",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798594391.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
    "summary": "US defends attack on Cuba",
@@ -100,14 +108,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
    "ts": 1798568880.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "ts": 1798565460.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 20:30",
+ "last_bar_et": "2026-12-29 20:40",
  "summary_v": 2
 }
