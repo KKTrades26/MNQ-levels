@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 07:43",
+ "updated_et": "2026-12-30 07:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28163.0,
+ "mnq_price": 28147.5,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -87,12 +87,12 @@
      "ts": 1798632715.0
     },
     {
-     "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
-     "url": "https://www.fool.com/investing/2026/12/30/better-quantum-computing-stock-nvidia-vs-alphabet/",
-     "source": "Motley Fool",
+     "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+     "source": "Reuters",
      "tag": "neutral",
-     "published": "Wed 6:57 AM ET",
-     "ts": 1798631821.0
+     "published": "Wed 7:45 AM ET",
+     "ts": 1798634752.0
     }
    ]
   },
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Amazon Faces Potential $12.6 Billion Blow in California Trial",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html",
-     "source": "GuruFocus.com",
+     "title": "Think Amazon Is an AI Company? Not So Fast.",
+     "url": "https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 6:50 AM ET",
-     "ts": 1798631414.0
+     "published": "Wed 7:40 AM ET",
+     "ts": 1798634402.0
     },
     {
-     "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html",
-     "source": "GuruFocus.com",
+     "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here\u2019s the Stock to Research Before Investing More in AMZN",
+     "url": "https://247wallst.com/investing/2026/12/30/amazon-just-locked-up-20-years-of-nuclear-power-heres-the-stock-to-research-before-investing-more-in-amzn/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 6:28 AM ET",
-     "ts": 1798630139.0
+     "published": "Wed 7:33 AM ET",
+     "ts": 1798634037.0
     }
    ]
   },
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "How Far Could Broadcom Stock Fall Next Year?",
+     "url": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30",
+     "source": "Trefis",
+     "tag": "bearish",
+     "published": "Wed 7:40 AM ET",
+     "ts": 1798634409.0
+    },
+    {
      "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
      "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
      "source": "Verdict",
      "tag": "neutral",
      "published": "Wed 5:58 AM ET",
      "ts": 1798628324.0
-    },
-    {
-     "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 10:24 PM ET",
-     "ts": 1798601047.0
     }
    ]
   },
