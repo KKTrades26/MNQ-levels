@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-30 00:05",
+ "updated_et": "2026-12-30 00:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +50 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +55 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28053.0
+   "close": 28058.5
   }
  ],
  "headlines": [
+  {
+   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "summary": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798607310.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
    "summary": "China's stock market is headed for its worst year since 2022.",
@@ -51,14 +59,6 @@
    "source": "MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
    "ts": 1798594380.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "US defends attack on Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798593688.0,
    "sentiment": "neutral"
   },
   {
@@ -170,11 +170,11 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": true,
+   "Federal Reserve": false,
    "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 23:55",
+ "last_bar_et": "2026-12-29 23:58",
  "summary_v": 2
 }

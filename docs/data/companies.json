@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 00:05",
+ "updated_et": "2026-12-30 00:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28052.75,
+ "mnq_price": 28055.5,
  "mnq_source": "quote last",
  "total_pts": -69.2,
  "up": 1,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Amazon sends a surprising signal to SpaceX stock investors",
+     "url": "https://www.thestreet.com/technology/amazon-leo-falls-behind-spacex-starlink",
+     "source": "TheStreet",
+     "tag": "neutral",
+     "published": "Wed 12:03 AM ET",
+     "ts": 1798606980.0
+    },
+    {
      "title": "Amazon\u2019s low-price promise is about to go on trial",
      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-low-price-promise-trial-040059240.html",
      "source": "Investing.com",
      "tag": "neutral",
      "published": "Tue 11:00 PM ET",
      "ts": 1798603259.0
-    },
-    {
-     "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-     "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 9:26 PM ET",
-     "ts": 1798597587.0
     }
    ]
   },
