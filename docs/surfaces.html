@@ -7,7 +7,7 @@
 <title>MNQ 3D views</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <style>
 canvas.s3{display:block;width:100%;height:480px;border-radius:12px;background:#0f131b;cursor:grab;touch-action:pan-y}
 canvas.s3:active{cursor:grabbing}
@@ -24,6 +24,7 @@ canvas.s3:active{cursor:grabbing}
 .nowbox .r b{display:block;font-size:12px;letter-spacing:.06em;color:var(--mute);margin-bottom:2px}
 .nowbox .r span{font-size:15px;line-height:1.5}
 .rightnow{border:1px solid #1d5a38;background:#0f1a15;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:600;line-height:1.45}
+.rightnow.stale{border-color:#5c4515;background:#2a2111;color:#ffc857}
 .health{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;border:1px solid #1d5a38;background:#0f1a15;color:var(--green)}
 .badge.warn{border-color:#5c4515;background:#2a2111;color:var(--amber)}
@@ -380,7 +381,15 @@ canvas.s3:active{cursor:grabbing}
         paintHedge(LIVE.hedge);
       }
     }
-    $('rightnow').textContent=U.rightNowLine(view,px);
+    var live=window.MNQ_LIVE||{};
+    var nowLine=U.rightNowLine(view,px);
+    if(live.statusText)nowLine+=' · '+live.statusText;
+    $('rightnow').textContent=nowLine;
+    $('rightnow').className='rightnow'+(live.stale?' stale':'');
+    if($('livenote')&&live.statusText){
+      $('livenote').textContent=live.stale?live.statusText:'Live price re-prices today\'s options chain in real time (IV & OI from last snapshot). '+live.statusText;
+      $('livenote').className='note'+(live.stale?' stale':'');
+    }
     if(s1)s1.setOverlays(U.overlaySpec(DATA,px,volStrikes,flipQ));
     if(s2)s2.setOverlays(U.overlaySpec(DATA,px,gStrikes,flipQ));
     paintStrikeTable(px,LIVE&&LIVE.strikes,true);

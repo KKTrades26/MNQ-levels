@@ -1156,36 +1156,101 @@ def previous_live():
 
 
 # ---------------------------------------------------------------- main
+def keep_previous_sessions(out, prev):
+    """Keep the last good session notes and their original bar timestamp."""
+    kept = prev.get("sessions") or []
+    if not kept:
+        return False
+    out["sessions"] = kept
+    if prev.get("last_bar_et"):
+        out["last_bar_et"] = prev["last_bar_et"]
+    if prev.get("big_move") is not None:
+        out["big_move"] = prev.get("big_move")
+    out["sessions_kept"] = True
+    out["sessions_updated_et"] = prev.get("sessions_updated_et") or prev.get("last_bar_et") or prev.get("updated_et")
+    for key in ("last_price", "last_price_et", "last_price_ts", "last_price_source"):
+        if prev.get(key) is not None and out.get(key) is None:
+            out[key] = prev.get(key)
+    print("kept previous session notes from", out.get("sessions_updated_et") or out.get("last_bar_et"))
+    return True
+
+
 def run(levels_data):
-    import yfinance as yf
+    import mnq_feed
     from zoneinfo import ZoneInfo
     tz = ZoneInfo("America/New_York")
     now = datetime.now(tz)
     em = levels_data.get("expected_move_mnq", 240)
     out = {"updated_et": now.strftime("%Y-%m-%d %H:%M"), "sessions": [], "headlines": [], "trump": [], "big_move": None,
            "ok": {}}
+    prev = previous_live()
     df = None
     try:
-        df = yf.Ticker("MNQ=F").history(period="5d", interval="1m")
-        df.index = df.index.tz_convert(tz)
-        out["sessions"] = sessions(df, levels_data["levels"], em, df.index[-1])
+        df, bar_src = mnq_feed.load_bars(now)
+        if df is None or len(df) == 0:
+            raise RuntimeError("no MNQ/NQ 1-minute bars from Yahoo or CNBC")
+        if getattr(df.index, "tz", None) is None:
+            df.index = df.index.tz_localize(tz)
+        else:
+            df.index = df.index.tz_convert(tz)
+        last_ts = df.index[-1]
+        if mnq_feed.futures_open(now) and not mnq_feed.bars_fresh(df, now):
+            raise RuntimeError(f"{bar_src} bars are stale (last bar {last_ts})")
+        out["sessions"] = sessions(df, levels_data["levels"], em, last_ts)
         out["ok"]["prices"] = True
+        out["bar_source"] = bar_src
         try:
             import score
-            prev = None
+            prev_score = None
             try:
-                prev = json.load(open(os.path.join(DATA, "score.json")))
+                prev_score = json.load(open(os.path.join(DATA, "score.json")))
             except Exception:
                 pass
-            sc = score.run(df, df.index[-1], prev)
+            sc = score.run(df, last_ts, prev_score)
             out["ok"]["score"] = True
         except Exception as e:
             out["ok"]["score"] = False
             print("Scorecard skipped:", e)
-        out["last_bar_et"] = df.index[-1].strftime("%Y-%m-%d %H:%M")
+        out["last_bar_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
+        out["sessions_updated_et"] = out["last_bar_et"]
+        out["sessions_kept"] = False
+        last_close = float(df["Close"].iloc[-1])
+        quote = mnq_feed.best_quote(now)
+        if quote and quote.get("price") is not None:
+            q_ts = quote.get("ts")
+            bar_age = mnq_feed.age_minutes(last_ts, now)
+            q_age = mnq_feed.age_minutes(q_ts, now)
+            use_quote = q_age is not None and (bar_age is None or q_age <= bar_age)
+            if use_quote:
+                out["last_price"] = quote["price"]
+                out["last_price_ts"] = q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts
+                out["last_price_et"] = mnq_feed.stamp_et(q_ts)
+                out["last_price_source"] = quote.get("source")
+            else:
+                out["last_price"] = last_close
+                out["last_price_ts"] = last_ts.timestamp()
+                out["last_price_et"] = out["last_bar_et"]
+                out["last_price_source"] = bar_src
+        else:
+            out["last_price"] = last_close
+            out["last_price_ts"] = last_ts.timestamp()
+            out["last_price_et"] = out["last_bar_et"]
+            out["last_price_source"] = bar_src
     except Exception as e:
+        print("Live prices failed:", e)
         out["ok"]["prices"] = False
-    prev = previous_live()
+        quote = None
+        try:
+            quote = mnq_feed.best_quote(now)
+        except Exception as qe:
+            print("Fallback quote failed:", qe)
+        if quote and quote.get("price") is not None:
+            q_ts = quote.get("ts")
+            out["last_price"] = quote["price"]
+            out["last_price_ts"] = q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts
+            out["last_price_et"] = mnq_feed.stamp_et(q_ts)
+            out["last_price_source"] = quote.get("source")
+        keep_previous_sessions(out, prev)
     ok, heads, feed_ok = fetch_headlines(now.timestamp())
     out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
     if ok:
@@ -1214,7 +1279,7 @@ def run(levels_data):
         out["trump"] = dedupe_items(kept, "text", 5)
         print("Trump feed failed; keeping previous market-moving posts")
     out["summary_v"] = 3
-    if df is not None:
+    if df is not None and out["ok"].get("prices"):
         out["big_move"] = big_move(df, out["headlines"])
     os.makedirs(DATA, exist_ok=True)
     with open(LIVE, "w") as f:

@@ -1,6 +1,7 @@
 """
-Fail loudly when the calendar is missing Forex Factory high-impact USD events
-or when news/live.json is stale. Run after the live job: python engine/health.py
+Fail loudly when the calendar is missing Forex Factory high-impact USD events,
+when news/live.json is stale, or when MNQ prices/sessions are missing or stale.
+Run after the live job: python engine/health.py
 """
 import json
 import os
@@ -12,11 +13,14 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "engine"))
 
 import econ  # noqa: E402
+import mnq_feed  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 DATA = os.path.join(ROOT, "docs", "data")
 NEWS_STALE_MIN = 20
 CAL_STALE_MIN = 30
+PRICE_STALE_MIN = 25
+BAR_STALE_MIN = 20
 
 
 def parse_et(stamp):
@@ -95,9 +99,55 @@ def check_news(now=None, live=None, max_age_min=NEWS_STALE_MIN):
     return problems
 
 
+def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_MIN, max_bar_age_min=BAR_STALE_MIN):
+    now = now or datetime.now(ET)
+    live = live if live is not None else load_json("live.json")
+    problems = []
+    if not mnq_feed.futures_open(now):
+        return problems
+    sessions = live.get("sessions") or []
+    if not sessions:
+        problems.append("live.json has empty sessions while MNQ futures are trading")
+    ok = live.get("ok") or {}
+    if ok.get("prices") is False and not live.get("sessions_kept"):
+        problems.append("live.json ok.prices is false")
+    bar_stamp = live.get("last_bar_et") or live.get("sessions_updated_et")
+    bar_age = age_minutes(bar_stamp, now) if bar_stamp else None
+    if not bar_stamp:
+        problems.append("live.json has no last_bar_et / sessions timestamp")
+    elif bar_age is None:
+        problems.append("live.json last_bar_et is unreadable")
+    elif bar_age > max_bar_age_min:
+        problems.append(f"MNQ session bars are stale ({bar_age:.0f} min old, last_bar_et={bar_stamp})")
+    price_stamp = live.get("last_price_et")
+    price_age = None
+    if live.get("last_price_ts") is not None:
+        price_age = mnq_feed.age_minutes(live.get("last_price_ts"), now)
+    elif price_stamp:
+        price_age = age_minutes(price_stamp, now)
+    if live.get("last_price") is None and price_stamp is None and live.get("last_price_ts") is None:
+        problems.append("live.json has no last MNQ price timestamp")
+    elif price_age is None:
+        problems.append("live.json last MNQ price timestamp is unreadable")
+    elif price_age > max_price_age_min:
+        problems.append(
+            f"MNQ price is stale ({price_age:.0f} min old, last_price_et={price_stamp or live.get('last_price_ts')})"
+        )
+    if score is None:
+        try:
+            score = load_json("score.json")
+        except Exception:
+            score = None
+    if score:
+        score_age = age_minutes(score.get("updated_et"), now)
+        if score_age is not None and score_age > max_bar_age_min:
+            problems.append(f"score.json is stale ({score_age:.0f} min old, updated_et={score.get('updated_et')})")
+    return problems
+
+
 def main(now=None):
     now = now or datetime.now(ET)
-    problems = check_calendar(now) + check_news(now)
+    problems = check_calendar(now) + check_news(now) + check_prices(now)
     if problems:
         print("HEALTH CHECK FAILED")
         for p in problems:

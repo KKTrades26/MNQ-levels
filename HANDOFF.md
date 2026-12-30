@@ -50,6 +50,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 - `grok/x-notes.md` has no entries yet.
 - Keyaan said NOT to build the Tonight page.
 - Cloudflare Worker (`worker/worker.js`) must be redeployed for `/summary` crumb retry, `/quote` daily-change fields, and research.html quote fallbacks to take effect on the live site. GitHub Pages only serves `docs/`.
+- Yahoo `MNQ=F` / `NQ=F` 1-minute bars and quotes can freeze while QQQ stays current. The live bar still prefers MotiveWave at `127.0.0.1:8765/price`, then uses the freshest of Yahoo and the free CNBC `@ND.1` Nasdaq futures quote. The live job falls back to CNBC 1-minute bars, keeps the last good sessions with their original timestamp, and the health check fails on empty sessions or stale prices. No Worker redeploy and no new secrets.
 
 
 ## Handoff Log
@@ -62,6 +63,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-30 — Grok Bot (stale MNQ price fallback)
+- Changed: Yahoo MNQ futures froze around 2:05 PM ET while QQQ kept moving, `live.json` blanked sessions, and the live bar still said Yahoo (~10m delay) with the browser clock. MotiveWave stays first. The site now picks the freshest free quote from Yahoo or CNBC `@ND.1`, shows the quote's own ET timestamp and age, and warns on the live bar, What to do now box, and 3D views when the print is older than 20 minutes. The live job uses CNBC 1-minute bars when Yahoo bars are missing or stale, keeps the last good sessions and original `last_bar_et`, and writes `last_price` with its quote timestamp. Health check fails during futures hours if sessions are empty or prices/bars/score are stale. Did not edit `docs/data/`. No Worker redeploy.
+- Files: `engine/mnq_feed.py`, `engine/live.py`, `engine/quotes.py`, `engine/health.py`, `engine/econ.py`, `engine/update_levels.py`, `docs/livebar.js`, `docs/nowbar.js`, `docs/surfaces.html`, `docs/bias.html`, `docs/style.css`, `docs/sw.js`, site `style.css?v=12` links, `.github/workflows/live.yml`, `.github/workflows/test.yml`, `tests/test_stale_price.py`, `tests/test_live_price.js`, `tests/test_surfaces_utils.js`, `tests/test_research_utils.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Next live job must rewrite `live.json` and `score.json` from CNBC bars. Do not merge until Claude reviews.
 
 ### 2026-12-30 — Grok Bot (complete summaries, tags, explainers, company news sources)
 - Changed: Daily bias summaries stay complete: no mid-thought cuts, no `p.m.` sentence splits, no trailing live-update dashes, and How/Why explainers are not rewritten as facts. Trump prisoner-exchange posts keep the release/swap. Clear tape moves such as "Tech stocks hit day's lows" and "Nasdaq down sharply" are tagged bearish; rising yields stay bearish and easing yields can tag bullish. Low-value explainers ("How X began", "What we know", "Why has...", Analysis/backgrounders) are dropped from headlines. Company news and Research news keep reliable sources only, using the same exact-name / URL-host matching as `live.py`. Opinion sites, Reddit, and off-ticker filler are dropped. Cached items are corrected on the next refresh. Did not edit `docs/data/`. No Worker redeploy.

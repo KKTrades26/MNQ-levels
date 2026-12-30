@@ -1,14 +1,17 @@
 /* Live MNQ price bar.
    Prefers the local MotiveWave bridge at http://127.0.0.1:8765/price.
-   If that bridge is closed or stale, silently falls back to the Cloudflare Yahoo feed. */
+   If that bridge is closed or stale, uses the freshest free quote from
+   CNBC Nasdaq-100 futures or the Cloudflare Yahoo feed. */
 (function (root) {
   var YAHOO_API = "https://empty-hill-c668mnq-helper.keyaank28.workers.dev";
+  var CNBC_QUOTE = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=%40ND.1&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1";
   var MOTIVE_URL = "http://127.0.0.1:8765/price";
   var MOTIVE_TIMEOUT_MS = 600;
   var MOTIVE_FRESH_SEC = 5 * 60;
   var MOTIVE_POLL_MS = 2000;
   var YAHOO_POLL_MS = 10000;
   var MOTIVE_RECHECK_MS = 15000;
+  var PRICE_STALE_SEC = 20 * 60;
 
   function finitePositive(v) {
     var n = Number(v);
@@ -30,7 +33,7 @@
     if (ts == null) return null;
     var nowSec = (nowMs == null ? Date.now() : nowMs) / 1000;
     if (nowSec - ts > MOTIVE_FRESH_SEC || ts - nowSec > 60) return null;
-    return {
+    return decorateQuote({
       price: price,
       ts: ts,
       prev: finitePositive(payload.prev),
@@ -38,7 +41,7 @@
       changePct: payload.changePct != null && isFinite(Number(payload.changePct)) ? Number(payload.changePct) : null,
       source: "motivewave",
       delayed: false,
-    };
+    }, nowMs);
   }
 
   function parseYahooQuote(payload) {
@@ -46,21 +49,120 @@
     if (!q || q.price == null) return null;
     var price = finitePositive(q.price);
     if (price == null) return null;
+    var ts = q.time != null ? tsSeconds(q.time) : null;
     var delayed = true;
-    if (q.delayed === false && q.time != null && Date.now() / 1000 - Number(q.time) <= 90) delayed = false;
+    if (q.delayed === false && ts != null && Date.now() / 1000 - ts <= 90) delayed = false;
     if (q.delayed) delayed = true;
-    if (q.time == null) delayed = true;
-    else if (Date.now() / 1000 - Number(q.time) > 90) delayed = true;
-    return {
+    if (ts == null) delayed = true;
+    else if (Date.now() / 1000 - ts > 90) delayed = true;
+    return decorateQuote({
       price: price,
-      ts: q.time != null ? Number(q.time) : null,
+      ts: ts,
       prev: q.prev,
       change: q.change,
       changePct: q.changePct,
       source: "yahoo",
       delayed: delayed,
       raw: q,
-    };
+    });
+  }
+
+  function parseCnbcNumber(v) {
+    if (v == null || v === "") return null;
+    return finitePositive(String(v).replace(/,/g, "").replace(/%/g, "").replace("+", ""));
+  }
+
+  function parseCnbcTime(value) {
+    if (!value) return null;
+    var text = String(value).trim();
+    if (/[+-]\d{4}$/.test(text)) text = text.slice(0, -2) + ":" + text.slice(-2);
+    var ms = Date.parse(text);
+    return isFinite(ms) ? ms / 1000 : tsSeconds(value);
+  }
+
+  function parseCnbcQuote(payload) {
+    var rows = payload && payload.FormattedQuoteResult && payload.FormattedQuoteResult.FormattedQuote;
+    var q = rows && rows[0];
+    if (!q) return null;
+    var price = parseCnbcNumber(q.last);
+    if (price == null) return null;
+    var change = q.change != null && q.change !== "" ? Number(String(q.change).replace(/,/g, "").replace("+", "")) : null;
+    var changePct = q.change_pct != null && q.change_pct !== "" ? Number(String(q.change_pct).replace(/,/g, "").replace("%", "").replace("+", "")) : null;
+    return decorateQuote({
+      price: price,
+      ts: parseCnbcTime(q.last_time),
+      prev: parseCnbcNumber(q.previous_day_closing),
+      change: isFinite(change) ? change : null,
+      changePct: isFinite(changePct) ? changePct : null,
+      source: "cnbc",
+      delayed: true,
+      raw: q,
+    });
+  }
+
+  function quoteAgeSec(q, nowMs) {
+    if (!q || q.ts == null) return null;
+    var ts = tsSeconds(q.ts);
+    if (ts == null) return null;
+    return ((nowMs == null ? Date.now() : nowMs) / 1000) - ts;
+  }
+
+  function decorateQuote(q, nowMs) {
+    if (!q) return null;
+    var age = quoteAgeSec(q, nowMs);
+    q.ageSec = age;
+    q.stale = q.source !== "motivewave" && (age == null || age > PRICE_STALE_SEC);
+    return q;
+  }
+
+  function quoteRank(q) {
+    if (!q || q.price == null) return -1;
+    var ts = tsSeconds(q.ts);
+    return ts == null ? 0 : ts;
+  }
+
+  function pickFreshestQuote(quotes) {
+    var best = null;
+    (quotes || []).forEach(function (q) {
+      if (!q || q.price == null) return;
+      if (!best || quoteRank(q) > quoteRank(best)) best = q;
+    });
+    return best;
+  }
+
+  function formatAge(ageSec) {
+    if (ageSec == null || !isFinite(ageSec)) return "age unknown";
+    var sec = Math.max(0, Math.round(ageSec));
+    if (sec < 90) return sec + "s old";
+    var min = Math.round(sec / 60);
+    if (min < 90) return min + " min old";
+    return Math.round(min / 60) + " h old";
+  }
+
+  function quoteClock(ts) {
+    var sec = tsSeconds(ts);
+    if (sec == null) return null;
+    return new Date(sec * 1000).toLocaleTimeString("en-US", {
+      timeZone: "America/New_York",
+      hour: "numeric",
+      minute: "2-digit",
+      second: "2-digit",
+    }) + " ET";
+  }
+
+  function priceStatus(q, nowMs) {
+    q = decorateQuote(q, nowMs);
+    if (!q) return { stale: true, text: "live price unavailable", ageSec: null };
+    var clock = quoteClock(q.ts);
+    var age = formatAge(quoteAgeSec(q, nowMs));
+    var src = q.source === "motivewave" ? "MotiveWave" : q.source === "cnbc" ? "CNBC" : "Yahoo";
+    if (q.source === "motivewave") {
+      return { stale: false, ageSec: q.ageSec, text: "quoted " + (clock || "now") + " · " + src };
+    }
+    var text = "quoted " + (clock || "unknown") + " · " + age + " · " + src;
+    if (q.stale) text = "STALE PRICE · " + text + ". Do not treat this as the current MNQ print.";
+    else if (q.delayed) text += " · delayed";
+    return { stale: !!q.stale, ageSec: q.ageSec, text: text };
   }
 
   function abortAfter(ms) {
@@ -105,12 +207,24 @@
       .catch(function () { return null; });
   }
 
+  function fetchCnbc(fetchImpl) {
+    fetchImpl = fetchImpl || (typeof fetch === "function" ? fetch : null);
+    if (!fetchImpl) return Promise.resolve(null);
+    return Promise.resolve()
+      .then(function () { return fetchImpl(CNBC_QUOTE + "&t=" + Date.now()); })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { return parseCnbcQuote(j); })
+      .catch(function () { return null; });
+  }
+
   function resolveLivePrice(fetchImpl, nowMs, preferMotive) {
     var tryMotive = preferMotive !== false;
     var first = tryMotive ? fetchMotive(fetchImpl, nowMs) : Promise.resolve(null);
     return first.then(function (motive) {
-      if (motive) return motive;
-      return fetchYahoo(fetchImpl);
+      if (motive) return decorateQuote(motive, nowMs);
+      return Promise.all([fetchYahoo(fetchImpl), fetchCnbc(fetchImpl)]).then(function (pair) {
+        return decorateQuote(pickFreshestQuote(pair), nowMs);
+      });
     });
   }
 
@@ -203,6 +317,8 @@
 
   root.MNQLivePrice = {
     YAHOO_API: YAHOO_API,
+    CNBC_QUOTE: CNBC_QUOTE,
+    PRICE_STALE_SEC: PRICE_STALE_SEC,
     MOTIVE_URL: MOTIVE_URL,
     MOTIVE_TIMEOUT_MS: MOTIVE_TIMEOUT_MS,
     MOTIVE_FRESH_SEC: MOTIVE_FRESH_SEC,
@@ -212,8 +328,13 @@
     NEWS_STALE_MIN: NEWS_STALE_MIN,
     parseMotiveQuote: parseMotiveQuote,
     parseYahooQuote: parseYahooQuote,
+    parseCnbcQuote: parseCnbcQuote,
     fetchMotive: fetchMotive,
     fetchYahoo: fetchYahoo,
+    fetchCnbc: fetchCnbc,
+    pickFreshestQuote: pickFreshestQuote,
+    quoteAgeSec: quoteAgeSec,
+    priceStatus: priceStatus,
     resolveLivePrice: resolveLivePrice,
     shouldProbeMotive: shouldProbeMotive,
     createMotiveGate: createMotiveGate,
@@ -276,16 +397,27 @@
     return d.toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", second: "2-digit" }) + " ET";
   }
 
-  function paintBadge(src) {
+  function paintBadge(q) {
     var el = $("lbsrc");
     if (!el) return;
+    var src = q && q.source;
     if (src === "motivewave") {
       el.textContent = "LIVE · MotiveWave";
       el.style.color = "#00c853";
       el.style.borderColor = "#1d5a38";
       el.style.background = "#0f1a15";
+    } else if (q && q.stale) {
+      el.textContent = "STALE · " + (src === "cnbc" ? "CNBC" : "Yahoo");
+      el.style.color = "#ffc857";
+      el.style.borderColor = "#5c4515";
+      el.style.background = "#2a2111";
+    } else if (src === "cnbc") {
+      el.textContent = "CNBC delayed";
+      el.style.color = "#8b93a7";
+      el.style.borderColor = "#1e2533";
+      el.style.background = "transparent";
     } else {
-      el.textContent = "Yahoo (~10m delay)";
+      el.textContent = "Yahoo delayed";
       el.style.color = "#8b93a7";
       el.style.borderColor = "#1e2533";
       el.style.background = "transparent";
@@ -294,6 +426,7 @@
 
   function applyQuote(q) {
     if (!q || q.price == null) throw 0;
+    q = decorateQuote(q);
     var prev = q.prev != null ? q.prev : lastPrev;
     if (q.prev != null) lastPrev = q.prev;
     var ch = q.change != null ? q.change : (prev != null ? q.price - prev : 0);
@@ -310,16 +443,21 @@
       });
       $("lbn").innerHTML = (up ? 'Next above: <b style="color:#e6e9ef">' + up.n + "</b> " + Math.round(up.d) + " pts" : "") + (up && dn ? " &nbsp;&middot;&nbsp; " : "") + (dn ? 'Next below: <b style="color:#e6e9ef">' + dn.n + "</b> " + Math.round(dn.d) + " pts" : "");
     }
-    var stamp = "updated " + etClock(new Date());
-    if (q.source !== "motivewave" && q.delayed) stamp += " · ~10m delayed";
-    $("lbt").textContent = stamp;
-    paintBadge(q.source);
+    var status = priceStatus(q);
+    $("lbt").textContent = status.text;
+    $("lbt").style.color = status.stale ? "#ffc857" : "#8b93a7";
+    $("lbt").style.fontWeight = status.stale ? "700" : "400";
+    paintBadge(q);
     source = q.source;
     root.MNQ_LIVE = {
       price: q.price,
       levels: lv,
       delayed: q.source !== "motivewave" && !!q.delayed,
       source: q.source,
+      ts: q.ts,
+      ageSec: q.ageSec,
+      stale: !!q.stale,
+      statusText: status.text,
     };
     try { root.dispatchEvent(new CustomEvent("mnq-live", { detail: root.MNQ_LIVE })); } catch (e) {}
   }

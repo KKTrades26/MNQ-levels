@@ -7,7 +7,7 @@
 <title>MNQ daily bias</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -78,7 +78,14 @@
     $('main').innerHTML='<div class="card"><div class="txt">Today\u2019s brief has not been built yet. It is made by the same daily job as the levels, and shows up after the next run.</div></div>';
   });
 
+  var lastBias=null;
+  function livePrice(b){
+    if(window.MNQ_LIVE&&window.MNQ_LIVE.price!=null)return window.MNQ_LIVE.price;
+    return b.price;
+  }
   function render(b){
+    lastBias=b;
+    var px=livePrice(b);
     var t=b.tiles;
     $('chips').innerHTML='<span class="chip">Built from data as of '+esc(label(b.generated_et))+'</span>';
 
@@ -92,10 +99,10 @@
       '<div class="note">A lean, not a prediction. Your order flow decides.</div>'+
     '</div></div>';
 
-    var watch='<div class="card"><div class="head"><h2>Levels to watch <small>(MNQ)</small></h2></div>'+
+    var watch='<div class="card" id="watchcard"><div class="head"><h2>Levels to watch <small>(MNQ)</small></h2></div>'+
       b.watch.map(function(w){var c=w.name==='Call Wall'?GREEN:w.name==='Put Wall'?PURPLE:ORANGE;
-        return '<div class="lv"><b style="display:flex;align-items:center"><span class="dot" style="background:'+c+'"></span>'+esc(w.name)+'</b><span>'+fmt(w.mnq)+' <span style="color:var(--mute);font-size:13px">('+(w.mnq-b.price>=0?'+':'\u2212')+Math.abs(Math.round(w.mnq-b.price))+')</span></span></div>'}).join('')+
-      '<div class="note" style="margin-top:8px">Price used: '+fmt(b.price)+(b.price_source?' · '+esc(b.price_source):'')+(b.levels_price&&Math.abs(b.levels_price-b.price)>1?' · levels snapshot was '+fmt(b.levels_price):'')+'</div></div>';
+        return '<div class="lv"><b style="display:flex;align-items:center"><span class="dot" style="background:'+c+'"></span>'+esc(w.name)+'</b><span>'+fmt(w.mnq)+' <span class="lvdist" data-mnq="'+w.mnq+'" style="color:var(--mute);font-size:13px">('+(w.mnq-px>=0?'+':'\u2212')+Math.abs(Math.round(w.mnq-px))+')</span></span></div>'}).join('')+
+      '<div class="note" id="priceused" style="margin-top:8px">Price used: '+fmt(px)+(window.MNQ_LIVE&&window.MNQ_LIVE.price!=null?' · live '+(window.MNQ_LIVE.source||'quote'):(b.price_source?' · '+esc(b.price_source):''))+(window.MNQ_LIVE&&window.MNQ_LIVE.statusText?' · '+esc(window.MNQ_LIVE.statusText):'')+(b.levels_price&&Math.abs(b.levels_price-px)>1?' · levels snapshot was '+fmt(b.levels_price):'')+'</div></div>';
 
     var n=b.news,nh;
     if(!n.ok)nh='<div class="txt">The news feed was not available on the last run, so check a calendar yourself.</div>';
@@ -134,8 +141,10 @@
   }
   function renderLive(L){
     var SC={'Initiative buying':GREEN,'Initiative selling':PURPLE,'Responsive':ORANGE,'Balanced':AMBER};
+    var sessStamp=L.sessions_updated_et||L.last_bar_et||L.updated_et;
     var sess=L.sessions.length?L.sessions.map(function(x){return '<div class="ev"><div class="tm" style="flex-basis:150px">'+esc(x.label)+(x.live?'<div style="color:var(--green);font-size:12px;margin-top:4px">\u25cf live</div>':'')+'</div><div><div style="font-weight:600;font-size:15px;color:'+(SC[x.state]||'var(--text)')+'">'+esc(x.state)+'</div><div class="txt" style="color:var(--soft);font-size:14px">'+esc(x.text)+'</div></div></div>'}).join(''):'<div class="txt" style="color:var(--soft)">No price data yet for this session.</div>';
-    var dev='<div class="card" style="padding:24px"><div class="head" style="padding:0"><h2>How the day is developing</h2><span class="note">Updates about every 5 min \u00b7 last '+esc(label(L.updated_et))+'</span></div>'+sess+'<div class="note" style="margin-top:10px">Each note describes what price did in that block. It is a record, not a forecast.</div></div>';
+    var sessNote=L.sessions_kept?'<div class="note" style="margin-top:10px;color:var(--amber);font-weight:600">Session notes kept from the last good bars at '+esc(label(sessStamp))+' ET. Fresh MNQ bars were unavailable on the latest update.</div>':'<div class="note" style="margin-top:10px">Each note describes what price did in that block. It is a record, not a forecast.</div>';
+    var dev='<div class="card" style="padding:24px"><div class="head" style="padding:0"><h2>How the day is developing</h2><span class="note">Updates about every 5 min \u00b7 bars '+esc(label(sessStamp))+'</span></div>'+sess+sessNote+'</div>';
     var newsMeta=(window.MNQLivePrice&&MNQLivePrice.newsStatus)?MNQLivePrice.newsStatus(L.updated_et):{stale:false,text:'News last updated '+esc(L.updated_et)+' ET'};
     var hl=L.headlines.length?L.headlines.map(function(h){return '<div class="ev"><div class="tm">'+esc(h.source)+'<br>'+ago(h.ts)+'</div><div class="txt" style="font-size:15px">'+sent(h.sentiment)+esc(h.summary||h.title)+' <a href="'+esc(h.link)+'" target="_blank" rel="noopener" style="color:var(--soft);font-size:12px">'+esc(h.source)+'</a></div></div>'}).join(''):'<div class="txt" style="color:var(--soft)">'+(L.ok.headlines?'No big US market headlines in the last day.':'The news feeds were not available on the last update.')+'</div>';
     var tr=L.trump.length?L.trump.map(function(h){return '<div class="ev"><div class="tm">Truth Social<br>'+ago(h.ts)+'</div><div class="txt" style="font-size:15px">'+sent(h.tag||h.sentiment)+esc(h.summary||h.text)+(h.link?' <a href="'+esc(h.link)+'" target="_blank" rel="noopener" style="color:var(--soft);font-size:12px">Truth Social</a>':'')+'</div></div>'}).join(''):'<div class="txt" style="color:var(--soft)">'+(L.ok.trump?'No market-moving Trump posts right now.':'Truth Social posts were not available on the last update.')+'</div>';
@@ -150,6 +159,20 @@
   }
   function mini(k,v,c,small){return '<div class="tile" style="padding:16px 18px"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+(small?' ':'')+' >'+v+'</div></div>'}
   function tile(k,v,c,s){return '<div class="tile"><div class="k">'+k+'</div><div class="v"'+(c?' style="color:'+c+'"':'')+'>'+v+'</div><div class="s">'+s+'</div></div>'}
+  window.addEventListener('mnq-live',function(){
+    if(!lastBias||!window.MNQ_LIVE||window.MNQ_LIVE.price==null)return;
+    var px=window.MNQ_LIVE.price;
+    Array.prototype.forEach.call(document.querySelectorAll('.lvdist'),function(el){
+      var mnq=+el.getAttribute('data-mnq');
+      el.textContent='('+(mnq-px>=0?'+':'\u2212')+Math.abs(Math.round(mnq-px))+')';
+    });
+    var note=$('priceused');
+    if(note){
+      note.textContent='Price used: '+fmt(px)+' · live '+(window.MNQ_LIVE.source||'quote')+(window.MNQ_LIVE.statusText?' · '+window.MNQ_LIVE.statusText:'')+(lastBias.levels_price&&Math.abs(lastBias.levels_price-px)>1?' · levels snapshot was '+fmt(lastBias.levels_price):'');
+      note.style.color=window.MNQ_LIVE.stale?'var(--amber)':'';
+      note.style.fontWeight=window.MNQ_LIVE.stale?'600':'';
+    }
+  });
 })();
 </script>
 <script src="livebar.js"></script>

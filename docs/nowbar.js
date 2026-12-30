@@ -11,6 +11,7 @@
   var bias = null;
   var events = [];
   var livePrice = null;
+  var liveMeta = null;
 
   function src() {
     if (levels) return levels;
@@ -41,8 +42,14 @@
     if (nowEl && data && px != null) {
       var line = T.doNowCallout(px, data);
       nowEl.hidden = false;
-      nowEl.className = "donow " + line.call.toLowerCase();
-      nowEl.innerHTML = '<span class="k">WHAT TO DO NOW</span><span class="t">' + line.text + "</span>";
+      nowEl.className = "donow " + line.call.toLowerCase() + (liveMeta && liveMeta.stale ? " stale" : "");
+      var warn = "";
+      if (liveMeta && liveMeta.stale) {
+        warn = '<span class="w">' + (liveMeta.statusText || "STALE PRICE · this call uses an old MNQ print.") + "</span>";
+      } else if (liveMeta && liveMeta.statusText) {
+        warn = '<span class="s">' + liveMeta.statusText + "</span>";
+      }
+      nowEl.innerHTML = '<span class="k">WHAT TO DO NOW</span><span class="t">' + line.text + "</span>" + warn;
     }
     if (callEl && data && px != null && (livePrice != null || (window.MNQ_LIVE && window.MNQ_LIVE.price != null) || bias)) {
       var call = T.dailyBiasCall(px, data);
@@ -71,6 +78,7 @@
 
   window.addEventListener("mnq-live", function (e) {
     if (e && e.detail && e.detail.price != null) livePrice = e.detail.price;
+    if (e && e.detail) liveMeta = e.detail;
     if (e && e.detail && e.detail.levels) levels = e.detail.levels;
     paintNow();
   });

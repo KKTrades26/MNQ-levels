@@ -33,5 +33,5 @@ jobs:
           git diff --staged --quiet || git commit -m "Update live"
           git pull --rebase -X theirs origin main
           git push
-      - name: Health check calendar and news
+      - name: Health check calendar, news, and MNQ prices
         run: python engine/health.py
