@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29 21:20",
+ "updated_et": "2026-12-29 21:26",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -9,7 +9,7 @@
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28079.25
+   "close": 28079.75
   }
  ],
  "headlines": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 21:10",
+ "last_bar_et": "2026-12-29 21:16",
  "summary_v": 2
 }
