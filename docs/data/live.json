@@ -1,24 +1,32 @@
 {
- "updated_et": "2026-12-29 18:50",
+ "updated_et": "2026-12-29 19:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 46 pts (27,977 to 28,023), net +1 pts.",
+   "text": "Two-sided trade, no side in control. Range 46 pts (27,977 to 28,023), net -15 pts.",
    "live": true,
    "open": 28003.5,
    "high": 28023.0,
    "low": 27976.75,
-   "close": 28004.25
+   "close": 27988.25
   }
  ],
  "headlines": [
   {
-   "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
-   "summary": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5",
-   "ts": 1798581540.0,
+   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+   "summary": "China's stock market is headed for its worst year since 2022.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "ts": 1798588789.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish \u2018death cross\u2019 pattern",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+   "ts": 1798584360.0,
    "sentiment": "bearish"
   },
   {
@@ -100,14 +108,6 @@
    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
    "ts": 1798565460.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXhyeUJzNHVhWjBQYS1LYVZoVm45aHZwS2FJMEt2Zk1PdjZMVGdqTXQ1OHdUZ3NScjdzWl91T1FaQlptbDlmUjkxZ3JrMXlkVzFiM2xKOWRaTUlhamJEZ1J1czZ1N1V5TE54OFdHR1JqcEV3ZFV0V2Y5Vl95aml1bHhtUTlIWTFNRU11RERIcG5xbmtpMzYxYlBB?oc=5",
-   "ts": 1798564040.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 18:40",
+ "last_bar_et": "2026-12-29 18:50",
  "summary_v": 2
 }
