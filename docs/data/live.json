@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 01:15",
+ "updated_et": "2026-12-30 01:21",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +139 pts. Reached Call Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +152 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28142.25
+   "close": 28155.75
   }
  ],
  "headlines": [
@@ -18,7 +18,7 @@
    "summary": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798607310.0,
+   "ts": 1798611615.0,
    "sentiment": "neutral"
   },
   {
@@ -46,6 +46,14 @@
    "sentiment": "bullish"
   },
   {
+   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+   "summary": "Asia shares stumble, dollar steady ahead of Fed minutes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "ts": 1798598178.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba backlash puts distance between US and European allies",
    "summary": "Cuba backlash puts distance between US and European allies",
    "source": "BBC",
@@ -68,14 +76,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
    "ts": 1798587025.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-   "ts": 1798580100.0,
-   "sentiment": "bearish"
   },
   {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
@@ -170,11 +170,11 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
+   "Federal Reserve": true,
    "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 01:05",
+ "last_bar_et": "2026-12-30 01:11",
  "summary_v": 2
 }
