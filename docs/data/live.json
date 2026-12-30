@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 13:21",
+ "updated_et": "2026-12-30 13:30",
  "sessions": [],
  "headlines": [
   {
@@ -11,12 +11,12 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798652580.0,
-   "sentiment": "neutral"
+   "title": "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes \u2014 live updates",
+   "summary": "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes \u2014",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
+   "ts": 1798653240.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
@@ -40,14 +40,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
    "ts": 1798648548.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-   "summary": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "ts": 1798647223.0,
    "sentiment": "neutral"
   },
   {
@@ -97,6 +89,14 @@
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
    "ts": 1798638533.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798638515.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -129,16 +129,6 @@
    "ts": 1798554091.0,
    "sentiment": "bullish",
    "tag": "bullish"
-  },
-  {
-   "text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
-   "full_text": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami \u2014 as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
-   "summary": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community.",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
-   "ts": 1798482225.0,
-   "sentiment": "neutral",
-   "tag": "important"
   }
  ],
  "big_move": null,

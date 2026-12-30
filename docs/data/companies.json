@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 13:21",
+ "updated_et": "2026-12-30 13:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27792.5,
  "mnq_source": "quote last",
- "total_pts": -133.4,
+ "total_pts": -137.3,
  "up": 0,
  "down": 8,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 338.79,
-   "chg": -1.16,
-   "pts": -24.3,
+   "price": 338.22,
+   "chg": -1.32,
+   "pts": -27.8,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 460.2,
-   "chg": -0.15,
-   "pts": -2.2,
+   "price": 460.54,
+   "chg": -0.08,
+   "pts": -1.1,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 136.66,
-   "chg": -2.18,
-   "pts": -31.0,
+   "price": 136.73,
+   "chg": -2.14,
+   "pts": -30.3,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "\u2018We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,\u2019 Says Elon Musk. NVIDIA Is Down 26% This Year. Here\u2019s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-     "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/",
-     "source": "24/7 Wall St.",
+     "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 12:52 PM ET",
-     "ts": 1798653152.0
+     "published": "Wed 1:15 PM ET",
+     "ts": 1798654551.0
     },
     {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
+     "title": "Nvidia\u2019s AI dominance will be tested as Jensen Huang battles mounting political troubles",
+     "url": "https://nypost.com/2026/12/30/business/nvidias-ai-dominance-will-be-tested-as-jensen-huang-battles-mounting-political-troubles/",
+     "source": "NY Post",
      "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
+     "published": "Wed 1:11 PM ET",
+     "ts": 1798654290.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 271.14,
-   "chg": -1.0,
-   "pts": -12.4,
+   "price": 271.25,
+   "chg": -0.95,
+   "pts": -11.9,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+     "source": "Benzinga Prediction Markets",
+     "tag": "neutral",
+     "published": "Wed 1:23 PM ET",
+     "ts": 1798654999.0
+    },
     {
      "title": "ANT Stock Gets Price Target Hike At Rosenblatt: Firm Names Amazon, Xometry, Airbnb, Wayfair Top 2027 Picks",
      "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-gets-price-target-hike-at-rosenblatt-firm-names-amazon-xometry-airbnb-wayfair-top-2027-picks/cNdz4xVRaQD",
@@ -114,14 +122,6 @@
      "tag": "neutral",
      "published": "Wed 12:49 PM ET",
      "ts": 1798652994.0
-    },
-    {
-     "title": "Wall Street Sees 40% Upside in Amazon. Here\u2019s Why.",
-     "url": "https://247wallst.com/investing/2026/12/30/wall-street-sees-40-upside-in-amazon-heres-why/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 12:33 PM ET",
-     "ts": 1798651991.0
     }
    ]
   },
@@ -129,28 +129,28 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 394.52,
-   "chg": -0.75,
-   "pts": -8.9,
+   "price": 395.05,
+   "chg": -0.61,
+   "pts": -7.3,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html",
-     "source": "MT Newswires",
+     "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 12:11 PM ET",
-     "ts": 1798650677.0
+     "published": "Wed 1:15 PM ET",
+     "ts": 1798654551.0
     },
     {
-     "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
-     "url": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/",
-     "source": "24/7 Wall St.",
+     "title": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-eyes-15-7-billion-181105679.html",
+     "source": "GuruFocus.com",
      "tag": "neutral",
-     "published": "Wed 12:03 PM ET",
-     "ts": 1798650190.0
+     "published": "Wed 1:11 PM ET",
+     "ts": 1798654265.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 703.53,
-   "chg": -2.21,
-   "pts": -22.2,
+   "price": 703.37,
+   "chg": -2.23,
+   "pts": -22.4,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 150.47,
-   "chg": -2.59,
-   "pts": -25.6,
+   "price": 149.65,
+   "chg": -3.12,
+   "pts": -30.8,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 472.71,
-   "chg": -0.71,
-   "pts": -6.8,
+   "price": 473.34,
+   "chg": -0.58,
+   "pts": -5.6,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -232,12 +232,12 @@
      "ts": 1798648501.0
     },
     {
-     "title": "How Much Should Cerebras Stock's Fall Change Your View?",
-     "url": "https://www.trefis.com/stock/cbrs/articles/640150/how-much-should-cerebras-stock-s-fall-change-your-view/2026-12-30",
+     "title": "Did The Market Get Marvell Stock Right?",
+     "url": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30",
      "source": "Trefis",
-     "tag": "bearish",
-     "published": "Wed 11:28 AM ET",
-     "ts": 1798648131.0
+     "tag": "neutral",
+     "published": "Wed 1:10 PM ET",
+     "ts": 1798654204.0
     }
    ]
   }
