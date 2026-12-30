@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 10:05",
+ "updated_et": "2026-12-30 10:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 28116.75,
+ "mnq_price": 28094.5,
  "mnq_source": "quote last",
- "total_pts": 19.5,
+ "total_pts": 7.0,
  "up": 4,
  "down": 4,
  "agree": "Mixed",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 342.4,
-   "chg": -0.11,
-   "pts": -2.2,
+   "price": 342.33,
+   "chg": -0.13,
+   "pts": -2.7,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 465.0,
-   "chg": 0.89,
-   "pts": 13.0,
+   "price": 465.2,
+   "chg": 0.93,
+   "pts": 13.6,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -58,12 +58,12 @@
      "ts": 1798640698.0
     },
     {
-     "title": "Oracle vs Microsoft: comparing AI valuations and investment cases",
-     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-microsoft-comparing-ai-131927252.html",
-     "source": "Investing.com",
+     "title": "Should You Wait For The Fed Before Buying Stocks? A Month\u2019s Wait Cost $1,460 Per $100,000",
+     "url": "https://www.trefis.com/stock/spy/articles/637992/should-you-wait-for-the-fed-before-buying-stocks-a-month-s-wait-cost-1-460-per-100-000/2026-12-30",
+     "source": "Trefis",
      "tag": "neutral",
-     "published": "Wed 8:19 AM ET",
-     "ts": 1798636767.0
+     "published": "Wed 9:45 AM ET",
+     "ts": 1798641927.0
     }
    ]
   },
@@ -71,28 +71,28 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 138.8,
-   "chg": -0.65,
-   "pts": -9.4,
+   "price": 138.34,
+   "chg": -0.99,
+   "pts": -14.1,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia Is Down 41%. Still Hold It For Heirs?",
-     "url": "https://www.trefis.com/stock/nvda/articles/629917/nvidia-is-down-41-still-hold-it-for-heirs/2026-12-30",
-     "source": "Trefis",
+     "title": "Jensen Huang makes a $126 million move with his Nvidia stock",
+     "url": "https://www.thestreet.com/investing/stocks/jensen-huang-makes-a-126-million-move-with-his-nvidia-stock",
+     "source": "TheStreet",
      "tag": "neutral",
-     "published": "Wed 9:40 AM ET",
-     "ts": 1798641607.0
+     "published": "Wed 10:07 AM ET",
+     "ts": 1798643220.0
     },
     {
-     "title": "Nvidia \u201cHas Been Losing Market Share,\u201d per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who\u2019s Right?",
-     "url": "https://www.tikr.com/blog/nvidia-market-share-dan-niles-vs-evercore?ref=yahoofinance&tlnk=yf-261230-396vq2g4",
-     "source": "TIKR",
+     "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+     "url": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 9:37 AM ET",
-     "ts": 1798641469.0
+     "published": "Wed 9:52 AM ET",
+     "ts": 1798642359.0
     }
    ]
   },
@@ -100,21 +100,13 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 274.06,
-   "chg": 0.07,
-   "pts": 0.9,
+   "price": 274.5,
+   "chg": 0.23,
+   "pts": 2.9,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "ASE Technology vs. Amazon: Which AI Infrastructure Stock Has the Edge?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ase-technology-vs-amazon-ai-133300779.html",
-     "source": "Zacks",
-     "tag": "neutral",
-     "published": "Wed 8:33 AM ET",
-     "ts": 1798637580.0
-    },
     {
      "title": "Trainers Earn $47,160. NFL Stars Earn Millions. Will AI Split Office Pay Too?",
      "url": "https://www.trefis.com/stock/spy/articles/638881/trainers-earn-47-160-nfl-stars-earn-millions-will-ai-split-office-pay-too/2026-12-30",
@@ -122,6 +114,14 @@
      "tag": "neutral",
      "published": "Wed 9:40 AM ET",
      "ts": 1798641607.0
+    },
+    {
+     "title": "Constellation Energy's Best Case Is Power It Already Makes",
+     "url": "https://www.trefis.com/stock/ceg/articles/640174/constellation-energy-s-best-case-is-power-it-already-makes/2026-12-30",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Wed 9:20 AM ET",
+     "ts": 1798640418.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 399.62,
-   "chg": 0.54,
-   "pts": 6.5,
+   "price": 399.35,
+   "chg": 0.47,
+   "pts": 5.7,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 713.19,
-   "chg": -0.86,
-   "pts": -8.8,
+   "price": 713.53,
+   "chg": -0.82,
+   "pts": -8.3,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 154.42,
-   "chg": -0.03,
-   "pts": -0.3,
+   "price": 154.05,
+   "chg": -0.27,
+   "pts": -2.7,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -203,12 +203,12 @@
      "ts": 1798624800.0
     },
     {
-     "title": "Goldman Sachs Is Down 30% From Its July High. What Will It Take to Get Back to $1,150?",
-     "url": "https://www.tikr.com/blog/goldman-sachs-is-down-29-from-its-july-high-what-will-it-take-to-get-back-to-1150?ref=yahoofinance&tlnk=yf-261230-9798cghg",
-     "source": "TIKR",
+     "title": "4 Million More Children Are Getting Free SpaceX Stock Today. Here\u2019s What It Could Be Worth When They Turn 18.",
+     "url": "https://247wallst.com/personal-finance/2026/12/30/4-million-more-children-are-getting-free-spacex-stock-today-heres-what-it-could-be-worth-when-they-turn-18/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 9:42 AM ET",
-     "ts": 1798641746.0
+     "published": "Wed 10:02 AM ET",
+     "ts": 1798642945.0
     }
    ]
   },
@@ -216,20 +216,20 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 485.83,
-   "chg": 2.04,
-   "pts": 19.8,
+   "price": 482.29,
+   "chg": 1.3,
+   "pts": 12.6,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
-     "url": "https://www.tikr.com/blog/amd-is-up-123-this-year-while-intel-is-only-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rq975f8r",
-     "source": "TIKR",
+     "title": "Nasdaq Composite Today: What Investors Need to Know at the Opening Bell",
+     "url": "https://247wallst.com/investing/2026/12/30/nasdaq-composite-today-what-investors-need-to-know-at-the-opening-bell/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 7:06 AM ET",
-     "ts": 1798632395.0
+     "published": "Wed 9:56 AM ET",
+     "ts": 1798642570.0
     },
     {
      "title": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",

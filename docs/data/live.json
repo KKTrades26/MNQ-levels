@@ -1,6 +1,37 @@
 {
- "updated_et": "2026-12-30 10:05",
- "sessions": [],
+ "updated_et": "2026-12-30 10:15",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
+   "live": false,
+   "open": 28092.0,
+   "high": 28197.75,
+   "low": 28045.0,
+   "close": 28088.75
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 127 pts (28,024 to 28,150), net +7 pts. Reached Call Wall.",
+   "live": true,
+   "open": 28089.0,
+   "high": 28150.5,
+   "low": 28023.5,
+   "close": 28095.75
+  }
+ ],
  "headlines": [
   {
    "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
@@ -8,30 +39,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
    "ts": 1798642355.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-   "ts": 1798641439.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798641363.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-   "summary": "Stocks seesaw as traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798641153.0,
    "sentiment": "neutral"
   },
   {
@@ -97,6 +104,30 @@
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798631024.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "ts": 1798625907.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": 1798625847.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798616068.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -141,9 +172,16 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Wed 9:36 AM",
+  "points": -78.5,
+  "possible": [
+   "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live"
+  ]
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -155,9 +193,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 10:05",
  "summary_v": 2
 }
