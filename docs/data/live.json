@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 16:26",
+ "updated_et": "2026-12-30 16:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,15 +44,23 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +78 pts. Reached Put Wall.",
+   "text": "Two-sided trade, no side in control. Range 200 pts (27,666 to 27,866), net +84 pts. Reached Put Wall.",
    "live": true,
    "open": 27719.5,
    "high": 27866.0,
    "low": 27666.5,
-   "close": 27797.25
+   "close": 27803.5
   }
  ],
  "headlines": [
+  {
+   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates",
+   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798665960.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -60,14 +68,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates",
-   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798665300.0,
-   "sentiment": "bearish"
   },
   {
    "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
@@ -86,12 +86,12 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Fed minutes signal more rate hikes ahead in 2027",
-   "summary": "Fed minutes signal more rate hikes ahead in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzI0VUNUbVRBbkJjM1JtQXRpWThuRmIwRnFOZ2Y2aEVGcEJLXzRZeGxEQXNTN0x3S2RDVTdWQkZBZGtfbTd4QVdHMEdIb1VEMWlHOE9YLVlTMnNBZlBITG5sNmNqbHd4NTNPSzlYSWRHcEloWGlndk1vNkpKV2ZoUTBmUmFBMjlQT0F2eDlIeU9NRjdxdFItTA?oc=5",
-   "ts": 1798660200.0,
-   "sentiment": "bearish"
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "ts": 1798660956.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -206,12 +206,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 16:24",
- "sessions_updated_et": "2026-12-30 16:24",
+ "last_bar_et": "2026-12-30 16:34",
+ "sessions_updated_et": "2026-12-30 16:34",
  "sessions_kept": false,
- "last_price": 27797.25,
- "last_price_ts": 1798665840.0,
- "last_price_et": "2026-12-30 16:24",
+ "last_price": 27803.5,
+ "last_price_ts": 1798666440.0,
+ "last_price_et": "2026-12-30 16:34",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
