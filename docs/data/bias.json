@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-30 07:01",
- "price": 27864.75,
+ "price": 27792.5,
  "price_source": "quote last",
  "levels_price": 28020.25,
  "bias": "Bearish",
  "expected_day": "Balanced",
  "confidence": "High",
  "score": -3,
- "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 93 pts above price, and it decides which way this leans. Options expect about \u00b1379 pts today.",
+ "expect": "Positive gamma: dealers buy dips and sell rips, so price tends to chop and pin. The gamma flip is 166 pts above price, and it decides which way this leans. Options expect about \u00b1379 pts today.",
  "why": [
-  "Gamma is positive and price is 93 pts below the gamma flip.",
-  "Last 5 sessions: +0.2%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 16.8 (+8.2% on the day), rising, which is cautious."
+  "Gamma is positive and price is 166 pts below the gamma flip.",
+  "Last 5 sessions: -0.1%. The last session closed outside the one before it, so one side has been in control.",
+  "VIX is 16.7 (+7.7% on the day), rising, which is cautious."
  ],
  "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is positive, which favors rotation back to value. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -32,14 +32,14 @@
   "regime": "Positive gamma",
   "net_gex_billion": 0.98,
   "vix": {
-   "level": 16.8,
-   "change_pct": 8.2
+   "level": 16.7,
+   "change_pct": 7.7
   },
   "auction": "Imbalanced",
   "auction_sub": "Initiative selling \u00b7 closed below the prior range",
   "structure": "Ranging",
-  "ch5_pct": 0.2,
-  "from_ath_pct": -11.9,
+  "ch5_pct": -0.1,
+  "from_ath_pct": -12.1,
   "expected_move": 379
  },
  "trend": {
@@ -48,11 +48,11 @@
    28239.52
   ],
   "down": [
-   26163.09,
-   27824.24
+   25955.44,
+   26163.09
   ],
-  "fail_if_below": 27824.24,
-  "fail_if_above": 27958.0
+  "fail_if_below": 27616.59,
+  "fail_if_above": 27824.24
  },
  "news": {
   "ok": true,

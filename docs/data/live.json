@@ -1,14 +1,14 @@
 {
- "updated_et": "2026-12-30 13:10",
+ "updated_et": "2026-12-30 13:21",
  "sessions": [],
  "headlines": [
   {
-   "title": "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates",
-   "summary": "Stocks fall for third day on tech weakness; Dow slides 400 points",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798653158.0,
-   "sentiment": "bearish"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+   "ts": 1798653304.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
@@ -40,6 +40,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
    "ts": 1798648548.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
+   "summary": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "ts": 1798647223.0,
    "sentiment": "neutral"
   },
   {
@@ -88,14 +96,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
    "ts": 1798638533.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798638515.0,
    "sentiment": "neutral"
   }
  ],
