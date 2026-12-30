@@ -1,13 +1,21 @@
 {
- "updated_et": "2026-12-30 14:42",
+ "updated_et": "2026-12-30 14:50",
  "sessions": [],
  "headlines": [
+  {
+   "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
+   "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
+   "ts": 1798660002.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "ts": 1798659033.0,
+   "ts": 1798659821.0,
    "sentiment": "bearish"
   },
   {
@@ -16,7 +24,7 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798658618.0,
-   "sentiment": "neutral"
+   "sentiment": "bullish"
   },
   {
    "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
@@ -24,7 +32,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
-   "sentiment": "neutral"
+   "sentiment": "bearish"
   },
   {
    "title": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall as investors react to release of Fed minutes \u2014 live updates",
@@ -35,27 +43,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "summary": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-   "ts": 1798656564.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
    "summary": "Watch the Fed minutes for insight into the last rate decision.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-   "summary": "Trump is wielding Venezuela's oil to push for regime change in Cuba",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-   "ts": 1798648548.0,
    "sentiment": "neutral"
   },
   {
@@ -67,11 +59,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "The unlikely driver of value stocks\u2019 dramatic outperformance this year",
-   "summary": "The unlikely driver of value stocks' dramatic outperformance this year",
+   "title": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source",
+   "summary": "The secret to value stocks' blowout success in 2026 came from an unlikely source",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=009271b0-0459-4c9f-af6a-85bb1f4bcc89&mod=mw_rss_bulletins",
-   "ts": 1798645398.0,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
+   "ts": 1798644780.0,
    "sentiment": "neutral"
   },
   {
@@ -80,11 +72,11 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
    "ts": 1798642355.0,
-   "sentiment": "neutral"
+   "sentiment": "bullish"
   },
   {
    "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
-   "summary": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
+   "summary": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
    "ts": 1798641145.0,
@@ -92,10 +84,18 @@
   },
   {
    "title": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
-   "summary": "Economic calendar: We'll learn at 2 p.m.",
+   "summary": "Economic calendar: We'll learn at 2 p.m. what's been on Fed minds",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "ts": 1798638726.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "ts": 1798638533.0,
    "sentiment": "neutral"
   }
  ],
@@ -103,7 +103,7 @@
   {
    "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
    "full_text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace \u2014 That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "summary": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine.",
+   "summary": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side.",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
    "ts": 1798638593.0,
@@ -113,7 +113,7 @@
   {
    "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disuni",
    "full_text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they\u2019re holding out based on the Democrats\u2019 constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \u201cHope Certificate\u201d that will make a Deal impossible to get until that \u201chope\u201d is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone \u2014 The only thing that isn\u2019t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
-   "summary": "Iran is desperate to make a Deal",
+   "summary": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn.",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
    "ts": 1798554450.0,
@@ -123,7 +123,7 @@
   {
    "text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete ",
    "full_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let\u2019s END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR\u2019S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J. TRUMP",
-   "summary": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine",
+   "summary": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year.",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
    "ts": 1798554091.0,
@@ -149,5 +149,5 @@
   },
   "trump": true
  },
- "summary_v": 2
+ "summary_v": 3
 }

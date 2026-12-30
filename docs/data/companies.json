@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 14:42",
+ "updated_et": "2026-12-30 14:50",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
  "mnq_price": 27729.25,
  "mnq_source": "quote last",
- "total_pts": -193.1,
+ "total_pts": -165.6,
  "up": 0,
  "down": 8,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 338.46,
-   "chg": -1.25,
-   "pts": -26.3,
+   "price": 338.58,
+   "chg": -1.22,
+   "pts": -25.5,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -27,14 +27,6 @@
      "tag": "bearish",
      "published": "Wed 12:49 PM ET",
      "ts": 1798652947.0
-    },
-    {
-     "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
-     "url": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 11:20 AM ET",
-     "ts": 1798647602.0
     }
    ]
   },
@@ -42,57 +34,32 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 457.94,
-   "chg": -0.64,
-   "pts": -9.2,
+   "price": 459.23,
+   "chg": -0.36,
+   "pts": -5.2,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
-     "url": "https://www.trefis.com/stock/msft/articles/631650/microsoft-could-cut-111-500-jobs-by-2028-history-says-it-won-t/2026-12-30",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Wed 11:35 AM ET",
-     "ts": 1798648515.0
-    },
-    {
-     "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
-     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html",
-     "source": "Yahoo Finance Video",
-     "tag": "neutral",
-     "published": "Wed 9:24 AM ET",
-     "ts": 1798640698.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 135.34,
-   "chg": -3.13,
-   "pts": -44.3,
+   "price": 135.93,
+   "chg": -2.71,
+   "pts": -38.3,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-rose-39-52-190036802.html",
-     "source": "Insider Monkey",
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 2:00 PM ET",
-     "ts": 1798657236.0
-    },
-    {
-     "title": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
-     "url": "https://247wallst.com/videos/nvidia-just-hit-a-reality-check-backlog-vs-circular-ai-funding-in-2027/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 1:25 PM ET",
-     "ts": 1798655137.0
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
     }
    ]
   },
@@ -100,57 +67,32 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 270.17,
-   "chg": -1.35,
-   "pts": -16.7,
+   "price": 270.73,
+   "chg": -1.14,
+   "pts": -14.2,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
-     "url": "https://www.fool.com/investing/2026/12/30/i-own-alphabet-and-amazon-stock-do-i-really-need-to-own-anthropic-too/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 1:35 PM ET",
-     "ts": 1798655701.0
-    },
-    {
-     "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-     "source": "Benzinga Prediction Markets",
-     "tag": "neutral",
-     "published": "Wed 1:23 PM ET",
-     "ts": 1798654999.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 390.87,
-   "chg": -1.67,
-   "pts": -19.9,
+   "price": 392.27,
+   "chg": -1.31,
+   "pts": -15.7,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom\u2019s Own Chips",
-     "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss",
-     "source": "Moby",
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 1:19 PM ET",
-     "ts": 1798654745.0
-    },
-    {
-     "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 1:15 PM ET",
-     "ts": 1798654551.0
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
     }
    ]
   },
@@ -158,21 +100,13 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 699.44,
-   "chg": -2.78,
-   "pts": -27.8,
+   "price": 700.59,
+   "chg": -2.62,
+   "pts": -26.2,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "AI\u2019s Build-Out Is \u201ca Credit Problem, Not the Underlying Rate Problem.\u201d Oracle and Meta Holders Should Watch Spreads",
-     "url": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 1:54 PM ET",
-     "ts": 1798656883.0
-    },
     {
      "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
      "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
@@ -187,28 +121,28 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 148.86,
-   "chg": -3.64,
-   "pts": -35.8,
+   "price": 149.45,
+   "chg": -3.25,
+   "pts": -32.1,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
-     "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
+     "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+     "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
      "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 5:00 AM ET",
-     "ts": 1798624800.0
+     "published": "Wed 11:40 AM ET",
+     "ts": 1798648829.0
     },
     {
-     "title": "Wall Street slumps as AI uncertainty flares",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-     "source": "Reuters",
-     "tag": "bearish",
-     "published": "Wed 2:30 PM ET",
-     "ts": 1798659026.0
+     "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+     "url": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Wed 8:40 AM ET",
+     "ts": 1798638051.0
     }
    ]
   },
@@ -216,30 +150,13 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 469.61,
-   "chg": -1.36,
-   "pts": -13.0,
+   "price": 471.9,
+   "chg": -0.88,
+   "pts": -8.4,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "The China Bill \u201cStops Almost Any Export of Any Advanced Microchip.\u201d Nvidia Holders Should Model China at Zero",
-     "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 1:24 PM ET",
-     "ts": 1798655075.0
-    },
-    {
-     "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
-     "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 11:35 AM ET",
-     "ts": 1798648501.0
-    }
-   ]
+   "news": []
   }
  ],
  "earnings": []
