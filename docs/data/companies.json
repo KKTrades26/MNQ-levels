@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 08:35",
+ "updated_et": "2026-12-30 08:44",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28153.75,
+ "mnq_price": 28160.25,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -87,12 +87,12 @@
      "ts": 1798637100.0
     },
     {
-     "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant\u2019s \u20ac3.3 Billion Service Business in the Spotlight",
-     "url": "https://247wallst.com/investing/2026/12/30/everyone-is-investing-in-nvidia-washington-just-put-another-ai-giants-e3-3-billion-service-business-in-the-spotlight/",
-     "source": "24/7 Wall St.",
+     "title": "Musk: SpaceX Has \u201cPlenty of Excess Compute\u201d; the Bottleneck Is NVLink and Ethernet. That\u2019s Where Nvidia\u2019s Next Edge Is",
+     "url": "https://www.tikr.com/blog/musk-spacex-has-plenty-of-excess-compute-the-bottleneck-is-nvlink-and-ethernet-thats-where-nvidias-next-edge-is?ref=yahoofinance&tlnk=yf-261230-6r2cq8ww",
+     "source": "TIKR",
      "tag": "neutral",
-     "published": "Wed 8:03 AM ET",
-     "ts": 1798635833.0
+     "published": "Wed 8:06 AM ET",
+     "ts": 1798635992.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat",
-     "url": "https://www.tikr.com/blog/big-ai-companies-are-accumulating-power-like-no-ones-ever-seen-before-alphabet-and-meta-holders-should-expect-antitrust-heat?ref=yahoofinance&tlnk=yf-261230-8r8666q5",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 7:06 AM ET",
-     "ts": 1798632388.0
-    },
-    {
      "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
      "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 8:28 AM ET",
      "ts": 1798637328.0
+    },
+    {
+     "title": "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
+     "url": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 8:27 AM ET",
+     "ts": 1798637275.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798624800.0
     },
     {
-     "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined",
-     "url": "https://247wallst.com/investing/2026/12/30/spacex-now-makes-more-from-ai-than-from-rockets-and-starlink-combined/",
+     "title": "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
+     "url": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 8:07 AM ET",
-     "ts": 1798636077.0
+     "published": "Wed 8:27 AM ET",
+     "ts": 1798637275.0
     }
    ]
   },
