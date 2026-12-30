@@ -1,38 +1,15 @@
 {
- "updated_et": "2026-12-30 11:11",
- "sessions": [
-  {
-   "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
-   "live": false,
-   "open": 28003.5,
-   "high": 28169.0,
-   "low": 27970.0,
-   "close": 28091.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
-   "live": false,
-   "open": 28092.0,
-   "high": 28197.75,
-   "low": 28045.0,
-   "close": 28088.75
-  },
-  {
-   "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 260 pts (27,890 to 28,150), net -134 pts. Reached Call Wall, Put Wall 2, G-Flip.",
-   "live": true,
-   "open": 28089.0,
-   "high": 28150.5,
-   "low": 27890.25,
-   "close": 27954.5
-  }
- ],
+ "updated_et": "2026-12-30 11:20",
+ "sessions": [],
  "headlines": [
+  {
+   "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr?oc=5",
+   "ts": 1798646571.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "The unlikely driver of value stocks\u2019 dramatic outperformance this year",
    "summary": "The unlikely driver of value stocks' dramatic outperformance this year",
@@ -42,19 +19,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks fall as traders brace for Fed minutes: Live updates",
-   "summary": "Stocks fall as traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798643537.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on to gains, with investors on edge ahead of release of Fed minutes \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 turn lower but Nasdaq holds on",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "ts": 1798643220.0,
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+   "ts": 1798644454.0,
    "sentiment": "bullish"
   },
   {
@@ -63,6 +32,22 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
    "ts": 1798642355.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798641439.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+   "summary": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798641319.0,
    "sentiment": "neutral"
   },
   {
@@ -98,14 +83,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798635766.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
    "summary": "U.S. dollar hits 2026 high \u2014 follow MarketWatch's live markets coverage",
    "source": "MarketWatch",
@@ -120,14 +97,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
    "ts": 1798635081.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
-   "summary": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0czRnAzbE45SFJDR2dQbjY4U1RKZ05KM3dHazRDcE9scEtRYTRjNjdUY1l6TTJCeHIyZk9YSkJmVWdya2gyYVZsZ0lWaWJLY04zNjlHUW1kQTJUNVVlcjU2cXI0dDYyV2lfX1hmbXVqQTl0T2JveTlpanA4czRYaS0tTWxFbld5MFhXMUhjb19xdHZINXp3SVhnUmJEemxIMk9wSWJn?oc=5",
-   "ts": 1798633491.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -172,16 +141,9 @@
    "tag": "important"
   }
  ],
- "big_move": {
-  "time": "Wed 10:36 AM",
-  "points": -93.2,
-  "possible": [
-   "Stocks fall as traders brace for Fed minutes: Live updates"
-  ]
- },
+ "big_move": null,
  "ok": {
-  "prices": true,
-  "score": true,
+  "prices": false,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -197,6 +159,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 11:01",
  "summary_v": 2
 }

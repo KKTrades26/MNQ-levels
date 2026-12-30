@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 11:11",
+ "updated_et": "2026-12-30 11:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 27949.75,
+ "mnq_price": 27931.75,
  "mnq_source": "quote last",
- "total_pts": -80.9,
+ "total_pts": -83.2,
  "up": 2,
  "down": 6,
  "agree": "Mostly down",
@@ -13,9 +13,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 340.03,
-   "chg": -0.8,
-   "pts": -16.8,
+   "price": 340.36,
+   "chg": -0.7,
+   "pts": -14.8,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -42,13 +42,21 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 464.28,
-   "chg": 0.73,
-   "pts": 10.6,
+   "price": 463.39,
+   "chg": 0.54,
+   "pts": 7.8,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "How Far Could Microsoft Stock Fall Next Year?",
+     "url": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30",
+     "source": "Trefis",
+     "tag": "bearish",
+     "published": "Wed 11:00 AM ET",
+     "ts": 1798646404.0
+    },
     {
      "title": "Opinion: \u201cDon\u2019t Hesitate. It\u2019s Go Time,\u201d per Morgan Stanley\u2019s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
      "url": "https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w",
@@ -56,14 +64,6 @@
      "tag": "neutral",
      "published": "Wed 9:51 AM ET",
      "ts": 1798642285.0
-    },
-    {
-     "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
-     "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj",
-     "source": "TIKR",
-     "tag": "neutral",
-     "published": "Wed 9:50 AM ET",
-     "ts": 1798642253.0
     }
    ]
   },
@@ -71,9 +71,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 137.45,
-   "chg": -1.62,
-   "pts": -23.2,
+   "price": 137.26,
+   "chg": -1.75,
+   "pts": -25.0,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -87,12 +87,12 @@
      "ts": 1798646582.0
     },
     {
-     "title": "Dan Ives Sees \u2018Black Cloud\u2019 Over Nvidia Stock Ahead of CES 2027. Here\u2019s Why",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-black-cloud-153448852.html",
-     "source": "TipRanks",
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "source": "Yahoo Finance",
      "tag": "neutral",
-     "published": "Wed 10:34 AM ET",
-     "ts": 1798644888.0
+     "published": "Wed 7:59 AM ET",
+     "ts": 1798635598.0
     }
    ]
   },
@@ -100,9 +100,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 273.49,
+   "price": 273.47,
    "chg": -0.14,
-   "pts": -1.7,
+   "pts": -1.8,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -129,13 +129,21 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 396.18,
-   "chg": -0.33,
-   "pts": -4.0,
+   "price": 395.92,
+   "chg": -0.39,
+   "pts": -4.7,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
+     "url": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30",
+     "source": "Trefis",
+     "tag": "neutral",
+     "published": "Wed 11:00 AM ET",
+     "ts": 1798646404.0
+    },
     {
      "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
      "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html",
@@ -143,14 +151,6 @@
      "tag": "neutral",
      "published": "Wed 9:18 AM ET",
      "ts": 1798640326.0
-    },
-    {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
     }
    ]
   },
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 708.34,
-   "chg": -1.54,
-   "pts": -15.5,
+   "price": 709.04,
+   "chg": -1.44,
+   "pts": -14.5,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 149.31,
-   "chg": -3.34,
-   "pts": -33.2,
+   "price": 149.61,
+   "chg": -3.15,
+   "pts": -31.2,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 477.48,
-   "chg": 0.29,
-   "pts": 2.8,
+   "price": 476.61,
+   "chg": 0.11,
+   "pts": 1.0,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -232,12 +232,12 @@
      "ts": 1798639492.0
     },
     {
-     "title": "Wall St muted as megacaps, chips seesaw ahead of Fed minutes",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-     "source": "Reuters",
+     "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+     "url": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 10:52 AM ET",
-     "ts": 1798645946.0
+     "published": "Wed 11:03 AM ET",
+     "ts": 1798646584.0
     }
    ]
   }
