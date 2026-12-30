@@ -1,29 +1,29 @@
 {
- "updated_et": "2026-12-30 14:20",
+ "updated_et": "2026-12-30 14:30",
  "sessions": [],
  "headlines": [
-  {
-   "title": "Treasury yields inch lower as investors assess Fed minutes",
-   "summary": "Treasury yields inch lower as investors assess Fed minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798658369.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "ts": 1798658000.0,
+   "ts": 1798659033.0,
    "sentiment": "bearish"
   },
   {
-   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798657920.0,
+   "title": "Treasury yields inch lower as investors assess Fed minutes",
+   "summary": "Treasury yields inch lower as investors assess Fed minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798658618.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
+   "summary": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
+   "ts": 1798658354.0,
    "sentiment": "neutral"
   },
   {
@@ -33,14 +33,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
    "ts": 1798656564.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes \u2014 live updates",
-   "summary": "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes \u2014",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "ts": 1798653240.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
@@ -97,6 +89,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "ts": 1798638726.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "ts": 1798638533.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -145,7 +145,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
