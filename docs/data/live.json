@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 05:51",
+ "updated_et": "2026-12-30 06:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +2 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +8 pts.",
    "live": true,
    "open": 28092.0,
    "high": 28125.25,
    "low": 28045.0,
-   "close": 28094.0
+   "close": 28100.5
   }
  ],
  "headlines": [
@@ -56,6 +56,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798619798.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "summary": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "source": "BBC",
@@ -77,14 +85,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "ts": 1798606287.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
-   "summary": "This Analyst Nailed the Iran War's Impact on Oil.",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
-   "ts": 1798599600.0,
    "sentiment": "neutral"
   },
   {
@@ -112,12 +112,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-   "ts": 1798587025.0,
-   "sentiment": "neutral"
+   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+   "ts": 1798580100.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 05:40",
+ "last_bar_et": "2026-12-30 05:50",
  "summary_v": 2
 }
