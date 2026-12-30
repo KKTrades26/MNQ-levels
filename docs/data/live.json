@@ -1,7 +1,15 @@
 {
- "updated_et": "2026-12-30 13:40",
+ "updated_et": "2026-12-30 13:50",
  "sessions": [],
  "headlines": [
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "summary": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "ts": 1798656564.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
    "summary": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
@@ -17,14 +25,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
    "ts": 1798653240.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-   "summary": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-   "ts": 1798652151.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
