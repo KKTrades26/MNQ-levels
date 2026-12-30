@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 00:15",
+ "updated_et": "2026-12-30 00:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +55 pts. Reached Call Wall 2.",
+   "state": "Initiative buying",
+   "text": "Buyers pushed price up and kept it there. Range 172 pts (27,970 to 28,142), net +135 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
-   "high": 28121.0,
+   "high": 28141.75,
    "low": 27970.0,
-   "close": 28058.5
+   "close": 28138.25
   }
  ],
  "headlines": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -170,11 +170,11 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
+   "Federal Reserve": true,
    "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 23:58",
+ "last_bar_et": "2026-12-30 00:15",
  "summary_v": 2
 }

@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 00:15",
+ "updated_et": "2026-12-30 00:25",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28055.5,
+ "mnq_price": 28139.5,
  "mnq_source": "quote last",
- "total_pts": -69.2,
+ "total_pts": -69.4,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "5 Stocks I Like More Than Nvidia for 2027",
+     "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 12:20 AM ET",
+     "ts": 1798608002.0
+    },
+    {
      "title": "Dan Ives Flags \u2018Black Cloud\u2019 Over NVDA Stock Ahead Of CES 2027 \u2014 Sees More Probes Into Blackwell\u2019s Path To China",
      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-black-cloud-nvda-stock-ces-2027-probes-blackwell-path-china/cNdynW5Rafo",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Tue 11:22 PM ET",
      "ts": 1798604563.0
-    },
-    {
-     "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 10:24 PM ET",
-     "ts": 1798601047.0
     }
    ]
   },
@@ -131,7 +131,7 @@
    "weight": 4.34,
    "price": 397.98,
    "chg": -1.53,
-   "pts": -18.6,
+   "pts": -18.7,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -145,12 +145,12 @@
      "ts": 1798601047.0
     },
     {
-     "title": "Broadcom Customers Must Answer This 1 Question. If Not, They Don\u2019t Get Any AI Chips.",
-     "url": "https://www.barchart.com/story/news/9470598/broadcom-customers-must-answer-this-1-question-if-not-they-dont-get-any-ai-chips",
-     "source": "Barchart",
+     "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI\u2019s AI Chips After Saying No More Capital Raises Till 2030 \u2013 ORCL Stock Heads For Worst Year Since 2001",
+     "url": "https://stocktwits.com/news-articles/markets/equity/oracle-reportedly-seeks-16b-loan-to-buy-openais-ai-chips/cNdy8kXRafq",
+     "source": "Stocktwits",
      "tag": "neutral",
-     "published": "Tue 4:28 PM ET",
-     "ts": 1798579708.0
+     "published": "Wed 12:05 AM ET",
+     "ts": 1798607104.0
     }
    ]
   },
