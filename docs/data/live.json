@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 09:45",
+ "updated_et": "2026-12-30 09:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -23,23 +23,39 @@
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 94 pts (28,036 to 28,130), net -25 pts. Reached Call Wall.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 106 pts (28,024 to 28,130), net +6 pts. Reached Call Wall.",
    "live": true,
    "open": 28089.0,
    "high": 28129.5,
-   "low": 28036.0,
-   "close": 28064.0
+   "low": 28023.5,
+   "close": 28094.5
   }
  ],
  "headlines": [
   {
-   "title": "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates",
-   "summary": "Nasdaq rises, led by tech, as traders await Fed minutes",
+   "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
+   "summary": "Treasury yields ease as market waits to learn what's been on Fed minds",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
+   "ts": 1798642355.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "ts": 1798641439.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+   "summary": "Stocks seesaw as traders brace for Fed minutes",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
    "ts": 1798641153.0,
-   "sentiment": "bullish"
+   "sentiment": "neutral"
   },
   {
    "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
@@ -106,27 +122,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798625907.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "Megaspeed Became a Conduit for Nvidia Chips to China",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": 1798625847.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "summary": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798616068.0,
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "ts": 1798629217.0,
    "sentiment": "neutral"
   }
  ],
@@ -173,9 +173,12 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:34 AM",
-  "points": 74.2,
-  "possible": []
+  "time": "Wed 9:36 AM",
+  "points": -78.5,
+  "possible": [
+   "Stocks seesaw as traders brace for Fed minutes: Live updates",
+   "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live"
+  ]
  },
  "ok": {
   "prices": true,
@@ -195,6 +198,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 09:35",
+ "last_bar_et": "2026-12-30 09:45",
  "summary_v": 2
 }
