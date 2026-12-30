@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 15:00",
+ "updated_et": "2026-12-30 15:11",
  "sessions": [],
  "headlines": [
   {
@@ -51,6 +51,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
+   "summary": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdFN3I0MzBqT256dDdtcjhVcHpRQ3NabmI5UlhMRXhOZkhfQ0JoQUs3anltTHVnN2F6LXJVMml6a2ZiMlhRa2RfRnhJMGkzcWpyUXhCbS05M2RDQWVzNUJKZldoUkd2T25ZdjVsSlRkb1BTbTBpaW5SdFZXXzhqblllU01Tbm8tUl9ZdXFSb3F4b2pCV2c?oc=5",
+   "ts": 1798651300.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
    "summary": "Watch the Fed minutes for insight into the last rate decision.",
    "source": "MarketWatch",
@@ -64,14 +72,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
    "ts": 1798647132.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source",
-   "summary": "The secret to value stocks' blowout success in 2026 came from an unlikely source",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
-   "ts": 1798644780.0,
    "sentiment": "neutral"
   },
   {
