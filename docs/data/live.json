@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 12:16",
+ "updated_et": "2026-12-30 12:25",
  "sessions": [],
  "headlines": [
   {
@@ -7,7 +7,7 @@
    "summary": "Stocks fall for a third day",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798650240.0,
+   "ts": 1798650300.0,
    "sentiment": "bearish"
   },
   {
@@ -16,6 +16,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "summary": "Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+   "ts": 1798648548.0,
    "sentiment": "neutral"
   },
   {
@@ -81,14 +89,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798638515.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
-   "ts": 1798635766.0,
-   "sentiment": "bullish"
   },
   {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
