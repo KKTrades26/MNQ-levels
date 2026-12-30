@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 07:00",
+ "updated_et": "2026-12-30 07:01",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
    "live": false,
    "open": 28003.5,
    "high": 28169.0,
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +16 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +20 pts.",
    "live": true,
    "open": 28092.0,
    "high": 28125.25,
    "low": 28045.0,
-   "close": 28108.25
+   "close": 28111.75
   }
  ],
  "headlines": [
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "ts": 1798632001.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
    "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
@@ -110,14 +118,6 @@
    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "ts": 1798594391.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
-   "ts": 1798594380.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 06:50",
+ "last_bar_et": "2026-12-30 06:51",
  "summary_v": 2
 }
