@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 07:20",
+ "updated_et": "2026-12-30 07:31",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28163.25,
+ "mnq_price": 28159.0,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-stark-message-nvidia-121155400.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 7:11 AM ET",
+     "ts": 1798632715.0
+    },
+    {
      "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
      "url": "https://www.fool.com/investing/2026/12/30/better-quantum-computing-stock-nvidia-vs-alphabet/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 6:57 AM ET",
      "ts": 1798631821.0
-    },
-    {
-     "title": "What\u2019s next for markets? Analyst shares his outlook for stocks, forex, gold",
-     "url": "https://finance.yahoo.com/markets/articles/next-markets-analyst-shares-outlook-120109752.html",
-     "source": "Investing.com",
-     "tag": "neutral",
-     "published": "Wed 7:01 AM ET",
-     "ts": 1798632069.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798624800.0
     },
     {
-     "title": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street.",
-     "url": "https://www.fool.com/investing/2026/12/30/spacex-made-history-stock-do-this-2027-wall-street/",
-     "source": "Motley Fool",
+     "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?",
+     "url": "https://beincrypto.com/elon-musk-starlink-india-launch-delay/?utm_source=yahoo&utm_medium=syndication",
+     "source": "BeInCrypto",
      "tag": "neutral",
-     "published": "Wed 5:18 AM ET",
-     "ts": 1798625881.0
+     "published": "Wed 6:54 AM ET",
+     "ts": 1798631670.0
     }
    ]
   },

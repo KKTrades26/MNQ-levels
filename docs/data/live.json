@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 07:20",
+ "updated_et": "2026-12-30 07:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,31 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 124 pts (28,045 to 28,169), net +73 pts.",
+   "text": "Two-sided trade, no side in control. Range 126 pts (28,045 to 28,172), net +65 pts.",
    "live": true,
-   "open": 28091.0,
-   "high": 28168.75,
-   "low": 28044.75,
-   "close": 28163.75
+   "open": 28092.0,
+   "high": 28171.5,
+   "low": 28045.0,
+   "close": 28157.0
   }
  ],
  "headlines": [
+  {
+   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798633350.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "The Fed, A.I. and Other Big Questions for 2027",
+   "summary": "The Fed, A.I. and Other Big Questions for 2027",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+   "ts": 1798633006.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
    "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
@@ -38,14 +54,6 @@
    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "ts": 1798631024.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798628862.0,
-   "sentiment": "bullish"
   },
   {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
@@ -78,14 +86,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "ts": 1798616068.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "summary": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "ts": 1798614600.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 07:10",
+ "last_bar_et": "2026-12-30 07:20",
  "summary_v": 2
 }
