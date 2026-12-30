@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 17:10",
+ "updated_et": "2026-12-30 17:21",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,14 +54,6 @@
  ],
  "headlines": [
   {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798666380.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "source": "CNBC",
@@ -76,22 +68,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-   "ts": 1798664160.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "ts": 1798663841.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -148,6 +124,30 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+   "summary": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "ts": 1798647132.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
+   "summary": "Treasury yields ease as market waits to learn what's been on Fed minds",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
+   "ts": 1798642355.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
+   "summary": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
+   "ts": 1798641145.0,
+   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -201,7 +201,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
