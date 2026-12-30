@@ -1,25 +1,33 @@
 {
- "updated_et": "2026-12-30 09:37",
+ "updated_et": "2026-12-30 09:45",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 28122.25,
+ "mnq_price": 28064.25,
  "mnq_source": "quote last",
- "total_pts": -13.3,
- "up": 4,
- "down": 4,
+ "total_pts": 4.1,
+ "up": 5,
+ "down": 3,
  "agree": "Mixed",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "weight": 7.55,
-   "price": 342.69,
-   "chg": -0.02,
-   "pts": -0.4,
+   "price": 342.95,
+   "chg": 0.05,
+   "pts": 1.2,
    "prev": 342.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
+     "url": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 9:35 AM ET",
+     "ts": 1798641302.0
+    },
     {
      "title": "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
      "url": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr",
@@ -27,14 +35,6 @@
      "tag": "neutral",
      "published": "Wed 9:11 AM ET",
      "ts": 1798639886.0
-    },
-    {
-     "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
-     "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 5:42 AM ET",
-     "ts": 1798627364.0
     }
    ]
   },
@@ -42,9 +42,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corp",
    "weight": 5.19,
-   "price": 461.29,
-   "chg": 0.08,
-   "pts": 1.2,
+   "price": 463.3,
+   "chg": 0.52,
+   "pts": 7.6,
    "prev": 460.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -71,13 +71,21 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
    "weight": 5.11,
-   "price": 138.09,
-   "chg": -1.16,
-   "pts": -16.7,
+   "price": 137.58,
+   "chg": -1.53,
+   "pts": -21.9,
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html",
+     "source": "Proactive",
+     "tag": "bullish",
+     "published": "Wed 9:25 AM ET",
+     "ts": 1798640700.0
+    },
     {
      "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
      "url": "https://www.fool.com/investing/2026/12/30/nvidia-stock-could-double-next-year-here-s-why-i-still-wouldn-t-buy-it/",
@@ -85,14 +93,6 @@
      "tag": "neutral",
      "published": "Wed 9:20 AM ET",
      "ts": 1798640402.0
-    },
-    {
-     "title": "\u2018You Can\u2019t Put the Genie Back in the Bottle,\u2019 Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
-     "url": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Wed 9:17 AM ET",
-     "ts": 1798640268.0
     }
    ]
   },
@@ -100,13 +100,21 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
    "weight": 4.48,
-   "price": 274.3,
-   "chg": 0.16,
-   "pts": 2.0,
+   "price": 274.88,
+   "chg": 0.37,
+   "pts": 4.7,
    "prev": 273.86,
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
+    {
+     "title": "ASE Technology vs. Amazon: Which AI Infrastructure Stock Has the Edge?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ase-technology-vs-amazon-ai-133300779.html",
+     "source": "Zacks",
+     "tag": "neutral",
+     "published": "Wed 8:33 AM ET",
+     "ts": 1798637580.0
+    },
     {
      "title": "Can AWS Growth Keep Driving Amazon Stock as AI Demand Climbs?",
      "url": "https://finance.yahoo.com/technology/ai/articles/aws-growth-keep-driving-amazon-130700026.html",
@@ -114,14 +122,6 @@
      "tag": "bullish",
      "published": "Wed 8:07 AM ET",
      "ts": 1798636020.0
-    },
-    {
-     "title": "Constellation Energy's Best Case Is Power It Already Makes",
-     "url": "https://www.trefis.com/stock/ceg/articles/640174/constellation-energy-s-best-case-is-power-it-already-makes/2026-12-30",
-     "source": "Trefis",
-     "tag": "neutral",
-     "published": "Wed 9:20 AM ET",
-     "ts": 1798640418.0
     }
    ]
   },
@@ -129,9 +129,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "weight": 4.3,
-   "price": 398.44,
-   "chg": 0.24,
-   "pts": 2.9,
+   "price": 399.48,
+   "chg": 0.5,
+   "pts": 6.0,
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -158,9 +158,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc",
    "weight": 3.61,
-   "price": 714.94,
-   "chg": -0.62,
-   "pts": -6.3,
+   "price": 716.36,
+   "chg": -0.42,
+   "pts": -4.3,
    "prev": 719.41,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -187,9 +187,9 @@
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp",
    "weight": 3.55,
-   "price": 153.91,
-   "chg": -0.36,
-   "pts": -3.6,
+   "price": 154.13,
+   "chg": -0.22,
+   "pts": -2.2,
    "prev": 154.47,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -216,9 +216,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices Inc",
    "weight": 3.45,
-   "price": 479.83,
-   "chg": 0.78,
-   "pts": 7.6,
+   "price": 482.51,
+   "chg": 1.35,
+   "pts": 13.0,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",

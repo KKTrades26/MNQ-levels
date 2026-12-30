@@ -1,7 +1,46 @@
 {
- "updated_et": "2026-12-30 09:37",
- "sessions": [],
+ "updated_et": "2026-12-30 09:45",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 153 pts (28,045 to 28,198), net -3 pts.",
+   "live": false,
+   "open": 28092.0,
+   "high": 28197.75,
+   "low": 28045.0,
+   "close": 28088.75
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 94 pts (28,036 to 28,130), net -25 pts. Reached Call Wall.",
+   "live": true,
+   "open": 28089.0,
+   "high": 28129.5,
+   "low": 28036.0,
+   "close": 28064.0
+  }
+ ],
  "headlines": [
+  {
+   "title": "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates",
+   "summary": "Nasdaq rises, led by tech, as traders await Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798641153.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
    "summary": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
@@ -33,14 +72,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798638515.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates",
-   "summary": "Nasdaq rises, led by tech, as traders await Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798638123.0,
-   "sentiment": "bullish"
   },
   {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
@@ -141,9 +172,14 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -159,5 +195,6 @@
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 09:35",
  "summary_v": 2
 }

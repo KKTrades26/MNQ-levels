@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 09:25",
+ "updated_et": "2026-12-30 09:35",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -980,14 +980,14 @@
   },
   {
    "start": "2026-12-30 07:01",
-   "end": "2026-12-30 09:25",
+   "end": "2026-12-30 09:35",
    "closed": false,
    "levels": [
     {
      "name": "Call Wall",
      "mnq": 28031.88,
-     "status": "Not touched",
-     "touches": 0
+     "status": "Held",
+     "touches": 1
     },
     {
      "name": "Call Wall 2",
@@ -1056,16 +1056,16 @@
      "touches": 0
     }
    ],
-   "baseline_held": 2,
-   "baseline_broke": 7
+   "baseline_held": 4,
+   "baseline_broke": 11
   }
  ],
  "by_type": {
   "Call Wall": {
-   "touched": 8,
-   "held": 7,
+   "touched": 9,
+   "held": 8,
    "broke": 1,
-   "hold_rate": 88
+   "hold_rate": 89
   },
   "Put Wall": {
    "touched": 9,
@@ -1093,13 +1093,13 @@
   }
  },
  "total": {
-  "touched": 27,
-  "held": 17,
+  "touched": 28,
+  "held": 18,
   "broke": 10,
-  "hold_rate": 63
+  "hold_rate": 64
  },
- "baseline_hold_rate": 65,
- "baseline_decided": 296,
- "decided": 27,
+ "baseline_hold_rate": 64,
+ "baseline_decided": 302,
+ "decided": 28,
  "first_start": "2026-12-21 16:00"
 }
