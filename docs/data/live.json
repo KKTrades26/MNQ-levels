@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 01:30",
+ "updated_et": "2026-12-30 01:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +155 pts. Reached Call Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +149 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28158.5
+   "close": 28152.75
   }
  ],
  "headlines": [
@@ -19,6 +19,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "ts": 1798611615.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "summary": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+   "ts": 1798611002.0,
    "sentiment": "neutral"
   },
   {
@@ -100,14 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
    "ts": 1798578428.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "summary": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
-   "ts": 1798576407.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 01:20",
+ "last_bar_et": "2026-12-30 01:30",
  "summary_v": 2
 }
