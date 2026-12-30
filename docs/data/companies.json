@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 00:35",
+ "updated_et": "2026-12-30 00:46",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28132.25,
+ "mnq_price": 28155.75,
  "mnq_source": "quote last",
  "total_pts": -69.4,
  "up": 1,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "NVDA, BE, GEV, EOSE In Focus As Trump\u2019s AI Ambitions Hit A Power Snag \u2014 America\u2019s Largest Grid Operator Flags 2027 Risks",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft",
+     "source": "Stocktwits",
+     "tag": "neutral",
+     "published": "Wed 12:29 AM ET",
+     "ts": 1798608563.0
+    },
+    {
      "title": "5 Stocks I Like More Than Nvidia for 2027",
      "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027/",
      "source": "Motley Fool",
      "tag": "neutral",
      "published": "Wed 12:20 AM ET",
      "ts": 1798608002.0
-    },
-    {
-     "title": "Dan Ives Flags \u2018Black Cloud\u2019 Over NVDA Stock Ahead Of CES 2027 \u2014 Sees More Probes Into Blackwell\u2019s Path To China",
-     "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-black-cloud-nvda-stock-ces-2027-probes-blackwell-path-china/cNdynW5Rafo",
-     "source": "Stocktwits",
-     "tag": "neutral",
-     "published": "Tue 11:22 PM ET",
-     "ts": 1798604563.0
     }
    ]
   },
@@ -131,7 +131,7 @@
    "weight": 4.34,
    "price": 397.98,
    "chg": -1.53,
-   "pts": -18.6,
+   "pts": -18.7,
    "prev": 404.15,
    "price_source": "quote last",
    "prev_source": "quote previous close",

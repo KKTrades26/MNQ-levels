@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 00:35",
+ "updated_et": "2026-12-30 00:46",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 181 pts (27,970 to 28,151), net +130 pts. Reached Call Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +151 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
-   "high": 28151.25,
+   "high": 28169.0,
    "low": 27970.0,
-   "close": 28134.0
+   "close": 28154.5
   }
  ],
  "headlines": [
@@ -70,6 +70,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "summary": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798585481.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
    "summary": "What Trump's Cuba strike could mean for China's Taiwan plans",
    "source": "CNBC",
@@ -99,14 +107,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
    "ts": 1798576407.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798572398.0,
    "sentiment": "neutral"
   }
  ],
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 00:25",
+ "last_bar_et": "2026-12-30 00:36",
  "summary_v": 2
 }
