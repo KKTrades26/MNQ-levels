@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 06:20",
+ "updated_et": "2026-12-30 06:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28102.75,
+ "mnq_price": 28109.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+     "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/",
+     "source": "24/7 Wall St.",
+     "tag": "neutral",
+     "published": "Wed 6:17 AM ET",
+     "ts": 1798629453.0
+    },
+    {
      "title": "Elon Musk Holds a Surprising Advantage Over Amazon",
      "url": "https://finance.yahoo.com/technology/articles/elon-musk-holds-surprising-advantage-102136893.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 5:21 AM ET",
      "ts": 1798626096.0
-    },
-    {
-     "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
-     "url": "https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/",
-     "source": "Motley Fool",
-     "tag": "neutral",
-     "published": "Wed 3:33 AM ET",
-     "ts": 1798619581.0
     }
    ]
   },
