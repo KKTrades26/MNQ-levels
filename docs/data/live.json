@@ -1,24 +1,40 @@
 {
- "updated_et": "2026-12-29 21:55",
+ "updated_et": "2026-12-29 22:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +64 pts. Reached Call Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 151 pts (27,970 to 28,121), net +56 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28121.0,
    "low": 27970.0,
-   "close": 28067.0
+   "close": 28060.0
   }
  ],
  "headlines": [
+  {
+   "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
+   "summary": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
+   "ts": 1798598940.0,
+   "sentiment": "bullish"
+  },
   {
    "title": "Cuba backlash puts distance between US and European allies",
    "summary": "Cuba backlash puts distance between US and European allies",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "ts": 1798594391.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+   "ts": 1798594380.0,
    "sentiment": "neutral"
   },
   {
@@ -70,11 +86,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 on track for their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
-   "ts": 1798574355.0,
+   "title": "Dollar reaches 22-month high as Fed minutes loom",
+   "summary": "Dollar reaches 22-month high as Fed minutes loom",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "ts": 1798572703.0,
    "sentiment": "neutral"
   },
   {
@@ -86,27 +102,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "ts": 1798565460.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
-   "summary": "Tech stocks hit day's lows as Congress seeks testimony from AI leaders",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&mod=mw_rss_bulletins",
-   "ts": 1798561900.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "How the rivalry between the US and Cuba began",
-   "summary": "The rivalry between the US and Cuba began",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798556568.0,
+   "title": "Stocks little changed in US, Europe a day after Cuba strike",
+   "summary": "Stocks little changed in US, Europe a day after Cuba strike",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+   "ts": 1798570530.0,
    "sentiment": "neutral"
   }
  ],
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -171,10 +171,10 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
- "last_bar_et": "2026-12-29 21:45",
+ "last_bar_et": "2026-12-29 21:55",
  "summary_v": 2
 }

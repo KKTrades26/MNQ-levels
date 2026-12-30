@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-29 21:55",
+ "updated_et": "2026-12-29 22:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28068.0,
+ "mnq_price": 28059.0,
  "mnq_source": "quote last",
  "total_pts": -69.2,
  "up": 1,
@@ -145,12 +145,12 @@
      "ts": 1798577616.0
     },
     {
-     "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
-     "source": "Investing.com",
+     "title": "Michael Burry Says Broadcom Is \u2018A Natural Winner as Nvidia\u2019s Reign Fades.\u2019 Should You Follow Him Into AVGO Stock?",
+     "url": "https://www.barchart.com/story/news/9470183/michael-burry-says-broadcom-is-a-natural-winner-as-nvidias-reign-fades-should-you-follow-him-into-avgo-stock",
+     "source": "Barchart",
      "tag": "neutral",
-     "published": "Tue 7:35 PM ET",
-     "ts": 1798590900.0
+     "published": "Tue 3:50 PM ET",
+     "ts": 1798577453.0
     }
    ]
   },
