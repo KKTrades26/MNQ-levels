@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 08:05",
+ "updated_et": "2026-12-30 08:15",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
  "mnq_price": 28147.5,
@@ -79,20 +79,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
+     "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant\u2019s \u20ac3.3 Billion Service Business in the Spotlight",
+     "url": "https://247wallst.com/investing/2026/12/30/everyone-is-investing-in-nvidia-washington-just-put-another-ai-giants-e3-3-billion-service-business-in-the-spotlight/",
+     "source": "24/7 Wall St.",
      "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
+     "published": "Wed 8:03 AM ET",
+     "ts": 1798635833.0
     },
     {
-     "title": "Opinion: The March Quarter Is the One to Be \u201cSo Scared About,\u201d per Dan Niles. Nvidia\u2019s Dip Isn\u2019t Done",
-     "url": "https://www.tikr.com/blog/opinion-the-march-quarter-is-the-one-to-be-so-scared-about-per-dan-niles-nvidias-dip-isnt-done?ref=yahoofinance&tlnk=yf-261230-mpgq47fh",
-     "source": "TIKR",
+     "title": "Prediction: Nvidia Will Be Worth This Much by Year-End 2027",
+     "url": "https://www.fool.com/investing/2026/12/30/nvidia-will-be-worth-this-much-by-year-end-2027/",
+     "source": "Motley Fool",
      "tag": "neutral",
-     "published": "Wed 7:20 AM ET",
-     "ts": 1798633249.0
+     "published": "Wed 8:03 AM ET",
+     "ts": 1798635781.0
     }
    ]
   },
@@ -174,12 +174,12 @@
      "ts": 1798632388.0
     },
     {
-     "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-     "source": "Reuters",
-     "tag": "neutral",
-     "published": "Wed 7:45 AM ET",
-     "ts": 1798634752.0
+     "title": "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html",
+     "source": "MT Newswires",
+     "tag": "bullish",
+     "published": "Wed 8:06 AM ET",
+     "ts": 1798635967.0
     }
    ]
   },

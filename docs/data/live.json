@@ -1,28 +1,15 @@
 {
- "updated_et": "2026-12-30 08:05",
- "sessions": [
-  {
-   "label": "6:00 PM \u00b7 Asia open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall, Put Wall 2.",
-   "live": false,
-   "open": 28003.5,
-   "high": 28169.0,
-   "low": 27970.0,
-   "close": 28091.5
-  },
-  {
-   "label": "3:00 AM \u00b7 London",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 153 pts (28,045 to 28,198), net +97 pts.",
-   "live": true,
-   "open": 28091.0,
-   "high": 28197.75,
-   "low": 28044.75,
-   "close": 28188.0
-  }
- ],
+ "updated_et": "2026-12-30 08:15",
+ "sessions": [],
  "headlines": [
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "ts": 1798636363.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
    "summary": "U.S. dollar hits 2026 high \u2014 follow MarketWatch's live markets coverage",
@@ -37,14 +24,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
    "ts": 1798633006.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "ts": 1798632001.0,
    "sentiment": "neutral"
   },
   {
@@ -152,14 +131,9 @@
    "tag": "important"
   }
  ],
- "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
-  "possible": []
- },
+ "big_move": null,
  "ok": {
-  "prices": true,
-  "score": true,
+  "prices": false,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -175,6 +149,5 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 07:55",
  "summary_v": 2
 }
