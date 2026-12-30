@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 06:00",
+ "updated_et": "2026-12-30 06:09",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,23 +14,15 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +8 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +17 pts.",
    "live": true,
    "open": 28092.0,
    "high": 28125.25,
    "low": 28045.0,
-   "close": 28100.5
+   "close": 28108.75
   }
  ],
  "headlines": [
-  {
-   "title": "World stocks, dollar steady ahead of Fed minutes",
-   "summary": "World stocks, dollar steady ahead of Fed minutes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "ts": 1798626489.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
@@ -88,6 +80,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
+   "summary": "This Analyst Nailed the Iran War's Impact on Oil.",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+   "ts": 1798599600.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
    "summary": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
    "source": "Bloomberg.com",
@@ -112,12 +112,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-   "ts": 1798580100.0,
-   "sentiment": "bearish"
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "ts": 1798587025.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 05:50",
+ "last_bar_et": "2026-12-30 05:59",
  "summary_v": 2
 }

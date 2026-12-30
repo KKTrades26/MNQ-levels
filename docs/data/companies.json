@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 06:00",
+ "updated_et": "2026-12-30 06:09",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28100.5,
+ "mnq_price": 28108.75,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -137,20 +137,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
+     "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
+     "source": "Verdict",
+     "tag": "neutral",
+     "published": "Wed 5:58 AM ET",
+     "ts": 1798628324.0
+    },
+    {
      "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Tue 10:24 PM ET",
      "ts": 1798601047.0
-    },
-    {
-     "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
-     "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html",
-     "source": "Investing.com",
-     "tag": "neutral",
-     "published": "Wed 4:34 AM ET",
-     "ts": 1798623279.0
     }
    ]
   },
