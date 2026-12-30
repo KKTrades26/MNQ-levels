@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 07:10",
+ "updated_et": "2026-12-30 07:20",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28133.0,
+ "mnq_price": 28163.25,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -50,20 +50,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Should You Buy Microsoft Stock Before Jan. 27?",
+     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-microsoft-stock-before-jan-27/",
+     "source": "Motley Fool",
+     "tag": "neutral",
+     "published": "Wed 7:06 AM ET",
+     "ts": 1798632361.0
+    },
+    {
      "title": "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-predicts-100-115428595.html",
      "source": "GuruFocus.com",
      "tag": "neutral",
      "published": "Wed 6:54 AM ET",
      "ts": 1798631668.0
-    },
-    {
-     "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
-     "url": "https://beincrypto.com/microsoft-leaders-ai-concerns-spending/?utm_source=yahoo&utm_medium=syndication",
-     "source": "BeInCrypto",
-     "tag": "neutral",
-     "published": "Tue 11:28 PM ET",
-     "ts": 1798604918.0
     }
    ]
   },
@@ -87,12 +87,12 @@
      "ts": 1798631821.0
     },
     {
-     "title": "Should You Buy Anthropic Stock Before Jan. 5?",
-     "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-anthropic-stock-before-jan-5/",
-     "source": "Motley Fool",
+     "title": "What\u2019s next for markets? Analyst shares his outlook for stocks, forex, gold",
+     "url": "https://finance.yahoo.com/markets/articles/next-markets-analyst-shares-outlook-120109752.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Wed 6:57 AM ET",
-     "ts": 1798631821.0
+     "published": "Wed 7:01 AM ET",
+     "ts": 1798632069.0
     }
    ]
   },
@@ -166,20 +166,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat",
+     "url": "https://www.tikr.com/blog/big-ai-companies-are-accumulating-power-like-no-ones-ever-seen-before-alphabet-and-meta-holders-should-expect-antitrust-heat?ref=yahoofinance&tlnk=yf-261230-8r8666q5",
+     "source": "TIKR",
+     "tag": "neutral",
+     "published": "Wed 7:06 AM ET",
+     "ts": 1798632388.0
+    },
+    {
      "title": "Meta AI chief apologizes for using a slur to describe humans, says comments \u2018taken out of context\u2019",
      "url": "https://www.cnn.com/2026/12/30/business/video/meta-ai-chief-alexandr-wang-apology-after-using-slur-to-describe-humans?cid=external-feeds_iluminar_yahoo",
      "source": "CNN Business",
      "tag": "neutral",
      "published": "Wed 2:15 AM ET",
      "ts": 1798614917.0
-    },
-    {
-     "title": "\u2018Totally Dumb and Wrong\u2019: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
-     "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html",
-     "source": "Benzinga",
-     "tag": "neutral",
-     "published": "Tue 10:20 PM ET",
-     "ts": 1798600837.0
     }
    ]
   },
