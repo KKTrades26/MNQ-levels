@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 04:25",
+ "updated_et": "2026-12-30 04:30",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28094.5,
+ "mnq_price": 28089.25,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -21,20 +21,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+     "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
+     "source": "Investing.com",
+     "tag": "neutral",
+     "published": "Wed 4:24 AM ET",
+     "ts": 1798622672.0
+    },
+    {
      "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
      "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8",
      "source": "Stocktwits",
      "tag": "neutral",
      "published": "Tue 10:47 PM ET",
      "ts": 1798602443.0
-    },
-    {
-     "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-     "url": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/",
-     "source": "24/7 Wall St.",
-     "tag": "neutral",
-     "published": "Tue 5:23 PM ET",
-     "ts": 1798582980.0
     }
    ]
   },
