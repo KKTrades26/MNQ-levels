@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 04:30",
+ "updated_et": "2026-12-30 04:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 54 pts (28,045 to 28,098), net -1 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 65 pts (28,045 to 28,110), net +11 pts.",
    "live": true,
    "open": 28091.0,
-   "high": 28098.25,
+   "high": 28109.5,
    "low": 28044.75,
-   "close": 28089.75
+   "close": 28102.25
   }
  ],
  "headlines": [
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 04:20",
+ "last_bar_et": "2026-12-30 04:30",
  "summary_v": 2
 }

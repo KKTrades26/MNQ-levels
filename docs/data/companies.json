@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 04:30",
+ "updated_et": "2026-12-30 04:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28089.25,
+ "mnq_price": 28104.0,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -145,12 +145,12 @@
      "ts": 1798601047.0
     },
     {
-     "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI\u2019s AI Chips After Saying No More Capital Raises Till 2030 \u2013 ORCL Stock Heads For Worst Year Since 2001",
-     "url": "https://stocktwits.com/news-articles/markets/equity/oracle-reportedly-seeks-16b-loan-to-buy-openais-ai-chips/cNdy8kXRafq",
-     "source": "Stocktwits",
+     "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
+     "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html",
+     "source": "Investing.com",
      "tag": "neutral",
-     "published": "Wed 12:05 AM ET",
-     "ts": 1798607104.0
+     "published": "Wed 4:34 AM ET",
+     "ts": 1798623279.0
     }
    ]
   },
@@ -203,12 +203,12 @@
      "ts": 1798584805.0
     },
     {
-     "title": "Starlink, Explained: The Engine Behind SpaceX Stock",
-     "url": "https://www.fool.com/investing/2026/12/30/starlink-explained-the-engine-behind-spacex-stock/",
-     "source": "Motley Fool",
+     "title": "Company News for Dec 30, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-30-2026-082800615.html",
+     "source": "Zacks",
      "tag": "neutral",
-     "published": "Wed 2:50 AM ET",
-     "ts": 1798617002.0
+     "published": "Wed 3:28 AM ET",
+     "ts": 1798619280.0
     }
    ]
   },
