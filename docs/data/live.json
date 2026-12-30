@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 18:50",
+ "updated_et": "2026-12-30 18:56",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -28 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -8 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27782.75
+   "close": 27802.75
   }
  ],
  "headlines": [
@@ -22,20 +22,20 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798665960.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
+   "summary": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+   "ts": 1798664744.0,
+   "sentiment": "bearish"
   },
   {
    "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 18:49",
- "sessions_updated_et": "2026-12-30 18:49",
+ "last_bar_et": "2026-12-30 18:55",
+ "sessions_updated_et": "2026-12-30 18:55",
  "sessions_kept": false,
- "last_price": 27782.75,
- "last_price_ts": 1798674540.0,
- "last_price_et": "2026-12-30 18:49",
+ "last_price": 27802.75,
+ "last_price_ts": 1798674900.0,
+ "last_price_et": "2026-12-30 18:55",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
