@@ -1,6 +1,27 @@
 {
- "updated_et": "2026-12-30 06:10",
- "sessions": [],
+ "updated_et": "2026-12-30 06:20",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 199 pts (27,970 to 28,169), net +88 pts. Reached Call Wall 2.",
+   "live": false,
+   "open": 28003.5,
+   "high": 28169.0,
+   "low": 27970.0,
+   "close": 28091.5
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +12 pts.",
+   "live": true,
+   "open": 28091.0,
+   "high": 28125.25,
+   "low": 28044.75,
+   "close": 28102.5
+  }
+ ],
  "headlines": [
   {
    "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
@@ -83,19 +104,19 @@
    "sentiment": "bullish"
   },
   {
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "ts": 1798594875.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba backlash at UN meeting puts distance between US and European allies",
    "summary": "Cuba backlash at UN meeting puts distance between US and European allies",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "ts": 1798594391.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "summary": "Dow and S&P 500 see their first 'death crosses' since April 2025",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
-   "ts": 1798594380.0,
    "sentiment": "neutral"
   }
  ],
@@ -131,9 +152,14 @@
    "tag": "important"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Tue 9:33 AM",
+  "points": 74.5,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -149,5 +175,6 @@
   },
   "trump": true
  },
+ "last_bar_et": "2026-12-30 06:10",
  "summary_v": 2
 }
