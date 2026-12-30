@@ -44,6 +44,21 @@ const cnbc = P.parseCnbcQuote({
 assert.ok(cnbc);
 assert.strictEqual(cnbc.price, 27662.5);
 assert.strictEqual(cnbc.source, "cnbc");
+assert.ok(cnbc.ts != null);
+
+const settlement = P.parseCnbcQuote({
+  FormattedQuoteResult: {
+    FormattedQuote: [{
+      last: "27,819.25",
+      last_time: "2026-12-30T00:00:00.000-0500",
+      last_timedate: "12:00 AM EST",
+      previous_day_closing: "28,020.75",
+    }],
+  },
+});
+assert.ok(settlement);
+assert.strictEqual(settlement.price, 27819.25);
+assert.strictEqual(settlement.ts, null);
 
 const picked = P.pickFreshestQuote([yahoo, cnbc]);
 assert.strictEqual(picked.source, "cnbc");

@@ -49,6 +49,23 @@ class TestCnbcParse(unittest.TestCase):
         self.assertEqual(quote["source"], "cnbc")
         self.assertEqual(quote["ts"], et(2026, 12, 30, 14, 43).replace(second=2))
 
+    def test_cnbc_midnight_settlement_stamp_is_not_a_trade_time(self):
+        quote = mnq_feed.parse_cnbc_quote({
+            "FormattedQuoteResult": {
+                "FormattedQuote": [{
+                    "code": 0,
+                    "last": "27,819.25",
+                    "last_time": "2026-12-30T00:00:00.000-0500",
+                    "last_timedate": "12:00 AM EST",
+                    "settlePrice": "27819.25",
+                    "previous_day_closing": "28,020.75",
+                }]
+            }
+        })
+        self.assertEqual(quote["price"], 27819.25)
+        self.assertIsNone(quote["ts"])
+        self.assertIsNone(mnq_feed.parse_cnbc_time("2026-12-30"))
+
         rows = mnq_feed.parse_cnbc_bars({
             "barData": {
                 "priceBars": [{
@@ -155,6 +172,145 @@ class TestPriceHealth(unittest.TestCase):
         now = et(2026, 12, 26, 12, 0)
         live_data = {"sessions": [], "ok": {"prices": False}}
         self.assertEqual(health.check_prices(now, live=live_data, score=None), [])
+
+
+def halt_snapshot():
+    return {
+        "sessions": [{"label": "3:00 PM · Close"}],
+        "ok": {"prices": False, "headlines": True},
+        "sessions_kept": True,
+        "last_bar_et": "2026-12-30 16:59",
+        "last_price": 27819.25,
+        "last_price_et": "2026-12-30 00:00",
+        "last_price_ts": et(2026, 12, 30, 0, 0).timestamp(),
+        "last_price_source": "cnbc",
+    }
+
+
+class TestMarketHoursHealth(unittest.TestCase):
+    def test_weekday_1800_after_halt_is_not_stale(self):
+        now = et(2026, 12, 30, 18, 0)
+        self.assertTrue(mnq_feed.futures_open(now))
+        self.assertFalse(mnq_feed.freshness_required(now))
+        problems = health.check_prices(
+            now, live=halt_snapshot(), score={"updated_et": "2026-12-30 16:59"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_mid_session_stale_still_fails(self):
+        now = et(2026, 12, 30, 14, 49)
+        live_data = {
+            "sessions": [{"label": "12:00 PM · Midday"}],
+            "ok": {"prices": True},
+            "last_bar_et": "2026-12-30 14:04",
+            "last_price": 27729.25,
+            "last_price_et": "2026-12-30 14:04",
+            "last_price_ts": et(2026, 12, 30, 14, 4).timestamp(),
+        }
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-12-30 14:04"}
+        )
+        self.assertTrue(any("session bars are stale" in p for p in problems))
+        self.assertTrue(any("MNQ price is stale" in p for p in problems))
+        self.assertTrue(any("score.json is stale" in p for p in problems))
+
+    def test_after_reopen_grace_stale_halt_bars_fail(self):
+        now = et(2026, 12, 30, 18, 40)
+        self.assertTrue(mnq_feed.freshness_required(now))
+        live_data = halt_snapshot()
+        live_data["last_price_et"] = "2026-12-30 16:59"
+        live_data["last_price_ts"] = et(2026, 12, 30, 16, 59).timestamp()
+        live_data["ok"] = {"prices": True}
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-12-30 16:59"}
+        )
+        self.assertTrue(any("session bars are stale" in p for p in problems))
+        self.assertTrue(any("score.json is stale" in p for p in problems))
+
+    def test_saturday_does_not_fail_on_friday_close(self):
+        now = et(2026, 12, 26, 12, 0)
+        live_data = halt_snapshot()
+        live_data["last_bar_et"] = "2026-12-25 16:59"
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-12-25 16:59"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_christmas_holiday_does_not_fail_on_stale_prices(self):
+        now = et(2026, 12, 25, 10, 0)
+        self.assertFalse(mnq_feed.futures_open(now))
+        live_data = halt_snapshot()
+        live_data["last_bar_et"] = "2026-12-24 13:14"
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-12-24 13:14"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_mlk_afternoon_halt_does_not_fail(self):
+        now = et(2026, 1, 19, 14, 0)
+        self.assertFalse(mnq_feed.futures_open(now))
+        live_data = halt_snapshot()
+        live_data["last_bar_et"] = "2026-01-19 12:59"
+        live_data["last_price_et"] = "2026-01-19 12:59"
+        live_data["last_price_ts"] = et(2026, 1, 19, 12, 59).timestamp()
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-01-19 12:59"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_dst_spring_forward_sunday_reopen_grace(self):
+        # 2026-03-08 is the US spring-forward Sunday. Globex still reopens 18:00 ET.
+        now = et(2026, 3, 8, 18, 5)
+        self.assertTrue(mnq_feed.futures_open(now))
+        self.assertFalse(mnq_feed.freshness_required(now))
+        live_data = halt_snapshot()
+        live_data["last_bar_et"] = "2026-03-06 16:59"
+        live_data["last_price_et"] = "2026-03-06 16:59"
+        live_data["last_price_ts"] = et(2026, 3, 6, 16, 59).timestamp()
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-03-06 16:59"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_dst_fall_back_sunday_reopen_grace(self):
+        now = et(2026, 11, 1, 18, 5)
+        self.assertTrue(mnq_feed.futures_open(now))
+        self.assertFalse(mnq_feed.freshness_required(now))
+        live_data = halt_snapshot()
+        live_data["last_bar_et"] = "2026-10-30 16:59"
+        live_data["last_price_et"] = "2026-10-30 16:59"
+        live_data["last_price_ts"] = et(2026, 10, 30, 16, 59).timestamp()
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-10-30 16:59"}
+        )
+        self.assertEqual(problems, [])
+
+    def test_dst_weekday_stale_still_fails(self):
+        now = et(2026, 3, 9, 14, 49)
+        live_data = {
+            "sessions": [{"label": "12:00 PM · Midday"}],
+            "ok": {"prices": True},
+            "last_bar_et": "2026-03-09 14:04",
+            "last_price": 25000.0,
+            "last_price_et": "2026-03-09 14:04",
+            "last_price_ts": et(2026, 3, 9, 14, 4).timestamp(),
+        }
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-03-09 14:04"}
+        )
+        self.assertTrue(any("session bars are stale" in p for p in problems))
+
+    def test_midnight_price_stamp_falls_back_to_bar_time_after_grace(self):
+        now = et(2026, 12, 30, 18, 40)
+        live_data = halt_snapshot()
+        live_data["ok"] = {"prices": True}
+        live_data["last_bar_et"] = "2026-12-30 18:38"
+        live_data["last_price_et"] = "2026-12-30 00:00"
+        live_data["last_price_ts"] = et(2026, 12, 30, 0, 0).timestamp()
+        problems = health.check_prices(
+            now, live=live_data, score={"updated_et": "2026-12-30 18:38"}
+        )
+        self.assertEqual(problems, [])
 
 
 if __name__ == "__main__":

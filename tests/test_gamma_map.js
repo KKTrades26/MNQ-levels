@@ -25,7 +25,7 @@ assert.ok(!css.includes("display:contents") && !css.includes("display: contents"
 assert.ok(css.includes(".heat.cols-4"), "stylesheet has explicit integer column classes");
 assert.ok(css.includes(".heat .y .mnq"), "MNQ labels are styled for glance reading");
 assert.ok(css.includes(".heat .t .lvl"), "level labels stay on their own line");
-assert.ok(sw.includes("mnq-v14"), "service worker cache version bumped to mnq-v14");
+assert.ok(sw.includes("mnq-v15"), "service worker cache version bumped to mnq-v15");
 assert.ok(sw.includes("style.css?v=12"), "service worker precaches the cache-busted stylesheet");
 assert.ok(/cache:\s*'no-cache'/.test(sw), "service worker revalidates shell files instead of trusting the HTTP cache");
 

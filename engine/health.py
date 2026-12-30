@@ -103,7 +103,7 @@ def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_
     now = now or datetime.now(ET)
     live = live if live is not None else load_json("live.json")
     problems = []
-    if not mnq_feed.futures_open(now):
+    if not mnq_feed.freshness_required(now):
         return problems
     sessions = live.get("sessions") or []
     if not sessions:
@@ -121,8 +121,17 @@ def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_
         problems.append(f"MNQ session bars are stale ({bar_age:.0f} min old, last_bar_et={bar_stamp})")
     price_stamp = live.get("last_price_et")
     price_age = None
-    if live.get("last_price_ts") is not None:
-        price_age = mnq_feed.age_minutes(live.get("last_price_ts"), now)
+    price_ts = live.get("last_price_ts")
+    midnight_price = mnq_feed.date_only_midnight(price_stamp) or mnq_feed.date_only_midnight(
+        datetime.fromtimestamp(float(price_ts), ET) if isinstance(price_ts, (int, float)) else None
+    )
+    near_midnight = now.hour == 0 or (now.hour == 23 and now.minute >= 40)
+    if midnight_price and not near_midnight:
+        # CNBC settlement stamps last_time as YYYY-MM-DD 00:00. Use the bar clock.
+        price_stamp = live.get("last_bar_et") or price_stamp
+        price_age = age_minutes(price_stamp, now) if price_stamp else None
+    elif price_ts is not None:
+        price_age = mnq_feed.age_minutes(price_ts, now)
     elif price_stamp:
         price_age = age_minutes(price_stamp, now)
     if live.get("last_price") is None and price_stamp is None and live.get("last_price_ts") is None:

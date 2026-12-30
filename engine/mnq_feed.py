@@ -18,6 +18,9 @@ CNBC_QUOTE = (
 CNBC_BARS = "https://ts-api.cnbc.com/harmony/app/charts/1D.json?symbol=%40ND.1"
 BAR_STALE_MIN = 20
 PRICE_STALE_MIN = 25
+REOPEN_GRACE_MIN = 30
+# CME sometimes closes equity futures on Good Friday and sometimes only early-closes.
+GOOD_FRIDAY_FULL_CLOSE_YEARS = {2027}
 
 
 def now_et(now=None):
@@ -50,29 +53,194 @@ def parse_cnbc_time(value):
         text = text[:-1] + "+00:00"
     if len(text) >= 5 and (text[-5] in "+-") and text[-3] != ":":
         text = text[:-2] + ":" + text[-2:]
+    # Date-only stamps parse as midnight and are not a real Globex trade time.
+    if len(text) <= 10:
+        return None
     try:
         dt = datetime.fromisoformat(text)
     except ValueError:
         return None
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=ET)
-    return dt.astimezone(ET)
+    dt = dt.astimezone(ET)
+    if dt.hour == 0 and dt.minute == 0 and dt.second == 0 and dt.microsecond == 0:
+        return None
+    return dt
+
+
+def _nth_weekday(year, month, weekday, n):
+    d = datetime(year, month, 1, tzinfo=ET).date()
+    d += timedelta(days=(weekday - d.weekday()) % 7)
+    d += timedelta(weeks=n - 1)
+    return d
+
+
+def _last_weekday(year, month, weekday):
+    if month == 12:
+        d = datetime(year + 1, 1, 1, tzinfo=ET).date() - timedelta(days=1)
+    else:
+        d = datetime(year, month + 1, 1, tzinfo=ET).date() - timedelta(days=1)
+    d -= timedelta(days=(d.weekday() - weekday) % 7)
+    return d
+
+
+def _observed_fixed(d):
+    if d.weekday() == 5:
+        return d - timedelta(days=1)
+    if d.weekday() == 6:
+        return d + timedelta(days=1)
+    return d
+
+
+def _easter_date(year):
+    a = year % 19
+    b = year // 100
+    c = year % 100
+    d = b // 4
+    e = b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i = c // 4
+    k = c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    day = ((h + l - 7 * m + 114) % 31) + 1
+    return datetime(year, month, day, tzinfo=ET).date()
+
+
+def cme_full_close(day):
+    """True when CME equity-index futures are closed for the whole calendar day."""
+    if day.weekday() >= 5:
+        return False
+    for year in (day.year - 1, day.year, day.year + 1):
+        new_year = datetime(year, 1, 1, tzinfo=ET).date()
+        christmas = datetime(year, 12, 25, tzinfo=ET).date()
+        if day == new_year or day == _observed_fixed(new_year):
+            return True
+        if day == christmas or day == _observed_fixed(christmas):
+            return True
+    good_friday = _easter_date(day.year) - timedelta(days=2)
+    if day == good_friday and day.year in GOOD_FRIDAY_FULL_CLOSE_YEARS:
+        return True
+    return False
+
+
+def cme_early_close_minute(day):
+    """ET minute-of-day when CME equity futures halt or close early, else None."""
+    if cme_full_close(day) or day.weekday() >= 5:
+        return None
+    good_friday = _easter_date(day.year) - timedelta(days=2)
+    if day == good_friday:
+        return 9 * 60 + 15
+    holidays_1300 = {
+        _nth_weekday(day.year, 1, 0, 3),   # MLK
+        _nth_weekday(day.year, 2, 0, 3),   # Presidents
+        _last_weekday(day.year, 5, 0),     # Memorial
+        _observed_fixed(day.replace(month=6, day=19)),  # Juneteenth
+        _observed_fixed(day.replace(month=7, day=4)),   # Independence Day
+        _nth_weekday(day.year, 9, 0, 1),   # Labor Day
+        _nth_weekday(day.year, 11, 3, 4),  # Thanksgiving
+    }
+    if day in holidays_1300:
+        return 13 * 60
+    thanksgiving = _nth_weekday(day.year, 11, 3, 4)
+    if day == thanksgiving + timedelta(days=1):
+        return 13 * 60 + 15
+    christmas = day.replace(month=12, day=25)
+    eve = day.replace(month=12, day=24)
+    if day == eve and not cme_full_close(eve):
+        return 13 * 60 + 15
+    if christmas.weekday() == 5 and day == christmas - timedelta(days=2):
+        return 13 * 60 + 15
+    return None
+
+
+def cme_evening_reopens(day):
+    """True when Globex equity futures reopen at 18:00 ET on this calendar day."""
+    wd = day.weekday()
+    if wd == 5:
+        return False
+    if wd == 6:
+        return True
+    if wd == 4:
+        return False
+    early = cme_early_close_minute(day)
+    if early is not None and day.weekday() == 4:
+        return False
+    # Christmas Eve / day-before-holiday early closes do not reopen that evening.
+    if early is not None and early != 13 * 60:
+        return False
+    nxt = day + timedelta(days=1)
+    if cme_full_close(nxt):
+        return False
+    return True
 
 
 def futures_open(now=None):
-    """CME equity-index futures: Sun 6:00 PM ET to Fri 5:00 PM ET, daily halt 5-6 PM ET."""
+    """CME equity-index futures hours in America/New_York, including holidays.
+
+    Regular hours are Sunday 18:00 ET through Friday 17:00 ET, with a daily
+    halt from 17:00 to 18:00 ET. Holiday early closes and full closes are
+    included so a 16:59 last bar is not treated as stale while Globex is shut.
+    """
     now = now_et(now)
+    day = now.date()
     wd = now.weekday()
     minutes = now.hour * 60 + now.minute
     if wd == 5:
         return False
+    if minutes >= 18 * 60:
+        return cme_evening_reopens(day)
     if wd == 6:
-        return minutes >= 18 * 60
-    if wd == 4 and minutes >= 17 * 60:
         return False
-    if 17 * 60 <= minutes < 18 * 60:
+    if cme_full_close(day):
         return False
+    early = cme_early_close_minute(day)
+    day_close = early if early is not None else 17 * 60
+    return minutes < day_close
+
+
+def last_globex_reopen(now=None):
+    """Most recent 18:00 ET session reopen at or before now, if the market opened then."""
+    now = now_et(now)
+    for i in range(0, 6):
+        day = now.date() - timedelta(days=i)
+        reopen = datetime(day.year, day.month, day.day, 18, 0, tzinfo=ET)
+        if reopen <= now and futures_open(reopen):
+            return reopen
+    return None
+
+
+def freshness_required(now=None, grace_min=REOPEN_GRACE_MIN):
+    """True when live MNQ bars/prices should be fresh.
+
+    Skip checks while Globex is closed and for a short grace window after the
+    18:00 ET reopen, when the newest bar is still the 16:59 halt print.
+    """
+    now = now_et(now)
+    if not futures_open(now):
+        return False
+    reopen = last_globex_reopen(now)
+    if reopen is not None:
+        age = (now - reopen).total_seconds() / 60.0
+        if 0 <= age < grace_min:
+            return False
     return True
+
+
+def date_only_midnight(stamp):
+    """True when a stored ET stamp is a date-only midnight, not an intraday print."""
+    if stamp is None:
+        return False
+    if isinstance(stamp, datetime):
+        dt = stamp.astimezone(ET) if stamp.tzinfo else stamp.replace(tzinfo=ET)
+        return dt.hour == 0 and dt.minute == 0 and dt.second == 0
+    text = str(stamp).strip().replace("T", " ")
+    if len(text) <= 10:
+        return True
+    return text[11:16] == "00:00"
 
 
 def age_minutes(ts, now=None):
@@ -113,6 +281,9 @@ def parse_cnbc_quote(payload):
     if price is None:
         return None
     ts = parse_cnbc_time(q.get("last_time"))
+    timedate = str(q.get("last_timedate") or "")
+    if "12:00 AM" in timedate or timedate.startswith("00:00"):
+        ts = None
     prev = finite_price(q.get("previous_day_closing"))
     change = None
     raw_chg = q.get("change")
@@ -238,7 +409,7 @@ def bars_fresh(df, now=None, max_age_min=BAR_STALE_MIN):
     if ts is None:
         return False
     now = now_et(now)
-    if not futures_open(now):
+    if not freshness_required(now):
         return True
     age = age_minutes(ts, now)
     return age is not None and age <= max_age_min
@@ -264,7 +435,7 @@ def quote_fresh(quote, now=None, max_age_min=PRICE_STALE_MIN):
     if not quote or quote.get("price") is None:
         return False
     now = now_et(now)
-    if not futures_open(now):
+    if not freshness_required(now):
         return True
     age = age_minutes(quote.get("ts"), now)
     return age is not None and age <= max_age_min
@@ -283,6 +454,8 @@ def best_quote(now=None, yahoo_quote=None, getter=None):
         return None
     def key(q):
         ts = q.get("ts")
+        if ts is None:
+            return 0.0
         if isinstance(ts, datetime):
             return ts.timestamp()
         try:

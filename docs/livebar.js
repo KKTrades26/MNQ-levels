@@ -77,7 +77,23 @@
     var text = String(value).trim();
     if (/[+-]\d{4}$/.test(text)) text = text.slice(0, -2) + ":" + text.slice(-2);
     var ms = Date.parse(text);
-    return isFinite(ms) ? ms / 1000 : tsSeconds(value);
+    if (!isFinite(ms)) return tsSeconds(value);
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23",
+    }).formatToParts(new Date(ms));
+    var hh = "00", mm = "00", ss = "00";
+    parts.forEach(function (p) {
+      if (p.type === "hour") hh = p.value;
+      if (p.type === "minute") mm = p.value;
+      if (p.type === "second") ss = p.value;
+    });
+    // CNBC settlement quotes use YYYY-MM-DDT00:00:00, which is a date stamp.
+    if (hh === "00" && mm === "00" && ss === "00") return null;
+    return ms / 1000;
   }
 
   function parseCnbcQuote(payload) {
