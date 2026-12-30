@@ -1,7 +1,82 @@
 {
- "updated_et": "2026-12-30 15:11",
- "sessions": [],
+ "updated_et": "2026-12-30 15:20",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 196 pts (27,974 to 28,170), net +91 pts. Reached Call Wall, Put Wall 2.",
+   "live": false,
+   "open": 28001.0,
+   "high": 28169.5,
+   "low": 27973.5,
+   "close": 28091.75
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed up, then got rejected and gave it back. Range 151 pts (28,045 to 28,196), net -3 pts.",
+   "live": false,
+   "open": 28092.0,
+   "high": 28196.0,
+   "low": 28044.75,
+   "close": 28088.75
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 308 pts (27,842 to 28,150), net -214 pts. Reached Call Wall, Put Wall 2, G-Flip.",
+   "live": false,
+   "open": 28088.75,
+   "high": 28150.25,
+   "low": 27842.5,
+   "close": 27875.25
+  },
+  {
+   "label": "12:00 PM \u00b7 Midday",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 274 pts (27,631 to 27,905), net -157 pts. Reached Put Wall.",
+   "live": false,
+   "open": 27876.5,
+   "high": 27905.0,
+   "low": 27631.0,
+   "close": 27719.5
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 72 pts (27,666 to 27,739), net +17 pts.",
+   "live": true,
+   "open": 27719.5,
+   "high": 27739.0,
+   "low": 27666.5,
+   "close": 27736.5
+  }
+ ],
  "headlines": [
+  {
+   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
+   "ts": 1798661756.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798661577.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "ts": 1798660956.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
    "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
@@ -27,11 +102,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Treasury yields inch lower as investors assess Fed minutes",
-   "summary": "Treasury yields inch lower as investors assess Fed minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798658618.0,
+   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
+   "ts": 1798659600.0,
    "sentiment": "bullish"
   },
   {
@@ -41,22 +116,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall as investors react to release of Fed minutes \u2014 live updates",
-   "summary": "Stock Market Today: Dow drops more than 500 points, S&P 500 and Nasdaq also fall",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "ts": 1798658280.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
-   "summary": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdFN3I0MzBqT256dDdtcjhVcHpRQ3NabmI5UlhMRXhOZkhfQ0JoQUs3anltTHVnN2F6LXJVMml6a2ZiMlhRa2RfRnhJMGkzcWpyUXhCbS05M2RDQWVzNUJKZldoUkd2T25ZdjVsSlRkb1BTbTBpaW5SdFZXXzhqblllU01Tbm8tUl9ZdXFSb3F4b2pCV2c?oc=5",
-   "ts": 1798651300.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
@@ -89,14 +148,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
    "ts": 1798641145.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
-   "summary": "Economic calendar: We'll learn at 2 p.m. what's been on Fed minds",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
-   "ts": 1798638726.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -131,9 +182,14 @@
    "tag": "bullish"
   }
  ],
- "big_move": null,
+ "big_move": {
+  "time": "Wed 10:36 AM",
+  "points": -94.2,
+  "possible": []
+ },
  "ok": {
-  "prices": false,
+  "prices": true,
+  "score": true,
   "headlines": true,
   "feeds": {
    "Forex Factory": false,
@@ -149,5 +205,13 @@
   },
   "trump": true
  },
+ "bar_source": "cnbc",
+ "last_bar_et": "2026-12-30 15:18",
+ "sessions_updated_et": "2026-12-30 15:18",
+ "sessions_kept": false,
+ "last_price": 27736.5,
+ "last_price_ts": 1798661880.0,
+ "last_price_et": "2026-12-30 15:18",
+ "last_price_source": "cnbc",
  "summary_v": 3
 }
