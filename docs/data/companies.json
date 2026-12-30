@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-30 06:30",
+ "updated_et": "2026-12-30 06:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-28",
- "mnq_price": 28109.75,
+ "mnq_price": 28112.0,
  "mnq_source": "quote last",
  "total_pts": -3.0,
  "up": 2,
@@ -108,20 +108,20 @@
    "prev_source": "quote previous close",
    "news": [
     {
+     "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html",
+     "source": "GuruFocus.com",
+     "tag": "neutral",
+     "published": "Wed 6:28 AM ET",
+     "ts": 1798630139.0
+    },
+    {
      "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
      "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/",
      "source": "24/7 Wall St.",
      "tag": "neutral",
      "published": "Wed 6:17 AM ET",
      "ts": 1798629453.0
-    },
-    {
-     "title": "Elon Musk Holds a Surprising Advantage Over Amazon",
-     "url": "https://finance.yahoo.com/technology/articles/elon-musk-holds-surprising-advantage-102136893.html",
-     "source": "GuruFocus.com",
-     "tag": "neutral",
-     "published": "Wed 5:21 AM ET",
-     "ts": 1798626096.0
     }
    ]
   },

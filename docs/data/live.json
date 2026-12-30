@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30 06:30",
+ "updated_et": "2026-12-30 06:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,21 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +17 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 80 pts (28,045 to 28,125), net +21 pts.",
    "live": true,
    "open": 28091.0,
    "high": 28125.25,
    "low": 28044.75,
-   "close": 28108.0
+   "close": 28112.25
   }
  ],
  "headlines": [
   {
-   "title": "World stocks, dollar steady ahead of Fed minutes",
-   "summary": "World stocks, dollar steady ahead of Fed minutes",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "ts": 1798626489.0,
+   "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+   "summary": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+   "ts": 1798626812.0,
    "sentiment": "neutral"
   },
   {
@@ -54,14 +54,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798625702.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798619798.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -117,6 +109,14 @@
    "source": "MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
    "ts": 1798594380.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "ts": 1798587025.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 06:20",
+ "last_bar_et": "2026-12-30 06:30",
  "summary_v": 2
 }
