@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 00:55",
+ "updated_et": "2026-12-30 01:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +132 pts. Reached Call Wall 2.",
+   "text": "Buyers pushed price up and kept it there. Range 199 pts (27,970 to 28,169), net +153 pts. Reached Call Wall 2.",
    "live": true,
    "open": 28003.5,
    "high": 28169.0,
    "low": 27970.0,
-   "close": 28135.75
+   "close": 28156.25
   }
  ],
  "headlines": [
@@ -153,8 +153,8 @@
   }
  ],
  "big_move": {
-  "time": "Tue 9:33 AM",
-  "points": 74.5,
+  "time": "Tue 9:34 AM",
+  "points": 74.2,
   "possible": []
  },
  "ok": {
@@ -175,6 +175,6 @@
   },
   "trump": true
  },
- "last_bar_et": "2026-12-30 00:45",
+ "last_bar_et": "2026-12-30 00:55",
  "summary_v": 2
 }
