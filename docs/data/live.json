@@ -1,24 +1,32 @@
 {
- "updated_et": "2026-12-30 20:31",
+ "updated_et": "2026-12-30 20:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -24 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -18 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27786.0
+   "close": 27793.0
   }
  ],
  "headlines": [
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "China's factory activity contracts for a third straight month",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "ts": 1798681109.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "summary": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798671183.0,
+   "ts": 1798676160.0,
    "sentiment": "bearish"
   },
   {
@@ -100,14 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
-   "summary": "Watch the Fed minutes for insight into the last rate decision.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
-   "ts": 1798649758.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 20:29",
- "sessions_updated_et": "2026-12-30 20:29",
+ "last_bar_et": "2026-12-30 20:39",
+ "sessions_updated_et": "2026-12-30 20:39",
  "sessions_kept": false,
- "last_price": 27786.0,
- "last_price_ts": 1798680540.0,
- "last_price_et": "2026-12-30 20:29",
+ "last_price": 27793.0,
+ "last_price_ts": 1798681140.0,
+ "last_price_et": "2026-12-30 20:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
