@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-31 06:00",
+ "updated_et": "2026-12-31 06:10",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 27690.5,
+ "mnq_price": 27703.25,
  "mnq_source": "cnbc",
  "total_pts": 21.9,
  "up": 8,
@@ -43,7 +43,16 @@
    "prev": 135.95,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": []
+   "news": [
+    {
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "source": "Yahoo Finance",
+     "tag": "bullish",
+     "published": "Thu 6:00 AM ET",
+     "ts": 1798714800.0
+    }
+   ]
   },
   {
    "ticker": "AMZN",
