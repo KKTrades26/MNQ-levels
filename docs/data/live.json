@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 07:16",
+ "updated_et": "2026-12-31 07:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 100 pts (27,647 to 27,748), net -56 pts.",
+   "text": "Two-sided trade, no side in control. Range 126 pts (27,621 to 27,748), net -66 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
-   "low": 27647.0,
-   "close": 27654.25
+   "low": 27621.0,
+   "close": 27643.75
   }
  ],
  "headlines": [
@@ -32,11 +32,27 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+   "ts": 1798716900.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798713264.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+   "summary": "Stock futures fall as traders limp into final trading day of 2026",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798709993.0,
    "sentiment": "bearish"
   },
   {
@@ -88,36 +104,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798665467.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
-   "ts": 1798664685.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
-   "ts": 1798661756.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "summary": "Watch: On the ground in Cuba after US strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "ts": 1798660743.0,
+   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
+   "ts": 1798673100.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Federal Reserve meeting minutes point to more rate hikes",
+   "summary": "Federal Reserve meeting minutes point to more rate hikes",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
+   "ts": 1798671180.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -171,17 +171,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 07:14",
- "sessions_updated_et": "2026-12-31 07:14",
+ "last_bar_et": "2026-12-31 07:24",
+ "sessions_updated_et": "2026-12-31 07:24",
  "sessions_kept": false,
- "last_price": 27654.25,
- "last_price_ts": 1798719240.0,
- "last_price_et": "2026-12-31 07:14",
+ "last_price": 27643.75,
+ "last_price_ts": 1798719840.0,
+ "last_price_et": "2026-12-31 07:24",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
