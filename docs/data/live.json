@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:05",
+ "updated_et": "2026-12-31 10:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,15 +24,23 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 230 pts (27,558 to 27,788), net -96 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 230 pts (27,558 to 27,788), net -95 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
    "low": 27558.0,
-   "close": 27639.0
+   "close": 27639.25
   }
  ],
  "headlines": [
+  {
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798729959.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
    "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
@@ -40,14 +48,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq open down to start final session of 2026 as concerns about Fed\u2019s inflation fight and rising oil prices push up Treasury yields \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq open down to start final session of 2026",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
-   "ts": 1798728180.0,
-   "sentiment": "bearish"
   },
   {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -90,14 +90,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798722141.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
    "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
    "source": "Fox Business",
@@ -127,6 +119,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "ts": 1798696801.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+   "ts": 1798687848.0,
    "sentiment": "neutral"
   }
  ],
@@ -168,12 +168,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 10:04",
- "sessions_updated_et": "2026-12-31 10:04",
+ "last_bar_et": "2026-12-31 10:14",
+ "sessions_updated_et": "2026-12-31 10:14",
  "sessions_kept": false,
- "last_price": 27639.0,
- "last_price_ts": 1798729440.0,
- "last_price_et": "2026-12-31 10:04",
+ "last_price": 27639.25,
+ "last_price_ts": 1798730040.0,
+ "last_price_et": "2026-12-31 10:14",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
