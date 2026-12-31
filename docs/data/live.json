@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 03:30",
+ "updated_et": "2026-12-31 03:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 60 pts (27,678 to 27,738), net +21 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 63 pts (27,675 to 27,738), net -28 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27738.0,
-   "low": 27678.5,
-   "close": 27731.0
+   "low": 27675.0,
+   "close": 27682.0
   }
  ],
  "headlines": [
@@ -96,20 +96,20 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-   "ts": 1798664741.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
    "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+   "ts": 1798664160.0,
+   "sentiment": "bullish"
   },
   {
    "title": "The S&P 500 just flashed a \u2018death cross\u2019 for the first time since Trump\u2019s tariff Liberation Day",
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 03:29",
- "sessions_updated_et": "2026-12-31 03:29",
+ "last_bar_et": "2026-12-31 03:39",
+ "sessions_updated_et": "2026-12-31 03:39",
  "sessions_kept": false,
- "last_price": 27731.0,
- "last_price_ts": 1798705740.0,
- "last_price_et": "2026-12-31 03:29",
+ "last_price": 27682.0,
+ "last_price_ts": 1798706340.0,
+ "last_price_et": "2026-12-31 03:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
