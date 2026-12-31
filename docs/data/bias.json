@@ -1,17 +1,17 @@
 {
  "generated_et": "2026-12-30 18:05",
- "price": 27738.0,
+ "price": 27697.5,
  "price_source": "cnbc",
  "levels_price": 27797.0,
  "bias": "Bearish",
  "expected_day": "Balanced",
  "confidence": "High",
  "score": -3,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 109 pts above price, and it decides which way this leans. Options expect about \u00b1261 pts today.",
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 150 pts above price, and it decides which way this leans. Options expect about \u00b1261 pts today.",
  "why": [
-  "Gamma is negative and price is 109 pts below the gamma flip.",
-  "Last 5 sessions: -1.7%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 17.6 (+4.6% on the day), steady."
+  "Gamma is negative and price is 150 pts below the gamma flip.",
+  "Last 5 sessions: -1.4%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 17.6 (+5.0% on the day), steady."
  ],
  "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -33,13 +33,13 @@
   "net_gex_billion": -0.35,
   "vix": {
    "level": 17.6,
-   "change_pct": 4.6
+   "change_pct": 5.0
   },
   "auction": "Balanced",
   "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Ranging",
-  "ch5_pct": -1.7,
-  "from_ath_pct": -12.3,
+  "ch5_pct": -1.4,
+  "from_ath_pct": -12.4,
   "expected_move": 261
  },
  "trend": {
