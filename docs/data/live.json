@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 18:45",
+ "updated_et": "2026-12-31 18:46",
  "sessions": [],
  "headlines": [
   {
@@ -17,14 +17,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": 1798753587.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
-   "ts": 1798751487.0,
-   "sentiment": "bullish"
   },
   {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
@@ -97,6 +89,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
    "ts": 1798734725.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
+   "summary": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&mod=mw_rss_bulletins",
+   "ts": 1798733247.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -130,7 +130,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
