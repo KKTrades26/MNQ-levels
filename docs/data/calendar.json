@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:51",
+ "updated_et": "2026-12-31 11:00",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -228,6 +228,23 @@
    "actual": "",
    "forecast": "55",
    "previous": "55.7",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 1,
+   "combined_release": false,
+   "combined_note": ""
+  },
+  {
+   "iso": "2027-01-08T11:00:00-05:00",
+   "day": "Fri Jan 8",
+   "time": "11:00 AM",
+   "title": "United States-NY Fed Consumer Expectation-NY Fed Inflation Expectation 1yr *",
+   "impact": "Medium",
+   "why": "US economic report. It can move price at the release.",
+   "actual": "",
+   "forecast": "",
+   "previous": "3.49%",
    "result": "",
    "last": [],
    "last_n": 0,
