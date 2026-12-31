@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 05:32",
+ "updated_et": "2026-12-31 05:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,29 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -14 pts.",
+   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -10 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27660.0,
-   "close": 27695.75
+   "close": 27700.5
   }
  ],
  "headlines": [
   {
-   "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-   "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
-   "ts": 1798709834.0,
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798713264.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% import tariff",
+   "summary": "Trump hits refined copper imports with 15% import tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798712026.0,
    "sentiment": "bearish"
   },
   {
@@ -36,15 +44,15 @@
    "summary": "Stock futures fall as traders limp into final trading day of 2026",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798707593.0,
+   "ts": 1798709993.0,
    "sentiment": "bearish"
   },
   {
-   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798706401.0,
+   "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
+   "ts": 1798709834.0,
    "sentiment": "bearish"
   },
   {
@@ -110,14 +118,6 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
-   "ts": 1798664685.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 05:30",
- "sessions_updated_et": "2026-12-31 05:30",
+ "last_bar_et": "2026-12-31 05:38",
+ "sessions_updated_et": "2026-12-31 05:38",
  "sessions_kept": false,
- "last_price": 27695.75,
- "last_price_ts": 1798713000.0,
- "last_price_et": "2026-12-31 05:30",
+ "last_price": 27700.5,
+ "last_price_ts": 1798713480.0,
+ "last_price_et": "2026-12-31 05:38",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
