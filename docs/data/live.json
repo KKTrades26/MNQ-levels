@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-30 21:10",
+ "updated_et": "2026-12-30 21:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -24 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net +0 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27787.0
+   "close": 27810.75
   }
  ],
  "headlines": [
+  {
+   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "ts": 1798682975.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "China's factory activity contracts for a third straight month",
    "summary": "China's factory activity contracts for a third straight month",
@@ -38,12 +46,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
-   "ts": 1798665960.0,
-   "sentiment": "bearish"
+   "title": "Stock Market News From Dec. 30, 2026: The Market\u2019s Worst Day in 2 Weeks Has Stocks Reeling Into New Year\u2019s Eve",
+   "summary": "Stock Market News From Dec. 30, 2026: The Market's Worst Day in 2 Weeks Has Stocks Reeling Into New Year's Eve",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5",
+   "ts": 1798667400.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -100,14 +108,6 @@
    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
    "ts": 1798660174.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
-   "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
-   "ts": 1798660002.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:09",
- "sessions_updated_et": "2026-12-30 21:09",
+ "last_bar_et": "2026-12-30 21:19",
+ "sessions_updated_et": "2026-12-30 21:19",
  "sessions_kept": false,
- "last_price": 27787.0,
- "last_price_ts": 1798682940.0,
- "last_price_et": "2026-12-30 21:09",
+ "last_price": 27810.75,
+ "last_price_ts": 1798683540.0,
+ "last_price_et": "2026-12-30 21:19",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
