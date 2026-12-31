@@ -1,25 +1,25 @@
 {
- "updated_et": "2026-12-30 19:52",
+ "updated_et": "2026-12-30 20:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -8 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -16 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27802.75
+   "close": 27794.25
   }
  ],
  "headlines": [
   {
-   "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "summary": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
-   "ts": 1798673160.0,
-   "sentiment": "bullish"
+   "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates",
+   "summary": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+   "ts": 1798665960.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 19:51",
- "sessions_updated_et": "2026-12-30 19:51",
+ "last_bar_et": "2026-12-30 19:59",
+ "sessions_updated_et": "2026-12-30 19:59",
  "sessions_kept": false,
- "last_price": 27802.75,
- "last_price_ts": 1798678260.0,
- "last_price_et": "2026-12-30 19:51",
+ "last_price": 27794.25,
+ "last_price_ts": 1798678740.0,
+ "last_price_et": "2026-12-30 19:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
