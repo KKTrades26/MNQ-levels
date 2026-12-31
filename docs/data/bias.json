@@ -1,19 +1,19 @@
 {
  "generated_et": "2026-12-31 07:02",
- "price": 27692.75,
+ "price": 27705.75,
  "price_source": "cnbc",
  "levels_price": 27797.0,
  "bias": "Bearish",
- "expected_day": "Trend",
+ "expected_day": "Balanced",
  "confidence": "High",
- "score": -4,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 165 pts above price, and it decides which way this leans. Options expect about \u00b1277 pts today.",
+ "score": -3,
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 152 pts above price, and it decides which way this leans. Options expect about \u00b1277 pts today.",
  "why": [
-  "Gamma is negative and price is 165 pts below the gamma flip.",
-  "Last 5 sessions: -1.9%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 17.7 (+5.1% on the day), rising, which is cautious."
+  "Gamma is negative and price is 152 pts below the gamma flip.",
+  "Last 5 sessions: -1.6%. The last session closed inside the one before it, so the market has been balanced.",
+  "VIX is 17.6 (+4.6% on the day), steady."
  ],
- "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -32,13 +32,13 @@
   "regime": "Negative gamma",
   "net_gex_billion": -0.38,
   "vix": {
-   "level": 17.7,
-   "change_pct": 5.1
+   "level": 17.6,
+   "change_pct": 4.6
   },
-  "auction": "Imbalanced",
-  "auction_sub": "Initiative selling \u00b7 closed below the prior range",
+  "auction": "Balanced",
+  "auction_sub": "Responsive \u00b7 last close inside the prior range",
   "structure": "Ranging",
-  "ch5_pct": -1.9,
+  "ch5_pct": -1.6,
   "from_ath_pct": -12.4,
   "expected_move": 277
  },
