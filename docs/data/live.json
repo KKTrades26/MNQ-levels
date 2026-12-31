@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 09:54",
+ "updated_et": "2026-12-31 10:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,15 +24,31 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 230 pts (27,558 to 27,788), net -130 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 230 pts (27,558 to 27,788), net -96 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
    "low": 27558.0,
-   "close": 27604.5
+   "close": 27639.0
   }
  ],
  "headlines": [
+  {
+   "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
+   "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
+   "ts": 1798729293.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq open down to start final session of 2026 as concerns about Fed\u2019s inflation fight and rising oil prices push up Treasury yields \u2014 live updates",
+   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq open down to start final session of 2026",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
+   "ts": 1798728180.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -47,14 +63,6 @@
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
    "ts": 1798727697.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSEJqTzFBZG5DWWJabVN6TkVxbGQ3VldEbnZYQlR5djFfS3A3ejlzZVBKN0piOE1uZmpHQldObldHV0NrTW0xYVJPbFdzNkdrUTlzSUsxcVdTejk5bjdHdm5oc2p0b29PVDdtcWVFbzk4aDl6Q2FtMFczU3lHbzRxdkpaRVZZbzJEZm5iTEd3dG5qeDE0WTdCc1BSZ0d3ckp1VDk0UUdrMmlVRXFXN2UxWk9HLVJVcTJVM0J0dGRCZklfb05pMUdBUA?oc=5",
-   "ts": 1798725463.0,
    "sentiment": "bearish"
   },
   {
@@ -90,12 +98,12 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "summary": "Trump hits refined copper imports with 15% tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798721604.0,
-   "sentiment": "bearish"
+   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
+   "ts": 1798722000.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -119,14 +127,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "ts": 1798696801.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798687848.0,
    "sentiment": "neutral"
   }
  ],
@@ -168,12 +168,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 09:52",
- "sessions_updated_et": "2026-12-31 09:52",
+ "last_bar_et": "2026-12-31 10:04",
+ "sessions_updated_et": "2026-12-31 10:04",
  "sessions_kept": false,
- "last_price": 27604.5,
- "last_price_ts": 1798728720.0,
- "last_price_et": "2026-12-31 09:52",
+ "last_price": 27639.0,
+ "last_price_ts": 1798729440.0,
+ "last_price_et": "2026-12-31 10:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }

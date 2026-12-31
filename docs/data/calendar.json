@@ -1,45 +1,7 @@
 {
- "updated_et": "2026-12-31 09:54",
+ "updated_et": "2026-12-31 10:05",
  "source": "TradingView + Forex Factory",
  "events": [
-  {
-   "iso": "2026-12-23T10:00:00-05:00",
-   "day": "Wed Dec 23",
-   "time": "10:00 AM",
-   "title": "New Home Sales",
-   "impact": "Medium",
-   "why": "US economic report. It can move price at the release.",
-   "actual": "0.562M",
-   "forecast": "0.65M",
-   "previous": "0.632M",
-   "result": "worse",
-   "last": [
-    -27.0
-   ],
-   "last_n": 1,
-   "same_minute_count": 2,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
-  },
-  {
-   "iso": "2026-12-23T10:00:00-05:00",
-   "day": "Wed Dec 23",
-   "time": "10:00 AM",
-   "title": "New Home Sales MoM",
-   "impact": "Medium",
-   "why": "US economic report. It can move price at the release.",
-   "actual": "-11.1%",
-   "forecast": "",
-   "previous": "2.8%",
-   "result": "",
-   "last": [
-    -27.0
-   ],
-   "last_n": 1,
-   "same_minute_count": 2,
-   "combined_release": true,
-   "combined_note": "The 5-min move is the combined 10:00 AM release move, not this report alone."
-  },
   {
    "iso": "2026-12-28T10:30:00-05:00",
    "day": "Mon Dec 28",
@@ -255,6 +217,23 @@
    "same_minute_count": 2,
    "combined_release": true,
    "combined_note": "The 5-min move is the combined 8:30 AM release move, not this report alone."
+  },
+  {
+   "iso": "2027-01-08T10:00:00-05:00",
+   "day": "Fri Jan 8",
+   "time": "10:00 AM",
+   "title": "Michigan Consumer Sentiment Prel",
+   "impact": "High",
+   "why": "How people feel about spending.",
+   "actual": "",
+   "forecast": "55",
+   "previous": "55.7",
+   "result": "",
+   "last": [],
+   "last_n": 0,
+   "same_minute_count": 1,
+   "combined_release": false,
+   "combined_note": ""
   }
  ],
  "holidays": [
