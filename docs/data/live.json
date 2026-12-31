@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 15:15",
+ "updated_et": "2026-12-31 15:24",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 52 pts (27,435 to 27,487), net +39 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +83 pts.",
    "live": true,
    "open": 27439.0,
-   "high": 27487.0,
+   "high": 27527.5,
    "low": 27435.0,
-   "close": 27478.25
+   "close": 27521.75
   }
  ],
  "headlines": [
@@ -86,6 +86,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798742403.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "source": "CNBC",
@@ -110,6 +118,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "summary": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
+   "ts": 1798731927.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
    "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
    "source": "MarketWatch",
@@ -118,35 +134,19 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+   "summary": "Wall Street Thinks Nvidia Will Hit $233 in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWxfcFV5UW1Ya3ZndzJIejhRQnNlYUxjalFLY0ZEU3ljdzBHZTBXT0lOc2NKWTI2c1FYSnI0eGRvb2VGNVJKOXg1MHowT2NiN18wTHZqZE9qd1FiR3k4eGZOb3JRcW0xTFV3eWdRRFdUcExPUmFxaWJkUzRSck5qc09UbThwdzkxN21XZWhFZnFSR0d6QmNTMzlB?oc=5",
+   "ts": 1798726802.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
    "summary": "U.S. stocks have declined in five straight New Year's Eve trading sessions",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8c1e203f-53b8-49ed-9f70-704a99e76d91&mod=mw_rss_bulletins",
    "ts": 1798723678.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "ts": 1798720397.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "ts": 1798696801.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798687848.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,7 +175,9 @@
  "big_move": {
   "time": "Thu 9:36 AM",
   "points": -95.5,
-  "possible": []
+  "possible": [
+   "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher."
+  ]
  },
  "ok": {
   "prices": true,
@@ -191,17 +193,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 15:14",
- "sessions_updated_et": "2026-12-31 15:14",
+ "last_bar_et": "2026-12-31 15:22",
+ "sessions_updated_et": "2026-12-31 15:22",
  "sessions_kept": false,
- "last_price": 27478.25,
- "last_price_ts": 1798748040.0,
- "last_price_et": "2026-12-31 15:14",
+ "last_price": 27521.75,
+ "last_price_ts": 1798748520.0,
+ "last_price_et": "2026-12-31 15:22",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
