@@ -1,33 +1,33 @@
 {
- "updated_et": "2026-12-30 21:41",
+ "updated_et": "2026-12-30 21:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 79 pts (27,764 to 27,844), net +8 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (27,764 to 27,852), net +34 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
-   "high": 27843.75,
+   "high": 27852.5,
    "low": 27764.5,
-   "close": 27819.0
+   "close": 27844.75
   }
  ],
  "headlines": [
-  {
-   "title": "China's factory activity contracts for a third straight month",
-   "summary": "China's factory activity contracts for a third straight month",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798684736.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798683762.0,
+   "ts": 1798684983.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "China's factory activity contracts for a third straight month",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "ts": 1798684973.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
@@ -102,12 +102,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798660174.0,
-   "sentiment": "neutral"
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "summary": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+   "ts": 1798660390.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:40",
- "sessions_updated_et": "2026-12-30 21:40",
+ "last_bar_et": "2026-12-30 21:48",
+ "sessions_updated_et": "2026-12-30 21:48",
  "sessions_kept": false,
- "last_price": 27819.0,
- "last_price_ts": 1798684800.0,
- "last_price_et": "2026-12-30 21:40",
+ "last_price": 27844.75,
+ "last_price_ts": 1798685280.0,
+ "last_price_et": "2026-12-30 21:48",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
