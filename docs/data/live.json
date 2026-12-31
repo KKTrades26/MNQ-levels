@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 18:07",
+ "updated_et": "2026-12-31 18:15",
  "sessions": [],
  "headlines": [
   {
@@ -91,11 +91,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "ts": 1798735316.0,
+   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
+   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "ts": 1798734725.0,
    "sentiment": "neutral"
   }
  ],
@@ -139,7 +139,7 @@
  "sessions_updated_et": "2026-12-31 18:01",
  "sessions_kept": false,
  "last_price": 27471.0,
- "last_price_ts": 1798758060.0,
+ "last_price_ts": 1798758070.0,
  "last_price_et": "2026-12-31 18:01",
  "last_price_source": "cnbc",
  "summary_v": 4
