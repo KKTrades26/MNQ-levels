@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 09:01",
+ "updated_et": "2026-12-31 09:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,23 +14,15 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net -27 pts. Reached Put Wall 2.",
+   "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net -20 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27584.25,
-   "close": 27683.25
+   "close": 27690.75
   }
  ],
  "headlines": [
-  {
-   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
-   "ts": 1798724460.0,
-   "sentiment": "bearish"
-  },
   {
    "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
    "summary": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -61,14 +53,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798722141.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "summary": "Trump hits refined copper imports with 15% tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798721604.0,
    "sentiment": "bearish"
   },
   {
@@ -117,6 +101,22 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798684983.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "China's factory activity contracts for a third straight month",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "ts": 1798684973.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "summary": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+   "ts": 1798675500.0,
    "sentiment": "bearish"
   }
  ],
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 08:59",
- "sessions_updated_et": "2026-12-31 08:59",
+ "last_bar_et": "2026-12-31 09:08",
+ "sessions_updated_et": "2026-12-31 09:08",
  "sessions_kept": false,
- "last_price": 27683.25,
- "last_price_ts": 1798725540.0,
- "last_price_et": "2026-12-31 08:59",
+ "last_price": 27690.75,
+ "last_price_ts": 1798726080.0,
+ "last_price_et": "2026-12-31 09:08",
  "last_price_source": "cnbc",
  "summary_v": 3
 }

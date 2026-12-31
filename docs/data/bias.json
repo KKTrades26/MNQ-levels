@@ -1,6 +1,6 @@
 {
  "generated_et": "2026-12-31 07:02",
- "price": 27693.0,
+ "price": 27692.75,
  "price_source": "cnbc",
  "levels_price": 27797.0,
  "bias": "Bearish",
@@ -11,7 +11,7 @@
  "why": [
   "Gamma is negative and price is 165 pts below the gamma flip.",
   "Last 5 sessions: -1.9%. The last session closed outside the one before it, so one side has been in control.",
-  "VIX is 17.9 (+6.3% on the day), rising, which is cautious."
+  "VIX is 17.7 (+5.1% on the day), rising, which is cautious."
  ],
  "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
@@ -32,8 +32,8 @@
   "regime": "Negative gamma",
   "net_gex_billion": -0.38,
   "vix": {
-   "level": 17.9,
-   "change_pct": 6.3
+   "level": 17.7,
+   "change_pct": 5.1
   },
   "auction": "Imbalanced",
   "auction_sub": "Initiative selling \u00b7 closed below the prior range",
