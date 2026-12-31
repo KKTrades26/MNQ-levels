@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 13:40",
+ "updated_et": "2026-12-31 13:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,16 +33,32 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 140 pts (27,267 to 27,407), net +8 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 140 pts (27,267 to 27,407), net -29 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27407.25,
    "low": 27267.0,
-   "close": 27386.75
+   "close": 27349.0
   }
  ],
  "headlines": [
+  {
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "ts": 1798742829.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+   "summary": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "ts": 1798742472.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
    "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -58,14 +74,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
    "ts": 1798737903.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
-   "summary": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "ts": 1798736696.0,
-   "sentiment": "bearish"
   },
   {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -130,14 +138,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
    "ts": 1798720397.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-   "summary": "Nvidia lost the stock market crown.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
-   "ts": 1798714800.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -170,18 +170,18 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
+   "Federal Reserve": true,
    "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 13:39",
- "sessions_updated_et": "2026-12-31 13:39",
+ "last_bar_et": "2026-12-31 13:49",
+ "sessions_updated_et": "2026-12-31 13:49",
  "sessions_kept": false,
- "last_price": 27386.75,
- "last_price_ts": 1798742340.0,
- "last_price_et": "2026-12-31 13:39",
+ "last_price": 27349.0,
+ "last_price_ts": 1798742940.0,
+ "last_price_et": "2026-12-31 13:49",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
