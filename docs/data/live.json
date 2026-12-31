@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:15",
+ "updated_et": "2026-12-31 10:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -23,13 +23,13 @@
   },
   {
    "label": "9:30 AM \u00b7 US open",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 230 pts (27,558 to 27,788), net -95 pts. Reached Put Wall, Put Wall 2.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 254 pts (27,533 to 27,788), net -196 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27558.0,
-   "close": 27639.25
+   "low": 27533.25,
+   "close": 27538.5
   }
  ],
  "headlines": [
@@ -98,6 +98,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798721604.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -106,28 +114,20 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+   "summary": "Nvidia lost the stock market crown.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
+   "ts": 1798714800.0,
+   "sentiment": "bullish"
+  },
+  {
    "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
    "ts": 1798709834.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "ts": 1798696801.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798687848.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -168,12 +168,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 10:14",
- "sessions_updated_et": "2026-12-31 10:14",
+ "last_bar_et": "2026-12-31 10:24",
+ "sessions_updated_et": "2026-12-31 10:24",
  "sessions_kept": false,
- "last_price": 27639.25,
- "last_price_ts": 1798730040.0,
- "last_price_et": "2026-12-31 10:14",
+ "last_price": 27538.5,
+ "last_price_ts": 1798730640.0,
+ "last_price_et": "2026-12-31 10:24",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
