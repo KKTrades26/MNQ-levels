@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 15:45",
+ "updated_et": "2026-12-31 15:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 92 pts (27,435 to 27,528), net +38 pts.",
+   "text": "Two-sided trade, no side in control. Range 125 pts (27,402 to 27,528), net +39 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27527.5,
-   "low": 27435.0,
-   "close": 27476.5
+   "low": 27402.5,
+   "close": 27477.75
   }
  ],
  "headlines": [
@@ -126,14 +126,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
-   "summary": "Wall Street Thinks Nvidia Will Hit $233 in 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWxfcFV5UW1Ya3ZndzJIejhRQnNlYUxjalFLY0ZEU3ljdzBHZTBXT0lOc2NKWTI2c1FYSnI0eGRvb2VGNVJKOXg1MHowT2NiN18wTHZqZE9qd1FiR3k4eGZOb3JRcW0xTFV3eWdRRFdUcExPUmFxaWJkUzRSck5qc09UbThwdzkxN21XZWhFZnFSR0d6QmNTMzlB?oc=5",
-   "ts": 1798726802.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
    "summary": "U.S. stocks have declined in five straight New Year's Eve trading sessions",
    "source": "MarketWatch",
@@ -148,6 +140,14 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
    "ts": 1798722000.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "ts": 1798720397.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -175,9 +175,7 @@
  "big_move": {
   "time": "Thu 9:36 AM",
   "points": -95.5,
-  "possible": [
-   "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher."
-  ]
+  "possible": []
  },
  "ok": {
   "prices": true,
@@ -198,12 +196,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 15:44",
- "sessions_updated_et": "2026-12-31 15:44",
+ "last_bar_et": "2026-12-31 15:54",
+ "sessions_updated_et": "2026-12-31 15:54",
  "sessions_kept": false,
- "last_price": 27476.5,
- "last_price_ts": 1798749840.0,
- "last_price_et": "2026-12-31 15:44",
+ "last_price": 27477.75,
+ "last_price_ts": 1798750440.0,
+ "last_price_et": "2026-12-31 15:54",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
