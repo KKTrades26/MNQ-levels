@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 14:40",
+ "updated_et": "2026-12-31 14:43",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,12 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 150 pts (27,267 to 27,417), net +3 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 150 pts (27,267 to 27,417), net +13 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27417.0,
    "low": 27267.0,
-   "close": 27381.25
+   "close": 27391.5
   }
  ],
  "headlines": [
@@ -68,6 +68,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798737903.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "source": "CNBC",
@@ -92,12 +100,28 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "summary": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
+   "ts": 1798731927.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
    "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "U.S. Treasury Yields Rise as Oil Climbs",
+   "summary": "U.S. Treasury Yields Rise as Oil Climbs",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+   "ts": 1798726140.0,
+   "sentiment": "bearish"
   },
   {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
@@ -108,36 +132,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "ts": 1798720397.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "ts": 1798696801.0,
+   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
+   "ts": 1798722000.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798687848.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798684983.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -181,17 +181,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 14:38",
- "sessions_updated_et": "2026-12-31 14:38",
+ "last_bar_et": "2026-12-31 14:41",
+ "sessions_updated_et": "2026-12-31 14:41",
  "sessions_kept": false,
- "last_price": 27381.25,
- "last_price_ts": 1798745880.0,
- "last_price_et": "2026-12-31 14:38",
+ "last_price": 27391.5,
+ "last_price_ts": 1798746060.0,
+ "last_price_et": "2026-12-31 14:41",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
