@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-30 21:30",
+ "updated_et": "2026-12-30 21:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -9 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net +1 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27801.75
+   "close": 27811.75
   }
  ],
  "headlines": [
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "China's factory activity contracts for a third straight month",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "ts": 1798684736.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
@@ -20,14 +28,6 @@
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798683762.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "China's factory activity contracts for a third straight month",
-   "summary": "China's factory activity contracts for a third straight month",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798682734.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
@@ -43,14 +43,6 @@
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "ts": 1798680420.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks drop as AI uncertainty mounts",
-   "summary": "Stocks drop as AI uncertainty mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "ts": 1798675380.0,
    "sentiment": "bearish"
   },
   {
@@ -78,12 +70,12 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
-   "summary": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
-   "ts": 1798662000.0,
-   "sentiment": "bearish"
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "ts": 1798663841.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -102,11 +94,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "summary": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-   "ts": 1798660390.0,
+   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+   "ts": 1798660174.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
+   "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
+   "ts": 1798660002.0,
    "sentiment": "bearish"
   }
  ],
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:29",
- "sessions_updated_et": "2026-12-30 21:29",
+ "last_bar_et": "2026-12-30 21:39",
+ "sessions_updated_et": "2026-12-30 21:39",
  "sessions_kept": false,
- "last_price": 27801.75,
- "last_price_ts": 1798684140.0,
- "last_price_et": "2026-12-30 21:29",
+ "last_price": 27811.75,
+ "last_price_ts": 1798684740.0,
+ "last_price_et": "2026-12-30 21:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
