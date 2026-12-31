@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 23:35",
+ "updated_et": "2026-12-30 23:36",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -3 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -4 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27807.5
+   "close": 27806.75
   }
  ],
  "headlines": [
@@ -19,6 +19,14 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
    "ts": 1798687848.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "ts": 1798687740.0,
    "sentiment": "neutral"
   },
   {
@@ -35,14 +43,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "ts": 1798684973.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798683720.0,
    "sentiment": "neutral"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 23:33",
- "sessions_updated_et": "2026-12-30 23:33",
+ "last_bar_et": "2026-12-30 23:34",
+ "sessions_updated_et": "2026-12-30 23:34",
  "sessions_kept": false,
- "last_price": 27807.5,
- "last_price_ts": 1798691580.0,
- "last_price_et": "2026-12-30 23:33",
+ "last_price": 27806.75,
+ "last_price_ts": 1798691640.0,
+ "last_price_et": "2026-12-30 23:34",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
