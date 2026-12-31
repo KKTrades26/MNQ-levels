@@ -1,7 +1,15 @@
 {
- "updated_et": "2026-12-31 18:25",
+ "updated_et": "2026-12-31 18:35",
  "sessions": [],
  "headlines": [
+  {
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "summary": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+   "ts": 1798758439.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
    "summary": "ServiceNow stands out on this list of stocks expected to recover in 2027",
@@ -88,14 +96,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798736601.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
-   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
-   "ts": 1798734725.0,
    "sentiment": "neutral"
   }
  ],
