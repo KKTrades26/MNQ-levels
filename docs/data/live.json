@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 11:40",
+ "updated_et": "2026-12-31 11:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 436 pts (27,352 to 27,788), net -359 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 436 pts (27,352 to 27,788), net -365 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
    "low": 27352.0,
-   "close": 27375.75
+   "close": 27369.25
   }
  ],
  "headlines": [
@@ -42,20 +42,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "ts": 1798734046.0,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798734300.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall sharply in the final session of 2026 as concerns about Fed\u2019s inflation fight and rising oil prices push up Treasury yields \u2014 live updates",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall sharply in the final session of 2026",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
-   "ts": 1798733940.0,
-   "sentiment": "bearish"
   },
   {
    "title": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
@@ -128,6 +120,14 @@
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
    "ts": 1798720397.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+   "summary": "Nvidia lost the stock market crown.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
+   "ts": 1798714800.0,
+   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 11:39",
- "sessions_updated_et": "2026-12-31 11:39",
+ "last_bar_et": "2026-12-31 11:49",
+ "sessions_updated_et": "2026-12-31 11:49",
  "sessions_kept": false,
- "last_price": 27375.75,
- "last_price_ts": 1798735140.0,
- "last_price_et": "2026-12-31 11:39",
+ "last_price": 27369.25,
+ "last_price_ts": 1798735740.0,
+ "last_price_et": "2026-12-31 11:49",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
