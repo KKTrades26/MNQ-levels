@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-31 01:05",
+ "updated_et": "2026-12-31 01:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -32 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -30 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27778.75
+   "close": 27780.75
   }
  ],
  "headlines": [
+  {
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "summary": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798696853.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
@@ -54,12 +62,28 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "ts": 1798683720.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
    "summary": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
    "ts": 1798676400.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798675380.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
@@ -78,35 +102,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles \u2013 Kitco PM Report",
-   "summary": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles \u2013 Kitco PM Report",
-   "source": "Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
-   "ts": 1798667028.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
-   "ts": 1798664685.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-   "ts": 1798664160.0,
    "sentiment": "bullish"
   }
  ],
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 01:03",
- "sessions_updated_et": "2026-12-31 01:03",
+ "last_bar_et": "2026-12-31 01:14",
+ "sessions_updated_et": "2026-12-31 01:14",
  "sessions_kept": false,
- "last_price": 27778.75,
- "last_price_ts": 1798696980.0,
- "last_price_et": "2026-12-31 01:03",
+ "last_price": 27780.75,
+ "last_price_ts": 1798697640.0,
+ "last_price_et": "2026-12-31 01:14",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
