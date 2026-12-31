@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 08:30",
+ "updated_et": "2026-12-31 08:40",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -85,15 +85,16 @@
    "title": "Initial Jobless Claims",
    "impact": "Medium",
    "why": "Weekly jobs number. Small unless it surprises.",
-   "actual": "",
+   "actual": "188K",
    "forecast": "190K",
-   "previous": "181K",
-   "result": "",
+   "previous": "182K",
+   "result": "better",
    "last": [
     -52.0,
-    -42.0
+    -42.0,
+    35.8
    ],
-   "last_n": 2,
+   "last_n": 3,
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""
@@ -175,13 +176,14 @@
    "why": "Weekly jobs number. Small unless it surprises.",
    "actual": "",
    "forecast": "",
-   "previous": "",
+   "previous": "188K",
    "result": "",
    "last": [
     -52.0,
-    -42.0
+    -42.0,
+    35.8
    ],
-   "last_n": 2,
+   "last_n": 3,
    "same_minute_count": 1,
    "combined_release": false,
    "combined_note": ""

@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-31 08:30",
+ "updated_et": "2026-12-31 08:40",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-30",
- "mnq_price": 27619.75,
+ "mnq_price": 27620.75,
  "mnq_source": "cnbc",
  "total_pts": 19.8,
  "up": 8,
@@ -31,7 +31,16 @@
    "prev": 461.75,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": []
+   "news": [
+    {
+     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Thu 8:37 AM ET",
+     "ts": 1798724246.0
+    }
+   ]
   },
   {
    "ticker": "NVDA",
@@ -64,7 +73,16 @@
    "prev": 271.76,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": []
+   "news": [
+    {
+     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Thu 8:37 AM ET",
+     "ts": 1798724246.0
+    }
+   ]
   },
   {
    "ticker": "AVGO",
@@ -88,7 +106,16 @@
    "prev": 705.0,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": []
+   "news": [
+    {
+     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Thu 8:37 AM ET",
+     "ts": 1798724246.0
+    }
+   ]
   },
   {
    "ticker": "SPCX",
