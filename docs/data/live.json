@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 04:37",
+ "updated_et": "2026-12-31 04:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,24 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 78 pts (27,660 to 27,738), net -13 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (27,660 to 27,738), net +6 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27738.0,
    "low": 27660.0,
-   "close": 27697.25
+   "close": 27716.25
   }
  ],
  "headlines": [
+  {
+   "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
+   "ts": 1798709834.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
    "summary": "Stock futures fall as traders limp into final trading day of 2026",
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
    "ts": 1798671180.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": 1798665467.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 04:36",
- "sessions_updated_et": "2026-12-31 04:36",
+ "last_bar_et": "2026-12-31 04:44",
+ "sessions_updated_et": "2026-12-31 04:44",
  "sessions_kept": false,
- "last_price": 27697.25,
- "last_price_ts": 1798709760.0,
- "last_price_et": "2026-12-31 04:36",
+ "last_price": 27716.25,
+ "last_price_ts": 1798710240.0,
+ "last_price_et": "2026-12-31 04:44",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
