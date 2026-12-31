@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 15:24",
+ "updated_et": "2026-12-31 15:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +83 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +74 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27527.5,
    "low": 27435.0,
-   "close": 27521.75
+   "close": 27512.75
   }
  ],
  "headlines": [
@@ -102,6 +102,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798735445.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
    "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
    "source": "MarketWatch",
@@ -131,14 +139,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
-   "summary": "Wall Street Thinks Nvidia Will Hit $233 in 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWxfcFV5UW1Ya3ZndzJIejhRQnNlYUxjalFLY0ZEU3ljdzBHZTBXT0lOc2NKWTI2c1FYSnI0eGRvb2VGNVJKOXg1MHowT2NiN18wTHZqZE9qd1FiR3k4eGZOb3JRcW0xTFV3eWdRRFdUcExPUmFxaWJkUzRSck5qc09UbThwdzkxN21XZWhFZnFSR0d6QmNTMzlB?oc=5",
-   "ts": 1798726802.0,
    "sentiment": "neutral"
   },
   {
@@ -175,9 +175,7 @@
  "big_move": {
   "time": "Thu 9:36 AM",
   "points": -95.5,
-  "possible": [
-   "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher."
-  ]
+  "possible": []
  },
  "ok": {
   "prices": true,
@@ -198,12 +196,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 15:22",
- "sessions_updated_et": "2026-12-31 15:22",
+ "last_bar_et": "2026-12-31 15:23",
+ "sessions_updated_et": "2026-12-31 15:23",
  "sessions_kept": false,
- "last_price": 27521.75,
- "last_price_ts": 1798748520.0,
- "last_price_et": "2026-12-31 15:22",
+ "last_price": 27512.75,
+ "last_price_ts": 1798748580.0,
+ "last_price_et": "2026-12-31 15:23",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
