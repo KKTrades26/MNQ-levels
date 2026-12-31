@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 20:51",
+ "updated_et": "2026-12-30 21:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -20 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -16 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27790.0
+   "close": 27794.5
   }
  ],
  "headlines": [
@@ -28,6 +28,14 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
    "ts": 1798676160.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
+   "ts": 1798673100.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
@@ -100,14 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
    "ts": 1798660002.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
-   "summary": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
-   "ts": 1798658354.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 20:50",
- "sessions_updated_et": "2026-12-30 20:50",
+ "last_bar_et": "2026-12-30 20:59",
+ "sessions_updated_et": "2026-12-30 20:59",
  "sessions_kept": false,
- "last_price": 27790.0,
- "last_price_ts": 1798681800.0,
- "last_price_et": "2026-12-30 20:50",
+ "last_price": 27794.5,
+ "last_price_ts": 1798682340.0,
+ "last_price_et": "2026-12-30 20:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
