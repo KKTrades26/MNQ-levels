@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 07:25",
+ "updated_et": "2026-12-31 07:35",
  "source": "TradingView + Forex Factory",
  "events": [
   {
@@ -373,7 +373,7 @@
    "impact": "High",
    "why": "Job openings. Watched by the Fed.",
    "actual": "",
-   "forecast": "7.75M",
+   "forecast": "7.74M",
    "previous": "7.739M",
    "result": "",
    "last": [],
@@ -407,7 +407,7 @@
    "impact": "High",
    "why": "Business health survey. Can move price on a surprise.",
    "actual": "",
-   "forecast": "55.1",
+   "forecast": "55",
    "previous": "55.4",
    "result": "",
    "last": [],
@@ -424,7 +424,7 @@
    "impact": "Medium",
    "why": "Private jobs estimate. Often moves before the official jobs report.",
    "actual": "",
-   "forecast": "45K",
+   "forecast": "43K",
    "previous": "76K",
    "result": "",
    "last": [],
@@ -478,7 +478,7 @@
    "impact": "High",
    "why": "Business health survey. Can move price on a surprise.",
    "actual": "",
-   "forecast": "55.2",
+   "forecast": "55",
    "previous": "55.8",
    "result": "",
    "last": [],
