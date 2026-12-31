@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 09:30",
+ "updated_et": "2026-12-31 09:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -15,14 +15,40 @@
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
    "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net +24 pts. Reached Put Wall 2.",
-   "live": true,
+   "live": false,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27584.25,
    "close": 27734.5
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 173 pts (27,614 to 27,788), net -90 pts. Reached Put Wall.",
+   "live": true,
+   "open": 27734.5,
+   "high": 27787.5,
+   "low": 27614.5,
+   "close": 27645.0
   }
  ],
  "headlines": [
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798727939.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSEJqTzFBZG5DWWJabVN6TkVxbGQ3VldEbnZYQlR5djFfS3A3ejlzZVBKN0piOE1uZmpHQldObldHV0NrTW0xYVJPbFdzNkdrUTlzSUsxcVdTejk5bjdHdm5oc2p0b29PVDdtcWVFbzk4aDl6Q2FtMFczU3lHbzRxdkpaRVZZbzJEZm5iTEd3dG5qeDE0WTdCc1BSZ0d3ckp1VDk0UUdrMmlVRXFXN2UxWk9HLVJVcTJVM0J0dGRCZklfb05pMUdBUA?oc=5",
+   "ts": 1798725463.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
    "summary": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -56,6 +82,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798721604.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -80,14 +114,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798695583.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
    "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
    "source": "New York Times",
@@ -101,22 +127,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798684983.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "China's factory activity contracts for a third straight month",
-   "summary": "China's factory activity contracts for a third straight month",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798684973.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-   "summary": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
-   "ts": 1798675500.0,
    "sentiment": "bearish"
   }
  ],
@@ -133,8 +143,8 @@
   }
  ],
  "big_move": {
-  "time": "Wed 10:36 AM",
-  "points": -94.2,
+  "time": "Thu 9:36 AM",
+  "points": -95.5,
   "possible": []
  },
  "ok": {
@@ -156,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 09:29",
- "sessions_updated_et": "2026-12-31 09:29",
+ "last_bar_et": "2026-12-31 09:38",
+ "sessions_updated_et": "2026-12-31 09:38",
  "sessions_kept": false,
- "last_price": 27734.5,
- "last_price_ts": 1798727340.0,
- "last_price_et": "2026-12-31 09:29",
+ "last_price": 27645.0,
+ "last_price_ts": 1798727880.0,
+ "last_price_et": "2026-12-31 09:38",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
