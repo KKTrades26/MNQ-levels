@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 21:50",
+ "updated_et": "2026-12-30 22:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (27,764 to 27,852), net +34 pts. Reached Call Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +57 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
-   "high": 27852.5,
+   "high": 27884.0,
    "low": 27764.5,
-   "close": 27844.75
+   "close": 27867.75
   }
  ],
  "headlines": [
@@ -30,28 +30,20 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "ts": 1798680420.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "source": "CBS News",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
-   "ts": 1798681564.0,
+   "ts": 1798673100.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-   "summary": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798680420.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks drop as AI uncertainty mounts",
-   "summary": "Stocks drop as AI uncertainty mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "ts": 1798675380.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -102,11 +94,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "summary": "Fed Minutes Show All Officials Supported December Rate Hike",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-   "ts": 1798660390.0,
+   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+   "ts": 1798660174.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
+   "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
+   "ts": 1798660002.0,
    "sentiment": "bearish"
   }
  ],
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:48",
- "sessions_updated_et": "2026-12-30 21:48",
+ "last_bar_et": "2026-12-30 21:59",
+ "sessions_updated_et": "2026-12-30 21:59",
  "sessions_kept": false,
- "last_price": 27844.75,
- "last_price_ts": 1798685280.0,
- "last_price_et": "2026-12-30 21:48",
+ "last_price": 27867.75,
+ "last_price_ts": 1798685940.0,
+ "last_price_et": "2026-12-30 21:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
