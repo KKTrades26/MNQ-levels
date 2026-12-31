@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 13:09",
+ "updated_et": "2026-12-31 13:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,12 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 137 pts (27,267 to 27,404), net -47 pts.",
+   "text": "Two-sided trade, no side in control. Range 137 pts (27,267 to 27,404), net -77 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27404.25,
    "low": 27267.0,
-   "close": 27331.5
+   "close": 27301.0
   }
  ],
  "headlines": [
@@ -49,6 +49,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798740283.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798737903.0,
    "sentiment": "neutral"
   },
   {
@@ -74,14 +82,6 @@
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798735974.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-   "summary": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798735801.0,
-   "sentiment": "neutral"
   },
   {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 13:07",
- "sessions_updated_et": "2026-12-31 13:07",
+ "last_bar_et": "2026-12-31 13:18",
+ "sessions_updated_et": "2026-12-31 13:18",
  "sessions_kept": false,
- "last_price": 27331.5,
- "last_price_ts": 1798740420.0,
- "last_price_et": "2026-12-31 13:07",
+ "last_price": 27301.0,
+ "last_price_ts": 1798741080.0,
+ "last_price_et": "2026-12-31 13:18",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
