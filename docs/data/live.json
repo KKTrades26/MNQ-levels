@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-31 02:20",
+ "updated_et": "2026-12-31 02:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 174 pts (27,710 to 27,884), net -88 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 187 pts (27,697 to 27,884), net -106 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
-   "low": 27710.0,
-   "close": 27723.0
+   "low": 27697.0,
+   "close": 27704.25
   }
  ],
  "headlines": [
@@ -62,6 +62,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798675380.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "source": "CBS News",
@@ -75,14 +83,6 @@
    "source": "The Hill",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
    "ts": 1798671180.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall as Fed minutes suggest potential for more aggressive rate hikes in 2027",
-   "summary": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "ts": 1798670820.0,
    "sentiment": "bearish"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 02:18",
- "sessions_updated_et": "2026-12-31 02:18",
+ "last_bar_et": "2026-12-31 02:29",
+ "sessions_updated_et": "2026-12-31 02:29",
  "sessions_kept": false,
- "last_price": 27723.0,
- "last_price_ts": 1798701480.0,
- "last_price_et": "2026-12-31 02:18",
+ "last_price": 27704.25,
+ "last_price_ts": 1798702140.0,
+ "last_price_et": "2026-12-31 02:29",
  "last_price_source": "cnbc",
  "summary_v": 3
 }

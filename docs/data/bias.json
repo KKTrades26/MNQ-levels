@@ -1,15 +1,15 @@
 {
  "generated_et": "2026-12-30 18:05",
- "price": 27729.0,
+ "price": 27715.25,
  "price_source": "cnbc",
  "levels_price": 27797.0,
  "bias": "Bearish",
  "expected_day": "Balanced",
  "confidence": "High",
  "score": -4,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 118 pts above price, and it decides which way this leans. Options expect about \u00b1261 pts today.",
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 132 pts above price, and it decides which way this leans. Options expect about \u00b1261 pts today.",
  "why": [
-  "Gamma is negative and price is 118 pts below the gamma flip.",
+  "Gamma is negative and price is 132 pts below the gamma flip.",
   "Last 5 sessions: -1.5%. The last session closed inside the one before it, so the market has been balanced.",
   "VIX is 16.8 (+8.2% on the day), rising, which is cautious."
  ],
