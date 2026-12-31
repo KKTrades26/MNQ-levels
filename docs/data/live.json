@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 21:00",
+ "updated_et": "2026-12-30 21:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -16 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -24 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27794.5
+   "close": 27787.0
   }
  ],
  "headlines": [
@@ -18,7 +18,7 @@
    "summary": "China's factory activity contracts for a third straight month",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798681109.0,
+   "ts": 1798682734.0,
    "sentiment": "neutral"
   },
   {
@@ -26,7 +26,7 @@
    "summary": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798676160.0,
+   "ts": 1798680420.0,
    "sentiment": "bearish"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 20:59",
- "sessions_updated_et": "2026-12-30 20:59",
+ "last_bar_et": "2026-12-30 21:09",
+ "sessions_updated_et": "2026-12-30 21:09",
  "sessions_kept": false,
- "last_price": 27794.5,
- "last_price_ts": 1798682340.0,
- "last_price_et": "2026-12-30 20:59",
+ "last_price": 27787.0,
+ "last_price_ts": 1798682940.0,
+ "last_price_et": "2026-12-30 21:09",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
