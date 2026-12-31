@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 16:48",
+ "updated_et": "2026-12-31 17:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +44 pts.",
+   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +32 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27533.75,
    "low": 27402.5,
-   "close": 27483.0
+   "close": 27471.0
   }
  ],
  "headlines": [
@@ -186,12 +186,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 16:46",
- "sessions_updated_et": "2026-12-31 16:46",
+ "last_bar_et": "2026-12-31 16:59",
+ "sessions_updated_et": "2026-12-31 16:59",
  "sessions_kept": false,
- "last_price": 27483.0,
- "last_price_ts": 1798753560.0,
- "last_price_et": "2026-12-31 16:46",
+ "last_price": 27471.0,
+ "last_price_ts": 1798754340.0,
+ "last_price_et": "2026-12-31 16:59",
  "last_price_source": "cnbc",
  "summary_v": 4
 }
