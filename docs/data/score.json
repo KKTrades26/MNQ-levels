@@ -1223,8 +1223,8 @@
   },
   {
    "start": "2026-12-31 07:02",
-   "end": "2026-12-31 16:59",
-   "closed": false,
+   "end": "2026-12-31 17:28",
+   "closed": true,
    "levels": [
     {
      "name": "Call Wall",

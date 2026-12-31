@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-31 17:25",
+ "updated_et": "2026-12-31 17:28",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall, Put Wall, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall 2, G-Flip.",
    "live": false,
    "open": 27810.5,
    "high": 27884.0,
@@ -14,7 +14,7 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net +24 pts. Reached Put Wall 2.",
+   "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net +24 pts. Reached G-Flip.",
    "live": false,
    "open": 27710.25,
    "high": 27747.5,
@@ -24,7 +24,7 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -357 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -357 pts. Reached Put Wall, G-Flip, King.",
    "live": false,
    "open": 27734.5,
    "high": 27787.5,
@@ -34,7 +34,7 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 192 pts (27,267 to 27,459), net +60 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 192 pts (27,267 to 27,459), net +60 pts. Reached Put Wall, King.",
    "live": false,
    "open": 27378.25,
    "high": 27459.25,
@@ -60,14 +60,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&mod=mw_rss_bulletins",
    "ts": 1798755423.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "summary": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "ts": 1798753680.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -147,6 +139,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798736601.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "ts": 1798735316.0,
    "sentiment": "neutral"
   }
  ],
