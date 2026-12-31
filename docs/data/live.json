@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:42",
+ "updated_et": "2026-12-31 10:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 336 pts (27,451 to 27,788), net -280 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 338 pts (27,449 to 27,788), net -260 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27451.0,
-   "close": 27454.0
+   "low": 27449.0,
+   "close": 27474.75
   }
  ],
  "headlines": [
@@ -98,6 +98,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798721604.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -119,14 +127,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
    "ts": 1798709834.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
-   "ts": 1798707100.0,
    "sentiment": "bearish"
   }
  ],
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 10:40",
- "sessions_updated_et": "2026-12-31 10:40",
+ "last_bar_et": "2026-12-31 10:48",
+ "sessions_updated_et": "2026-12-31 10:48",
  "sessions_kept": false,
- "last_price": 27454.0,
- "last_price_ts": 1798731600.0,
- "last_price_et": "2026-12-31 10:40",
+ "last_price": 27474.75,
+ "last_price_ts": 1798732080.0,
+ "last_price_et": "2026-12-31 10:48",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
