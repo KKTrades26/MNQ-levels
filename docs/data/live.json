@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 19:15",
+ "updated_et": "2026-12-30 19:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -25 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -18 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27785.25
+   "close": 27793.0
   }
  ],
  "headlines": [
@@ -20,6 +20,14 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
    "ts": 1798673160.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Wall Street\u2019s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "summary": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
+   "ts": 1798665540.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -100,14 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
    "ts": 1798649758.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "summary": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "ts": 1798647132.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 19:14",
- "sessions_updated_et": "2026-12-30 19:14",
+ "last_bar_et": "2026-12-30 19:24",
+ "sessions_updated_et": "2026-12-30 19:24",
  "sessions_kept": false,
- "last_price": 27785.25,
- "last_price_ts": 1798676040.0,
- "last_price_et": "2026-12-30 19:14",
+ "last_price": 27793.0,
+ "last_price_ts": 1798676640.0,
+ "last_price_et": "2026-12-30 19:24",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
