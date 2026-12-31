@@ -50,7 +50,7 @@ Daily MNQ gamma levels from free delayed QQQ options data. The live site is [htt
 - `grok/x-notes.md` has no entries yet.
 - Keyaan said NOT to build the Tonight page.
 - Cloudflare Worker (`worker/worker.js`) must be redeployed for `/summary` crumb retry, `/quote` daily-change fields, and research.html quote fallbacks to take effect on the live site. GitHub Pages only serves `docs/`.
-- Yahoo `MNQ=F` / `NQ=F` 1-minute bars and quotes can freeze while QQQ stays current. The live bar still prefers MotiveWave at `127.0.0.1:8765/price`, then uses the freshest of Yahoo and the free CNBC `@ND.1` Nasdaq futures quote. The live job falls back to CNBC 1-minute bars, keeps the last good sessions with their original timestamp, and the health check fails on empty sessions or stale prices. No Worker redeploy and no new secrets.
+- Yahoo `MNQ=F` / `NQ=F` 1-minute bars and quotes can freeze while QQQ stays current. The live bar still prefers MotiveWave at `127.0.0.1:8765/price`, then uses the freshest of Yahoo and the free CNBC `@ND.1` Nasdaq futures quote. The live job falls back to CNBC 1-minute bars, keeps the last good sessions with their original timestamp, and the health check fails on empty sessions or stale prices while Globex is open. Health checks skip the 17:00–18:00 ET halt, weekends, CME holidays, and a short grace after the 18:00 ET reopen. CNBC settlement quotes can stamp `last_time` as midnight; that is not a real trade time. No Worker redeploy and no new secrets.
 
 
 ## Handoff Log
@@ -63,6 +63,11 @@ Newest first. Copy this shape for each new entry:
 - Files:
 - Still open:
 ```
+
+### 2026-12-30 — Grok Bot (health check false stale at Globex reopen)
+- Changed: The 18:00 ET Update live health check failed because CME equity futures reopen then, so the newest 1-minute bar is still 16:59 from the daily halt. `health.py` treated 18:00 as a normal open session and also read CNBC `@ND.1` `last_time` `2026-12-30T00:00:00.000-0500` as a real trade time. That midnight value is a settlement/date stamp (`last_timedate` `12:00 AM EST`), which is why `last_price_et` became `2026-12-30 00:00`. Freshness checks now skip the daily halt, weekend, CME holiday full closes and early closes, and a 30-minute grace after the 18:00 ET reopen. Mid-session stale bars/prices/score still fail. CNBC midnight stamps are ignored and the live job falls back to the last bar clock. Forex Factory news is still HTTP 403 / Cloudflare with no free RSS, so the dead-feed line stays a warning. Did not edit `docs/data/`. No Worker redeploy. No GEX formula change.
+- Files: `engine/mnq_feed.py`, `engine/live.py`, `engine/health.py`, `docs/livebar.js`, `docs/sw.js`, `tests/test_stale_price.py`, `tests/test_live_price.js`, `tests/test_gamma_map.js`, `HANDOFF.md`
+- Still open: Next live job must rewrite `live.json` after this lands. Do not merge until Claude reviews.
 
 ### 2026-12-30 — Grok Bot (stale MNQ price fallback)
 - Changed: Yahoo MNQ futures froze around 2:05 PM ET while QQQ kept moving, `live.json` blanked sessions, and the live bar still said Yahoo (~10m delay) with the browser clock. MotiveWave stays first. The site now picks the freshest free quote from Yahoo or CNBC `@ND.1`, shows the quote's own ET timestamp and age, and warns on the live bar, What to do now box, and 3D views when the print is older than 20 minutes. The live job uses CNBC 1-minute bars when Yahoo bars are missing or stale, keeps the last good sessions and original `last_bar_et`, and writes `last_price` with its quote timestamp. Health check fails during futures hours if sessions are empty or prices/bars/score are stale. Did not edit `docs/data/`. No Worker redeploy.

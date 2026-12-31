@@ -1185,6 +1185,7 @@ def run(levels_data):
            "ok": {}}
     prev = previous_live()
     df = None
+    bar_src = None
     try:
         df, bar_src = mnq_feed.load_bars(now)
         if df is None or len(df) == 0:
@@ -1244,12 +1245,18 @@ def run(levels_data):
             quote = mnq_feed.best_quote(now)
         except Exception as qe:
             print("Fallback quote failed:", qe)
-        if quote and quote.get("price") is not None:
+        if quote and quote.get("price") is not None and quote.get("ts") is not None:
             q_ts = quote.get("ts")
             out["last_price"] = quote["price"]
             out["last_price_ts"] = q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts
             out["last_price_et"] = mnq_feed.stamp_et(q_ts)
             out["last_price_source"] = quote.get("source")
+        elif df is not None and len(df):
+            last_ts = df.index[-1]
+            out["last_price"] = float(df["Close"].iloc[-1])
+            out["last_price_ts"] = last_ts.timestamp()
+            out["last_price_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
+            out["last_price_source"] = bar_src or "bars"
         keep_previous_sessions(out, prev)
     ok, heads, feed_ok = fetch_headlines(now.timestamp())
     out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
