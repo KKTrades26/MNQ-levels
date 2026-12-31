@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 12:00",
+ "updated_et": "2026-12-31 12:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,29 +24,47 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -354 pts. Reached Put Wall, Put Wall 2.",
-   "live": true,
+   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -357 pts. Reached Put Wall, Put Wall 2.",
+   "live": false,
    "open": 27734.5,
    "high": 27787.5,
    "low": 27339.5,
-   "close": 27380.75
+   "close": 27377.75
+  },
+  {
+   "label": "12:00 PM \u00b7 Midday",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 39 pts (27,365 to 27,404), net -4 pts.",
+   "live": true,
+   "open": 27378.25,
+   "high": 27404.25,
+   "low": 27365.25,
+   "close": 27374.0
   }
  ],
  "headlines": [
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798736399.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
    "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798736356.0,
+   "ts": 1798736931.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+   "summary": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "ts": 1798736696.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
    "sentiment": "neutral"
   },
   {
@@ -58,11 +76,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
-   "summary": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%",
+   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798735200.0,
+   "ts": 1798735801.0,
    "sentiment": "neutral"
   },
   {
@@ -88,14 +106,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-   "summary": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "ts": 1798723708.0,
-   "sentiment": "bearish"
   },
   {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
@@ -166,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 11:58",
- "sessions_updated_et": "2026-12-31 11:58",
+ "last_bar_et": "2026-12-31 12:09",
+ "sessions_updated_et": "2026-12-31 12:09",
  "sessions_kept": false,
- "last_price": 27380.75,
- "last_price_ts": 1798736280.0,
- "last_price_et": "2026-12-31 11:58",
+ "last_price": 27374.0,
+ "last_price_ts": 1798736940.0,
+ "last_price_et": "2026-12-31 12:09",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
