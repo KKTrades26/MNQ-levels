@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 11:32",
+ "updated_et": "2026-12-31 11:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,15 +24,31 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 435 pts (27,353 to 27,788), net -344 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 436 pts (27,352 to 27,788), net -359 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27352.75,
-   "close": 27390.25
+   "low": 27352.0,
+   "close": 27375.75
   }
  ],
  "headlines": [
+  {
+   "title": "Just one of the 30 components of the Dow is in positive territory today",
+   "summary": "Just one of the 30 components of the Dow is in positive territory today",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "ts": 1798734725.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "ts": 1798734046.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Stock Market Today: Dow, S&P 500 and Nasdaq fall sharply in the final session of 2026 as concerns about Fed\u2019s inflation fight and rising oil prices push up Treasury yields \u2014 live updates",
    "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq fall sharply in the final session of 2026",
@@ -112,22 +128,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
    "ts": 1798720397.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-   "summary": "Nvidia lost the stock market crown.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
-   "ts": 1798714800.0,
-   "sentiment": "bullish"
-  },
-  {
-   "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-   "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
-   "ts": 1798709834.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 11:31",
- "sessions_updated_et": "2026-12-31 11:31",
+ "last_bar_et": "2026-12-31 11:39",
+ "sessions_updated_et": "2026-12-31 11:39",
  "sessions_kept": false,
- "last_price": 27390.25,
- "last_price_ts": 1798734660.0,
- "last_price_et": "2026-12-31 11:31",
+ "last_price": 27375.75,
+ "last_price_ts": 1798735140.0,
+ "last_price_et": "2026-12-31 11:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
