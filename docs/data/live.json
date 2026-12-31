@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-31 01:25",
+ "updated_et": "2026-12-31 01:32",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 124 pts (27,760 to 27,884), net -48 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 132 pts (27,752 to 27,884), net -45 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
-   "low": 27760.25,
-   "close": 27762.0
+   "low": 27751.5,
+   "close": 27765.5
   }
  ],
  "headlines": [
@@ -62,14 +62,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798683720.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
    "summary": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
    "source": "Reuters",
@@ -108,6 +100,14 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+   "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
+   "ts": 1798664685.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 01:24",
- "sessions_updated_et": "2026-12-31 01:24",
+ "last_bar_et": "2026-12-31 01:31",
+ "sessions_updated_et": "2026-12-31 01:31",
  "sessions_kept": false,
- "last_price": 27762.0,
- "last_price_ts": 1798698240.0,
- "last_price_et": "2026-12-31 01:24",
+ "last_price": 27765.5,
+ "last_price_ts": 1798698660.0,
+ "last_price_et": "2026-12-31 01:31",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
