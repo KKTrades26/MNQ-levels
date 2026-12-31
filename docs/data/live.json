@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 06:45",
+ "updated_et": "2026-12-31 06:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,29 +14,29 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -20 pts.",
+   "text": "Two-sided trade, no side in control. Range 92 pts (27,656 to 27,748), net -41 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
-   "low": 27660.0,
-   "close": 27690.75
+   "low": 27655.5,
+   "close": 27669.5
   }
  ],
  "headlines": [
-  {
-   "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-   "summary": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-   "ts": 1798713905.0,
-   "sentiment": "bearish"
-  },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798713264.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% import tariff",
+   "summary": "Trump hits refined copper imports with 15% import tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798712026.0,
    "sentiment": "bearish"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 06:44",
- "sessions_updated_et": "2026-12-31 06:44",
+ "last_bar_et": "2026-12-31 06:54",
+ "sessions_updated_et": "2026-12-31 06:54",
  "sessions_kept": false,
- "last_price": 27690.75,
- "last_price_ts": 1798717440.0,
- "last_price_et": "2026-12-31 06:44",
+ "last_price": 27669.5,
+ "last_price_ts": 1798718040.0,
+ "last_price_et": "2026-12-31 06:54",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
