@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 08:02",
+ "updated_et": "2026-12-31 08:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,29 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 153 pts (27,595 to 27,748), net -114 pts. Reached Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 163 pts (27,584 to 27,748), net -109 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
-   "low": 27594.75,
-   "close": 27596.5
+   "low": 27584.25,
+   "close": 27601.5
   }
  ],
  "headlines": [
+  {
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798722141.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
    "summary": "Stock futures fall as traders limp into final trading day of 2026",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798721695.0,
+   "ts": 1798721775.0,
    "sentiment": "bearish"
   },
   {
@@ -61,14 +69,6 @@
    "source": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
    "ts": 1798716900.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798713264.0,
    "sentiment": "bearish"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 08:00",
- "sessions_updated_et": "2026-12-31 08:00",
+ "last_bar_et": "2026-12-31 08:08",
+ "sessions_updated_et": "2026-12-31 08:08",
  "sessions_kept": false,
- "last_price": 27596.5,
- "last_price_ts": 1798722000.0,
- "last_price_et": "2026-12-31 08:00",
+ "last_price": 27601.5,
+ "last_price_ts": 1798722480.0,
+ "last_price_et": "2026-12-31 08:08",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
