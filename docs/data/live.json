@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 16:09",
+ "updated_et": "2026-12-31 16:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +60 pts.",
+   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +30 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27533.75,
    "low": 27402.5,
-   "close": 27499.0
+   "close": 27469.5
   }
  ],
  "headlines": [
@@ -70,12 +70,20 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
-   "summary": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798750980.0,
+   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
+   "ts": 1798750952.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798747676.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
@@ -140,14 +148,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&mod=mw_rss_bulletins",
    "ts": 1798733247.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
-   "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
-   "ts": 1798729293.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -196,12 +196,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 16:07",
- "sessions_updated_et": "2026-12-31 16:07",
+ "last_bar_et": "2026-12-31 16:19",
+ "sessions_updated_et": "2026-12-31 16:19",
  "sessions_kept": false,
- "last_price": 27499.0,
- "last_price_ts": 1798751220.0,
- "last_price_et": "2026-12-31 16:07",
+ "last_price": 27469.5,
+ "last_price_ts": 1798751940.0,
+ "last_price_et": "2026-12-31 16:19",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
