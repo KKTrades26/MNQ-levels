@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 07:02",
+ "updated_et": "2026-12-31 07:07",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,21 +14,21 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 100 pts (27,647 to 27,748), net -54 pts.",
+   "text": "Two-sided trade, no side in control. Range 100 pts (27,647 to 27,748), net -44 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27647.0,
-   "close": 27656.25
+   "close": 27666.75
   }
  ],
  "headlines": [
   {
-   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
-   "ts": 1798716900.0,
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798715414.0,
    "sentiment": "bearish"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 07:01",
- "sessions_updated_et": "2026-12-31 07:01",
+ "last_bar_et": "2026-12-31 07:05",
+ "sessions_updated_et": "2026-12-31 07:05",
  "sessions_kept": false,
- "last_price": 27656.25,
- "last_price_ts": 1798718460.0,
- "last_price_et": "2026-12-31 07:01",
+ "last_price": 27666.75,
+ "last_price_ts": 1798718700.0,
+ "last_price_et": "2026-12-31 07:05",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
