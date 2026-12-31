@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 11:50",
+ "updated_et": "2026-12-31 12:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,29 +24,53 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 436 pts (27,352 to 27,788), net -365 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -354 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27352.0,
-   "close": 27369.25
+   "low": 27339.5,
+   "close": 27380.75
   }
  ],
  "headlines": [
   {
-   "title": "Just one of the 30 components of the Dow is in positive territory today",
-   "summary": "Just one of the 30 components of the Dow is in positive territory today",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
-   "ts": 1798734725.0,
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736399.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798736356.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798735974.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
    "summary": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798734300.0,
+   "ts": 1798735200.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
+   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "ts": 1798734725.0,
    "sentiment": "neutral"
   },
   {
@@ -58,27 +82,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798729959.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
    "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798727939.0,
    "sentiment": "neutral"
   },
   {
@@ -95,14 +103,6 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8c1e203f-53b8-49ed-9f70-704a99e76d91&mod=mw_rss_bulletins",
    "ts": 1798723678.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798722675.0,
    "sentiment": "neutral"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 11:49",
- "sessions_updated_et": "2026-12-31 11:49",
+ "last_bar_et": "2026-12-31 11:58",
+ "sessions_updated_et": "2026-12-31 11:58",
  "sessions_kept": false,
- "last_price": 27369.25,
- "last_price_ts": 1798735740.0,
- "last_price_et": "2026-12-31 11:49",
+ "last_price": 27380.75,
+ "last_price_ts": 1798736280.0,
+ "last_price_et": "2026-12-31 11:58",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
