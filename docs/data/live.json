@@ -1,26 +1,18 @@
 {
- "updated_et": "2026-12-31 00:15",
+ "updated_et": "2026-12-31 00:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -20 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -42 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27790.75
+   "close": 27768.25
   }
  ],
  "headlines": [
-  {
-   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798691280.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
    "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
@@ -43,6 +35,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "ts": 1798684973.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "ts": 1798683720.0,
    "sentiment": "neutral"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 00:13",
- "sessions_updated_et": "2026-12-31 00:13",
+ "last_bar_et": "2026-12-31 00:24",
+ "sessions_updated_et": "2026-12-31 00:24",
  "sessions_kept": false,
- "last_price": 27790.75,
- "last_price_ts": 1798693980.0,
- "last_price_et": "2026-12-31 00:13",
+ "last_price": 27768.25,
+ "last_price_ts": 1798694640.0,
+ "last_price_et": "2026-12-31 00:24",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
