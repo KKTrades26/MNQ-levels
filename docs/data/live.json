@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 04:55",
+ "updated_et": "2026-12-31 05:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (27,660 to 27,738), net +8 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (27,660 to 27,748), net +31 pts.",
    "live": true,
    "open": 27710.25,
-   "high": 27738.0,
+   "high": 27747.5,
    "low": 27660.0,
-   "close": 27717.75
+   "close": 27741.0
   }
  ],
  "headlines": [
@@ -54,14 +54,6 @@
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798706401.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Copper surges after Trump imposes new tariff",
-   "summary": "Copper surges after Trump imposes new tariff",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-   "ts": 1798705077.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
@@ -118,6 +110,14 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
    "ts": 1798671180.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "ts": 1798665467.0,
+   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 04:53",
- "sessions_updated_et": "2026-12-31 04:53",
+ "last_bar_et": "2026-12-31 05:04",
+ "sessions_updated_et": "2026-12-31 05:04",
  "sessions_kept": false,
- "last_price": 27717.75,
- "last_price_ts": 1798710780.0,
- "last_price_et": "2026-12-31 04:53",
+ "last_price": 27741.0,
+ "last_price_ts": 1798711440.0,
+ "last_price_et": "2026-12-31 05:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
