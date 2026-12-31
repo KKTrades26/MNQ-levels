@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 14:55",
+ "updated_et": "2026-12-31 15:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,12 +34,22 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 177 pts (27,267 to 27,444), net +58 pts.",
-   "live": true,
+   "text": "Price pushed down, then got rejected and bounced. Range 192 pts (27,267 to 27,459), net +60 pts.",
+   "live": false,
    "open": 27378.25,
-   "high": 27444.25,
+   "high": 27459.25,
    "low": 27267.0,
-   "close": 27436.0
+   "close": 27438.5
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Quiet, tight range. Range 24 pts (27,435 to 27,460), net +13 pts.",
+   "live": true,
+   "open": 27439.0,
+   "high": 27459.5,
+   "low": 27435.0,
+   "close": 27451.75
   }
  ],
  "headlines": [
@@ -72,7 +82,7 @@
    "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798737903.0,
+   "ts": 1798742403.0,
    "sentiment": "neutral"
   },
   {
@@ -186,12 +196,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 14:54",
- "sessions_updated_et": "2026-12-31 14:54",
+ "last_bar_et": "2026-12-31 15:04",
+ "sessions_updated_et": "2026-12-31 15:04",
  "sessions_kept": false,
- "last_price": 27436.0,
- "last_price_ts": 1798746840.0,
- "last_price_et": "2026-12-31 14:54",
+ "last_price": 27451.75,
+ "last_price_ts": 1798747440.0,
+ "last_price_et": "2026-12-31 15:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
