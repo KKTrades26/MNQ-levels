@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 04:45",
+ "updated_et": "2026-12-31 04:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (27,660 to 27,738), net +6 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 78 pts (27,660 to 27,738), net +8 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27738.0,
    "low": 27660.0,
-   "close": 27716.25
+   "close": 27717.75
   }
  ],
  "headlines": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 04:44",
- "sessions_updated_et": "2026-12-31 04:44",
+ "last_bar_et": "2026-12-31 04:53",
+ "sessions_updated_et": "2026-12-31 04:53",
  "sessions_kept": false,
- "last_price": 27716.25,
- "last_price_ts": 1798710240.0,
- "last_price_et": "2026-12-31 04:44",
+ "last_price": 27717.75,
+ "last_price_ts": 1798710780.0,
+ "last_price_et": "2026-12-31 04:53",
  "last_price_source": "cnbc",
  "summary_v": 3
 }

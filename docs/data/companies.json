@@ -1,8 +1,8 @@
 {
- "updated_et": "2026-12-31 04:45",
+ "updated_et": "2026-12-31 04:55",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 27688.5,
+ "mnq_price": 27719.25,
  "mnq_source": "cnbc",
  "total_pts": 21.9,
  "up": 8,
@@ -19,16 +19,7 @@
    "prev": 339.84,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
-     "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
-     "source": "Yahoo Finance",
-     "tag": "bearish",
-     "published": "Wed 12:49 PM ET",
-     "ts": 1798652947.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "MSFT",
