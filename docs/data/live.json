@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:25",
+ "updated_et": "2026-12-31 10:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,12 +24,12 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 254 pts (27,533 to 27,788), net -196 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 275 pts (27,513 to 27,788), net -213 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27533.25,
-   "close": 27538.5
+   "low": 27512.75,
+   "close": 27521.75
   }
  ],
  "headlines": [
@@ -98,14 +98,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "summary": "Trump hits refined copper imports with 15% tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798721604.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -120,6 +112,14 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
    "ts": 1798714800.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump",
+   "summary": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYl9PcE9PYjBhbG1kVl9zNXdDb0pZVDlLUVQ1dk1hRExla1RXblJPV2ZvNFhGMGNQSzYyTEg4RWIzRzUwa2tqUVVkazk3YTI0ZHpKd2hyeXpSUUh2bWt6dmotcV9tcXlseXZWeldiYUlMYWQ1LUE2UzZlOTFEUzN0d01EbFc5NHpaVnlka3RYYUcwY1ZjMFhZ?oc=5",
+   "ts": 1798711200.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
@@ -168,12 +168,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 10:24",
- "sessions_updated_et": "2026-12-31 10:24",
+ "last_bar_et": "2026-12-31 10:33",
+ "sessions_updated_et": "2026-12-31 10:33",
  "sessions_kept": false,
- "last_price": 27538.5,
- "last_price_ts": 1798730640.0,
- "last_price_et": "2026-12-31 10:24",
+ "last_price": 27521.75,
+ "last_price_ts": 1798731180.0,
+ "last_price_et": "2026-12-31 10:33",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
