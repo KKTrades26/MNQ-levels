@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-31 00:25",
+ "updated_et": "2026-12-31 00:33",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -42 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net -21 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27768.25
+   "close": 27789.25
   }
  ],
  "headlines": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 00:24",
- "sessions_updated_et": "2026-12-31 00:24",
+ "last_bar_et": "2026-12-31 00:31",
+ "sessions_updated_et": "2026-12-31 00:31",
  "sessions_kept": false,
- "last_price": 27768.25,
- "last_price_ts": 1798694640.0,
- "last_price_et": "2026-12-31 00:24",
+ "last_price": 27789.25,
+ "last_price_ts": 1798695060.0,
+ "last_price_et": "2026-12-31 00:31",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
