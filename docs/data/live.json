@@ -1,18 +1,26 @@
 {
- "updated_et": "2026-12-31 02:00",
+ "updated_et": "2026-12-31 02:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 157 pts (27,727 to 27,884), net -70 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 166 pts (27,718 to 27,884), net -73 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
-   "low": 27726.75,
-   "close": 27740.75
+   "low": 27718.0,
+   "close": 27737.5
   }
  ],
  "headlines": [
+  {
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "summary": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798697446.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
@@ -54,11 +62,43 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
+   "ts": 1798673100.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Federal Reserve meeting minutes point to more rate hikes",
+   "summary": "Federal Reserve meeting minutes point to more rate hikes",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
+   "ts": 1798671180.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall as Fed minutes suggest potential for more aggressive rate hikes in 2027",
+   "summary": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
+   "ts": 1798670820.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+   "ts": 1798664741.0,
    "sentiment": "bullish"
   },
   {
@@ -68,46 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
-   "ts": 1798661756.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "summary": "Watch: On the ground in Cuba after US strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "ts": 1798660743.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
-   "summary": "Fed officials backed future rate hikes after inflation fight 'stalled': minutes",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
-   "ts": 1798660002.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
-   "summary": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
-   "ts": 1798658354.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
-   "summary": "Watch the Fed minutes for insight into the last rate decision.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
-   "ts": 1798649758.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -161,17 +161,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 01:59",
- "sessions_updated_et": "2026-12-31 01:59",
+ "last_bar_et": "2026-12-31 02:09",
+ "sessions_updated_et": "2026-12-31 02:09",
  "sessions_kept": false,
- "last_price": 27740.75,
- "last_price_ts": 1798700340.0,
- "last_price_et": "2026-12-31 01:59",
+ "last_price": 27737.5,
+ "last_price_ts": 1798700940.0,
+ "last_price_et": "2026-12-31 02:09",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
