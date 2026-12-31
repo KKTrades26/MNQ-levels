@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 08:10",
+ "updated_et": "2026-12-31 08:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,24 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 163 pts (27,584 to 27,748), net -109 pts. Reached Put Wall 2.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 163 pts (27,584 to 27,748), net -95 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27584.25,
-   "close": 27601.5
+   "close": 27615.0
   }
  ],
  "headlines": [
+  {
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798722675.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -36,16 +44,8 @@
    "summary": "Stock futures fall as traders limp into final trading day of 2026",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798721775.0,
+   "ts": 1798722028.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798721538.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -64,11 +64,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
-   "ts": 1798716900.0,
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798715414.0,
    "sentiment": "bearish"
   },
   {
@@ -80,11 +80,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "ts": 1798707545.0,
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "summary": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+   "ts": 1798707941.0,
    "sentiment": "bearish"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 08:08",
- "sessions_updated_et": "2026-12-31 08:08",
+ "last_bar_et": "2026-12-31 08:19",
+ "sessions_updated_et": "2026-12-31 08:19",
  "sessions_kept": false,
- "last_price": 27601.5,
- "last_price_ts": 1798722480.0,
- "last_price_et": "2026-12-31 08:08",
+ "last_price": 27615.0,
+ "last_price_ts": 1798723140.0,
+ "last_price_et": "2026-12-31 08:19",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
