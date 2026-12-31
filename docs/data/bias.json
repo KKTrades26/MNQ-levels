@@ -1,19 +1,19 @@
 {
  "generated_et": "2026-12-31 07:02",
- "price": 27468.75,
+ "price": 27427.5,
  "price_source": "cnbc",
  "levels_price": 27797.0,
  "bias": "Bearish",
- "expected_day": "Balanced",
+ "expected_day": "Trend",
  "confidence": "High",
  "score": -4,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 389 pts above price, and it decides which way this leans. Options expect about \u00b1277 pts today.",
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 430 pts above price, and it decides which way this leans. Options expect about \u00b1277 pts today.",
  "why": [
-  "Gamma is negative and price is 389 pts below the gamma flip.",
-  "Last 5 sessions: -1.8%. The last session closed inside the one before it, so the market has been balanced.",
-  "VIX is 18.2 (+8.5% on the day), rising, which is cautious."
+  "Gamma is negative and price is 430 pts below the gamma flip.",
+  "Last 5 sessions: -2.5%. The last session closed outside the one before it, so one side has been in control.",
+  "VIX is 18.5 (+9.9% on the day), rising, which is cautious."
  ],
- "why_read": "The last session stayed in the prior range, so the auction is balanced and responsive. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
+ "why_read": "The last session broke out of the prior range, so the auction is imbalanced and initiative-driven. Gamma is negative, which favors continuation once a level breaks. Price is below the gamma flip. Lean: bearish, with high confidence. Order flow decides; confirm at the levels.",
  "watch": [
   {
    "name": "Call Wall",
@@ -32,14 +32,14 @@
   "regime": "Negative gamma",
   "net_gex_billion": -0.38,
   "vix": {
-   "level": 18.2,
-   "change_pct": 8.5
+   "level": 18.5,
+   "change_pct": 9.9
   },
-  "auction": "Balanced",
-  "auction_sub": "Responsive \u00b7 last close inside the prior range",
-  "structure": "Ranging",
-  "ch5_pct": -1.8,
-  "from_ath_pct": -13.1,
+  "auction": "Imbalanced",
+  "auction_sub": "Initiative selling \u00b7 closed below the prior range",
+  "structure": "Trending down",
+  "ch5_pct": -2.5,
+  "from_ath_pct": -13.2,
   "expected_move": 277
  },
  "trend": {
