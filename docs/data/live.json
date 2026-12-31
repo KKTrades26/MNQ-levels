@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 03:55",
+ "updated_et": "2026-12-31 04:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 68 pts (27,670 to 27,738), net -24 pts.",
+   "text": "Two-sided trade, no side in control. Range 73 pts (27,665 to 27,738), net -34 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27738.0,
-   "low": 27670.25,
-   "close": 27686.75
+   "low": 27665.0,
+   "close": 27676.5
   }
  ],
  "headlines": [
+  {
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "ts": 1798707545.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -110,14 +118,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-   "ts": 1798664160.0,
-   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 03:54",
- "sessions_updated_et": "2026-12-31 03:54",
+ "last_bar_et": "2026-12-31 04:04",
+ "sessions_updated_et": "2026-12-31 04:04",
  "sessions_kept": false,
- "last_price": 27686.75,
- "last_price_ts": 1798707240.0,
- "last_price_et": "2026-12-31 03:54",
+ "last_price": 27676.5,
+ "last_price_ts": 1798707840.0,
+ "last_price_et": "2026-12-31 04:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
