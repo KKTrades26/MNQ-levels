@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 12:55",
+ "updated_et": "2026-12-31 13:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,13 +33,13 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 137 pts (27,267 to 27,404), net -88 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 137 pts (27,267 to 27,404), net -48 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27404.25,
    "low": 27267.0,
-   "close": 27290.0
+   "close": 27329.75
   }
  ],
  "headlines": [
@@ -48,7 +48,7 @@
    "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798736931.0,
+   "ts": 1798740283.0,
    "sentiment": "neutral"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 12:54",
- "sessions_updated_et": "2026-12-31 12:54",
+ "last_bar_et": "2026-12-31 13:04",
+ "sessions_updated_et": "2026-12-31 13:04",
  "sessions_kept": false,
- "last_price": 27290.0,
- "last_price_ts": 1798739640.0,
- "last_price_et": "2026-12-31 12:54",
+ "last_price": 27329.75,
+ "last_price_ts": 1798740240.0,
+ "last_price_et": "2026-12-31 13:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
