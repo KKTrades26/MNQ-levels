@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 15:35",
+ "updated_et": "2026-12-31 15:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -43,13 +43,13 @@
   },
   {
    "label": "3:00 PM \u00b7 Close",
-   "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +59 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 92 pts (27,435 to 27,528), net +38 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27527.5,
    "low": 27435.0,
-   "close": 27498.0
+   "close": 27476.5
   }
  ],
  "headlines": [
@@ -86,8 +86,8 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
+   "title": "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain cut to less than 7%: Live updates",
+   "summary": "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain cut to less than 7%",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
    "ts": 1798742403.0,
@@ -118,14 +118,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
-   "summary": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
-   "ts": 1798731927.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
    "summary": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin.",
    "source": "MarketWatch",
@@ -134,12 +126,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "U.S. Treasury Yields Rise as Oil Climbs",
-   "summary": "U.S. Treasury Yields Rise as Oil Climbs",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
-   "ts": 1798726140.0,
-   "sentiment": "bearish"
+   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+   "summary": "Wall Street Thinks Nvidia Will Hit $233 in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWxfcFV5UW1Ya3ZndzJIejhRQnNlYUxjalFLY0ZEU3ljdzBHZTBXT0lOc2NKWTI2c1FYSnI0eGRvb2VGNVJKOXg1MHowT2NiN18wTHZqZE9qd1FiR3k4eGZOb3JRcW0xTFV3eWdRRFdUcExPUmFxaWJkUzRSck5qc09UbThwdzkxN21XZWhFZnFSR0d6QmNTMzlB?oc=5",
+   "ts": 1798726802.0,
+   "sentiment": "neutral"
   },
   {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
@@ -147,6 +139,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8c1e203f-53b8-49ed-9f70-704a99e76d91&mod=mw_rss_bulletins",
    "ts": 1798723678.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
+   "ts": 1798722000.0,
    "sentiment": "neutral"
   }
  ],
@@ -175,7 +175,9 @@
  "big_move": {
   "time": "Thu 9:36 AM",
   "points": -95.5,
-  "possible": []
+  "possible": [
+   "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher."
+  ]
  },
  "ok": {
   "prices": true,
@@ -196,12 +198,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 15:34",
- "sessions_updated_et": "2026-12-31 15:34",
+ "last_bar_et": "2026-12-31 15:44",
+ "sessions_updated_et": "2026-12-31 15:44",
  "sessions_kept": false,
- "last_price": 27498.0,
- "last_price_ts": 1798749240.0,
- "last_price_et": "2026-12-31 15:34",
+ "last_price": 27476.5,
+ "last_price_ts": 1798749840.0,
+ "last_price_et": "2026-12-31 15:44",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
