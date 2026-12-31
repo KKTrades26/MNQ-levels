@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 08:40",
+ "updated_et": "2026-12-31 08:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 163 pts (27,584 to 27,748), net -74 pts. Reached Put Wall 2.",
+   "text": "Two-sided trade, no side in control. Range 163 pts (27,584 to 27,748), net -34 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27584.25,
-   "close": 27636.5
+   "close": 27675.75
   }
  ],
  "headlines": [
@@ -72,6 +72,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+   "ts": 1798716900.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "source": "MarketWatch",
@@ -110,14 +118,6 @@
    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
    "ts": 1798687848.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798684983.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 08:38",
- "sessions_updated_et": "2026-12-31 08:38",
+ "last_bar_et": "2026-12-31 08:49",
+ "sessions_updated_et": "2026-12-31 08:49",
  "sessions_kept": false,
- "last_price": 27636.5,
- "last_price_ts": 1798724280.0,
- "last_price_et": "2026-12-31 08:38",
+ "last_price": 27675.75,
+ "last_price_ts": 1798724940.0,
+ "last_price_et": "2026-12-31 08:49",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
