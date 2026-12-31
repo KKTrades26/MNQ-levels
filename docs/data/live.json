@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 23:55",
+ "updated_et": "2026-12-31 00:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
-   "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 120 pts (27,764 to 27,884), net +1 pts. Reached Call Wall 2, G-Flip.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +3 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27811.75
+   "close": 27813.5
   }
  ],
  "headlines": [
@@ -42,8 +42,16 @@
    "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798676160.0,
+   "ts": 1798683720.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+   "summary": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
+   "ts": 1798676400.0,
+   "sentiment": "bullish"
   },
   {
    "title": "Stocks drop as AI uncertainty mounts",
@@ -94,20 +102,12 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "summary": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
-   "ts": 1798661756.0,
+   "title": "The S&P 500 just flashed a \u2018death cross\u2019 for the first time since Trump\u2019s tariff Liberation Day",
+   "summary": "The S&P 500 just flashed a 'death cross' for the first time since Trump's tariff Liberation Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEJlQVJmYXNKdVY5eWR0TVo3SGlQMnBZSS1hWmYxS0phSXplVzdUd1lSWm5FdEpLU2oxWDZHOUNMbGtzQm14dmZTZ1ZqWl9FZXlmWjk3QVR5eUtSWkdER045Q1YtNVFjaThLYnpWZnhOS0xWbllKNGF3WGxPbjhydkMxMm9SX045Q2psN21fQXp2UlE?oc=5",
+   "ts": 1798663160.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "summary": "Watch: On the ground in Cuba after US strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "ts": 1798660743.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 23:54",
- "sessions_updated_et": "2026-12-30 23:54",
+ "last_bar_et": "2026-12-31 00:04",
+ "sessions_updated_et": "2026-12-31 00:04",
  "sessions_kept": false,
- "last_price": 27811.75,
- "last_price_ts": 1798692840.0,
- "last_price_et": "2026-12-30 23:54",
+ "last_price": 27813.5,
+ "last_price_ts": 1798693440.0,
+ "last_price_et": "2026-12-31 00:04",
  "last_price_source": "cnbc",
  "summary_v": 3
 }

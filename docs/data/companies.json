@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-30 23:55",
+ "updated_et": "2026-12-31 00:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-29",
- "mnq_price": 27810.0,
- "mnq_source": "cnbc",
- "total_pts": -112.8,
+ "mnq_price": 27826.75,
+ "mnq_source": "quote last",
+ "total_pts": -112.9,
  "up": 1,
  "down": 7,
  "agree": "Mostly down",
@@ -52,16 +52,7 @@
    "prev": 139.71,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "AMZN",
@@ -85,16 +76,7 @@
    "prev": 397.49,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Wed 7:59 AM ET",
-     "ts": 1798635598.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "META",
@@ -152,7 +134,7 @@
    "weight": 3.45,
    "price": 473.05,
    "chg": -0.64,
-   "pts": -6.1,
+   "pts": -6.2,
    "prev": 476.1,
    "price_source": "quote last",
    "prev_source": "quote previous close",
