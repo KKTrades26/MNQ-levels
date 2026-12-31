@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 21:20",
+ "updated_et": "2026-12-30 21:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net +0 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -9 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27810.75
+   "close": 27801.75
   }
  ],
  "headlines": [
@@ -18,7 +18,7 @@
    "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798682975.0,
+   "ts": 1798683762.0,
    "sentiment": "bearish"
   },
   {
@@ -30,6 +30,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
+   "ts": 1798681564.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "summary": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "source": "Bloomberg.com",
@@ -38,20 +46,12 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
-   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
-   "ts": 1798673100.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Stock Market News From Dec. 30, 2026: The Market\u2019s Worst Day in 2 Weeks Has Stocks Reeling Into New Year\u2019s Eve",
-   "summary": "Stock Market News From Dec. 30, 2026: The Market's Worst Day in 2 Weeks Has Stocks Reeling Into New Year's Eve",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5",
-   "ts": 1798667400.0,
-   "sentiment": "neutral"
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798675380.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -78,12 +78,12 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "ts": 1798663841.0,
-   "sentiment": "neutral"
+   "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+   "summary": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
+   "ts": 1798662000.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -102,12 +102,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "ts": 1798660174.0,
-   "sentiment": "neutral"
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "summary": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+   "ts": 1798660390.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:19",
- "sessions_updated_et": "2026-12-30 21:19",
+ "last_bar_et": "2026-12-30 21:29",
+ "sessions_updated_et": "2026-12-30 21:29",
  "sessions_kept": false,
- "last_price": 27810.75,
- "last_price_ts": 1798683540.0,
- "last_price_et": "2026-12-30 21:19",
+ "last_price": 27801.75,
+ "last_price_ts": 1798684140.0,
+ "last_price_et": "2026-12-30 21:29",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
