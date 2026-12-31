@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 03:40",
+ "updated_et": "2026-12-31 03:43",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 63 pts (27,675 to 27,738), net -28 pts.",
+   "text": "Two-sided trade, no side in control. Range 63 pts (27,675 to 27,738), net -23 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27738.0,
    "low": 27675.0,
-   "close": 27682.0
+   "close": 27687.25
   }
  ],
  "headlines": [
+  {
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798706401.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
    "summary": "Stock futures fall as traders limp into final trading day of 2026",
@@ -110,14 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
    "ts": 1798664160.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "The S&P 500 just flashed a \u2018death cross\u2019 for the first time since Trump\u2019s tariff Liberation Day",
-   "summary": "The S&P 500 just flashed a 'death cross' for the first time since Trump's tariff Liberation Day",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEJlQVJmYXNKdVY5eWR0TVo3SGlQMnBZSS1hWmYxS0phSXplVzdUd1lSWm5FdEpLU2oxWDZHOUNMbGtzQm14dmZTZ1ZqWl9FZXlmWjk3QVR5eUtSWkdER045Q1YtNVFjaThLYnpWZnhOS0xWbllKNGF3WGxPbjhydkMxMm9SX045Q2psN21fQXp2UlE?oc=5",
-   "ts": 1798663160.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 03:39",
- "sessions_updated_et": "2026-12-31 03:39",
+ "last_bar_et": "2026-12-31 03:42",
+ "sessions_updated_et": "2026-12-31 03:42",
  "sessions_kept": false,
- "last_price": 27682.0,
- "last_price_ts": 1798706340.0,
- "last_price_et": "2026-12-31 03:39",
+ "last_price": 27687.25,
+ "last_price_ts": 1798706520.0,
+ "last_price_et": "2026-12-31 03:42",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
