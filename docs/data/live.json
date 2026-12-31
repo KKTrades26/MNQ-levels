@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 15:25",
+ "updated_et": "2026-12-31 15:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Initiative buying",
-   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +74 pts.",
+   "text": "Buyers pushed price up and kept it there. Range 92 pts (27,435 to 27,528), net +59 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27527.5,
    "low": 27435.0,
-   "close": 27512.75
+   "close": 27498.0
   }
  ],
  "headlines": [
@@ -102,14 +102,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "summary": "Trump hits refined copper imports with 15% tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798735445.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
    "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
    "source": "MarketWatch",
@@ -140,6 +132,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&mod=mw_rss_bulletins",
    "ts": 1798729293.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "U.S. Treasury Yields Rise as Oil Climbs",
+   "summary": "U.S. Treasury Yields Rise as Oil Climbs",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+   "ts": 1798726140.0,
+   "sentiment": "bearish"
   },
   {
    "title": "U.S. stocks have declined in five straight New Year\u2019s Eve trading sessions",
@@ -196,12 +196,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 15:23",
- "sessions_updated_et": "2026-12-31 15:23",
+ "last_bar_et": "2026-12-31 15:34",
+ "sessions_updated_et": "2026-12-31 15:34",
  "sessions_kept": false,
- "last_price": 27512.75,
- "last_price_ts": 1798748580.0,
- "last_price_et": "2026-12-31 15:23",
+ "last_price": 27498.0,
+ "last_price_ts": 1798749240.0,
+ "last_price_et": "2026-12-31 15:34",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
