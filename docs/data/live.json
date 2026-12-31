@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 03:10",
+ "updated_et": "2026-12-31 03:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,15 +14,23 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 52 pts (27,681 to 27,733), net -15 pts.",
+   "text": "Two-sided trade, no side in control. Range 54 pts (27,678 to 27,733), net -25 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27732.75,
-   "low": 27681.25,
-   "close": 27695.5
+   "low": 27678.5,
+   "close": 27685.5
   }
  ],
  "headlines": [
+  {
+   "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+   "summary": "Stock futures fall as traders limp into final trading day of 2026",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798703749.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
@@ -38,14 +46,6 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798695583.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
-   "summary": "Stock futures fall as traders limp into final trading day of 2026",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798690441.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 03:09",
- "sessions_updated_et": "2026-12-31 03:09",
+ "last_bar_et": "2026-12-31 03:19",
+ "sessions_updated_et": "2026-12-31 03:19",
  "sessions_kept": false,
- "last_price": 27695.5,
- "last_price_ts": 1798704540.0,
- "last_price_et": "2026-12-31 03:09",
+ "last_price": 27685.5,
+ "last_price_ts": 1798705140.0,
+ "last_price_et": "2026-12-31 03:19",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
