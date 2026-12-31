@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 05:40",
+ "updated_et": "2026-12-31 05:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -14,12 +14,12 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -10 pts.",
+   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -22 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27660.0,
-   "close": 27700.5
+   "close": 27688.5
   }
  ],
  "headlines": [
@@ -32,12 +32,12 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Trump hits refined copper imports with 15% import tariff",
-   "summary": "Trump hits refined copper imports with 15% import tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798712026.0,
-   "sentiment": "bearish"
+   "title": "Copper surges after Trump imposes new tariff",
+   "summary": "Copper surges after Trump imposes new tariff",
+   "source": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+   "ts": 1798711066.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
@@ -170,18 +170,18 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": true,
+   "Federal Reserve": false,
    "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 05:38",
- "sessions_updated_et": "2026-12-31 05:38",
+ "last_bar_et": "2026-12-31 05:49",
+ "sessions_updated_et": "2026-12-31 05:49",
  "sessions_kept": false,
- "last_price": 27700.5,
- "last_price_ts": 1798713480.0,
- "last_price_et": "2026-12-31 05:38",
+ "last_price": 27688.5,
+ "last_price_ts": 1798714140.0,
+ "last_price_et": "2026-12-31 05:49",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
