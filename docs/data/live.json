@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 14:20",
+ "updated_et": "2026-12-31 14:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -34,15 +34,23 @@
   {
    "label": "12:00 PM \u00b7 Midday",
    "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 150 pts (27,267 to 27,417), net +19 pts.",
+   "text": "Price pushed down, then got rejected and bounced. Range 150 pts (27,267 to 27,417), net +18 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27417.0,
    "low": 27267.0,
-   "close": 27397.5
+   "close": 27395.75
   }
  ],
  "headlines": [
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+   "summary": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798744891.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
    "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -60,14 +68,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798740283.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
    "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
    "source": "CNBC",
@@ -82,14 +82,6 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798736601.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "summary": "Trump hits refined copper imports with 15% tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798735445.0,
-   "sentiment": "bearish"
   },
   {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
@@ -138,9 +130,27 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8c1e203f-53b8-49ed-9f70-704a99e76d91&mod=mw_rss_bulletins",
    "ts": 1798723678.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
+   "ts": 1798722000.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
+  {
+   "text": "The story about me receiving \u201cgraphic war pornography\u201d of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don\u2019t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such ",
+   "full_text": "The story about me receiving \u201cgraphic war pornography\u201d of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don\u2019t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can\u2019t. It\u2019s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we\u2019ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I\u2019ve won the Wars in both Venezuela and Iran. See chart attached. Don\u2019t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that\u2019s not what MAGA is all about! President DONALD J. TRUMP",
+   "summary": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized",
+   "source": "Truth Social",
+   "link": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
+   "ts": 1798744764.0,
+   "sentiment": "neutral",
+   "tag": "important"
+  },
   {
    "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
    "full_text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace \u2014 That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
@@ -176,12 +186,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 14:19",
- "sessions_updated_et": "2026-12-31 14:19",
+ "last_bar_et": "2026-12-31 14:29",
+ "sessions_updated_et": "2026-12-31 14:29",
  "sessions_kept": false,
- "last_price": 27397.5,
- "last_price_ts": 1798744740.0,
- "last_price_et": "2026-12-31 14:19",
+ "last_price": 27395.75,
+ "last_price_ts": 1798745340.0,
+ "last_price_et": "2026-12-31 14:29",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
