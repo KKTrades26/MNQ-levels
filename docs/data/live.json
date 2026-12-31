@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 13:30",
+ "updated_et": "2026-12-31 13:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,13 +33,13 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 137 pts (27,267 to 27,404), net -45 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 140 pts (27,267 to 27,407), net +8 pts.",
    "live": true,
    "open": 27378.25,
-   "high": 27404.25,
+   "high": 27407.25,
    "low": 27267.0,
-   "close": 27333.25
+   "close": 27386.75
   }
  ],
  "headlines": [
@@ -52,8 +52,8 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-   "summary": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%",
+   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
    "ts": 1798737903.0,
@@ -76,14 +76,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798735974.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
    "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
    "source": "MarketWatch",
@@ -97,6 +89,14 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&mod=mw_rss_bulletins",
    "ts": 1798733247.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "summary": "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
+   "ts": 1798731927.0,
    "sentiment": "neutral"
   },
   {
@@ -170,18 +170,18 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": true,
+   "Federal Reserve": false,
    "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 13:29",
- "sessions_updated_et": "2026-12-31 13:29",
+ "last_bar_et": "2026-12-31 13:39",
+ "sessions_updated_et": "2026-12-31 13:39",
  "sessions_kept": false,
- "last_price": 27333.25,
- "last_price_ts": 1798741740.0,
- "last_price_et": "2026-12-31 13:29",
+ "last_price": 27386.75,
+ "last_price_ts": 1798742340.0,
+ "last_price_et": "2026-12-31 13:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
