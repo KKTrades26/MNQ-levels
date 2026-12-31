@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 09:50",
+ "updated_et": "2026-12-31 09:54",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -29,7 +29,7 @@
    "open": 27734.5,
    "high": 27787.5,
    "low": 27558.0,
-   "close": 27605.0
+   "close": 27604.5
   }
  ],
  "headlines": [
@@ -90,6 +90,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798721604.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -120,14 +128,6 @@
    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
    "ts": 1798687848.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "summary": "A Spy Warning, Trump's Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "ts": 1798684983.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -168,12 +168,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 09:49",
- "sessions_updated_et": "2026-12-31 09:49",
+ "last_bar_et": "2026-12-31 09:52",
+ "sessions_updated_et": "2026-12-31 09:52",
  "sessions_kept": false,
- "last_price": 27605.0,
- "last_price_ts": 1798728540.0,
- "last_price_et": "2026-12-31 09:49",
+ "last_price": 27604.5,
+ "last_price_ts": 1798728720.0,
+ "last_price_et": "2026-12-31 09:52",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
