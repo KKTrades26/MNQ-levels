@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 12:20",
+ "updated_et": "2026-12-31 12:24",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -33,13 +33,13 @@
   },
   {
    "label": "12:00 PM \u00b7 Midday",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 76 pts (27,328 to 27,404), net -44 pts.",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 76 pts (27,328 to 27,404), net +1 pts.",
    "live": true,
    "open": 27378.25,
    "high": 27404.25,
    "low": 27328.5,
-   "close": 27334.0
+   "close": 27379.25
   }
  ],
  "headlines": [
@@ -76,14 +76,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-   "summary": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798735801.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
    "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
    "source": "MarketWatch",
@@ -116,14 +108,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
-   "summary": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
-   "ts": 1798722000.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "source": "BBC",
@@ -132,12 +116,28 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-   "summary": "Nvidia lost the stock market crown.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
-   "ts": 1798714800.0,
-   "sentiment": "bullish"
+   "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
+   "ts": 1798709834.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "ts": 1798696801.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+   "summary": "Fed Officials Said Progress on Taming Inflation Had 'Stalled'",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+   "ts": 1798687848.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -171,17 +171,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 12:19",
- "sessions_updated_et": "2026-12-31 12:19",
+ "last_bar_et": "2026-12-31 12:23",
+ "sessions_updated_et": "2026-12-31 12:23",
  "sessions_kept": false,
- "last_price": 27334.0,
- "last_price_ts": 1798737540.0,
- "last_price_et": "2026-12-31 12:19",
+ "last_price": 27379.25,
+ "last_price_ts": 1798737780.0,
+ "last_price_et": "2026-12-31 12:23",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
