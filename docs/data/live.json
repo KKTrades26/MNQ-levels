@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 16:40",
+ "updated_et": "2026-12-31 16:48",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -44,12 +44,12 @@
   {
    "label": "3:00 PM \u00b7 Close",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +26 pts.",
+   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +44 pts.",
    "live": true,
    "open": 27439.0,
    "high": 27533.75,
    "low": 27402.5,
-   "close": 27464.5
+   "close": 27483.0
   }
  ],
  "headlines": [
@@ -110,6 +110,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "summary": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "source": "ABC News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlUxTkNBRWpzc00tbDF6aGtXdkRlZ0dNODlIdXFBZHhmc2R1WElvMFhxc1RYUlV4WjVJYkd2bmZ0MnFjcFNFQ0E3SGlzS0FNdjViXzl3dWhKYlZHY3E0dUhsUXFiMzN5bURraHVZakdnS0JlXzlpbGpvR2p2WWg2UjloV3YxaDBzT0N4RDNBVzVRNy1lUDA2Zkl3bWgyQWhwTWdDc09iRTgwZ3l40gGyAUFVX3lxTE9PSXFRS3hhVGZoQVBrTmRfeEo0Tmx2WE5DTXR0QWtLNl9JWUFOZTFEU0JuY2NrZ016eHVORkNRZkdrSE1MTWR0ellzRHpoVWdvUzJNSUNxUXRRMUdUNkkwb2Fvb1hvSlAycS1mLWtnTUFQZVFZR2pSMG9Mcm5JaTEzYTlyNG90dEctSXJRcUlHa2hFcEd4S01CMGVjbEJsWjdubV9LLXB1OGpFVTd4MEtKSUE?oc=5",
+   "ts": 1798740572.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
    "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
    "source": "CNBC",
@@ -140,31 +148,13 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
    "ts": 1798734725.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
-   "summary": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&mod=mw_rss_bulletins",
-   "ts": 1798733247.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
   {
-   "text": "The story about me receiving \u201cgraphic war pornography\u201d of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don\u2019t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such ",
-   "full_text": "The story about me receiving \u201cgraphic war pornography\u201d of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don\u2019t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can\u2019t. It\u2019s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we\u2019ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I\u2019ve won the Wars in both Venezuela and Iran. See chart attached. Don\u2019t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that\u2019s not what MAGA is all about! President DONALD J. TRUMP",
-   "summary": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
-   "ts": 1798744764.0,
-   "sentiment": "neutral",
-   "tag": "important"
-  },
-  {
    "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
    "full_text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace \u2014 That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "summary": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side.",
+   "summary": "Putin has released 1,000 prisoners, and will do a prisoner swap of 1,404 prisoners.",
    "source": "Truth Social",
    "link": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
    "ts": 1798638593.0,
@@ -196,12 +186,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 16:39",
- "sessions_updated_et": "2026-12-31 16:39",
+ "last_bar_et": "2026-12-31 16:46",
+ "sessions_updated_et": "2026-12-31 16:46",
  "sessions_kept": false,
- "last_price": 27464.5,
- "last_price_ts": 1798753140.0,
- "last_price_et": "2026-12-31 16:39",
+ "last_price": 27483.0,
+ "last_price_ts": 1798753560.0,
+ "last_price_et": "2026-12-31 16:46",
  "last_price_source": "cnbc",
- "summary_v": 3
+ "summary_v": 4
 }
