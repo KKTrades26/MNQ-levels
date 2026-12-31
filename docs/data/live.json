@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 07:45",
+ "updated_et": "2026-12-31 07:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,16 +13,32 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 126 pts (27,621 to 27,748), net -64 pts.",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 149 pts (27,598 to 27,748), net -105 pts. Reached Put Wall 2.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
-   "low": 27621.0,
-   "close": 27646.75
+   "low": 27598.5,
+   "close": 27605.25
   }
  ],
  "headlines": [
+  {
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798721538.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "ts": 1798720397.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
    "summary": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -64,6 +80,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "ts": 1798707545.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "summary": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "source": "CNBC",
@@ -93,30 +117,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "ts": 1798684983.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "China's factory activity contracts for a third straight month",
-   "summary": "China's factory activity contracts for a third straight month",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798684973.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
-   "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vX1ZTOGphR3V0NkhDeGdiTVoxR09GMHZCSExxRG9hSGRZQk1EQ09ZWFdlSzlnam1mbXBrcFcwSkhlX2ZWSjlnbXRzbVVCSDVSMUZRWDdyTkJfRXNKSHZ4MWdOeFRQaHcwbmJzWklR?oc=5",
-   "ts": 1798673100.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Federal Reserve meeting minutes point to more rate hikes",
-   "summary": "Federal Reserve meeting minutes point to more rate hikes",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
-   "ts": 1798671180.0,
    "sentiment": "bearish"
   }
  ],
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 07:43",
- "sessions_updated_et": "2026-12-31 07:43",
+ "last_bar_et": "2026-12-31 07:54",
+ "sessions_updated_et": "2026-12-31 07:54",
  "sessions_kept": false,
- "last_price": 27646.75,
- "last_price_ts": 1798720980.0,
- "last_price_et": "2026-12-31 07:43",
+ "last_price": 27605.25,
+ "last_price_ts": 1798721640.0,
+ "last_price_et": "2026-12-31 07:54",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
