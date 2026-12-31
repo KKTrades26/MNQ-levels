@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 23:05",
+ "updated_et": "2026-12-30 23:16",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +17 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +4 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27827.25
+   "close": 27814.25
   }
  ],
  "headlines": [
@@ -46,6 +46,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798675380.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "summary": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
    "source": "CBS News",
@@ -54,12 +62,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
-   "summary": "Stock futures are flat as traders limp into final trading day of 2026",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798672183.0,
-   "sentiment": "neutral"
+   "title": "Federal Reserve meeting minutes point to more rate hikes",
+   "summary": "Federal Reserve meeting minutes point to more rate hikes",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
+   "ts": 1798671180.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -84,14 +92,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
    "ts": 1798664160.0,
    "sentiment": "bullish"
-  },
-  {
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "ts": 1798663841.0,
-   "sentiment": "neutral"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 23:04",
- "sessions_updated_et": "2026-12-30 23:04",
+ "last_bar_et": "2026-12-30 23:14",
+ "sessions_updated_et": "2026-12-30 23:14",
  "sessions_kept": false,
- "last_price": 27827.25,
- "last_price_ts": 1798689840.0,
- "last_price_et": "2026-12-30 23:04",
+ "last_price": 27814.25,
+ "last_price_ts": 1798690440.0,
+ "last_price_et": "2026-12-30 23:14",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
