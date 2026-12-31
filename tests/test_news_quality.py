@@ -344,5 +344,120 @@ class TestDec29NewsQuality(unittest.TestCase):
         self.assertEqual(companies.news_for(None, ticker="", name="", items=None, n=2), [])
 
 
+WAR_PORN_DENIAL = (
+    "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, "
+    "as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. "
+    "These are all made up stories by people that want to remain relevant, but have lost such "
+    "credibility that they can’t. It’s important for me to respond to these things, even though there "
+    "should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period "
+    "of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the "
+    "Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost "
+    "their prestige and relevance. They are a waste of time, and grasping at straws. These are made up "
+    "stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP"
+)
+PUTIN_LIVE = (
+    "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just "
+    "released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 "
+    "on each side. I am happy to report that this will all be done, prior to the New Year, so that "
+    "everyone, who has suffered so much, can be home with their families. It will take place tomorrow. "
+    "I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, "
+    "the European Leaders would like to see Peace — That is a powerful combination! Thank you for your "
+    "attention to this matter. President DONALD J. TRUMP"
+)
+CUT_DENIAL = 'The story about me receiving "graphic war pornography" of people and soldiers being vaporized'
+LONG_PUTIN = (
+    "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. "
+    "He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of "
+    "1,404 prisoners, 702 on each side."
+)
+TARIFF_DENIAL = (
+    "The story about me raising tariffs on China is FAKE NEWS! I will not raise those tariffs."
+)
+NOT_ATTACK = "The United States did not attack Cuba."
+
+
+class TestDec31SummaryBugs(unittest.TestCase):
+    def test_war_porn_denial_is_hidden_as_a_neutral_personal_post(self):
+        self.assertEqual(live.sentiment(WAR_PORN_DENIAL), "neutral")
+        self.assertTrue(live.trump_personal_media(WAR_PORN_DENIAL))
+        self.assertIsNone(live.trump_tag(WAR_PORN_DENIAL))
+        self.assertEqual(live.trump_tag(IRAN), "important")
+        self.assertEqual(live.trump_tag(TARIFF_DENIAL), "bearish")
+
+    def test_denial_summary_keeps_fake_news_and_does_not_cut_at_as_though(self):
+        summary = live.make_summary(WAR_PORN_DENIAL)
+        self.assertIn("FAKE NEWS", summary.upper())
+        self.assertNotEqual(summary, CUT_DENIAL)
+        self.assertFalse(summary.endswith("vaporized"))
+        self.assertNotIn("as though", summary.lower())
+        self.assertLessEqual(len(summary), live.SUMMARY_LIMIT)
+        self.assertEqual(live.summary_quality_problems(summary, WAR_PORN_DENIAL, "Truth Social"), [])
+        self.assertTrue(live.summary_quality_problems(CUT_DENIAL, WAR_PORN_DENIAL, "Truth Social"))
+
+    def test_putin_prisoner_summary_is_short_plain_and_keeps_the_swap(self):
+        summary = live.make_summary(PUTIN_LIVE)
+        self.assertLessEqual(len(summary), live.SUMMARY_LIMIT)
+        self.assertNotEqual(summary, LONG_PUTIN)
+        self.assertFalse(summary.lower().startswith("i just spoke"))
+        self.assertIn("prisoner", summary.lower())
+        self.assertTrue("released" in summary.lower() or "swap" in summary.lower())
+        self.assertIn("1,000", summary)
+        self.assertIn("1,404", summary)
+        self.assertEqual(summary.count(". "), 0)
+        self.assertEqual(live.summary_quality_problems(summary, PUTIN_LIVE, "Truth Social"), [])
+        self.assertTrue(live.summary_quality_problems(LONG_PUTIN, PUTIN_LIVE, "Truth Social"))
+        self.assertEqual(live.trump_tag(PUTIN_LIVE), "bullish")
+
+    def test_negation_and_as_though_safeguards_reject_flipped_summaries(self):
+        self.assertTrue(live.summary_drops_negation("The United States did attack Cuba.", NOT_ATTACK))
+        self.assertTrue(live.summary_quality_problems("The United States did attack Cuba.", NOT_ATTACK))
+        kept = live.make_summary(NOT_ATTACK)
+        self.assertIn("not", kept.lower())
+        self.assertEqual(live.summary_quality_problems(kept, NOT_ATTACK), [])
+        as_if = "Stocks fell, as if the Fed had already hiked, after the jobs report."
+        self.assertIn("as if", live.make_summary(as_if).lower())
+        export = live.make_summary(EXPORT)
+        self.assertIn("not", export.lower())
+        self.assertIn("Export Controls", export)
+
+    def test_cached_and_ai_like_summaries_are_rejected_or_refreshed(self):
+        stale_denial = {
+            "text": WAR_PORN_DENIAL[:280],
+            "full_text": WAR_PORN_DENIAL,
+            "summary": CUT_DENIAL,
+            "source": "Truth Social",
+            "tag": "important",
+            "sentiment": "neutral",
+        }
+        polished = live.polish_trump(stale_denial)
+        self.assertNotEqual(polished["summary"], CUT_DENIAL)
+        self.assertIn("FAKE NEWS", polished["summary"].upper())
+        self.assertIsNone(live.trump_tag(polished["full_text"]))
+        self.assertNotIn("tag", polished)
+
+        stale_putin = {
+            "text": PUTIN_LIVE[:280],
+            "full_text": PUTIN_LIVE,
+            "summary": LONG_PUTIN,
+            "source": "Truth Social",
+            "tag": "bullish",
+        }
+        polished_putin = live.polish_trump(stale_putin)
+        self.assertNotEqual(polished_putin["summary"], LONG_PUTIN)
+        self.assertLessEqual(len(polished_putin["summary"]), live.SUMMARY_LIMIT)
+        self.assertEqual(
+            live.summary_quality_problems(polished_putin["summary"], PUTIN_LIVE, "Truth Social"),
+            [],
+        )
+
+        ai_cut = CUT_DENIAL
+        ai_long = LONG_PUTIN
+        ai_flip = "Trump received graphic war pornography"
+        self.assertTrue(live.summary_quality_problems(ai_cut, WAR_PORN_DENIAL, "Truth Social"))
+        self.assertTrue(live.summary_quality_problems(ai_long, PUTIN_LIVE, "Truth Social"))
+        self.assertTrue(live.summary_quality_problems(ai_flip, WAR_PORN_DENIAL, "Truth Social"))
+        self.assertGreaterEqual(live.SUMMARY_V, 4)
+
+
 if __name__ == "__main__":
     unittest.main()

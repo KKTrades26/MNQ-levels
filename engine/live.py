@@ -199,10 +199,41 @@ TRUMP_MARKET_CORE = [
     "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "war", "missile", "nuclear",
     "nvidia", "shutdown", "sanction", "sanctions",
 ]
+# Policy / tape actions that can keep a media-fight post visible. Country names
+# and the bare word "war" are not enough: a personal denial can mention Iran later.
+TRUMP_MARKET_ACTION = re.compile(
+    r"\b("
+    r"tariffs?|sanctions?|export controls?|rate cuts?|rate hikes?|"
+    r"interest rates?|interest expense|federal reserve|powell|"
+    r"nasdaq|s&p|dow|stocks?|oil|opec|treasury|yields?|"
+    r"ceasefire|prisoners?|hostages?|shutdown|"
+    r"missile strikes?|military strike|precision strike|"
+    r"attack(?:ed|s)?|invasion|strike against"
+    r")\b",
+    re.I,
+)
+PERSONAL_MEDIA_DENIAL = re.compile(
+    r"\b("
+    r"the story about me|fake news|made[- ]up stor(?:y|ies)|"
+    r"made up stories|these are fiction|that's fiction|"
+    r"do not believe these people|don't believe these people"
+    r")\b",
+    re.I,
+)
 
 
 def _trump_blob(text):
     return " " + re.sub(r"[^a-z0-9&+\- ]", " ", (text or "").lower()) + " "
+
+
+def trump_personal_media(text):
+    """Personal media denials stay hidden unless they also announce a market action."""
+    t = strip_trump_media(_plain_punct(text or ""))
+    if not t or not PERSONAL_MEDIA_DENIAL.search(t):
+        return False
+    if TRUMP_MARKET_ACTION.search(t):
+        return False
+    return True
 
 
 def trump_noise(text):
@@ -211,6 +242,8 @@ def trump_noise(text):
     low = t.lower()
     blob = _trump_blob(t)
     if "press conference" in low and len(t) < 140:
+        return True
+    if trump_personal_media(t):
         return True
     if any(k in low for k in TRUMP_NOISE):
         # Keep a noisy headline only when it also has a real market hook.
@@ -230,6 +263,8 @@ def trump_noise(text):
 
 def trump_important(text):
     blob = _trump_blob(strip_trump_media(text))
+    # "war pornography" is not a war / military post.
+    blob = blob.replace(" war pornography ", " ")
     for raw in TRUMP_IMPORTANT:
         k = raw.strip().lower()
         if " " in k:
@@ -428,6 +463,7 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
+SUMMARY_V = 4
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
@@ -735,7 +771,27 @@ ABBREV_END = re.compile(
     re.I,
 )
 CLAUSE_SEPS = (
-    ", following ", ", after ", " after ", ", amid ", " as ", " because ", " while ", "; ",
+    ", following ", ", after ", " after ", ", amid ", " because ", " while ", "; ",
+)
+# " as " is handled separately so "as though" / "as if" cannot cut off a denial.
+AS_CLAUSE = re.compile(r"\sas\s(?!though\b|if\b|well\b)", re.I)
+AS_PAREN = re.compile(r",?\s+as (?:though|if)\b[^,.!?]*[,]?", re.I)
+NEGATION = re.compile(
+    r"\b(?:not|never|nobody|nothing|none|fake news|false|fiction|denied|denies|deny)\b|n't\b",
+    re.I,
+)
+FINITE_VERB = re.compile(
+    r"\b(is|are|was|were|am|says?|said|has|have|had|will|would|"
+    r"released?|pauses?|rise|rises|rose|fell|falls?|drops?|hits?|"
+    r"cuts?|hikes?|gains?|jumps?)\b",
+    re.I,
+)
+FILLER_SUBS = (
+    (re.compile(r"\bhas just\b", re.I), "has"),
+    (re.compile(r"\bwill additionally be doing a\b", re.I), "will do a"),
+    (re.compile(r"\badditionally\b", re.I), ""),
+    (re.compile(r"\s*\([^)]*\)"), ""),
+    (re.compile(r",\s*\d[\d,]* on each side\b", re.I), ""),
 )
 
 
@@ -755,6 +811,64 @@ def _looks_complete_clause(text):
     return True
 
 
+def _has_finite_verb(text):
+    return FINITE_VERB.search(text or "") is not None
+
+
+def _negation_marks(text):
+    return {m.group(0).lower() for m in NEGATION.finditer(_plain_punct(text or ""))}
+
+
+def summary_drops_negation(summary, source=""):
+    """True when a denial or negation in the summarized sentence is missing."""
+    text = _plain_punct(summary or "").strip()
+    src = _plain_punct(source or "").strip()
+    if not text or not src:
+        return False
+    sum_core = re.sub(r"\s+", " ", text).strip().rstrip(".!?").lower()
+    sum_neg = _negation_marks(text)
+    sum_words = set(content_words(text))
+    for sent in _split_sentences(src):
+        sent_n = re.sub(r"\s+", " ", sent).strip()
+        sent_low = sent_n.lower()
+        sent_words = set(content_words(sent_n))
+        shared = sum_words & sent_words
+        overlap = (
+            sent_low.startswith(sum_core[: min(48, len(sum_core))])
+            or (len(sum_core) >= 24 and sum_core[:48] in sent_low)
+            or len(shared) >= 2
+        )
+        if not overlap:
+            continue
+        sent_neg = _negation_marks(sent_n)
+        if sent_neg and not (sent_neg & sum_neg) and not NEGATION.search(text):
+            return True
+        rest = ""
+        if sent_low.startswith(sum_core) and len(sent_n) > len(sum_core) + 6:
+            rest = sent_n[len(sum_core):]
+        if rest and NEGATION.search(rest) and not NEGATION.search(text):
+            return True
+        if rest and re.search(r"\b(is|are|was|were)\s+fake news\b", rest, re.I):
+            return True
+        if re.search(r"\bfake news\b", sent_n, re.I) and not re.search(r"\bfake news\b", text, re.I):
+            if len(shared) >= 2:
+                return True
+    return False
+
+
+def summary_too_long(summary):
+    text = (summary or "").strip()
+    if len(text) > SUMMARY_MAX:
+        return True
+    if len(text) > SUMMARY_LIMIT and (
+        SETUP_START.search(text)
+        or text.count(". ") + text.count("! ") + text.count("? ") >= 1
+        or text[:2].lower() == "i "
+    ):
+        return True
+    return False
+
+
 def summary_incomplete(summary, source=""):
     """True when the line ends mid-thought or drops the actual news."""
     text = (summary or "").strip()
@@ -769,18 +883,38 @@ def summary_incomplete(summary, source=""):
         return True
     if SETUP_START.search(text) and NEWS_ACTION.search(src_raw) and not NEWS_ACTION.search(text):
         return True
+    if summary_drops_negation(text, src_raw):
+        return True
     src_n = re.sub(r"\s+", " ", src_raw).strip()
     sum_n = re.sub(r"\s+", " ", _plain_punct(text)).strip()
     sum_core = sum_n.rstrip(".!?")
     if src_n.lower().startswith(sum_core.lower()) and len(src_n) > len(sum_core) + 8:
         rest = src_n[len(sum_core):].lstrip()
-        if sum_n[-1:] in ".!?":
-            return False
         rest_low = rest.lstrip(" ,;:—–-").lower()
         if rest_low.startswith(("live update", "follow live", "what ")):
             return False
-        if _looks_complete_clause(text) and re.match(
-            r"^(as|after|following|amid|because|while)\b", rest_low
+        # A finished sentence may omit later sentences. A prefix cut cannot drop
+        # the predicate, a denial, or an "as though" comparison in the same sentence.
+        same_sentence_rest = rest_low
+        next_stop = re.search(r"[.!?]", rest)
+        if next_stop:
+            same_sentence_rest = rest_low[: next_stop.start()]
+        if sum_n[-1:] in ".!?":
+            if same_sentence_rest.startswith(("as though", "as if")):
+                return True
+            if NEGATION.search(same_sentence_rest) and not NEGATION.search(text):
+                return True
+            return False
+        if rest_low.startswith(("as though", "as if")):
+            return True
+        if re.match(r"^(is|are|was|were)\b", rest_low):
+            return True
+        if NEGATION.search(same_sentence_rest) and not NEGATION.search(text):
+            return True
+        if not _has_finite_verb(text):
+            return True
+        if _looks_complete_clause(text) and _has_finite_verb(text) and re.match(
+            r"^(after|following|amid|because|while)\b", rest_low
         ):
             return False
         if rest_low:
@@ -800,8 +934,12 @@ def summary_quality_problems(summary, source, source_name=""):
     invented = summary_invents_facts(text, source)
     if invented:
         problems.append("invented words: " + ", ".join(invented[:6]))
+    if text and summary_drops_negation(text, source):
+        problems.append("dropped negation")
     if text and summary_incomplete(text, source):
         problems.append("incomplete summary")
+    if text and summary_too_long(text):
+        problems.append("too long")
     return problems
 
 
@@ -853,42 +991,103 @@ def _first_sentence(text):
     return sents[0] if sents else (text or "").strip()
 
 
+def _drop_as_parenthetical(text):
+    """Drop an interrupting 'as though / as if' aside that sits before the main verb."""
+    t = text or ""
+    if re.search(r",\s+as (?:though|if)\b[^,.!?]+,\s+(?:is|are|was|were)\b", t, re.I):
+        t = AS_PAREN.sub("", t)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
+def _compress_fillers(text):
+    t = text or ""
+    for pat, repl in FILLER_SUBS:
+        t = pat.sub(repl, t)
+    t = re.sub(r"\s+covered by\b.*?(?=\s+(?:will|was|were|is|are|has|have)\b)", " ", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
+def _name_subject(sentence, source):
+    """Turn a trailing 'He released...' into 'Putin released...' when the source names him."""
+    t = (sentence or "").strip()
+    src = source or ""
+    if re.match(r"^He\b", t) and re.search(r"\bPutin\b", src):
+        return "Putin" + t[2:]
+    return t
+
+
+def _compress_summary(text, source="", limit=SUMMARY_LIMIT):
+    t = _drop_as_parenthetical(text)
+    t = _compress_fillers(t)
+    t = _name_subject(t, source)
+    t = re.sub(r",\s+(is|are|was|were)\b", r" \1", t, flags=re.I)
+    t = t.strip().rstrip(" ,;:—–-")
+    return t
+
+
 def _pick_summary_text(text):
     """Keep the news, not just a setup sentence, and never cut mid-thought."""
     cleaned = (text or "").strip()
     sents = _split_sentences(cleaned)
     if not sents:
         return cleaned
-    first = sents[0]
+    start = 0
+    if SETUP_START.search(sents[0]) and any(NEWS_ACTION.search(s) for s in sents[1:3]):
+        start = 1
+    first = sents[start]
     picked = [first]
-    later = " ".join(sents[1:3])
+    later = " ".join(sents[start + 1:start + 3])
     needs_more = bool(
         SETUP_START.search(first)
         or (later and not NEWS_ACTION.search(first) and NEWS_ACTION.search(later))
     )
     if needs_more:
-        for sent in sents[1:]:
+        for sent in sents[start + 1:]:
             picked.append(sent)
             joined = " ".join(picked)
             if NEWS_ACTION.search(joined) and _looks_complete_clause(joined):
                 break
             if len(joined) >= SUMMARY_MAX:
                 break
-    return " ".join(picked).strip()
+    joined = " ".join(picked).strip()
+    return _name_subject(joined, cleaned)
+
+
+def _safe_left_clause(left, rest, original):
+    if not (24 <= len(left) <= max(SUMMARY_LIMIT, SUMMARY_MAX)):
+        return False
+    if not _looks_complete_clause(left) or not _has_finite_verb(left):
+        return False
+    rest_low = (rest or "").lstrip(" ,;:—–-").lower()
+    if rest_low.startswith(("as though", "as if")):
+        return False
+    if NEGATION.search(rest or "") and not NEGATION.search(left):
+        return False
+    if summary_drops_negation(left, original):
+        return False
+    return True
 
 
 def _shorten_complete(text, limit=SUMMARY_LIMIT):
     t = (text or "").strip().rstrip(" ,;:—–-")
     if not t:
         return ""
+    t = _compress_summary(t, t, limit)
     if len(t) <= limit and _looks_complete_clause(t):
         return t
     for sep in CLAUSE_SEPS:
         idx = t.lower().find(sep)
         if idx >= 24:
             left = t[:idx].strip(" ,;:-")
-            if 24 <= len(left) <= max(limit, SUMMARY_MAX) and _looks_complete_clause(left):
+            rest = t[idx:]
+            if _safe_left_clause(left, rest, t) and len(left) <= max(limit, SUMMARY_MAX):
                 return left
+    as_hit = AS_CLAUSE.search(t)
+    if as_hit and as_hit.start() >= 24:
+        left = t[:as_hit.start()].strip(" ,;:-")
+        rest = t[as_hit.start():]
+        if _safe_left_clause(left, rest, t) and len(left) <= limit:
+            return left
     # Completeness beats the preferred short length. Never slice mid-sentence.
     return t
 
@@ -897,20 +1096,34 @@ def _trim_clause(text, limit=SUMMARY_LIMIT):
     return _shorten_complete(_pick_summary_text(text), limit)
 
 
+def _best_complete_summary(candidates, source):
+    cleaned_source = source or ""
+    for cand in candidates:
+        text = (cand or "").replace("…", "").replace("...", "").strip()
+        if text and not summary_quality_problems(text, cleaned_source):
+            return text
+    for cand in candidates:
+        text = (cand or "").replace("…", "").replace("...", "").strip()
+        if not text:
+            continue
+        if summary_drops_negation(text, cleaned_source) or summary_incomplete(text, cleaned_source):
+            continue
+        if summary_invents_facts(text, cleaned_source):
+            continue
+        return text
+    return ""
+
+
 def plain_summary(text):
     """Faithful short line. Never invents a topic that is not in the source."""
     try:
         cleaned = _clean_summary_source(text)
         picked = _pick_summary_text(cleaned)
-        short = _shorten_complete(picked).replace("…", "").replace("...", "").strip()
-        if not short:
-            short = cleaned
-        if summary_quality_problems(short, text):
-            fallback = picked.replace("…", "").replace("...", "").strip() or cleaned
-            if not summary_quality_problems(fallback, text):
-                return fallback
-            return cleaned or fallback
-        return short
+        compressed = _compress_summary(picked, cleaned)
+        short = _shorten_complete(compressed).replace("…", "").replace("...", "").strip()
+        kept = _drop_as_parenthetical(picked)
+        chosen = _best_complete_summary((short, compressed, kept, picked, cleaned), text)
+        return chosen or cleaned or (text or "").strip()
     except Exception as ex:
         print("plain summary fallback:", ex)
         return _clean_summary_source(text) or (text or "").strip()
@@ -927,7 +1140,8 @@ def workers_ai_summary(text):
             {"role": "system", "content": (
                 "Rewrite the news in one short plain English sentence a teen understands. "
                 "Use only facts that are in the text. Do not add places, people, or actions. "
-                "No hype. No ellipsis. Max 16 words."
+                "Keep denials and negations: if the text says a story is fake, false, or did not happen, "
+                "the summary must say that. No hype. No ellipsis. Max 16 words."
             )},
             {"role": "user", "content": text[:700]},
         ]
@@ -943,7 +1157,7 @@ def workers_ai_summary(text):
             payload = json.loads(r.read().decode())
         out = (((payload.get("result") or {}).get("response")) or "").strip().strip('"')
         out = out.replace("…", "").replace("...", "").strip()
-        if 8 <= len(out) <= SUMMARY_MAX and not summary_quality_problems(out, text):
+        if 8 <= len(out) <= SUMMARY_LIMIT and not summary_quality_problems(out, text):
             return out
     except Exception as ex:
         print("Workers AI summary skipped:", ex)
@@ -993,6 +1207,8 @@ def polish_trump(item):
         tag = trump_tag(text)
         if tag:
             item["tag"] = tag
+        elif "tag" in item:
+            item.pop("tag", None)
         return item
     except Exception as ex:
         print("trump polish skipped:", ex)
@@ -1285,7 +1501,7 @@ def run(levels_data):
                 kept.append(post)
         out["trump"] = dedupe_items(kept, "text", 5)
         print("Trump feed failed; keeping previous market-moving posts")
-    out["summary_v"] = 3
+    out["summary_v"] = SUMMARY_V
     if df is not None and out["ok"].get("prices"):
         out["big_move"] = big_move(df, out["headlines"])
     os.makedirs(DATA, exist_ok=True)
