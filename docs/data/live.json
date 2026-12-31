@@ -1,18 +1,42 @@
 {
- "updated_et": "2026-12-30 20:10",
+ "updated_et": "2026-12-30 20:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -9 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 79 pts (27,764 to 27,844), net -22 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27843.75,
    "low": 27764.5,
-   "close": 27801.75
+   "close": 27788.75
   }
  ],
  "headlines": [
+  {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "summary": "Stocks drop as AI uncertainty mounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "ts": 1798675380.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+   "summary": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "ts": 1798671183.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stock Market News From Dec. 30, 2026: The Market\u2019s Worst Day in 2 Weeks Has Stocks Reeling Into New Year\u2019s Eve",
+   "summary": "Stock Market News From Dec. 30, 2026: The Market's Worst Day in 2 Weeks Has Stocks Reeling Into New Year's Eve",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5",
+   "ts": 1798667400.0,
+   "sentiment": "neutral"
+  },
   {
    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
    "summary": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -28,6 +52,22 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+   "ts": 1798664160.0,
+   "sentiment": "bullish"
+  },
+  {
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+   "ts": 1798663841.0,
+   "sentiment": "neutral"
   },
   {
    "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
@@ -68,46 +108,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "ts": 1798658354.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
-   "summary": "Watch the Fed minutes for insight into the last rate decision.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
-   "ts": 1798649758.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "summary": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "ts": 1798647132.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "ts": 1798638533.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "New Dune film to be released in China despite cancellation of premiere",
-   "summary": "New Dune film to be released in China despite cancellation of premiere",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-   "ts": 1798635081.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "The Fed, A.I. and Other Big Questions for 2027",
-   "summary": "The Fed, A.I.",
-   "source": "New York Times",
-   "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-   "ts": 1798633006.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -161,17 +161,17 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 20:09",
- "sessions_updated_et": "2026-12-30 20:09",
+ "last_bar_et": "2026-12-30 20:18",
+ "sessions_updated_et": "2026-12-30 20:18",
  "sessions_kept": false,
- "last_price": 27801.75,
- "last_price_ts": 1798679340.0,
- "last_price_et": "2026-12-30 20:09",
+ "last_price": 27788.75,
+ "last_price_ts": 1798679880.0,
+ "last_price_et": "2026-12-30 20:18",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
