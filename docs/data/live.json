@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 05:05",
+ "updated_et": "2026-12-31 05:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -13,13 +13,13 @@
   },
   {
    "label": "3:00 AM \u00b7 London",
-   "state": "Responsive",
-   "text": "Price pushed down, then got rejected and bounced. Range 88 pts (27,660 to 27,748), net +31 pts.",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 88 pts (27,660 to 27,748), net -12 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
    "low": 27660.0,
-   "close": 27741.0
+   "close": 27698.75
   }
  ],
  "headlines": [
@@ -37,14 +37,6 @@
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
    "ts": 1798707593.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "ts": 1798707545.0,
    "sentiment": "bearish"
   },
   {
@@ -118,6 +110,14 @@
    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "ts": 1798665467.0,
    "sentiment": "bullish"
+  },
+  {
+   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+   "summary": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
+   "ts": 1798664685.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 05:04",
- "sessions_updated_et": "2026-12-31 05:04",
+ "last_bar_et": "2026-12-31 05:14",
+ "sessions_updated_et": "2026-12-31 05:14",
  "sessions_kept": false,
- "last_price": 27741.0,
- "last_price_ts": 1798711440.0,
- "last_price_et": "2026-12-31 05:04",
+ "last_price": 27698.75,
+ "last_price_ts": 1798712040.0,
+ "last_price_et": "2026-12-31 05:14",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
