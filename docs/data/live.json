@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-31 01:32",
+ "updated_et": "2026-12-31 01:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Responsive",
-   "text": "Price pushed up, then got rejected and gave it back. Range 132 pts (27,752 to 27,884), net -45 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Price pushed up, then got rejected and gave it back. Range 146 pts (27,738 to 27,884), net -66 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
-   "low": 27751.5,
-   "close": 27765.5
+   "low": 27737.75,
+   "close": 27745.0
   }
  ],
  "headlines": [
@@ -62,14 +62,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-   "summary": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-   "ts": 1798676400.0,
-   "sentiment": "bullish"
-  },
-  {
    "title": "Stocks drop as AI uncertainty mounts",
    "summary": "Stocks drop as AI uncertainty mounts",
    "source": "Reuters",
@@ -108,6 +100,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
    "ts": 1798664685.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "summary": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+   "ts": 1798664160.0,
+   "sentiment": "bullish"
   }
  ],
  "trump": [
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 01:31",
- "sessions_updated_et": "2026-12-31 01:31",
+ "last_bar_et": "2026-12-31 01:39",
+ "sessions_updated_et": "2026-12-31 01:39",
  "sessions_kept": false,
- "last_price": 27765.5,
- "last_price_ts": 1798698660.0,
- "last_price_et": "2026-12-31 01:31",
+ "last_price": 27745.0,
+ "last_price_ts": 1798699140.0,
+ "last_price_et": "2026-12-31 01:39",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
