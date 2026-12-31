@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-31 02:51",
+ "updated_et": "2026-12-31 03:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -93 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27696.5,
-   "close": 27717.25
+   "close": 27711.0
   }
  ],
  "headlines": [
@@ -28,6 +28,14 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798695583.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Stock futures inch lower as traders limp into final trading day of 2026: Live updates",
+   "summary": "Stock futures inch lower as traders limp into final trading day of 2026",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798690441.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -52,14 +60,6 @@
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "ts": 1798684973.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Stocks drop as AI uncertainty mounts",
-   "summary": "Stocks drop as AI uncertainty mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "ts": 1798675380.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening.",
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 02:50",
- "sessions_updated_et": "2026-12-31 02:50",
+ "last_bar_et": "2026-12-31 02:59",
+ "sessions_updated_et": "2026-12-31 02:59",
  "sessions_kept": false,
- "last_price": 27717.25,
- "last_price_ts": 1798703400.0,
- "last_price_et": "2026-12-31 02:50",
+ "last_price": 27711.0,
+ "last_price_ts": 1798703940.0,
+ "last_price_et": "2026-12-31 02:59",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
