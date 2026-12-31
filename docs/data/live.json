@@ -1,15 +1,15 @@
 {
- "updated_et": "2026-12-30 22:00",
+ "updated_et": "2026-12-30 22:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +57 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 120 pts (27,764 to 27,884), net +50 pts. Reached Call Wall 2, G-Flip.",
    "live": true,
    "open": 27810.5,
    "high": 27884.0,
    "low": 27764.5,
-   "close": 27867.75
+   "close": 27861.0
   }
  ],
  "headlines": [
@@ -34,7 +34,7 @@
    "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "ts": 1798680420.0,
+   "ts": 1798683720.0,
    "sentiment": "neutral"
   },
   {
@@ -166,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-30 21:59",
- "sessions_updated_et": "2026-12-30 21:59",
+ "last_bar_et": "2026-12-30 22:09",
+ "sessions_updated_et": "2026-12-30 22:09",
  "sessions_kept": false,
- "last_price": 27867.75,
- "last_price_ts": 1798685940.0,
- "last_price_et": "2026-12-30 21:59",
+ "last_price": 27861.0,
+ "last_price_ts": 1798686540.0,
+ "last_price_et": "2026-12-30 22:09",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
