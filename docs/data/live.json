@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-31 06:55",
+ "updated_et": "2026-12-31 07:02",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall 2, G-Flip.",
+   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall, Put Wall, G-Flip.",
    "live": false,
    "open": 27810.5,
    "high": 27884.0,
@@ -14,29 +14,29 @@
   {
    "label": "3:00 AM \u00b7 London",
    "state": "Balanced",
-   "text": "Two-sided trade, no side in control. Range 92 pts (27,656 to 27,748), net -41 pts.",
+   "text": "Two-sided trade, no side in control. Range 100 pts (27,647 to 27,748), net -54 pts.",
    "live": true,
    "open": 27710.25,
    "high": 27747.5,
-   "low": 27655.5,
-   "close": 27669.5
+   "low": 27647.0,
+   "close": 27656.25
   }
  ],
  "headlines": [
+  {
+   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "summary": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+   "ts": 1798716900.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798713264.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Trump hits refined copper imports with 15% import tariff",
-   "summary": "Trump hits refined copper imports with 15% import tariff",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "ts": 1798712026.0,
    "sentiment": "bearish"
   },
   {
@@ -176,12 +176,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 06:54",
- "sessions_updated_et": "2026-12-31 06:54",
+ "last_bar_et": "2026-12-31 07:01",
+ "sessions_updated_et": "2026-12-31 07:01",
  "sessions_kept": false,
- "last_price": 27669.5,
- "last_price_ts": 1798718040.0,
- "last_price_et": "2026-12-31 06:54",
+ "last_price": 27656.25,
+ "last_price_ts": 1798718460.0,
+ "last_price_et": "2026-12-31 07:01",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
