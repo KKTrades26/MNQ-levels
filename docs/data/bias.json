@@ -1,5 +1,5 @@
 {
- "generated_et": "2026-12-31 17:28",
+ "generated_et": "2026-12-31 18:04",
  "price": 27471.0,
  "price_source": "cnbc",
  "levels_price": 27500.25,
@@ -7,9 +7,9 @@
  "expected_day": "Trend",
  "confidence": "High",
  "score": -4,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 241 pts above price, and it decides which way this leans. Options expect about \u00b1208 pts today.",
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 242 pts above price, and it decides which way this leans. Options expect about \u00b1208 pts today.",
  "why": [
-  "Gamma is negative and price is 241 pts below the gamma flip.",
+  "Gamma is negative and price is 242 pts below the gamma flip.",
   "Last 5 sessions: -2.4%. The last session closed outside the one before it, so one side has been in control.",
   "VIX is 17.7 (+5.2% on the day), rising, which is cautious."
  ],
@@ -21,7 +21,7 @@
   },
   {
    "name": "G-Flip",
-   "mnq": 27712.13
+   "mnq": 27712.53
   },
   {
    "name": "Put Wall",
@@ -30,7 +30,7 @@
  ],
  "tiles": {
   "regime": "Negative gamma",
-  "net_gex_billion": -1.12,
+  "net_gex_billion": -1.13,
   "vix": {
    "level": 17.7,
    "change_pct": 5.2
@@ -52,7 +52,7 @@
    27395.65
   ],
   "fail_if_below": 27395.65,
-  "fail_if_above": 27712.13
+  "fail_if_above": 27712.53
  },
  "news": {
   "ok": true,

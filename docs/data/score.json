@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 17:40",
+ "updated_et": "2026-12-31 18:01",
  "thresholds": {
   "touch": 10,
   "hold": 30,
@@ -1301,6 +1301,87 @@
    ],
    "baseline_held": 28,
    "baseline_broke": 8
+  },
+  {
+   "start": "2026-12-31 17:28",
+   "end": "2026-12-31 18:04",
+   "closed": true,
+   "levels": [
+    {
+     "name": "Call Wall",
+     "mnq": 28225.82,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 2",
+     "mnq": 27810.73,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 3",
+     "mnq": 28848.45,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Call Wall 4",
+     "mnq": 28018.28,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall",
+     "mnq": 27395.65,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 2",
+     "mnq": 26980.56,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 3",
+     "mnq": 27188.1,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Put Wall 4",
+     "mnq": 26565.48,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "King",
+     "mnq": 27395.65,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "G-Flip",
+     "mnq": 27712.13,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "Charm",
+     "mnq": 24905.13,
+     "status": "Not touched",
+     "touches": 0
+    },
+    {
+     "name": "VEX",
+     "mnq": 28848.45,
+     "status": "Not touched",
+     "touches": 0
+    }
+   ],
+   "baseline_held": 0,
+   "baseline_broke": 0
   }
  ],
  "by_type": {

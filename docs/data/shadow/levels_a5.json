@@ -1,7 +1,7 @@
 {
  "type": "snapshot",
- "timestamp_utc": "2026-12-31T22:28:54Z",
- "timestamp_et": "2026-12-31T17:28:54-0500",
+ "timestamp_utc": "2026-12-31T23:05:14Z",
+ "timestamp_et": "2026-12-31T18:05:14-0500",
  "date": "2026-12-31",
  "run_type": "5pm",
  "spot_qqq": 662.52,
@@ -16,7 +16,7 @@
   "cw1": 28225.82,
   "pw1": 27395.65,
   "king": 27395.65,
-  "flip": 27712.13,
+  "flip": 27712.53,
   "charm": 24905.13,
   "vex": 28848.45,
   "em": 208
@@ -34,8 +34,8 @@
   "atm_iv": 0.119912,
   "min_dte": 1
  },
- "options_used": 1980,
- "contract_count": 1980,
- "iv_filtered_count": 1980,
+ "options_used": 1978,
+ "contract_count": 1978,
+ "iv_filtered_count": 1978,
  "min_dte": 1
 }
