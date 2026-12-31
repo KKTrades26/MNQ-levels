@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 10:35",
+ "updated_et": "2026-12-31 10:42",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -24,15 +24,23 @@
   {
    "label": "9:30 AM \u00b7 US open",
    "state": "Initiative selling",
-   "text": "Sellers pushed price down and kept it there. Range 275 pts (27,513 to 27,788), net -213 pts. Reached Put Wall, Put Wall 2.",
+   "text": "Sellers pushed price down and kept it there. Range 336 pts (27,451 to 27,788), net -280 pts. Reached Put Wall, Put Wall 2.",
    "live": true,
    "open": 27734.5,
    "high": 27787.5,
-   "low": 27512.75,
-   "close": 27521.75
+   "low": 27451.0,
+   "close": 27454.0
   }
  ],
  "headlines": [
+  {
+   "title": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates",
+   "summary": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+   "ts": 1798730398.0,
+   "sentiment": "bearish"
+  },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "summary": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -56,14 +64,6 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798727939.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates",
-   "summary": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798727697.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
@@ -114,19 +114,19 @@
    "sentiment": "bullish"
   },
   {
-   "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump",
-   "summary": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYl9PcE9PYjBhbG1kVl9zNXdDb0pZVDlLUVQ1dk1hRExla1RXblJPV2ZvNFhGMGNQSzYyTEg4RWIzRzUwa2tqUVVkazk3YTI0ZHpKd2hyeXpSUUh2bWt6dmotcV9tcXlseXZWeldiYUlMYWQ1LUE2UzZlOTFEUzN0d01EbFc5NHpaVnlka3RYYUcwY1ZjMFhZ?oc=5",
-   "ts": 1798711200.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "summary": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
    "ts": 1798709834.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "summary": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+   "ts": 1798707100.0,
    "sentiment": "bearish"
   }
  ],
@@ -145,9 +145,7 @@
  "big_move": {
   "time": "Thu 9:36 AM",
   "points": -95.5,
-  "possible": [
-   "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates"
-  ]
+  "possible": []
  },
  "ok": {
   "prices": true,
@@ -168,12 +166,12 @@
   "trump": true
  },
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 10:33",
- "sessions_updated_et": "2026-12-31 10:33",
+ "last_bar_et": "2026-12-31 10:40",
+ "sessions_updated_et": "2026-12-31 10:40",
  "sessions_kept": false,
- "last_price": 27521.75,
- "last_price_ts": 1798731180.0,
- "last_price_et": "2026-12-31 10:33",
+ "last_price": 27454.0,
+ "last_price_ts": 1798731600.0,
+ "last_price_et": "2026-12-31 10:40",
  "last_price_source": "cnbc",
  "summary_v": 3
 }
