@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 03:35",
+ "updated_et": "2027-01-01 03:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -67,6 +67,14 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": 1798789387.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798784023.0,
    "sentiment": "neutral"
   },
   {
@@ -140,14 +148,6 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
-   "ts": 1798742829.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
