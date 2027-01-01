@@ -514,7 +514,7 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
-SUMMARY_V = 6
+SUMMARY_V = 7
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
@@ -930,6 +930,37 @@ def _meaning_marks(text):
     return {m.group(0).lower() for m in MEANING_KEEP.finditer(_plain_punct(text or ""))}
 
 
+def _summary_comes_from_sentence(summary, sentence):
+    """True when the summary was taken from this sentence, not a later lookalike."""
+    text = _plain_punct(summary or "").strip()
+    sent = re.sub(r"\s+", " ", _plain_punct(sentence or "")).strip()
+    if not text or not sent:
+        return False
+    sum_core = text.rstrip(".!?").lower()
+    sent_low = sent.lower()
+    if sent_low.startswith(sum_core[: min(48, len(sum_core))]):
+        return True
+    if len(sum_core) >= 24 and sum_core[:48] in sent_low:
+        return True
+    sum_words = content_words(text)
+    sent_words = set(content_words(sent))
+    if not sum_words or not sent_words:
+        return False
+    # Trump attribution can add "Trump" after the signature is stripped from the body.
+    check_words = [w for w in sum_words if w != "trump"] or sum_words
+    covered = [w for w in check_words if w in sent_words]
+    if len(covered) < max(3, int(0.7 * len(check_words))):
+        return False
+    lead = content_words(sent)[:5]
+    return check_words[0] in lead or check_words[0] in sent_words
+
+
+def _summary_source_sentences(summary, source):
+    sents = _split_sentences(source)
+    matched = [sent for sent in sents if _summary_comes_from_sentence(summary, sent)]
+    return matched or sents[:1]
+
+
 def summary_drops_meaning(summary, source=""):
     """True when a meaning-carrying word from the summarized sentence is missing."""
     text = _plain_punct(summary or "").strip()
@@ -938,23 +969,9 @@ def summary_drops_meaning(summary, source=""):
         return False
     if summary_drops_negation(text, src):
         return True
-    sum_words = set(content_words(text))
     sum_marks = _meaning_marks(text)
-    sum_core = re.sub(r"\s+", " ", text).strip().rstrip(".!?").lower()
-    for sent in _split_sentences(src):
-        sent_n = re.sub(r"\s+", " ", sent).strip()
-        sent_low = sent_n.lower()
-        sent_words = set(content_words(sent_n))
-        shared = sum_words & sent_words
-        overlap = (
-            sent_low.startswith(sum_core[: min(48, len(sum_core))])
-            or (len(sum_core) >= 24 and sum_core[:48] in sent_low)
-            or len(shared) >= 2
-        )
-        if not overlap:
-            continue
-        sent_marks = _meaning_marks(sent_n)
-        missing = sent_marks - sum_marks
+    for sent in _summary_source_sentences(text, src):
+        missing = _meaning_marks(sent) - sum_marks
         if missing:
             return True
     return False
@@ -969,18 +986,11 @@ def summary_drops_negation(summary, source=""):
     sum_core = re.sub(r"\s+", " ", text).strip().rstrip(".!?").lower()
     sum_neg = _negation_marks(text)
     sum_words = set(content_words(text))
-    for sent in _split_sentences(src):
+    for sent in _summary_source_sentences(text, src):
         sent_n = re.sub(r"\s+", " ", sent).strip()
         sent_low = sent_n.lower()
         sent_words = set(content_words(sent_n))
         shared = sum_words & sent_words
-        overlap = (
-            sent_low.startswith(sum_core[: min(48, len(sum_core))])
-            or (len(sum_core) >= 24 and sum_core[:48] in sent_low)
-            or len(shared) >= 2
-        )
-        if not overlap:
-            continue
         sent_neg = _negation_marks(sent_n)
         if sent_neg and not (sent_neg & sum_neg) and not NEGATION.search(text):
             return True
@@ -1404,9 +1414,7 @@ def _best_complete_summary(candidates, source):
     short = [text for text in faithful if not summary_too_long(text)]
     if short:
         return short[0]
-    # Completeness still beats a mid-thought cut, but never prefer the longest leftover.
-    if faithful:
-        return min(faithful, key=len)
+    # Never fall back to a long leftover. A safe short line must win, or the item is dropped.
     return ""
 
 
@@ -1422,9 +1430,17 @@ def plain_summary(text):
         chosen = _best_complete_summary((fitted, short, compressed, kept, picked, cleaned), text)
         if chosen and summary_too_long(chosen):
             tighter = _fit_summary_limit(chosen, text)
-            if tighter and not summary_quality_problems(tighter, text):
+            if tighter and not summary_quality_problems(tighter, text) and not summary_too_long(tighter):
                 return tighter
-        return chosen or fitted or cleaned or (text or "").strip()
+            chosen = ""
+        if chosen and (summary_drops_meaning(chosen, text) or summary_too_long(chosen)):
+            chosen = ""
+        if chosen:
+            return chosen
+        for cand in (fitted, short, compressed):
+            if cand and not summary_quality_problems(cand, text) and not summary_too_long(cand):
+                return cand
+        return ""
     except Exception as ex:
         print("plain summary fallback:", ex)
         return _clean_summary_source(text) or (text or "").strip()
@@ -1470,13 +1486,13 @@ def make_summary(text):
         ai = workers_ai_summary(text)
         if ai and not summary_quality_problems(ai, text):
             return ai
-        return plain_summary(text) or _clean_summary_source(text) or (text or "").strip()
+        short = plain_summary(text)
+        if short and not summary_too_long(short) and not summary_drops_meaning(short, text):
+            return short
+        return ""
     except Exception as ex:
         print("summary fallback:", ex)
-        try:
-            return _clean_summary_source(text) or (text or "").strip()
-        except Exception:
-            return (text or "").strip()
+        return ""
 
 
 def polish_headline(item):
@@ -1487,20 +1503,25 @@ def polish_headline(item):
         item["source"] = source
         item["summary"] = make_summary(title)
         item["sentiment"] = sentiment(title)
-        if item["summary"] and summary_too_long(item["summary"]):
-            fitted = _fit_summary_limit(item["summary"], title)
+        if item["summary"] and (
+            summary_too_long(item["summary"]) or summary_drops_meaning(item["summary"], title)
+        ):
+            fitted = _fit_summary_limit(item["summary"] or title, title)
             if (
                 fitted
                 and not summary_invents_facts(fitted, title)
                 and not summary_incomplete(fitted, title)
                 and not summary_drops_meaning(fitted, title)
+                and not summary_too_long(fitted)
             ):
                 item["summary"] = fitted
+            else:
+                item["summary"] = ""
         return item
     except Exception as ex:
         print("headline polish skipped:", ex)
         item = dict(item or {})
-        item["summary"] = item.get("summary") or item.get("title") or ""
+        item["summary"] = ""
         item["sentiment"] = item.get("sentiment") or "neutral"
         return item
 
@@ -1514,15 +1535,20 @@ def polish_trump(item):
         item["source"] = "Truth Social"
         item["summary"] = make_summary(text)
         item["sentiment"] = sentiment(text)
-        if item["summary"] and summary_too_long(item["summary"]):
-            fitted = _fit_summary_limit(item["summary"], text)
+        if item["summary"] and (
+            summary_too_long(item["summary"]) or summary_drops_meaning(item["summary"], text)
+        ):
+            fitted = _fit_summary_limit(item["summary"] or text, text)
             if (
                 fitted
                 and not summary_invents_facts(fitted, text)
                 and not summary_drops_negation(fitted, text)
                 and not summary_drops_meaning(fitted, text)
+                and not summary_too_long(fitted)
             ):
                 item["summary"] = fitted
+            else:
+                item["summary"] = ""
         tag = trump_tag(text)
         if tag:
             item["tag"] = tag
@@ -1533,7 +1559,7 @@ def polish_trump(item):
         print("trump polish skipped:", ex)
         item = dict(item or {})
         item["source"] = "Truth Social"
-        item["summary"] = item.get("summary") or item.get("text") or ""
+        item["summary"] = ""
         return item
 
 
@@ -1676,6 +1702,10 @@ def fetch_trump(now_ts):
             if not tag:
                 continue
             post = polish_trump(post)
+            if not post.get("summary") or summary_too_long(post.get("summary")):
+                continue
+            if summary_drops_meaning(post.get("summary"), post.get("full_text") or post.get("text") or ""):
+                continue
             post["tag"] = tag
             polished.append(post)
         return True, polished[:5]
@@ -1950,32 +1980,39 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
                 if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))
             ]
             kept_heads = []
-            long_kept = 0
+            dropped_long = 0
             for h in out["headlines"]:
                 if not us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
                     continue
                 if not h.get("summary"):
+                    dropped_long += 1
                     continue
                 if summary_drops_meaning(h.get("summary"), h.get("title", "")):
+                    dropped_long += 1
                     continue
                 if summary_too_long(h.get("summary")):
-                    long_kept += 1
+                    dropped_long += 1
+                    continue
                 kept_heads.append(h)
-            if long_kept:
-                print("headline summaries still over the short-line limit:", long_kept)
+            if dropped_long:
+                print("dropped headlines with no safe short summary:", dropped_long)
             out["headlines"] = dedupe_items(kept_heads, "title", 12)
         else:
             kept = []
-            long_kept = 0
+            dropped_long = 0
             for h in prev.get("headlines") or []:
                 h = polish_headline(h)
                 if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
-                    if h.get("summary") and not summary_drops_meaning(h.get("summary"), h.get("title", "")):
-                        if summary_too_long(h.get("summary")):
-                            long_kept += 1
+                    if (
+                        h.get("summary")
+                        and not summary_drops_meaning(h.get("summary"), h.get("title", ""))
+                        and not summary_too_long(h.get("summary"))
+                    ):
                         kept.append(h)
-            if long_kept:
-                print("cached headline summaries still over the short-line limit:", long_kept)
+                    else:
+                        dropped_long += 1
+            if dropped_long:
+                print("dropped cached headlines with no safe short summary:", dropped_long)
             out["headlines"] = dedupe_items(kept, "title", 12)
             print("all headline feeds failed; keeping previous headlines")
         ok, tr = fetch_trump(now.timestamp())
@@ -1987,7 +2024,7 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
             for post in prev.get("trump") or []:
                 post = polish_trump(post)
                 tag = trump_tag(post.get("full_text") or post.get("text") or "")
-                if tag:
+                if tag and post.get("summary") and not summary_too_long(post.get("summary")):
                     post["tag"] = tag
                     kept.append(post)
             out["trump"] = dedupe_items(kept, "text", 5)
