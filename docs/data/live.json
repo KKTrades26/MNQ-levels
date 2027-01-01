@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 07:15",
+ "updated_et": "2027-01-01 07:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -80,7 +80,7 @@
   {
    "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
    "summary": "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
    "ts": 1798784100.0,
    "sentiment": "neutral"
@@ -102,6 +102,14 @@
    "sentiment": "bearish"
   },
   {
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
+   "ts": 1798757581.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
    "summary": "ServiceNow stands out on this list of stocks expected to recover in 2027",
    "source": "MarketWatch",
@@ -112,7 +120,7 @@
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
    "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
    "ts": 1798751948.0,
    "sentiment": "bearish"
@@ -140,14 +148,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
    "ts": 1798748477.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798747676.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
