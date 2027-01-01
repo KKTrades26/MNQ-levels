@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 00:50",
+ "updated_et": "2027-01-01 01:00",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-30",
  "mnq_price": 27493.25,
@@ -19,16 +19,7 @@
    "prev": 339.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
-     "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 9:00 AM ET",
-     "ts": 1798725600.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "MSFT",
