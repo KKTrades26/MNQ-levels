@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 15:57",
+ "updated_et": "2027-01-01 16:06",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,6 +54,14 @@
  ],
  "headlines": [
   {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "ts": 1798837308.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
    "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
    "source": "BBC",
@@ -68,38 +76,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "ts": 1798827482.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-   "summary": "NVIDIA Has Lost Nearly 26% This Year.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
-   "ts": 1798806801.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "source": "ABC News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
-   "ts": 1798792870.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
-   "ts": 1798751948.0,
-   "sentiment": "bearish"
   },
   {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
@@ -142,12 +118,36 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "ts": 1798744848.0,
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "ts": 1798742829.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "ts": 1798739133.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
+   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "ts": 1798734725.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -181,7 +181,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
