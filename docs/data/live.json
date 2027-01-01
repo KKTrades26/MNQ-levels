@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 03:05",
+ "updated_et": "2027-01-01 03:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,19 +54,19 @@
  ],
  "headlines": [
   {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "summary": "Will the Iran war end in 2027?",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "ts": 1798790730.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "summary": "Trump says US working to get stranded Americans out of Cuba",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": 1798789387.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "summary": "Will the Iran war end in 2027?",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "ts": 1798779661.0,
    "sentiment": "neutral"
   },
   {
