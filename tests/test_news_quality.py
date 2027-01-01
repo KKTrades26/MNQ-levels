@@ -695,5 +695,97 @@ class TestJan1MeaningAndQuotedQuestions(unittest.TestCase):
         self.assertGreaterEqual(live.SUMMARY_V, 6)
 
 
+MULTI_PUTIN = (
+    "Putin released 1,000 prisoners after the Abu Dhabi talks with Ukraine. "
+    "Putin said the remaining prisoner swap is not finished this week. "
+    "President DONALD J. TRUMP"
+)
+FIRST_PUTIN = "Putin released 1,000 prisoners after the Abu Dhabi talks with Ukraine."
+LONG_CLOSE = (
+    "Dow, S&P 500 and Nasdaq close lower as rising Iran tensions, hotter oil prices, "
+    "a stronger dollar, and weaker chip stocks end a turbulent 2026 session on a very down note for Wall Street"
+)
+
+
+class TestJan1LongLinesAndMeaningScope(unittest.TestCase):
+    def test_later_sentence_negation_does_not_reject_sentence_one_summary(self):
+        self.assertFalse(live.summary_drops_meaning(FIRST_PUTIN, MULTI_PUTIN))
+        self.assertFalse(live.summary_drops_negation(FIRST_PUTIN, MULTI_PUTIN))
+        self.assertEqual(live.summary_quality_problems(FIRST_PUTIN, MULTI_PUTIN, "Truth Social"), [])
+        summary = live.make_summary(MULTI_PUTIN)
+        self.assertTrue(summary)
+        self.assertNotEqual(summary, MULTI_PUTIN)
+        self.assertLess(len(summary), len(MULTI_PUTIN))
+        self.assertFalse(live.summary_too_long(summary))
+        self.assertIn("prisoner", summary.lower())
+        self.assertEqual(live.summary_quality_problems(summary, MULTI_PUTIN, "Truth Social"), [])
+
+        stale = {
+            "text": MULTI_PUTIN[:280],
+            "full_text": MULTI_PUTIN,
+            "summary": MULTI_PUTIN,
+            "source": "Truth Social",
+            "tag": "important",
+        }
+        polished = live.polish_trump(stale)
+        self.assertNotEqual(polished["summary"], MULTI_PUTIN)
+        self.assertTrue(polished["summary"])
+        self.assertFalse(live.summary_too_long(polished["summary"]))
+        self.assertEqual(
+            live.summary_quality_problems(polished["summary"], MULTI_PUTIN, "Truth Social"),
+            [],
+        )
+
+    def test_failed_meaning_check_does_not_keep_the_long_original(self):
+        cut = "The United States did attack Cuba after a long fight over the island and the surrounding waters"
+        source = "The United States did not attack Cuba after a long fight over the island and the surrounding waters."
+        self.assertTrue(live.summary_drops_meaning(cut, source) or live.summary_drops_negation(cut, source))
+        polished = live.polish_headline({
+            "title": source,
+            "summary": cut,
+            "source": "CNBC",
+            "link": "https://www.cnbc.com/cuba",
+        })
+        self.assertNotEqual(polished["summary"], cut)
+        self.assertTrue(polished["summary"])
+        self.assertIn("not", polished["summary"].lower())
+        self.assertFalse(live.summary_too_long(polished["summary"]))
+        self.assertFalse(live.summary_drops_meaning(polished["summary"], source))
+
+    def test_too_long_headline_is_shortened_or_dropped(self):
+        self.assertTrue(live.summary_too_long(LONG_CLOSE))
+        summary = live.make_summary(LONG_CLOSE)
+        if summary:
+            self.assertFalse(live.summary_too_long(summary), summary)
+            self.assertIn("Nasdaq", summary)
+        polished = live.polish_headline({
+            "title": LONG_CLOSE,
+            "summary": LONG_CLOSE,
+            "source": "MarketWatch",
+            "link": "https://www.marketwatch.com/story/close",
+        })
+        if polished["summary"]:
+            self.assertFalse(live.summary_too_long(polished["summary"]), polished["summary"])
+        else:
+            self.assertEqual(polished["summary"], "")
+        self.assertGreaterEqual(live.SUMMARY_V, 7)
+
+    def test_earlier_safeguards_still_hold_after_scope_fix(self):
+        self.assertIn("illegally", live.make_summary(
+            "A federal court says President Trump illegally imposed a tariff on China "
+            "after a months-long fight over emergency trade powers"
+        ).lower())
+        self.assertTrue(live.us_market_story(
+            "'Is the dollar too strong?' Gold slides over 1% as traders weigh a Fed hike",
+            "Reuters",
+        ))
+        self.assertIn("FAKE NEWS", live.make_summary(WAR_PORN_DENIAL).upper())
+        self.assertIn("as if", live.make_summary(
+            "Stocks fell, as if the Fed had already hiked, after the jobs report."
+        ).lower())
+        self.assertFalse(live.sane_source("what do analysts believe?"))
+        self.assertIn("not", live.make_summary(NOT_ATTACK).lower())
+
+
 if __name__ == "__main__":
     unittest.main()
