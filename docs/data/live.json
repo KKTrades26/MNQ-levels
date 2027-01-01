@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 14:11",
+ "updated_et": "2027-01-01 14:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,6 +54,14 @@
  ],
  "headlines": [
   {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798830611.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
    "summary": "Cuba says drones targeted in US strikes were for 'defensive' use",
    "source": "BBC",
@@ -68,14 +76,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
    "ts": 1798792870.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798784023.0,
-   "sentiment": "neutral"
   },
   {
    "title": "US stocks stumble to end 2026, down for fourth straight day",
