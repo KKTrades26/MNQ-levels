@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 14:50",
+ "updated_et": "2027-01-01 15:00",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -78,14 +78,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-   "source": "ABC News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
-   "ts": 1798792870.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "US stocks stumble to end 2026, down for fourth straight day",
    "summary": "US stocks stumble to end 2026, down for fourth straight day",
    "source": "Reuters",
@@ -142,11 +134,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
-   "summary": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
-   "ts": 1798744624.0,
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "ts": 1798742829.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "ts": 1798739133.0,
    "sentiment": "neutral"
   }
  ],
