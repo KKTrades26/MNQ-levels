@@ -484,11 +484,12 @@ IRAN_DENIAL = "'Nothing imminent' planned against Iran, Trump says after reports
 class TestJan1ShortHardNews(unittest.TestCase):
     def test_communist_control_post_is_one_short_complete_line(self):
         summary = live.make_summary(CUBA_ORDER)
-        self.assertLessEqual(len(summary), live.SUMMARY_LIMIT)
-        self.assertLessEqual(len(summary.split()), 22)
+        self.assertLess(len(summary), len(CUBA_ORDER_DUMP) // 2)
+        self.assertLessEqual(len(summary.split()), 28)
         self.assertNotEqual(summary, CUBA_ORDER_DUMP)
         self.assertNotIn("Today I proudly", summary)
         self.assertIn("Cuba", summary)
+        self.assertIn("illegally", summary.lower())
         self.assertTrue("signed" in summary.lower() or "Order" in summary)
         self.assertIn("Communist Control Act", summary)
         self.assertFalse(summary.endswith("with") or summary.endswith("from"))
@@ -551,8 +552,9 @@ class TestJan1ShortHardNews(unittest.TestCase):
         }
         polished = live.polish_trump(stale_post)
         self.assertNotEqual(polished["summary"], CUBA_ORDER_DUMP)
-        self.assertLessEqual(len(polished["summary"]), live.SUMMARY_LIMIT)
+        self.assertLess(len(polished["summary"]), len(CUBA_ORDER_DUMP) // 2)
         self.assertIn("Cuba", polished["summary"])
+        self.assertIn("illegally", polished["summary"].lower())
         self.assertEqual(
             live.summary_quality_problems(polished["summary"], CUBA_ORDER, "Truth Social"),
             [],
@@ -578,7 +580,7 @@ class TestJan1ShortHardNews(unittest.TestCase):
                 ),
                 title,
             )
-        self.assertGreaterEqual(live.SUMMARY_V, 5)
+        self.assertGreaterEqual(live.SUMMARY_V, 6)
 
     def test_negation_and_existing_safeguards_still_hold(self):
         kept = live.make_summary(NOT_ATTACK)
@@ -592,6 +594,105 @@ class TestJan1ShortHardNews(unittest.TestCase):
         self.assertIn("as if", live.make_summary(as_if).lower())
         self.assertIsNone(live.trump_tag(WAR_PORN_DENIAL))
         self.assertEqual(live.trump_tag(TARIFF_DENIAL), "bearish")
+
+
+ILLEGAL_TARIFFS = (
+    "A federal court says President Trump illegally imposed a tariff on China "
+    "after a months-long fight over emergency trade powers"
+)
+UNLAWFUL_CHIPS = (
+    "Prosecutors say the firm unlawfully moved chip equipment to China after export controls "
+    "were tightened last month and investigators opened a wider trade probe"
+)
+ALLEGED_LOSSES = (
+    "The company allegedly hid losses from investors before the Nasdaq selloff and the SEC opened a probe"
+)
+DENIES_TARIFFS = "Trump denies the US will raise tariffs on China after reports of a new trade fight"
+QUOTED_GOLD = "'Is the dollar too strong?' Gold slides over 1% as traders weigh a Fed hike"
+QUOTED_NASDAQ = "'Is this the top?' Nasdaq falls 3%"
+QUOTED_NASDAQ_TAIL = "Nasdaq falls 3% as traders ask 'Is this the top?'"
+WILL_2027 = "Will Nvidia stock hit this price in 2027?"
+
+
+class TestJan1MeaningAndQuotedQuestions(unittest.TestCase):
+    def test_long_lines_keep_illegally_unlawfully_allegedly_and_denies(self):
+        cases = [
+            (ILLEGAL_TARIFFS, "illegally"),
+            (UNLAWFUL_CHIPS, "unlawfully"),
+            (ALLEGED_LOSSES, "allegedly"),
+            (DENIES_TARIFFS, "denies"),
+        ]
+        for source, word in cases:
+            fitted = live._fit_summary_limit(source, source)
+            summary = live.make_summary(source)
+            polished = live.polish_headline({
+                "title": source,
+                "summary": source.replace(word + " ", ""),
+                "source": "Reuters",
+                "link": "https://www.reuters.com/world/us/tariffs",
+            })
+            self.assertIn(word, fitted.lower(), fitted)
+            self.assertIn(word, summary.lower(), summary)
+            self.assertIn(word, polished["summary"].lower(), polished["summary"])
+            self.assertFalse(live.summary_drops_meaning(summary, source), summary)
+            self.assertTrue(
+                live.summary_drops_meaning(source.replace(word + " ", ""), source),
+                source,
+            )
+            self.assertTrue(
+                live.summary_quality_problems(source.replace(word + " ", ""), source, "Reuters")
+            )
+
+    def test_quoted_question_market_reports_are_kept(self):
+        keep = [
+            (QUOTED_GOLD, "Reuters"),
+            (QUOTED_NASDAQ, "CNBC"),
+            (QUOTED_NASDAQ_TAIL, "CNBC"),
+            ("'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes", "BBC"),
+        ]
+        for title, source in keep:
+            self.assertFalse(title.endswith("?"), title)
+            self.assertTrue(live.us_market_story(title, source), title)
+            summary = live.make_summary(title)
+            self.assertTrue(summary)
+            self.assertFalse(live.summary_drops_meaning(summary, title), summary)
+
+    def test_question_and_prediction_titles_are_still_dropped(self):
+        drop = [
+            (IRAN_OUTLOOK, "CNBC"),
+            (WILL_2027, "Yahoo Finance"),
+            ("Will the Cuba conflict end in 2027? Why analysts see a long standoff", "CNBC"),
+            (NVDA_PREDICTION, "Yahoo Finance"),
+        ]
+        for title, source in drop:
+            self.assertFalse(live.us_market_story(title, source), title)
+
+    def test_cached_meaning_and_quoted_question_items_refresh(self):
+        stale = {
+            "title": ILLEGAL_TARIFFS,
+            "summary": "A federal court says President Trump imposed a tariff on China",
+            "source": "Reuters",
+            "link": "https://www.reuters.com/world/us/tariffs",
+        }
+        polished = live.polish_headline(stale)
+        self.assertIn("illegally", polished["summary"].lower())
+        self.assertTrue(live.us_market_story(polished["title"], polished["source"], polished["link"]))
+
+        quoted = {
+            "title": QUOTED_GOLD,
+            "summary": QUOTED_GOLD,
+            "source": "Reuters",
+            "link": "https://www.reuters.com/markets/gold",
+        }
+        polished_quoted = live.polish_headline(quoted)
+        self.assertTrue(
+            live.us_market_story(
+                polished_quoted["title"],
+                polished_quoted["source"],
+                polished_quoted["link"],
+            )
+        )
+        self.assertGreaterEqual(live.SUMMARY_V, 6)
 
 
 if __name__ == "__main__":

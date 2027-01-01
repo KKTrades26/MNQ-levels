@@ -446,7 +446,9 @@ LOW_VALUE = re.compile(
     r"|\bwhy analysts\b"
     r"|\bstocks to (?:buy|watch|own|recover)\b"
     r"|\b(?:stock|stocks) will (?:trade|hit|reach)\b"
-    r"|\b(?:stock|stocks|shares?).{0,48}by the end of 20\d\d\b",
+    r"|\b(?:stock|stocks|shares?).{0,48}by the end of 20\d\d\b"
+    r"|^will .+\b(?:in|by|for) 20\d\d\??$"
+    r"|\bwill .+\?$",
     re.I,
 )
 US_HOOKS = [
@@ -512,7 +514,7 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
-SUMMARY_V = 5
+SUMMARY_V = 6
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
@@ -678,7 +680,7 @@ def clickbait_headline(title):
     """Question bait, Here's why / should you buy, and chart/listicle roundups."""
     t = _plain_punct(title).strip()
     low = t.lower()
-    if "?" in t:
+    if t.endswith("?"):
         return True
     if any(p in low for p in (
         "here's why", "here is why", "here's how", "here is how",
@@ -848,6 +850,13 @@ NEGATION = re.compile(
     r"\b(?:not|never|nobody|nothing|none|fake news|false|fiction|denied|denies|deny)\b|n't\b",
     re.I,
 )
+# Words that change the claim if compression deletes them. Filler can go; these cannot.
+MEANING_KEEP = re.compile(
+    r"\b(?:not|no|never|nobody|nothing|none|denies|denied|deny|denial|"
+    r"illegally|unlawfully|illegal|unlawful|allegedly|alleged|"
+    r"fake news|false|fiction)\b|n't\b",
+    re.I,
+)
 FINITE_VERB = re.compile(
     r"\b(is|are|was|were|am|says?|said|has|have|had|will|would|"
     r"released?|pauses?|rise|rises|rose|fell|falls?|drops?|hits?|"
@@ -917,6 +926,40 @@ def _negation_marks(text):
     return {m.group(0).lower() for m in NEGATION.finditer(_plain_punct(text or ""))}
 
 
+def _meaning_marks(text):
+    return {m.group(0).lower() for m in MEANING_KEEP.finditer(_plain_punct(text or ""))}
+
+
+def summary_drops_meaning(summary, source=""):
+    """True when a meaning-carrying word from the summarized sentence is missing."""
+    text = _plain_punct(summary or "").strip()
+    src = _plain_punct(source or "").strip()
+    if not text or not src:
+        return False
+    if summary_drops_negation(text, src):
+        return True
+    sum_words = set(content_words(text))
+    sum_marks = _meaning_marks(text)
+    sum_core = re.sub(r"\s+", " ", text).strip().rstrip(".!?").lower()
+    for sent in _split_sentences(src):
+        sent_n = re.sub(r"\s+", " ", sent).strip()
+        sent_low = sent_n.lower()
+        sent_words = set(content_words(sent_n))
+        shared = sum_words & sent_words
+        overlap = (
+            sent_low.startswith(sum_core[: min(48, len(sum_core))])
+            or (len(sum_core) >= 24 and sum_core[:48] in sent_low)
+            or len(shared) >= 2
+        )
+        if not overlap:
+            continue
+        sent_marks = _meaning_marks(sent_n)
+        missing = sent_marks - sum_marks
+        if missing:
+            return True
+    return False
+
+
 def summary_drops_negation(summary, source=""):
     """True when a denial or negation in the summarized sentence is missing."""
     text = _plain_punct(summary or "").strip()
@@ -956,9 +999,16 @@ def summary_drops_negation(summary, source=""):
 
 def summary_too_long(summary):
     text = (summary or "").strip()
-    if len(text) > SUMMARY_LIMIT:
+    if len(text) > SUMMARY_MAX:
         return True
-    if len(text) > SUMMARY_LIMIT and len(_split_sentences(text)) > 1:
+    # Prefer 120 characters, but a complete meaning-preserving line may run a bit longer.
+    if len(text) > 160:
+        return True
+    if len(text) > SUMMARY_LIMIT and (
+        SETUP_START.search(text)
+        or len(_split_sentences(text)) > 1
+        or text[:2].lower() == "i "
+    ):
         return True
     return False
 
@@ -1032,6 +1082,8 @@ def summary_quality_problems(summary, source, source_name=""):
         problems.append("invented words: " + ", ".join(invented[:6]))
     if text and summary_drops_negation(text, source):
         problems.append("dropped negation")
+    if text and summary_drops_meaning(text, source):
+        problems.append("dropped meaning word")
     if text and summary_incomplete(text, source):
         problems.append("incomplete summary")
     if text and summary_too_long(text):
@@ -1145,16 +1197,14 @@ def _drop_label_appositives(text):
 
 
 def _drop_light_modifiers(text):
+    """Drop filler and place-name padding only. Never delete a meaning-carrying word."""
     t = text or ""
     t = re.sub(r"\boperating inside the United States\b,?", "", t, flags=re.I)
-    t = re.sub(r"\bextremist or seditious\s+", "", t, flags=re.I)
     t = re.sub(r"\bthe Communist Regime in Cuba\b", "Cuba", t, flags=re.I)
-    t = re.sub(r"\billegally\s+", "", t, flags=re.I)
     t = re.sub(r"\s+,", ",", t)
     t = re.sub(r",\s*,", ",", t)
     t = re.sub(r",\s+to\b", " to", t, flags=re.I)
     t = re.sub(r",\s+from\b", " from", t, flags=re.I)
-    t = re.sub(r"\borganizations from\b", "organizations from", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip(" ,")
 
 
@@ -1162,6 +1212,8 @@ def _clause_keeps_meaning(left, original):
     if not left or not _looks_complete_clause(left) or not _has_finite_verb(left):
         return False
     if summary_drops_negation(left, original):
+        return False
+    if summary_drops_meaning(left, original):
         return False
     src_hooks = [h for h in STRONG_HOOKS if hook_hit(original, h)]
     if src_hooks and not any(hook_hit(left, h) for h in src_hooks):
@@ -1296,6 +1348,8 @@ def _safe_left_clause(left, rest, original):
         return False
     if summary_drops_negation(left, original):
         return False
+    if summary_drops_meaning(left, original):
+        return False
     return True
 
 
@@ -1338,7 +1392,11 @@ def _best_complete_summary(candidates, source):
         text = (cand or "").replace("…", "").replace("...", "").strip()
         if not text:
             continue
-        if summary_drops_negation(text, cleaned_source) or summary_incomplete(text, cleaned_source):
+        if (
+            summary_drops_negation(text, cleaned_source)
+            or summary_drops_meaning(text, cleaned_source)
+            or summary_incomplete(text, cleaned_source)
+        ):
             continue
         if summary_invents_facts(text, cleaned_source):
             continue
@@ -1431,7 +1489,12 @@ def polish_headline(item):
         item["sentiment"] = sentiment(title)
         if item["summary"] and summary_too_long(item["summary"]):
             fitted = _fit_summary_limit(item["summary"], title)
-            if fitted and not summary_invents_facts(fitted, title) and not summary_incomplete(fitted, title):
+            if (
+                fitted
+                and not summary_invents_facts(fitted, title)
+                and not summary_incomplete(fitted, title)
+                and not summary_drops_meaning(fitted, title)
+            ):
                 item["summary"] = fitted
         return item
     except Exception as ex:
@@ -1453,7 +1516,12 @@ def polish_trump(item):
         item["sentiment"] = sentiment(text)
         if item["summary"] and summary_too_long(item["summary"]):
             fitted = _fit_summary_limit(item["summary"], text)
-            if fitted and not summary_invents_facts(fitted, text) and not summary_drops_negation(fitted, text):
+            if (
+                fitted
+                and not summary_invents_facts(fitted, text)
+                and not summary_drops_negation(fitted, text)
+                and not summary_drops_meaning(fitted, text)
+            ):
                 item["summary"] = fitted
         tag = trump_tag(text)
         if tag:
@@ -1881,20 +1949,33 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
                 polish_headline(h) for h in heads
                 if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))
             ]
-            out["headlines"] = [
-                h for h in out["headlines"]
-                if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))
-                and h.get("summary")
-                and not summary_too_long(h.get("summary"))
-            ]
-            out["headlines"] = dedupe_items(out["headlines"], "title", 12)
+            kept_heads = []
+            long_kept = 0
+            for h in out["headlines"]:
+                if not us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
+                    continue
+                if not h.get("summary"):
+                    continue
+                if summary_drops_meaning(h.get("summary"), h.get("title", "")):
+                    continue
+                if summary_too_long(h.get("summary")):
+                    long_kept += 1
+                kept_heads.append(h)
+            if long_kept:
+                print("headline summaries still over the short-line limit:", long_kept)
+            out["headlines"] = dedupe_items(kept_heads, "title", 12)
         else:
             kept = []
+            long_kept = 0
             for h in prev.get("headlines") or []:
                 h = polish_headline(h)
                 if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
-                    if h.get("summary") and not summary_too_long(h.get("summary")):
+                    if h.get("summary") and not summary_drops_meaning(h.get("summary"), h.get("title", "")):
+                        if summary_too_long(h.get("summary")):
+                            long_kept += 1
                         kept.append(h)
+            if long_kept:
+                print("cached headline summaries still over the short-line limit:", long_kept)
             out["headlines"] = dedupe_items(kept, "title", 12)
             print("all headline feeds failed; keeping previous headlines")
         ok, tr = fetch_trump(now.timestamp())
