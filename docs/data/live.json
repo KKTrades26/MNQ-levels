@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 18:02",
+ "updated_et": "2027-01-01 18:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,19 +54,19 @@
  ],
  "headlines": [
   {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798844793.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
    "ts": 1798837308.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798836728.0,
    "sentiment": "neutral"
   },
   {
