@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 15:50",
+ "updated_et": "2027-01-01 15:57",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -58,7 +58,7 @@
    "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798830611.0,
+   "ts": 1798836728.0,
    "sentiment": "neutral"
   },
   {
@@ -76,6 +76,14 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
    "ts": 1798806801.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+   "ts": 1798792870.0,
+   "sentiment": "bearish"
   },
   {
    "title": "US stocks stumble to end 2026, down for fourth straight day",
@@ -134,20 +142,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
-   "ts": 1798742829.0,
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+   "ts": 1798744848.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "ts": 1798739133.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
