@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 07:36",
+ "updated_et": "2027-01-01 07:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -70,11 +70,35 @@
    "sentiment": "neutral"
   },
   {
+   "title": "China calls for strict controls on AI to curb \u2018extreme risks\u2019 in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
+   "ts": 1798786980.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+   "summary": "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
+   "ts": 1798784100.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "ts": 1798784023.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
+   "ts": 1798757581.0,
    "sentiment": "neutral"
   },
   {
@@ -84,6 +108,22 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&mod=mw_rss_bulletins",
    "ts": 1798755423.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
+   "ts": 1798752360.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
+   "ts": 1798751948.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
@@ -102,51 +142,11 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798747676.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
-   "summary": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
-   "ts": 1798747663.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-   "summary": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798744891.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
-   "ts": 1798742829.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "ts": 1798739133.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798736601.0,
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "ts": 1798748477.0,
    "sentiment": "neutral"
   }
  ],
@@ -191,7 +191,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
