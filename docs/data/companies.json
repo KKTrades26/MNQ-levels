@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 00:35",
+ "updated_et": "2027-01-01 00:38",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-30",
  "mnq_price": 27493.25,
@@ -40,16 +40,7 @@
    "prev": 461.55,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 8:37 AM ET",
-     "ts": 1798724246.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "NVDA",
@@ -73,16 +64,7 @@
    "prev": 271.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 8:37 AM ET",
-     "ts": 1798724246.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "AVGO",
@@ -106,16 +88,7 @@
    "prev": 705.01,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 8:37 AM ET",
-     "ts": 1798724246.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "SPCX",
