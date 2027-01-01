@@ -459,5 +459,140 @@ class TestDec31SummaryBugs(unittest.TestCase):
         self.assertGreaterEqual(live.SUMMARY_V, 4)
 
 
+CUBA_ORDER = (
+    "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation "
+    "enacted under President Eisenhower, to prevent extremist or seditious organizations operating "
+    "inside the United States, including those of foreign origin, from illegally conspiring with the "
+    "Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government "
+    "with Communism. President DONALD J. TRUMP"
+)
+CUBA_ORDER_DUMP = (
+    "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation "
+    "enacted under President Eisenhower, to prevent extremist or seditious organizations operating "
+    "inside the United States, including those of foreign origin, from illegally conspiring with the "
+    "Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government "
+    "with Communism."
+)
+NVDA_PREDICTION = "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027"
+SERVICENOW_LIST = "ServiceNow stands out on this list of stocks expected to recover in 2027"
+IRAN_OUTLOOK = "Will the Iran war end in 2027? Why experts see a prolonged standoff"
+WALL_STREET_OUTLOOK = "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis"
+STOCK_CLOSE = "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note"
+IRAN_DENIAL = "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
+
+
+class TestJan1ShortHardNews(unittest.TestCase):
+    def test_communist_control_post_is_one_short_complete_line(self):
+        summary = live.make_summary(CUBA_ORDER)
+        self.assertLessEqual(len(summary), live.SUMMARY_LIMIT)
+        self.assertLessEqual(len(summary.split()), 22)
+        self.assertNotEqual(summary, CUBA_ORDER_DUMP)
+        self.assertNotIn("Today I proudly", summary)
+        self.assertIn("Cuba", summary)
+        self.assertTrue("signed" in summary.lower() or "Order" in summary)
+        self.assertIn("Communist Control Act", summary)
+        self.assertFalse(summary.endswith("with") or summary.endswith("from"))
+        self.assertEqual(live.summary_quality_problems(summary, CUBA_ORDER, "Truth Social"), [])
+        self.assertTrue(live.summary_too_long(CUBA_ORDER_DUMP))
+        self.assertTrue(live.summary_quality_problems(CUBA_ORDER_DUMP, CUBA_ORDER, "Truth Social"))
+        self.assertEqual(live.trump_tag(CUBA_ORDER), "important")
+
+    def test_prediction_listicle_and_outlook_headlines_are_dropped(self):
+        junk = [
+            (NVDA_PREDICTION, "Yahoo Finance"),
+            (SERVICENOW_LIST, "MarketWatch"),
+            (IRAN_OUTLOOK, "CNBC"),
+            (WALL_STREET_OUTLOOK, "Bloomberg"),
+            ("Apple shares will trade at this price by the end of 2028", "Yahoo Finance"),
+            ("Microsoft stands out on this list of stocks to buy in 2027", "MarketWatch"),
+            ("Will the Cuba conflict end in 2027? Why analysts see a long standoff", "CNBC"),
+            ("Prediction: Tesla stock will hit this price target in 2027", "Yahoo Finance"),
+        ]
+        for title, source in junk:
+            self.assertTrue(
+                live.low_value_headline(title) or live.clickbait_headline(title) or live.explainer_headline(title),
+                title,
+            )
+            self.assertFalse(live.us_market_story(title, source), title)
+
+    def test_hard_market_reports_and_iran_denial_are_kept(self):
+        keep = [
+            (STOCK_CLOSE, "MarketWatch"),
+            (IRAN_DENIAL, "BBC"),
+            ("U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note", "WSJ"),
+            ("American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA", "CNBC"),
+        ]
+        for title, source in keep:
+            self.assertTrue(live.us_market_story(title, source), title)
+            summary = live.make_summary(title)
+            self.assertEqual(live.summary_quality_problems(summary, title, source), [], title)
+            self.assertLessEqual(len(summary), live.SUMMARY_LIMIT)
+        denial = live.make_summary(IRAN_DENIAL)
+        self.assertIn("Nothing imminent", denial)
+        self.assertIn("Iran", denial)
+        self.assertIn("Trump says", denial)
+        close = live.make_summary(STOCK_CLOSE)
+        self.assertIn("Nasdaq", close)
+        self.assertIn("close lower", close.lower())
+
+    def test_question_plus_explainer_is_not_cut_down_to_the_question(self):
+        self.assertTrue(live.summary_incomplete("Will the Iran war end in 2027?", IRAN_OUTLOOK))
+        self.assertTrue(live.summary_quality_problems("Will the Iran war end in 2027?", IRAN_OUTLOOK, "CNBC"))
+        summary = live.make_summary(IRAN_OUTLOOK)
+        self.assertNotEqual(summary, "Will the Iran war end in 2027?")
+
+    def test_cached_long_post_and_junk_headlines_are_fixed_on_refresh(self):
+        stale_post = {
+            "text": CUBA_ORDER[:280],
+            "full_text": CUBA_ORDER,
+            "summary": CUBA_ORDER_DUMP,
+            "source": "Truth Social",
+            "tag": "important",
+        }
+        polished = live.polish_trump(stale_post)
+        self.assertNotEqual(polished["summary"], CUBA_ORDER_DUMP)
+        self.assertLessEqual(len(polished["summary"]), live.SUMMARY_LIMIT)
+        self.assertIn("Cuba", polished["summary"])
+        self.assertEqual(
+            live.summary_quality_problems(polished["summary"], CUBA_ORDER, "Truth Social"),
+            [],
+        )
+
+        for title, source in (
+            (NVDA_PREDICTION, "Yahoo Finance"),
+            (SERVICENOW_LIST, "MarketWatch"),
+            (IRAN_OUTLOOK, "CNBC"),
+        ):
+            stale = {
+                "title": title,
+                "summary": "Will the Iran war end in 2027?" if title == IRAN_OUTLOOK else title,
+                "source": source,
+                "link": "https://example.com/story",
+            }
+            polished_headline = live.polish_headline(stale)
+            self.assertFalse(
+                live.us_market_story(
+                    polished_headline["title"],
+                    polished_headline["source"],
+                    polished_headline["link"],
+                ),
+                title,
+            )
+        self.assertGreaterEqual(live.SUMMARY_V, 5)
+
+    def test_negation_and_existing_safeguards_still_hold(self):
+        kept = live.make_summary(NOT_ATTACK)
+        self.assertIn("not", kept.lower())
+        export = live.make_summary(EXPORT)
+        self.assertIn("not", export.lower())
+        denial = live.make_summary(WAR_PORN_DENIAL)
+        self.assertIn("FAKE NEWS", denial.upper())
+        self.assertTrue(live.summary_drops_negation("The United States did attack Cuba.", NOT_ATTACK))
+        as_if = "Stocks fell, as if the Fed had already hiked, after the jobs report."
+        self.assertIn("as if", live.make_summary(as_if).lower())
+        self.assertIsNone(live.trump_tag(WAR_PORN_DENIAL))
+        self.assertEqual(live.trump_tag(TARIFF_DENIAL), "bearish")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -426,7 +426,27 @@ OPINION_LINKS = (
 )
 LISTICLE = re.compile(
     r"\bin (?:\d+|two|three|four|five|six|seven|eight|nine|ten) charts\b"
-    r"|\b(?:top )?\d+ (?:stocks|ways|reasons|things|charts)\b",
+    r"|\b(?:top )?\d+ (?:stocks|ways|reasons|things|charts)\b"
+    r"|\bthis list of\b"
+    r"|\blist of stocks\b"
+    r"|\bstocks expected to\b",
+    re.I,
+)
+# Outlooks, price calls, and stock-picking notes are not hard US market reports.
+LOW_VALUE = re.compile(
+    r"^prediction\s*:"
+    r"|\bwill trade at\b"
+    r"|\bprice target\b"
+    r"|\bthis list of\b"
+    r"|\blist of stocks\b"
+    r"|\bstocks expected to\b"
+    r"|\bexpected to recover\b"
+    r"|\brisks to watch\b"
+    r"|\bwhy experts\b"
+    r"|\bwhy analysts\b"
+    r"|\bstocks to (?:buy|watch|own|recover)\b"
+    r"|\b(?:stock|stocks) will (?:trade|hit|reach)\b"
+    r"|\b(?:stock|stocks|shares?).{0,48}by the end of 20\d\d\b",
     re.I,
 )
 US_HOOKS = [
@@ -492,13 +512,20 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
-SUMMARY_V = 4
+SUMMARY_V = 5
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
     "which", "who", "whom", "whose", "will", "would", "can", "could", "is",
     "are", "was", "were", "be", "been", "being", "has", "have", "had", "its",
 }
+# These can legally end a finished sentence: "stronger than before."
+TERMINAL_OK = {"before", "after", "in", "on", "over", "into"}
+MARKET_CLAUSE = re.compile(
+    r"\b(close|closes|closed|lower|higher|slide|slides|fell|fall|falls|rise|rises|"
+    r"drop|drops|says|said|nasdaq|s&p|dow|stocks?|oil|fed)\b",
+    re.I,
+)
 SUMMARY_STOP = {
     "a", "an", "the", "of", "to", "in", "on", "for", "and", "or", "as", "at", "by",
     "from", "with", "is", "are", "was", "were", "be", "been", "being", "that", "this",
@@ -651,7 +678,7 @@ def clickbait_headline(title):
     """Question bait, Here's why / should you buy, and chart/listicle roundups."""
     t = _plain_punct(title).strip()
     low = t.lower()
-    if t.endswith("?"):
+    if "?" in t:
         return True
     if any(p in low for p in (
         "here's why", "here is why", "here's how", "here is how",
@@ -669,9 +696,11 @@ EXPLAINER = re.compile(
     r"|\bhow .{0,80} began\b"
     r"|^analysis\s*:"
     r"|:\s+(how|why)\b"
+    r"|\?\s+(how|why|what)\b"
     r"|\bbackgrounder\b"
     r"|\bexplainer\b"
     r"|\bwhat do analysts\b"
+    r"|\bwhy experts\b"
     r"|\bthe unlikely driver\b",
     re.I,
 )
@@ -714,6 +743,14 @@ def low_relevance_story(title):
     return False
 
 
+def low_value_headline(title):
+    """Drop predictions, year-ahead stock lists, and outlooks that are not event reports."""
+    t = _plain_punct(title or "").strip()
+    if not t:
+        return False
+    return LOW_VALUE.search(t) is not None
+
+
 def us_market_story(title, source="", link=""):
     if opinion_source(source, link, title):
         return False
@@ -725,6 +762,8 @@ def us_market_story(title, source="", link=""):
     if any(p in low for p in DROP_HEADLINE):
         return False
     if explainer_headline(title):
+        return False
+    if low_value_headline(title):
         return False
     if clickbait_headline(title) and not hard_reported_news(title):
         return False
@@ -812,9 +851,24 @@ NEGATION = re.compile(
 FINITE_VERB = re.compile(
     r"\b(is|are|was|were|am|says?|said|has|have|had|will|would|"
     r"released?|pauses?|rise|rises|rose|fell|falls?|drops?|hits?|"
-    r"cuts?|hikes?|gains?|jumps?)\b",
+    r"cuts?|hikes?|gains?|jumps?|signed|launched|ordered|imposed|"
+    r"banned|struck|attacked|announced)\b",
     re.I,
 )
+OPENER_SUBS = (
+    (re.compile(r"^today i proudly\s+", re.I), "I "),
+    (re.compile(r"^i proudly\s+", re.I), "I "),
+    (re.compile(r"^today i\s+", re.I), "I "),
+    (re.compile(r"^stock market today:\s*", re.I), ""),
+    (re.compile(r"^at my direction,\s*", re.I), ""),
+)
+INCLUDING_CLAUSE = re.compile(r",?\s+including [^,]+", re.I)
+LABEL_APPOSITIVE = re.compile(r", ([^,]+),")
+PURPOSE_START = re.compile(
+    r"^(to|from|for|and|or|because|after|following|amid|while|as|which|who|that|especially)\b",
+    re.I,
+)
+TRUMP_SPEAKER = re.compile(r"\b(trump|djt)\b", re.I)
 FILLER_SUBS = (
     (re.compile(r"\bhas just\b", re.I), "has"),
     (re.compile(r"\bwill additionally be doing a\b", re.I), "will do a"),
@@ -829,13 +883,28 @@ def _last_word(text):
     return (parts[-1] if parts else "").lower()
 
 
+def _sentence_finished(text):
+    t = (text or "").strip().rstrip("\"'")
+    return t[-1:] in ".!?"
+
+
+def _ends_dangling(text):
+    t = (text or "").strip()
+    last = _last_word(t)
+    if last not in DANGLING_END:
+        return False
+    if _sentence_finished(t) and last in TERMINAL_OK and _has_finite_verb(t):
+        return False
+    return True
+
+
 def _looks_complete_clause(text):
     t = (text or "").strip()
     if len(t) < 12:
         return False
     if t[-1] in ",;:—–-":
         return False
-    if _last_word(t) in DANGLING_END:
+    if _ends_dangling(t):
         return False
     return True
 
@@ -887,13 +956,9 @@ def summary_drops_negation(summary, source=""):
 
 def summary_too_long(summary):
     text = (summary or "").strip()
-    if len(text) > SUMMARY_MAX:
+    if len(text) > SUMMARY_LIMIT:
         return True
-    if len(text) > SUMMARY_LIMIT and (
-        SETUP_START.search(text)
-        or text.count(". ") + text.count("! ") + text.count("? ") >= 1
-        or text[:2].lower() == "i "
-    ):
+    if len(text) > SUMMARY_LIMIT and len(_split_sentences(text)) > 1:
         return True
     return False
 
@@ -905,7 +970,7 @@ def summary_incomplete(summary, source=""):
         return True
     if text[-1] in ",;:—–-":
         return True
-    if _last_word(text) in DANGLING_END:
+    if _ends_dangling(text):
         return True
     src_raw = _plain_punct(source or "").strip()
     if re.match(r"^(how|why)\b", src_raw, re.I) and not re.match(r"^(how|why)\b", text, re.I):
@@ -922,13 +987,15 @@ def summary_incomplete(summary, source=""):
         rest_low = rest.lstrip(" ,;:—–-").lower()
         if rest_low.startswith(("live update", "follow live", "what ")):
             return False
+        if text.rstrip("\"'").endswith("?") and rest_low:
+            return True
         # A finished sentence may omit later sentences. A prefix cut cannot drop
         # the predicate, a denial, or an "as though" comparison in the same sentence.
         same_sentence_rest = rest_low
         next_stop = re.search(r"[.!?]", rest)
         if next_stop:
             same_sentence_rest = rest_low[: next_stop.start()]
-        if sum_n[-1:] in ".!?":
+        if _sentence_finished(sum_n):
             if same_sentence_rest.startswith(("as though", "as if")):
                 return True
             if NEGATION.search(same_sentence_rest) and not NEGATION.search(text):
@@ -1036,6 +1103,141 @@ def _compress_fillers(text):
     return re.sub(r"\s+", " ", t).strip(" ,")
 
 
+def _drop_openers(text):
+    t = (text or "").strip()
+    for pat, repl in OPENER_SUBS:
+        t = pat.sub(repl, t).strip()
+    if t:
+        t = t[0].upper() + t[1:]
+    return t
+
+
+def _drop_including_clauses(text):
+    t = INCLUDING_CLAUSE.sub("", text or "")
+    t = re.sub(r"\s+,", ",", t)
+    t = re.sub(r",\s*,", ",", t)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
+def _drop_label_appositives(text):
+    """Drop comma-bounded labels such as 'Bipartisan Legislation enacted under...'."""
+    t = text or ""
+
+    def repl(match):
+        mid = (match.group(1) or "").strip()
+        if not mid or PURPOSE_START.search(mid):
+            return match.group(0)
+        if FINITE_VERB.search(mid) and not re.search(r"\benacted under\b", mid, re.I):
+            return match.group(0)
+        if MARKET_CLAUSE.search(mid):
+            return match.group(0)
+        if not re.search(r"\b(legislation|enacted under|bipartisan)\b", mid, re.I):
+            return match.group(0)
+        return ","
+
+    prev = None
+    while prev != t:
+        prev = t
+        t = LABEL_APPOSITIVE.sub(repl, t)
+    t = re.sub(r",\s*,", ",", t)
+    t = re.sub(r"\s+,", ",", t)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
+def _drop_light_modifiers(text):
+    t = text or ""
+    t = re.sub(r"\boperating inside the United States\b,?", "", t, flags=re.I)
+    t = re.sub(r"\bextremist or seditious\s+", "", t, flags=re.I)
+    t = re.sub(r"\bthe Communist Regime in Cuba\b", "Cuba", t, flags=re.I)
+    t = re.sub(r"\billegally\s+", "", t, flags=re.I)
+    t = re.sub(r"\s+,", ",", t)
+    t = re.sub(r",\s*,", ",", t)
+    t = re.sub(r",\s+to\b", " to", t, flags=re.I)
+    t = re.sub(r",\s+from\b", " from", t, flags=re.I)
+    t = re.sub(r"\borganizations from\b", "organizations from", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
+def _clause_keeps_meaning(left, original):
+    if not left or not _looks_complete_clause(left) or not _has_finite_verb(left):
+        return False
+    if summary_drops_negation(left, original):
+        return False
+    src_hooks = [h for h in STRONG_HOOKS if hook_hit(original, h)]
+    if src_hooks and not any(hook_hit(left, h) for h in src_hooks):
+        return False
+    src_nums = set(re.findall(r"\d[\d,]*", original or ""))
+    left_nums = set(re.findall(r"\d[\d,]*", left or ""))
+    if src_nums and not (src_nums & left_nums) and len(src_nums) <= 3:
+        # Keep figures such as prisoner counts when the source is built around them.
+        if any(n in (original or "") for n in src_nums) and NEWS_ACTION.search(original or ""):
+            if not left_nums:
+                return False
+    return True
+
+
+def _cut_secondary_clause(text, original):
+    t = (text or "").strip()
+    seps = list(CLAUSE_SEPS) + [", and ", " or, from ", " or from "]
+    for sep in seps:
+        idx = t.lower().find(sep)
+        if idx < 24:
+            continue
+        left = t[:idx].strip(" ,;:-")
+        rest = t[idx:]
+        if not _safe_left_clause(left, rest, original):
+            continue
+        if not _clause_keeps_meaning(left, original):
+            continue
+        if len(left) < len(t):
+            return left
+    as_hit = AS_CLAUSE.search(t)
+    if as_hit and as_hit.start() >= 24:
+        left = t[:as_hit.start()].strip(" ,;:-")
+        rest = t[as_hit.start():]
+        if _safe_left_clause(left, rest, original) and _clause_keeps_meaning(left, original):
+            return left
+    return t
+
+
+def _attribute_trump(summary, source):
+    text = (summary or "").strip()
+    src = source or ""
+    if not text or not TRUMP_SPEAKER.search(src):
+        return text
+    if re.match(r"^I\b", text):
+        rest = text[1:].lstrip()
+        # Keep first-person grammar accurate: "I am not going" -> "Trump is not going".
+        rest = re.sub(r"^am\b", "is", rest, flags=re.I)
+        rest = re.sub(r"^have\b", "has", rest, flags=re.I)
+        return ("Trump " + rest).strip()
+    return text
+
+
+def _fit_summary_limit(text, source="", limit=SUMMARY_LIMIT):
+    """Shorten to one complete line without inventing facts or cutting mid-thought."""
+    original = source or text or ""
+    t = _drop_openers(text)
+    t = _compress_fillers(t)
+    t = t.strip().rstrip(" ,;:—–-")
+    guard = 0
+    while t and len(t) > limit and guard < 8:
+        guard += 1
+        nxt = t
+        nxt = _drop_including_clauses(nxt)
+        nxt = _drop_label_appositives(nxt)
+        if len(nxt) > limit:
+            nxt = _drop_light_modifiers(nxt)
+        if len(nxt) > limit:
+            nxt = _cut_secondary_clause(nxt, original)
+        nxt = nxt.strip().rstrip(" ,;:—–-")
+        if nxt == t:
+            break
+        t = nxt
+    t = _attribute_trump(t, original)
+    return t.strip()
+
+
 def _name_subject(sentence, source):
     """Turn a trailing 'He released...' into 'Putin released...' when the source names him."""
     t = (sentence or "").strip()
@@ -1131,6 +1333,7 @@ def _best_complete_summary(candidates, source):
         text = (cand or "").replace("…", "").replace("...", "").strip()
         if text and not summary_quality_problems(text, cleaned_source):
             return text
+    faithful = []
     for cand in candidates:
         text = (cand or "").replace("…", "").replace("...", "").strip()
         if not text:
@@ -1139,7 +1342,13 @@ def _best_complete_summary(candidates, source):
             continue
         if summary_invents_facts(text, cleaned_source):
             continue
-        return text
+        faithful.append(text)
+    short = [text for text in faithful if not summary_too_long(text)]
+    if short:
+        return short[0]
+    # Completeness still beats a mid-thought cut, but never prefer the longest leftover.
+    if faithful:
+        return min(faithful, key=len)
     return ""
 
 
@@ -1150,9 +1359,14 @@ def plain_summary(text):
         picked = _pick_summary_text(cleaned)
         compressed = _compress_summary(picked, cleaned)
         short = _shorten_complete(compressed).replace("…", "").replace("...", "").strip()
+        fitted = _fit_summary_limit(short or compressed, text)
         kept = _drop_as_parenthetical(picked)
-        chosen = _best_complete_summary((short, compressed, kept, picked, cleaned), text)
-        return chosen or cleaned or (text or "").strip()
+        chosen = _best_complete_summary((fitted, short, compressed, kept, picked, cleaned), text)
+        if chosen and summary_too_long(chosen):
+            tighter = _fit_summary_limit(chosen, text)
+            if tighter and not summary_quality_problems(tighter, text):
+                return tighter
+        return chosen or fitted or cleaned or (text or "").strip()
     except Exception as ex:
         print("plain summary fallback:", ex)
         return _clean_summary_source(text) or (text or "").strip()
@@ -1186,7 +1400,7 @@ def workers_ai_summary(text):
             payload = json.loads(r.read().decode())
         out = (((payload.get("result") or {}).get("response")) or "").strip().strip('"')
         out = out.replace("…", "").replace("...", "").strip()
-        if 8 <= len(out) <= SUMMARY_LIMIT and not summary_quality_problems(out, text):
+        if 8 <= len(out) <= SUMMARY_LIMIT and not summary_quality_problems(out, text) and not summary_too_long(out):
             return out
     except Exception as ex:
         print("Workers AI summary skipped:", ex)
@@ -1215,6 +1429,10 @@ def polish_headline(item):
         item["source"] = source
         item["summary"] = make_summary(title)
         item["sentiment"] = sentiment(title)
+        if item["summary"] and summary_too_long(item["summary"]):
+            fitted = _fit_summary_limit(item["summary"], title)
+            if fitted and not summary_invents_facts(fitted, title) and not summary_incomplete(fitted, title):
+                item["summary"] = fitted
         return item
     except Exception as ex:
         print("headline polish skipped:", ex)
@@ -1233,6 +1451,10 @@ def polish_trump(item):
         item["source"] = "Truth Social"
         item["summary"] = make_summary(text)
         item["sentiment"] = sentiment(text)
+        if item["summary"] and summary_too_long(item["summary"]):
+            fitted = _fit_summary_limit(item["summary"], text)
+            if fitted and not summary_invents_facts(fitted, text) and not summary_drops_negation(fitted, text):
+                item["summary"] = fitted
         tag = trump_tag(text)
         if tag:
             item["tag"] = tag
@@ -1655,14 +1877,24 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
         ok, heads, feed_ok = fetch_headlines(now.timestamp())
         out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
         if ok:
-            out["headlines"] = [polish_headline(h) for h in heads if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))]
+            out["headlines"] = [
+                polish_headline(h) for h in heads
+                if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))
+            ]
+            out["headlines"] = [
+                h for h in out["headlines"]
+                if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))
+                and h.get("summary")
+                and not summary_too_long(h.get("summary"))
+            ]
             out["headlines"] = dedupe_items(out["headlines"], "title", 12)
         else:
             kept = []
             for h in prev.get("headlines") or []:
                 h = polish_headline(h)
                 if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
-                    kept.append(h)
+                    if h.get("summary") and not summary_too_long(h.get("summary")):
+                        kept.append(h)
             out["headlines"] = dedupe_items(kept, "title", 12)
             print("all headline feeds failed; keeping previous headlines")
         ok, tr = fetch_trump(now.timestamp())
