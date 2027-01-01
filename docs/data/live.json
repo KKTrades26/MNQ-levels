@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 20:00",
+ "updated_et": "2026-12-31 20:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -94,14 +94,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "ts": 1798748477.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "source": "CNBC",
@@ -124,6 +116,14 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "summary": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "ts": 1798743118.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
