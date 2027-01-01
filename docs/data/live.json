@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 12:55",
+ "updated_et": "2027-01-01 13:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -62,6 +62,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+   "ts": 1798792870.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "source": "BBC",
@@ -70,11 +78,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
+   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
+   "ts": 1798752360.0,
    "sentiment": "bearish"
   },
   {
@@ -139,14 +147,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
    "ts": 1798739133.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798736601.0,
    "sentiment": "neutral"
   }
  ],
