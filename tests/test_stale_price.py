@@ -171,7 +171,10 @@ class TestPriceHealth(unittest.TestCase):
     def test_closed_market_does_not_require_fresh_sessions(self):
         now = et(2026, 12, 26, 12, 0)
         live_data = {"sessions": [], "ok": {"prices": False}}
-        self.assertEqual(health.check_prices(now, live=live_data, score=None), [])
+        self.assertEqual(
+            health.check_prices(now, live=live_data, score={"updated_et": "2026-12-24 12:59"}),
+            [],
+        )
 
 
 def halt_snapshot():
@@ -230,9 +233,9 @@ class TestMarketHoursHealth(unittest.TestCase):
     def test_saturday_does_not_fail_on_friday_close(self):
         now = et(2026, 12, 26, 12, 0)
         live_data = halt_snapshot()
-        live_data["last_bar_et"] = "2026-12-25 16:59"
+        live_data["last_bar_et"] = "2026-12-24 12:59"
         problems = health.check_prices(
-            now, live=live_data, score={"updated_et": "2026-12-25 16:59"}
+            now, live=live_data, score={"updated_et": "2026-12-24 12:59"}
         )
         self.assertEqual(problems, [])
 
