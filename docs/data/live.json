@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 12:17",
+ "updated_et": "2027-01-01 12:25",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -60,6 +60,14 @@
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": 1798800097.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+   "ts": 1798792870.0,
+   "sentiment": "bearish"
   },
   {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -140,14 +148,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
    "ts": 1798742829.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "ts": 1798739133.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
