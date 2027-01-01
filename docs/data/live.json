@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 08:57",
+ "updated_et": "2027-01-01 09:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -78,14 +78,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "summary": "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
-   "ts": 1798784100.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "source": "BBC",
@@ -148,6 +140,14 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
    "ts": 1798748477.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "ts": 1798747676.0,
+   "sentiment": "bearish"
   }
  ],
  "trump": [
