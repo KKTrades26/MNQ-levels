@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 00:05",
+ "updated_et": "2027-01-01 00:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -78,6 +78,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "summary": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTk2S052TnN6S0xGeXlvWngwbWVFOUFYUUxQTzVpSDN6ZEdkM1BnWjBJRU1lbHVWVUN4N1Q2TWlRSUVlTjF1Wm0yT0lpZ29KR1hMZDR3cFZkVXcxOUM0ZUxkdXhsMmwwZ29hRVNUOXVtcVoxRUFQVWlEb3VBdHZpT1JCWFdFWXJzaEcwRU1qcThsN2gwRTFrLXZXZHZZS1FMZzVmVlEtR0dnN1JMYU8wYmhvZVM?oc=5",
+   "ts": 1798755188.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "summary": "Trump says US working to get stranded Americans out of Cuba",
    "source": "BBC",
@@ -139,14 +147,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
    "ts": 1798739133.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798736601.0,
    "sentiment": "neutral"
   }
  ],
