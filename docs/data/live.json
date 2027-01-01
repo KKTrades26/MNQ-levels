@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 19:40",
+ "updated_et": "2026-12-31 19:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -53,14 +53,6 @@
   }
  ],
  "headlines": [
-  {
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "summary": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "ts": 1798758439.0,
-   "sentiment": "bearish"
-  },
   {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
    "summary": "ServiceNow stands out on this list of stocks expected to recover in 2027",
@@ -147,6 +139,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
    "ts": 1798739133.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
    "sentiment": "neutral"
   }
  ],
