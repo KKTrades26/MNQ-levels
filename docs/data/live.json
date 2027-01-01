@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 05:00",
+ "updated_et": "2027-01-01 05:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,19 +54,19 @@
  ],
  "headlines": [
   {
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "summary": "US working to get stranded Americans out of Cuba, Trump says",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "ts": 1798798100.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "summary": "Will the Iran war end in 2027?",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
    "ts": 1798790730.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "Trump says US working to get stranded Americans out of Cuba",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798789387.0,
    "sentiment": "neutral"
   },
   {
@@ -86,11 +86,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
+   "title": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields \u2014 live updates",
+   "summary": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
+   "ts": 1798758480.0,
    "sentiment": "bearish"
   },
   {
