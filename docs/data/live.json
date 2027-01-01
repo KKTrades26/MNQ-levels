@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 02:10",
+ "updated_et": "2027-01-01 02:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -86,6 +86,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "summary": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTk2S052TnN6S0xGeXlvWngwbWVFOUFYUUxQTzVpSDN6ZEdkM1BnWjBJRU1lbHVWVUN4N1Q2TWlRSUVlTjF1Wm0yT0lpZ29KR1hMZDR3cFZkVXcxOUM0ZUxkdXhsMmwwZ29hRVNUOXVtcVoxRUFQVWlEb3VBdHZpT1JCWFdFWXJzaEcwRU1qcThsN2gwRTFrLXZXZHZZS1FMZzVmVlEtR0dnN1JMYU8wYmhvZVM?oc=5",
+   "ts": 1798755188.0,
+   "sentiment": "bearish"
+  },
+  {
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "summary": "Trump says US working to get stranded Americans out of Cuba",
    "source": "BBC",
@@ -140,14 +148,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
    "ts": 1798742829.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "ts": 1798739133.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
