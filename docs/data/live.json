@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 22:05",
+ "updated_et": "2026-12-31 22:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -53,22 +53,6 @@
   }
  ],
  "headlines": [
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
-   "ts": 1798757581.0,
-   "sentiment": "neutral"
-  },
   {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
    "summary": "ServiceNow stands out on this list of stocks expected to recover in 2027",
@@ -148,6 +132,22 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
    "ts": 1798736601.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
+   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "ts": 1798734725.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
+   "summary": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&mod=mw_rss_bulletins",
+   "ts": 1798733247.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -190,8 +190,8 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
-   "Google News": true
+   "Federal Reserve": true,
+   "Google News": false
   },
   "trump": true
  },
