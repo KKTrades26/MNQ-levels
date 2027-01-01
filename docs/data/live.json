@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 08:20",
+ "updated_et": "2027-01-01 08:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -78,14 +78,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "summary": "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
-   "ts": 1798784100.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "source": "BBC",
@@ -147,6 +139,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798747676.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
+   "summary": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
+   "ts": 1798747663.0,
    "sentiment": "bearish"
   }
  ],
