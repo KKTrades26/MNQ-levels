@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 05:55",
+ "updated_et": "2027-01-01 06:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-30",
  "mnq_price": 27493.25,
@@ -104,14 +104,6 @@
    "price_source": "quote last",
    "prev_source": "quote previous close",
    "news": [
-    {
-     "title": "Tesla debuts Optimus V3 in action",
-     "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 2:05 PM ET",
-     "ts": 1798743918.0
-    },
     {
      "title": "Tesla stock suffers second-worst annual decline of all time",
      "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html",
