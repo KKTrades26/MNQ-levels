@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 11:00",
+ "updated_et": "2027-01-01 11:10",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,14 +54,6 @@
  ],
  "headlines": [
   {
-   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-   "summary": "NVIDIA Has Lost Nearly 26% This Year.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
-   "ts": 1798806801.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "summary": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "source": "BBC",
@@ -78,11 +70,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields \u2014 live updates",
-   "summary": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
-   "ts": 1798758480.0,
+   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
+   "ts": 1798752360.0,
    "sentiment": "bearish"
   },
   {
@@ -134,20 +126,28 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "ts": 1798744848.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
    "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
    "ts": 1798742829.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "ts": 1798739133.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
