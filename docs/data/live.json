@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 18:40",
+ "updated_et": "2027-01-01 18:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,11 +54,19 @@
  ],
  "headlines": [
   {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "summary": "Trump says the U.S. has launched airstrikes against Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "ts": 1798847323.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798844793.0,
+   "ts": 1798846966.0,
    "sentiment": "neutral"
   },
   {
@@ -84,14 +92,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
    "ts": 1798806801.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
-   "sentiment": "bearish"
   },
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
