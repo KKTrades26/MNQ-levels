@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 00:38",
+ "updated_et": "2027-01-01 00:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -190,7 +190,7 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": true,
+   "Federal Reserve": false,
    "Google News": true
   },
   "trump": true
