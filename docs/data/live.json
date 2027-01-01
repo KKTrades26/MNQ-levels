@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 17:25",
+ "updated_et": "2027-01-01 17:26",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -142,12 +142,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "ts": 1798744848.0,
-   "sentiment": "bearish"
+   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "summary": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+   "ts": 1798744624.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [

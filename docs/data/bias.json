@@ -1,15 +1,15 @@
 {
- "generated_et": "2027-01-01 07:00",
+ "generated_et": "2027-01-01 17:26",
  "price": 27493.25,
  "price_source": "quote last",
- "levels_price": 27500.25,
+ "levels_price": 27498.2,
  "bias": "Bearish",
  "expected_day": "Trend",
  "confidence": "High",
  "score": -4,
- "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 216 pts above price, and it decides which way this leans. Options expect about \u00b1232 pts today.",
+ "expect": "Negative gamma: dealers chase moves, so price can speed up and run. The gamma flip is 225 pts above price, and it decides which way this leans. Options expect about \u00b1233 pts today.",
  "why": [
-  "Gamma is negative and price is 216 pts below the gamma flip.",
+  "Gamma is negative and price is 225 pts below the gamma flip.",
   "Last 5 sessions: -2.3%. The last session closed outside the one before it, so one side has been in control.",
   "VIX is 17.7 (+5.2% on the day), rising, which is cautious."
  ],
@@ -17,20 +17,20 @@
  "watch": [
   {
    "name": "Call Wall",
-   "mnq": 28225.82
+   "mnq": 28225.85
   },
   {
    "name": "G-Flip",
-   "mnq": 27709.54
+   "mnq": 27717.76
   },
   {
    "name": "Put Wall",
-   "mnq": 27395.65
+   "mnq": 27395.68
   }
  ],
  "tiles": {
   "regime": "Negative gamma",
-  "net_gex_billion": -1.09,
+  "net_gex_billion": -1.17,
   "vix": {
    "level": 17.7,
    "change_pct": 5.2
@@ -40,19 +40,19 @@
   "structure": "Trending down",
   "ch5_pct": -2.3,
   "from_ath_pct": -13.0,
-  "expected_move": 232
+  "expected_move": 233
  },
  "trend": {
   "up": [
-   27810.73,
-   28018.28
+   27810.76,
+   28018.31
   ],
   "down": [
-   27188.1,
-   27395.65
+   27188.13,
+   27395.68
   ],
-  "fail_if_below": 27395.65,
-  "fail_if_above": 27709.54
+  "fail_if_below": 27395.68,
+  "fail_if_above": 27717.76
  },
  "news": {
   "ok": true,
