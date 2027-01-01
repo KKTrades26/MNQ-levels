@@ -1,5 +1,5 @@
 {
- "generated_et": "2027-01-01 17:26",
+ "generated_et": "2027-01-01 18:02",
  "price": 27493.25,
  "price_source": "quote last",
  "levels_price": 27498.2,
@@ -21,7 +21,7 @@
   },
   {
    "name": "G-Flip",
-   "mnq": 27717.76
+   "mnq": 27718.22
   },
   {
    "name": "Put Wall",
@@ -30,7 +30,7 @@
  ],
  "tiles": {
   "regime": "Negative gamma",
-  "net_gex_billion": -1.17,
+  "net_gex_billion": -1.18,
   "vix": {
    "level": 17.7,
    "change_pct": 5.2
@@ -52,7 +52,7 @@
    27395.68
   ],
   "fail_if_below": 27395.68,
-  "fail_if_above": 27717.76
+  "fail_if_above": 27718.22
  },
  "news": {
   "ok": true,
