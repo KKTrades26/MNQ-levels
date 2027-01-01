@@ -1,6 +1,57 @@
 {
- "updated_et": "2026-12-31 19:06",
- "sessions": [],
+ "updated_et": "2026-12-31 19:15",
+ "sessions": [
+  {
+   "label": "6:00 PM \u00b7 Asia open",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 188 pts (27,696 to 27,884), net -100 pts. Reached Call Wall 2, G-Flip.",
+   "live": false,
+   "open": 27810.5,
+   "high": 27884.0,
+   "low": 27696.5,
+   "close": 27711.0
+  },
+  {
+   "label": "3:00 AM \u00b7 London",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 163 pts (27,584 to 27,748), net +24 pts. Reached G-Flip.",
+   "live": false,
+   "open": 27710.25,
+   "high": 27747.5,
+   "low": 27584.25,
+   "close": 27734.5
+  },
+  {
+   "label": "9:30 AM \u00b7 US open",
+   "state": "Initiative selling",
+   "text": "Sellers pushed price down and kept it there. Range 448 pts (27,340 to 27,788), net -357 pts. Reached Put Wall, G-Flip, King.",
+   "live": false,
+   "open": 27734.5,
+   "high": 27787.5,
+   "low": 27339.5,
+   "close": 27377.75
+  },
+  {
+   "label": "12:00 PM \u00b7 Midday",
+   "state": "Responsive",
+   "text": "Price pushed down, then got rejected and bounced. Range 192 pts (27,267 to 27,459), net +60 pts. Reached Put Wall, King.",
+   "live": false,
+   "open": 27378.25,
+   "high": 27459.25,
+   "low": 27267.0,
+   "close": 27438.5
+  },
+  {
+   "label": "3:00 PM \u00b7 Close",
+   "state": "Balanced",
+   "text": "Two-sided trade, no side in control. Range 131 pts (27,402 to 27,534), net +32 pts.",
+   "live": false,
+   "open": 27439.0,
+   "high": 27533.75,
+   "low": 27402.5,
+   "close": 27471.0
+  }
+ ],
  "headlines": [
   {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
@@ -19,11 +70,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-   "summary": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-   "ts": 1798753380.0,
+   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "summary": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
+   "ts": 1798752299.0,
    "sentiment": "bullish"
   },
   {
@@ -91,11 +142,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "1 of the Dow\u2019s 30 components is on the rise as the index slides 500 points",
-   "summary": "1 of the Dow's 30 components is on the rise as the index slides 500 points",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
-   "ts": 1798734725.0,
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "ts": 1798735316.0,
    "sentiment": "neutral"
   }
  ],
@@ -144,13 +195,14 @@
   },
   "trump": true
  },
+ "sessions_closed": true,
+ "sessions_kept": true,
+ "last_bar_et": "2026-12-31 16:59",
+ "sessions_updated_et": "2026-12-31 16:59",
  "bar_source": "cnbc",
- "last_bar_et": "2026-12-31 18:01",
- "sessions_updated_et": "2026-12-31 18:01",
- "sessions_kept": false,
  "last_price": 27471.0,
- "last_price_ts": 1798758070.0,
- "last_price_et": "2026-12-31 18:01",
+ "last_price_ts": 1798754340.0,
+ "last_price_et": "2026-12-31 16:59",
  "last_price_source": "cnbc",
  "summary_v": 4
 }

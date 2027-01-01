@@ -1,21 +1,21 @@
 {
- "updated_et": "2026-12-31 19:06",
- "weights_source": "Yahoo top-10 list (backup)",
- "weights_date": "",
+ "updated_et": "2026-12-31 19:15",
+ "weights_source": "Invesco official holdings",
+ "weights_date": "2026-12-30",
  "mnq_price": 27471.0,
  "mnq_source": "cnbc",
- "total_pts": -83.4,
- "up": 1,
- "down": 7,
+ "total_pts": -50.8,
+ "up": 2,
+ "down": 6,
  "agree": "Mostly down",
  "tiles": [
   {
    "ticker": "AAPL",
    "name": "Apple Inc",
-   "weight": 8.8,
+   "weight": 7.53,
    "price": 337.33,
    "chg": -0.76,
-   "pts": -18.3,
+   "pts": -15.6,
    "prev": 339.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -31,33 +31,12 @@
    ]
   },
   {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corp",
-   "weight": 6.26,
-   "price": 134.85,
-   "chg": -0.83,
-   "pts": -14.3,
-   "prev": 135.98,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
-     "source": "Yahoo Finance",
-     "tag": "bullish",
-     "published": "Thu 6:00 AM ET",
-     "ts": 1798714800.0
-    }
-   ]
-  },
-  {
    "ticker": "MSFT",
    "name": "Microsoft Corp",
-   "weight": 6.16,
+   "weight": 5.23,
    "price": 457.31,
    "chg": -0.92,
-   "pts": -15.6,
+   "pts": -13.2,
    "prev": 461.55,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -73,12 +52,33 @@
    ]
   },
   {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "weight": 5.02,
+   "price": 134.85,
+   "chg": -0.83,
+   "pts": -11.5,
+   "prev": 135.98,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "source": "Yahoo Finance",
+     "tag": "bullish",
+     "published": "Thu 6:00 AM ET",
+     "ts": 1798714800.0
+    }
+   ]
+  },
+  {
    "ticker": "AMZN",
    "name": "Amazon.com Inc",
-   "weight": 4.76,
+   "weight": 4.48,
    "price": 270.02,
    "chg": -0.69,
-   "pts": -9.0,
+   "pts": -8.5,
    "prev": 271.9,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -94,12 +94,57 @@
    ]
   },
   {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc",
+   "weight": 4.29,
+   "price": 386.85,
+   "chg": -1.61,
+   "pts": -19.0,
+   "prev": 393.2,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": []
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms Inc",
+   "weight": 3.56,
+   "price": 703.13,
+   "chg": -0.27,
+   "pts": -2.6,
+   "prev": 705.01,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": [
+    {
+     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+     "source": "Yahoo Finance",
+     "tag": "neutral",
+     "published": "Thu 8:37 AM ET",
+     "ts": 1798724246.0
+    }
+   ]
+  },
+  {
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies Corp",
+   "weight": 3.5,
+   "price": 152.34,
+   "chg": 1.22,
+   "pts": 11.7,
+   "prev": 150.5,
+   "price_source": "quote last",
+   "prev_source": "quote previous close",
+   "news": []
+  },
+  {
    "ticker": "TSLA",
    "name": "Tesla Inc",
-   "weight": 3.7,
+   "weight": 3.49,
    "price": 389.99,
    "chg": 0.82,
-   "pts": 8.4,
+   "pts": 7.9,
    "prev": 386.8,
    "price_source": "quote last",
    "prev_source": "quote previous close",
@@ -119,51 +164,6 @@
      "tag": "neutral",
      "published": "Wed 10:32 AM ET",
      "ts": 1798644754.0
-    }
-   ]
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology Inc",
-   "weight": 3.67,
-   "price": 680.03,
-   "chg": -2.31,
-   "pts": -23.3,
-   "prev": 696.11,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": []
-  },
-  {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices Inc",
-   "weight": 3.29,
-   "price": 466.37,
-   "chg": -0.99,
-   "pts": -9.0,
-   "prev": 471.06,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": []
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms Inc Class A",
-   "weight": 3.21,
-   "price": 703.13,
-   "chg": -0.27,
-   "pts": -2.4,
-   "prev": 705.01,
-   "price_source": "quote last",
-   "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Thu 8:37 AM ET",
-     "ts": 1798724246.0
     }
    ]
   }
