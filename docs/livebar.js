@@ -123,11 +123,137 @@
     return ((nowMs == null ? Date.now() : nowMs) / 1000) - ts;
   }
 
+  function etParts(ms) {
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      weekday: "short",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).formatToParts(new Date(ms));
+    var out = { weekday: "", year: 0, month: 0, day: 0, hour: 0, minute: 0 };
+    parts.forEach(function (p) {
+      if (p.type === "weekday") out.weekday = p.value;
+      if (p.type === "year") out.year = Number(p.value);
+      if (p.type === "month") out.month = Number(p.value);
+      if (p.type === "day") out.day = Number(p.value);
+      if (p.type === "hour") out.hour = Number(p.value);
+      if (p.type === "minute") out.minute = Number(p.value);
+    });
+    return out;
+  }
+
+  function ymd(year, month, day) {
+    return year + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
+  }
+
+  function observedFixed(year, month, day) {
+    var dt = new Date(Date.UTC(year, month - 1, day));
+    var wd = dt.getUTCDay();
+    if (wd === 6) dt.setUTCDate(dt.getUTCDate() - 1);
+    if (wd === 0) dt.setUTCDate(dt.getUTCDate() + 1);
+    return ymd(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
+  }
+
+  function nthWeekday(year, month, weekday, n) {
+    var dt = new Date(Date.UTC(year, month - 1, 1));
+    var add = (weekday - dt.getUTCDay() + 7) % 7;
+    dt.setUTCDate(1 + add + 7 * (n - 1));
+    return ymd(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
+  }
+
+  function lastWeekday(year, month, weekday) {
+    var dt = new Date(Date.UTC(year, month, 0));
+    dt.setUTCDate(dt.getUTCDate() - ((dt.getUTCDay() - weekday + 7) % 7));
+    return ymd(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
+  }
+
+  function easterDate(year) {
+    var a = year % 19, b = Math.floor(year / 100), c = year % 100;
+    var d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+    var g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30;
+    var i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7;
+    var m = Math.floor((a + 11 * h + 22 * l) / 451);
+    var month = Math.floor((h + l - 7 * m + 114) / 31);
+    var day = ((h + l - 7 * m + 114) % 31) + 1;
+    return { month: month, day: day };
+  }
+
+  function cmeFullClose(year, month, day) {
+    var stamp = ymd(year, month, day);
+    var wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+    if (wd === 0 || wd === 6) return false;
+    for (var y = year - 1; y <= year + 1; y++) {
+      if (stamp === ymd(y, 1, 1) || stamp === observedFixed(y, 1, 1)) return true;
+      if (stamp === ymd(y, 12, 25) || stamp === observedFixed(y, 12, 25)) return true;
+    }
+    return false;
+  }
+
+  function cmeEarlyCloseMinute(year, month, day) {
+    if (cmeFullClose(year, month, day)) return null;
+    var wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+    if (wd === 0 || wd === 6) return null;
+    var stamp = ymd(year, month, day);
+    var easter = easterDate(year);
+    var gf = new Date(Date.UTC(year, easter.month - 1, easter.day - 2));
+    if (stamp === ymd(gf.getUTCFullYear(), gf.getUTCMonth() + 1, gf.getUTCDate())) return 9 * 60 + 15;
+    var holidays = [
+      nthWeekday(year, 1, 1, 3),
+      nthWeekday(year, 2, 1, 3),
+      lastWeekday(year, 5, 1),
+      observedFixed(year, 6, 19),
+      observedFixed(year, 7, 4),
+      nthWeekday(year, 9, 1, 1),
+      nthWeekday(year, 11, 4, 4),
+    ];
+    if (holidays.indexOf(stamp) > -1) return 13 * 60;
+    var thanksgiving = nthWeekday(year, 11, 4, 4);
+    var tg = thanksgiving.split("-");
+    var next = new Date(Date.UTC(+tg[0], +tg[1] - 1, +tg[2] + 1));
+    if (stamp === ymd(next.getUTCFullYear(), next.getUTCMonth() + 1, next.getUTCDate())) return 13 * 60 + 15;
+    if (month === 12 && day === 24 && !cmeFullClose(year, 12, 24)) return 13 * 60 + 15;
+    if (month === 12 && day === 23 && new Date(Date.UTC(year, 11, 25)).getUTCDay() === 6) return 13 * 60 + 15;
+    return null;
+  }
+
+  function cmeEveningReopens(year, month, day) {
+    var wd = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+    if (wd === 6 || wd === 5) return false;
+    if (wd === 0) return true;
+    var early = cmeEarlyCloseMinute(year, month, day);
+    if (early != null && early !== 13 * 60) return false;
+    var next = new Date(Date.UTC(year, month - 1, day + 1));
+    if (cmeFullClose(next.getUTCFullYear(), next.getUTCMonth() + 1, next.getUTCDate())) return false;
+    return true;
+  }
+
+  function futuresOpen(ts) {
+    var sec = tsSeconds(ts);
+    var ms = sec != null ? sec * 1000 : (typeof ts === "number" ? ts : Date.parse(ts));
+    if (!isFinite(ms)) return false;
+    var p = etParts(ms);
+    var minutes = p.hour * 60 + p.minute;
+    var wdMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    var wd = wdMap[p.weekday];
+    if (wd === 6) return false;
+    if (minutes >= 18 * 60) return cmeEveningReopens(p.year, p.month, p.day);
+    if (wd === 0) return false;
+    if (cmeFullClose(p.year, p.month, p.day)) return false;
+    var early = cmeEarlyCloseMinute(p.year, p.month, p.day);
+    var dayClose = early != null ? early : 17 * 60;
+    return minutes < dayClose;
+  }
+
   function decorateQuote(q, nowMs) {
     if (!q) return null;
     var age = quoteAgeSec(q, nowMs);
     q.ageSec = age;
-    q.stale = q.source !== "motivewave" && (age == null || age > PRICE_STALE_SEC);
+    q.closedMarket = q.ts != null && !futuresOpen(q.ts);
+    q.stale = q.source !== "motivewave" && (q.closedMarket || age == null || age > PRICE_STALE_SEC);
     return q;
   }
 
@@ -176,7 +302,8 @@
       return { stale: false, ageSec: q.ageSec, text: "quoted " + (clock || "now") + " · " + src };
     }
     var text = "quoted " + (clock || "unknown") + " · " + age + " · " + src;
-    if (q.stale) text = "STALE PRICE · " + text + ". Do not treat this as the current MNQ print.";
+    if (q.closedMarket) text = "MARKET CLOSED · last stamp " + (clock || "unknown") + " is outside Globex hours · " + src + ". Do not treat this as a live MNQ print.";
+    else if (q.stale) text = "STALE PRICE · " + text + ". Do not treat this as the current MNQ print.";
     else if (q.delayed) text += " · delayed";
     return { stale: !!q.stale, ageSec: q.ageSec, text: text };
   }
@@ -345,6 +472,7 @@
     parseMotiveQuote: parseMotiveQuote,
     parseYahooQuote: parseYahooQuote,
     parseCnbcQuote: parseCnbcQuote,
+    futuresOpen: futuresOpen,
     fetchMotive: fetchMotive,
     fetchYahoo: fetchYahoo,
     fetchCnbc: fetchCnbc,

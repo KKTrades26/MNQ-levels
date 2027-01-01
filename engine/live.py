@@ -7,12 +7,13 @@ Writes docs/data/live.json:
   - the biggest recent 5-minute move and any headline that came out just before it
 Every step is wrapped so one broken feed never stops the others.
 """
-import json, os, re, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, subprocess, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse
 
-DATA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+DATA = os.path.join(ROOT, "docs", "data")
 LIVE = os.path.join(DATA, "live.json")
 
 # Forex Factory news HTML is behind a Cloudflare challenge from GitHub runners
@@ -323,7 +324,7 @@ def classify(o, h, l, c, em):
     return "Balanced", "Two-sided trade, no side in control."
 
 
-def sessions(df, levels, em, now=None):
+def sessions(df, levels, em, now=None, mark_closed=False):
     """df: DataFrame with ET index and Open/High/Low/Close (1-minute)."""
     now = now or df.index[-1]
     s0 = session_start(now)
@@ -343,13 +344,41 @@ def sessions(df, levels, em, now=None):
             for n, v in names:
                 if n.startswith(p) and l - 5 <= v <= h + 5 and n not in touched:
                     touched.append(n)
-        live = t1 > now
+        live = (t1 > now) and not mark_closed
         txt = f"{why} Range {h - l:.0f} pts ({l:,.0f} to {h:,.0f}), net {c - o:+.0f} pts."
         if touched:
             txt += " Reached " + ", ".join(touched[:3]) + "."
         out.append({"label": label, "state": state, "text": txt, "live": live,
                     "open": round(o, 2), "high": round(h, 2), "low": round(l, 2), "close": round(c, 2)})
     return out
+
+
+def closed_session_notes(notes):
+    """Copy session notes and force every block off live."""
+    out = []
+    for note in notes or []:
+        item = dict(note)
+        item["live"] = False
+        out.append(item)
+    return out
+
+
+def showing_last_session(now, last_session_ts):
+    """True when the page should keep the last real trading session, not a new live one.
+
+    Globex halt, weekends, and holidays stay on the last session. A wall-clock
+    18:00 ET stamp does not start a new session unless that reopen actually
+    traded. After a real reopen, keep the last session until the new session
+    has its own bars.
+    """
+    import mnq_feed
+    now = mnq_feed.now_et(now)
+    if last_session_ts is None:
+        return not mnq_feed.futures_open(now)
+    last_session_ts = mnq_feed.now_et(last_session_ts)
+    if last_session_ts < session_start(now):
+        return True
+    return not mnq_feed.futures_open(now)
 
 
 def big_move(df, headlines, hours=24):
@@ -1372,17 +1401,81 @@ def previous_live():
 
 
 # ---------------------------------------------------------------- main
-def keep_previous_sessions(out, prev):
+def _git(args, timeout=30):
+    return subprocess.check_output(
+        ["git", *args],
+        cwd=ROOT,
+        stderr=subprocess.DEVNULL,
+        timeout=timeout,
+    )
+
+
+def deepen_git_history():
+    """Best-effort fetch so a shallow Actions checkout can still recover notes."""
+    try:
+        shallow = _git(["rev-parse", "--is-shallow-repository"]).decode().strip()
+    except Exception:
+        return
+    if shallow != "true":
+        return
+    try:
+        subprocess.check_call(
+            ["git", "fetch", "--deepen=120", "origin", "main"],
+            cwd=ROOT,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            timeout=60,
+        )
+    except Exception as ex:
+        print("git deepen skipped:", ex)
+
+
+def sessions_from_git(limit=120):
+    """Return the newest live.json in git history that still has session notes."""
+    deepen_git_history()
+    try:
+        log = _git(["log", f"-n{limit}", "--pretty=%H", "--", "docs/data/live.json"]).decode()
+    except Exception as ex:
+        print("git session recovery unavailable:", ex)
+        return None
+    for sha in log.split():
+        try:
+            raw = _git(["show", f"{sha}:docs/data/live.json"])
+            data = json.loads(raw)
+        except Exception:
+            continue
+        if data.get("sessions"):
+            print(
+                "recovered session notes from git",
+                sha[:8],
+                data.get("sessions_updated_et") or data.get("last_bar_et") or data.get("updated_et"),
+            )
+            return data
+    return None
+
+
+def previous_session_source(prev, recover=None):
+    """Prefer saved notes, then git history, when the current file is empty."""
+    if prev and prev.get("sessions"):
+        return prev
+    recovered = recover() if recover is not None else sessions_from_git()
+    if recovered and recovered.get("sessions"):
+        return recovered
+    return prev or {}
+
+
+def keep_previous_sessions(out, prev, closed=False):
     """Keep the last good session notes and their original bar timestamp."""
     kept = prev.get("sessions") or []
     if not kept:
         return False
-    out["sessions"] = kept
+    out["sessions"] = closed_session_notes(kept) if closed else kept
     if prev.get("last_bar_et"):
         out["last_bar_et"] = prev["last_bar_et"]
     if prev.get("big_move") is not None:
         out["big_move"] = prev.get("big_move")
     out["sessions_kept"] = True
+    out["sessions_closed"] = bool(closed or prev.get("sessions_closed"))
     out["sessions_updated_et"] = prev.get("sessions_updated_et") or prev.get("last_bar_et") or prev.get("updated_et")
     for key in ("last_price", "last_price_et", "last_price_ts", "last_price_source"):
         if prev.get(key) is not None and out.get(key) is None:
@@ -1391,29 +1484,115 @@ def keep_previous_sessions(out, prev):
     return True
 
 
-def run(levels_data):
+def apply_session_notes(out, df, levels, em, now, prev, recover=None):
+    """Fill session notes from live bars, or keep/recover the last real session."""
+    import mnq_feed
+
+    last_ts = None
+    if df is not None and len(df):
+        last_ts = df.index[-1]
+        if getattr(last_ts, "to_pydatetime", None):
+            last_ts = last_ts.to_pydatetime()
+    closed = showing_last_session(now, last_ts)
+    source = previous_session_source(prev, recover=recover)
+    built = []
+    if df is not None and len(df) and last_ts is not None:
+        built = sessions(df, levels, em, last_ts, mark_closed=closed)
+    if closed:
+        kept = closed_session_notes(source.get("sessions") or [])
+        out["sessions"] = kept or built
+        out["sessions_closed"] = True
+        out["sessions_kept"] = bool(kept)
+        stamp = None
+        if last_ts is not None:
+            stamp = last_ts.strftime("%Y-%m-%d %H:%M")
+        elif source.get("last_bar_et") and mnq_feed.bar_in_session(
+            datetime.strptime(source["last_bar_et"][:16], "%Y-%m-%d %H:%M")
+        ):
+            stamp = source.get("last_bar_et")
+        if stamp:
+            out["last_bar_et"] = stamp
+            out["sessions_updated_et"] = stamp
+        elif source.get("sessions_updated_et") or source.get("last_bar_et"):
+            out["sessions_updated_et"] = source.get("sessions_updated_et") or source.get("last_bar_et")
+        if source.get("big_move") is not None and out.get("big_move") is None:
+            out["big_move"] = source.get("big_move")
+        if kept:
+            print("kept last session notes; market is closed or the new session has no bars yet")
+        elif built:
+            print("rebuilt last session notes from bars")
+        return bool(out["sessions"])
+    out["sessions"] = built
+    out["sessions_closed"] = False
+    out["sessions_kept"] = False
+    if last_ts is not None:
+        out["last_bar_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
+        out["sessions_updated_et"] = out["last_bar_et"]
+    if not built and source.get("sessions") and last_ts is not None and last_ts < session_start(now):
+        return keep_previous_sessions(out, source, closed=True)
+    return bool(built)
+
+
+def _session_quote(quote, last_ts, last_close, bar_src, now):
+    """Use a live quote only when its timestamp is a real Globex print."""
+    import mnq_feed
+
+    if quote and quote.get("price") is not None and mnq_feed.quote_in_session(quote) and quote.get("ts") is not None:
+        q_ts = quote.get("ts")
+        bar_age = mnq_feed.age_minutes(last_ts, now)
+        q_age = mnq_feed.age_minutes(q_ts, now)
+        use_quote = q_age is not None and (bar_age is None or q_age <= bar_age)
+        if use_quote:
+            return {
+                "last_price": quote["price"],
+                "last_price_ts": q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts,
+                "last_price_et": mnq_feed.stamp_et(q_ts),
+                "last_price_source": quote.get("source"),
+            }
+    if last_ts is None or last_close is None:
+        return {}
+    return {
+        "last_price": last_close,
+        "last_price_ts": last_ts.timestamp(),
+        "last_price_et": last_ts.strftime("%Y-%m-%d %H:%M"),
+        "last_price_source": bar_src,
+    }
+
+
+def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None, recover=None, fetch_news=True, write=True):
     import mnq_feed
     from zoneinfo import ZoneInfo
     tz = ZoneInfo("America/New_York")
-    now = datetime.now(tz)
+    now = mnq_feed.now_et(now) if now is not None else datetime.now(tz)
     em = levels_data.get("expected_move_mnq", 240)
     out = {"updated_et": now.strftime("%Y-%m-%d %H:%M"), "sessions": [], "headlines": [], "trump": [], "big_move": None,
-           "ok": {}}
-    prev = previous_live()
+           "ok": {}, "sessions_closed": False, "sessions_kept": False}
+    prev = previous_live() if prev is None else prev
     df = None
-    bar_src = None
+    bar_src = bar_source
     try:
-        df, bar_src = mnq_feed.load_bars(now)
+        if bars is None:
+            df, bar_src = mnq_feed.load_bars(now)
+        else:
+            df = bars
         if df is None or len(df) == 0:
             raise RuntimeError("no MNQ/NQ 1-minute bars from Yahoo or CNBC")
         if getattr(df.index, "tz", None) is None:
             df.index = df.index.tz_localize(tz)
         else:
             df.index = df.index.tz_convert(tz)
+        df = mnq_feed.session_bars(df)
+        if df is None or len(df) == 0:
+            raise RuntimeError("no MNQ/NQ 1-minute bars inside Globex hours")
         last_ts = df.index[-1]
-        if mnq_feed.futures_open(now) and not mnq_feed.bars_fresh(df, now):
+        if getattr(last_ts, "to_pydatetime", None):
+            last_ts = last_ts.to_pydatetime()
+        if mnq_feed.futures_open(now) and not showing_last_session(now, last_ts) and not mnq_feed.bars_fresh(df, now):
             raise RuntimeError(f"{bar_src} bars are stale (last bar {last_ts})")
-        out["sessions"] = sessions(df, levels_data["levels"], em, last_ts)
+        apply_session_notes(out, df, levels_data["levels"], em, now, prev, recover=recover)
+        if not out["sessions"]:
+            source = previous_session_source(prev, recover=recover)
+            keep_previous_sessions(out, source, closed=showing_last_session(now, last_ts))
         out["ok"]["prices"] = True
         out["bar_source"] = bar_src
         try:
@@ -1423,88 +1602,98 @@ def run(levels_data):
                 prev_score = json.load(open(os.path.join(DATA, "score.json")))
             except Exception:
                 pass
-            sc = score.run(df, last_ts, prev_score)
+            if write:
+                sc = score.run(df, last_ts, prev_score)
+            else:
+                sc = prev_score
             out["ok"]["score"] = True
         except Exception as e:
             out["ok"]["score"] = False
             print("Scorecard skipped:", e)
-        out["last_bar_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
-        out["sessions_updated_et"] = out["last_bar_et"]
-        out["sessions_kept"] = False
+        if not out.get("last_bar_et"):
+            out["last_bar_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
+        if not out.get("sessions_updated_et"):
+            out["sessions_updated_et"] = out["last_bar_et"]
         last_close = float(df["Close"].iloc[-1])
-        quote = mnq_feed.best_quote(now)
-        if quote and quote.get("price") is not None:
-            q_ts = quote.get("ts")
-            bar_age = mnq_feed.age_minutes(last_ts, now)
-            q_age = mnq_feed.age_minutes(q_ts, now)
-            use_quote = q_age is not None and (bar_age is None or q_age <= bar_age)
-            if use_quote:
-                out["last_price"] = quote["price"]
-                out["last_price_ts"] = q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts
-                out["last_price_et"] = mnq_feed.stamp_et(q_ts)
-                out["last_price_source"] = quote.get("source")
-            else:
-                out["last_price"] = last_close
-                out["last_price_ts"] = last_ts.timestamp()
-                out["last_price_et"] = out["last_bar_et"]
-                out["last_price_source"] = bar_src
-        else:
-            out["last_price"] = last_close
-            out["last_price_ts"] = last_ts.timestamp()
-            out["last_price_et"] = out["last_bar_et"]
-            out["last_price_source"] = bar_src
+        if quote is None:
+            quote = mnq_feed.best_quote(now)
+        out.update(_session_quote(quote, last_ts, last_close, bar_src, now))
     except Exception as e:
         print("Live prices failed:", e)
         out["ok"]["prices"] = False
-        quote = None
-        try:
-            quote = mnq_feed.best_quote(now)
-        except Exception as qe:
-            print("Fallback quote failed:", qe)
-        if quote and quote.get("price") is not None and quote.get("ts") is not None:
-            q_ts = quote.get("ts")
-            out["last_price"] = quote["price"]
-            out["last_price_ts"] = q_ts.timestamp() if hasattr(q_ts, "timestamp") else q_ts
-            out["last_price_et"] = mnq_feed.stamp_et(q_ts)
-            out["last_price_source"] = quote.get("source")
-        elif df is not None and len(df):
-            last_ts = df.index[-1]
-            out["last_price"] = float(df["Close"].iloc[-1])
-            out["last_price_ts"] = last_ts.timestamp()
-            out["last_price_et"] = last_ts.strftime("%Y-%m-%d %H:%M")
-            out["last_price_source"] = bar_src or "bars"
-        keep_previous_sessions(out, prev)
-    ok, heads, feed_ok = fetch_headlines(now.timestamp())
-    out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
-    if ok:
-        out["headlines"] = [polish_headline(h) for h in heads if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))]
-        out["headlines"] = dedupe_items(out["headlines"], "title", 12)
+        if quote is None:
+            try:
+                quote = mnq_feed.best_quote(now)
+            except Exception as qe:
+                print("Fallback quote failed:", qe)
+                quote = None
+        last_ts = None
+        last_close = None
+        if df is not None and len(df):
+            try:
+                sdf = mnq_feed.session_bars(df)
+            except Exception:
+                sdf = df
+            if sdf is not None and len(sdf):
+                last_ts = sdf.index[-1]
+                if getattr(last_ts, "to_pydatetime", None):
+                    last_ts = last_ts.to_pydatetime()
+                last_close = float(sdf["Close"].iloc[-1])
+        priced = _session_quote(quote, last_ts, last_close, bar_src or "bars", now)
+        if priced:
+            out.update(priced)
+        source = previous_session_source(prev, recover=recover)
+        closed = showing_last_session(now, last_ts)
+        if df is not None and len(df) and last_ts is not None:
+            apply_session_notes(out, mnq_feed.session_bars(df), levels_data.get("levels") or [], em, now, source, recover=recover)
+        if not out.get("sessions"):
+            keep_previous_sessions(out, source, closed=closed)
+        elif closed:
+            out["sessions"] = closed_session_notes(out["sessions"])
+            out["sessions_closed"] = True
+    if fetch_news:
+        ok, heads, feed_ok = fetch_headlines(now.timestamp())
+        out["ok"]["headlines"], out["ok"]["feeds"] = ok, feed_ok
+        if ok:
+            out["headlines"] = [polish_headline(h) for h in heads if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", ""))]
+            out["headlines"] = dedupe_items(out["headlines"], "title", 12)
+        else:
+            kept = []
+            for h in prev.get("headlines") or []:
+                h = polish_headline(h)
+                if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
+                    kept.append(h)
+            out["headlines"] = dedupe_items(kept, "title", 12)
+            print("all headline feeds failed; keeping previous headlines")
+        ok, tr = fetch_trump(now.timestamp())
+        out["ok"]["trump"] = ok
+        if ok:
+            out["trump"] = tr
+        else:
+            kept = []
+            for post in prev.get("trump") or []:
+                post = polish_trump(post)
+                tag = trump_tag(post.get("full_text") or post.get("text") or "")
+                if tag:
+                    post["tag"] = tag
+                    kept.append(post)
+            out["trump"] = dedupe_items(kept, "text", 5)
+            print("Trump feed failed; keeping previous market-moving posts")
     else:
-        kept = []
-        for h in prev.get("headlines") or []:
-            h = polish_headline(h)
-            if us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
-                kept.append(h)
-        out["headlines"] = dedupe_items(kept, "title", 12)
-        print("all headline feeds failed; keeping previous headlines")
-    ok, tr = fetch_trump(now.timestamp())
-    out["ok"]["trump"] = ok
-    if ok:
-        out["trump"] = tr
-    else:
-        kept = []
-        for post in prev.get("trump") or []:
-            post = polish_trump(post)
-            tag = trump_tag(post.get("full_text") or post.get("text") or "")
-            if tag:
-                post["tag"] = tag
-                kept.append(post)
-        out["trump"] = dedupe_items(kept, "text", 5)
-        print("Trump feed failed; keeping previous market-moving posts")
+        out["headlines"] = list(prev.get("headlines") or [])
+        out["trump"] = list(prev.get("trump") or [])
+        out["ok"]["headlines"] = bool(out["headlines"])
+        out["ok"]["trump"] = bool(out["trump"])
     out["summary_v"] = SUMMARY_V
     if df is not None and out["ok"].get("prices"):
-        out["big_move"] = big_move(df, out["headlines"])
-    os.makedirs(DATA, exist_ok=True)
-    with open(LIVE, "w") as f:
-        json.dump(out, f, indent=1)
+        try:
+            sdf = mnq_feed.session_bars(df)
+        except Exception:
+            sdf = df
+        if sdf is not None and len(sdf):
+            out["big_move"] = big_move(sdf, out["headlines"])
+    if write:
+        os.makedirs(DATA, exist_ok=True)
+        with open(LIVE, "w") as f:
+            json.dump(out, f, indent=1)
     return out

@@ -103,9 +103,34 @@ def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_
     now = now or datetime.now(ET)
     live = live if live is not None else load_json("live.json")
     problems = []
-    if not mnq_feed.freshness_required(now):
-        return problems
     sessions = live.get("sessions") or []
+    bar_stamp_closed = live.get("last_bar_et") or live.get("sessions_updated_et")
+    bar_dt_closed = parse_et(bar_stamp_closed) if bar_stamp_closed else None
+    if bar_dt_closed is not None and not mnq_feed.bar_in_session(bar_dt_closed):
+        problems.append(f"live.json last_bar_et is outside Globex hours ({bar_stamp_closed})")
+    price_stamp_closed = live.get("last_price_et")
+    price_dt_closed = parse_et(price_stamp_closed) if price_stamp_closed else None
+    if (
+        price_dt_closed is not None
+        and not mnq_feed.date_only_midnight(price_stamp_closed)
+        and not mnq_feed.bar_in_session(price_dt_closed)
+    ):
+        problems.append(f"live.json last_price_et is outside Globex hours ({price_stamp_closed})")
+    if live.get("sessions_closed") and any(s.get("live") for s in sessions):
+        problems.append("live.json marks a closed session note as live")
+    if score is None:
+        try:
+            score = load_json("score.json")
+        except Exception:
+            score = None
+    if score:
+        score_dt = parse_et(score.get("updated_et"))
+        if score_dt is not None and not mnq_feed.bar_in_session(score_dt):
+            problems.append(f"score.json updated_et is outside Globex hours ({score.get('updated_et')})")
+    if not mnq_feed.freshness_required(now):
+        if not sessions and live.get("last_bar_et"):
+            problems.append("live.json has empty sessions after the last trading session")
+        return problems
     if not sessions:
         problems.append("live.json has empty sessions while MNQ futures are trading")
     ok = live.get("ok") or {}
@@ -117,8 +142,12 @@ def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_
         problems.append("live.json has no last_bar_et / sessions timestamp")
     elif bar_age is None:
         problems.append("live.json last_bar_et is unreadable")
-    elif bar_age > max_bar_age_min:
-        problems.append(f"MNQ session bars are stale ({bar_age:.0f} min old, last_bar_et={bar_stamp})")
+    else:
+        bar_dt = parse_et(bar_stamp)
+        if bar_dt is not None and not mnq_feed.bar_in_session(bar_dt):
+            problems.append(f"live.json last_bar_et is outside Globex hours ({bar_stamp})")
+        elif bar_age > max_bar_age_min:
+            problems.append(f"MNQ session bars are stale ({bar_age:.0f} min old, last_bar_et={bar_stamp})")
     price_stamp = live.get("last_price_et")
     price_age = None
     price_ts = live.get("last_price_ts")
@@ -142,11 +171,6 @@ def check_prices(now=None, live=None, score=None, max_price_age_min=PRICE_STALE_
         problems.append(
             f"MNQ price is stale ({price_age:.0f} min old, last_price_et={price_stamp or live.get('last_price_ts')})"
         )
-    if score is None:
-        try:
-            score = load_json("score.json")
-        except Exception:
-            score = None
     if score:
         score_age = age_minutes(score.get("updated_et"), now)
         if score_age is not None and score_age > max_bar_age_min:

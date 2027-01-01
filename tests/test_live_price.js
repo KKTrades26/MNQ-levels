@@ -22,6 +22,7 @@ const P = ctx.MNQLivePrice;
 
 assert.ok(P && typeof P.parseCnbcQuote === "function", "livebar exports CNBC parser");
 assert.ok(typeof P.priceStatus === "function", "livebar exports priceStatus");
+assert.ok(typeof P.futuresOpen === "function", "livebar exports futuresOpen");
 
 const now = Date.parse("2026-12-30T19:49:00Z"); // 2:49 PM ET
 const yahoo = P.parseYahooQuote({
@@ -75,6 +76,30 @@ assert.strictEqual(delayed.stale, false);
 assert.ok(delayed.text.includes("quoted"));
 assert.ok(delayed.text.includes("CNBC"));
 assert.ok(delayed.text.includes("min old") || delayed.text.includes("s old"));
+
+assert.strictEqual(P.futuresOpen(Date.parse("2026-12-31T21:59:00Z") / 1000), true); // 4:59 PM ET
+assert.strictEqual(P.futuresOpen(Date.parse("2026-12-31T22:40:00Z") / 1000), false); // 5:40 PM ET halt
+assert.strictEqual(P.futuresOpen(Date.parse("2026-12-31T23:01:00Z") / 1000), false); // 6:01 PM ET New Year close
+assert.strictEqual(P.futuresOpen(Date.parse("2026-12-30T23:01:00Z") / 1000), true); // 6:01 PM ET regular reopen
+
+const holidayQuote = P.parseCnbcQuote({
+  FormattedQuoteResult: {
+    FormattedQuote: [{
+      last: "27,471.00",
+      last_time: "2026-12-31T18:01:10.000-0500",
+      previous_day_closing: "27,819.25",
+    }],
+  },
+});
+const holidayStatus = P.priceStatus(holidayQuote, Date.parse("2026-12-31T23:55:00Z"));
+assert.strictEqual(holidayStatus.stale, true);
+assert.ok(holidayStatus.text.includes("MARKET CLOSED"));
+assert.ok(holidayStatus.text.includes("outside Globex hours"));
+
+const biasHtml = fs.readFileSync(path.join(__dirname, "..", "docs", "bias.html"), "utf8");
+assert.ok(biasHtml.includes("sessions_closed"), "bias page reads sessions_closed");
+assert.ok(biasHtml.includes("Last session"), "bias page labels the last session");
+assert.ok(biasHtml.includes("x.live&&!closed"), "bias page never marks a closed session live");
 
 function jsonResponse(body) {
   return Promise.resolve({

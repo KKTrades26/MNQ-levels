@@ -404,8 +404,69 @@ def last_bar_time(df):
         return None
 
 
+def _as_et(ts):
+    if ts is None:
+        return None
+    if getattr(ts, "to_pydatetime", None):
+        ts = ts.to_pydatetime()
+    if isinstance(ts, (int, float)):
+        ts = datetime.fromtimestamp(float(ts), ET)
+    if isinstance(ts, str):
+        ts = parse_cnbc_time(ts)
+        if ts is None:
+            return None
+    if getattr(ts, "tzinfo", None) is None:
+        ts = ts.replace(tzinfo=ET)
+    return ts.astimezone(ET)
+
+
+def bar_in_session(ts):
+    """True when a 1-minute bar stamp falls inside CME equity-index Globex hours."""
+    ts = _as_et(ts)
+    if ts is None:
+        return False
+    return futures_open(ts)
+
+
+def session_bars(df):
+    """Drop halt, weekend, holiday, and other closed-market prints.
+
+    CNBC can emit flat bars after the 17:00 ET close, including a 17:40 halt
+    print and an 18:01 stamp on a holiday evening when Globex does not reopen.
+    Those bars must not advance the session clock.
+    """
+    if df is None:
+        return None
+    try:
+        if len(df) == 0:
+            return df
+    except Exception:
+        return df
+    keep = [bar_in_session(ts) for ts in df.index]
+    if all(keep):
+        return df
+    return df.loc[keep]
+
+
+def last_session_bar_time(df):
+    return last_bar_time(session_bars(df))
+
+
+def quote_in_session(quote):
+    """False when a quote timestamp is a closed-market or halt stamp."""
+    if not quote or quote.get("price") is None:
+        return False
+    ts = quote.get("ts")
+    if ts is None:
+        return True
+    ts = _as_et(ts)
+    if ts is None:
+        return True
+    return futures_open(ts)
+
+
 def bars_fresh(df, now=None, max_age_min=BAR_STALE_MIN):
-    ts = last_bar_time(df)
+    ts = last_session_bar_time(df) or last_bar_time(df)
     if ts is None:
         return False
     now = now_et(now)
@@ -419,11 +480,26 @@ def load_bars(now=None, yahoo_ticker=None, getter=None):
     """Return (df, source). Prefer fresh Yahoo MNQ 1-minute bars, else CNBC NQ 1-minute bars."""
     now = now_et(now)
     ydf = yahoo_bars(yahoo_ticker)
+    cdf = None
+
+    def _cnbc():
+        nonlocal cdf
+        if cdf is None:
+            cdf = fetch_cnbc_bars(getter)
+        return cdf
+
+    y_sess = last_session_bar_time(ydf)
     if ydf is not None and bars_fresh(ydf, now):
+        c_sess = last_session_bar_time(_cnbc())
+        if c_sess is not None and (y_sess is None or c_sess > y_sess):
+            return cdf, "cnbc"
         return ydf, "yahoo"
     if ydf is not None and not futures_open(now) and len(ydf):
+        c_sess = last_session_bar_time(_cnbc())
+        if c_sess is not None and (y_sess is None or c_sess > y_sess):
+            return cdf, "cnbc"
         return ydf, "yahoo"
-    cdf = fetch_cnbc_bars(getter)
+    cdf = _cnbc()
     if cdf is not None and len(cdf):
         return cdf, "cnbc"
     if ydf is not None and len(ydf):

@@ -82,10 +82,17 @@ def run(bars, now, prev=None):
     ts = lambda s: datetime.strptime(s, "%Y-%m-%d %H:%M").replace(tzinfo=tz)
     old = {w["start"]: w for w in (prev or {}).get("windows", [])}
     windows = []
+    try:
+        import mnq_feed
+    except Exception:
+        mnq_feed = None
     for k, h in enumerate(hist):
         t0 = ts(h["generated_et"])
         last = k == len(hist) - 1
         t1 = now if last else ts(hist[k + 1]["generated_et"])
+        # Snapshots written during the halt or a holiday evening are not a trading window.
+        if mnq_feed is not None and not mnq_feed.bar_in_session(t0):
+            continue
         if h["generated_et"] in old and old[h["generated_et"]].get("closed"):
             windows.append(old[h["generated_et"]])
             continue
