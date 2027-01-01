@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 04:40",
+ "updated_et": "2027-01-01 04:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -68,6 +68,14 @@
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": 1798789387.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "China calls for strict controls on AI to curb \u2018extreme risks\u2019 in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
+   "ts": 1798786980.0,
+   "sentiment": "bearish"
   },
   {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -140,14 +148,6 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
-   "ts": 1798742829.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
