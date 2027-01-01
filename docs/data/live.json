@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 05:20",
+ "updated_et": "2027-01-01 05:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -86,11 +86,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields \u2014 live updates",
-   "summary": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5",
-   "ts": 1798758480.0,
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "summary": "US stocks stumble to end 2026, down for fourth straight day",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "ts": 1798764417.0,
    "sentiment": "bearish"
   },
   {
@@ -108,6 +108,14 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&mod=mw_rss_bulletins",
    "ts": 1798755423.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
+   "ts": 1798751948.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
@@ -139,14 +147,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "ts": 1798747676.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
-   "summary": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
-   "ts": 1798747663.0,
    "sentiment": "bearish"
   }
  ],
