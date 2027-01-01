@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 08:41",
+ "updated_et": "2027-01-01 08:50",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -160,16 +160,6 @@
    "ts": 1798760862.0,
    "sentiment": "neutral",
    "tag": "important"
-  },
-  {
-   "text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
-   "full_text": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace \u2014 That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "summary": "Putin has released 1,000 prisoners, and will do a prisoner swap of 1,404 prisoners.",
-   "source": "Truth Social",
-   "link": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
-   "ts": 1798638593.0,
-   "sentiment": "bullish",
-   "tag": "bullish"
   }
  ],
  "big_move": {
