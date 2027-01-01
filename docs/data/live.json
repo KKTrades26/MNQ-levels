@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 19:21",
+ "updated_et": "2026-12-31 19:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,12 +54,12 @@
  ],
  "headlines": [
   {
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "summary": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "ts": 1798758439.0,
-   "sentiment": "bearish"
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
+   "ts": 1798757581.0,
+   "sentiment": "neutral"
   },
   {
    "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
@@ -102,14 +102,6 @@
    "sentiment": "bearish"
   },
   {
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "ts": 1798748477.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "source": "CNBC",
@@ -147,6 +139,14 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
    "ts": 1798739133.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
    "sentiment": "neutral"
   }
  ],
