@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 05:45",
+ "updated_et": "2027-01-02 06:03",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -118,14 +118,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
-   "ts": 1798856760.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "source": "CNBC",
@@ -180,7 +172,7 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": true,
+   "Federal Reserve": false,
    "Google News": true
   },
   "trump": true
