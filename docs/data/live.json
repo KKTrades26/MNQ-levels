@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 05:25",
+ "updated_et": "2027-01-02 05:34",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,6 +54,14 @@
  ],
  "headlines": [
   {
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "summary": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "ts": 1798885703.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "summary": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "source": "CNBC",
@@ -107,6 +115,14 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
    "ts": 1798871755.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "ts": 1798856760.0,
    "sentiment": "neutral"
   },
   {
