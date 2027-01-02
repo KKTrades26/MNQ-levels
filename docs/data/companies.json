@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 00:25",
+ "updated_et": "2027-01-02 00:35",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-31",
  "mnq_price": 27493.25,
@@ -43,7 +43,16 @@
    "prev": 135.98,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": []
+   "news": [
+    {
+     "title": "US restricts China's access to AI chips following Nvidia scandal",
+     "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+     "source": "Reuters",
+     "tag": "neutral",
+     "published": "Sat 12:32 AM ET",
+     "ts": 1798867954.0
+    }
+   ]
   },
   {
    "ticker": "AMZN",
