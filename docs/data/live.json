@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 04:45",
+ "updated_et": "2027-01-02 04:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -70,19 +70,19 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "ts": 1798878716.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
    "summary": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
-   "ts": 1798876512.0,
+   "ts": 1798876513.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lYTzlyTnRrWUJCZzhvelAzNnhCQWg5MnN6RmU5Q1lUTzR6c3dURFp2VF94X2w5dkFTS21JNTVMS0c2SXljTzdLc0ZsM3N6VGVONC1MQlh0NTByMVRaSUpodmY1czFBbVBWRVM5M3A2dEI5eWJLSVV2V24wUHI1aXl0YXp1QkVPOUo0VTNGMGs?oc=5",
+   "ts": 1798872964.0,
    "sentiment": "neutral"
   },
   {
