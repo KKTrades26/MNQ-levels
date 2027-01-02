@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 21:55",
+ "updated_et": "2027-01-01 22:06",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -86,30 +86,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
-   "ts": 1798814234.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
-   "ts": 1798752360.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
-   "ts": 1798751948.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
    "summary": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
    "source": "New York Times",
@@ -148,6 +124,30 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "ts": 1798742829.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "ts": 1798739133.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "ts": 1798736601.0,
+   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -181,7 +181,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
