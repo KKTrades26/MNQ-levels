@@ -468,6 +468,17 @@ def resolve_chain_iv(calls, puts, spot, T):
     return resolved, atm_ref
 
 
+def is_yahoo_rate_limit(err):
+    """True when Yahoo blocked or throttled the request (HTTP 429 / too many)."""
+    text = str(err or "").lower()
+    return (
+        "429" in text
+        or "too many request" in text
+        or "rate limit" in text
+        or "ratelimit" in text
+    )
+
+
 def snapshot_quality(spot, opts):
     """Reject junk Yahoo chains (flat pre-market IV, empty ATM market, etc.)."""
     if not opts:
@@ -540,7 +551,12 @@ def load_yahoo(now=None, ticker=None):
     try:
         expiries = list(ticker.options or [])
     except Exception as e:
+        if is_yahoo_rate_limit(e):
+            raise SnapshotRejected(f"Yahoo rate-limited the options list: {e}")
         raise SnapshotRejected(f"could not list QQQ expiries: {e}")
+    attempted = 0
+    failed = 0
+    rate_limited = False
     for exp in expiries:
         try:
             exp_date = datetime.strptime(exp, "%Y-%m-%d").date()
@@ -550,9 +566,13 @@ def load_yahoo(now=None, ticker=None):
         if clock is None:
             continue
         days, T = clock
+        attempted += 1
         try:
             chain = ticker.option_chain(exp)
-        except Exception:
+        except Exception as e:
+            failed += 1
+            if is_yahoo_rate_limit(e):
+                rate_limited = True
             continue
         calls = _collect_side(getattr(chain, "calls", None), True)
         puts = _collect_side(getattr(chain, "puts", None), False)
@@ -567,6 +587,10 @@ def load_yahoo(now=None, ticker=None):
                 "iv": row["iv"],
                 "oi": row["oi"],
             })
+    if rate_limited:
+        raise SnapshotRejected("Yahoo rate-limited the options chain (HTTP 429)")
+    if attempted and failed == attempted and not out:
+        raise SnapshotRejected("every QQQ expiry chain failed to download")
     # Quality uses bid/ask when present; gex math only needs the slim dicts.
     quality_rows = []
     for slim, raw in zip(out, raw_atm_quotes):

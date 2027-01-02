@@ -164,6 +164,9 @@ def build(spot, opts, mnq, source):
         "greek_matrix": gex.greek_matrix(spot, opts),
         "bs_atm": _round_bs(gex.atm_bs_sample(spot, opts)),
         "top_gex": _top_gex(by_strike),
+        "chain_ok": True,
+        "chain_kept_previous": False,
+        "last_refresh_attempt_et": now.strftime("%Y-%m-%d %H:%M"),
     }
 
 
@@ -280,6 +283,9 @@ def build_chain_compact(spot, opts, mnq, now=None):
         "r": gex.RATE,
         "expiry_buckets": buckets,
         "contracts": contracts,
+        "chain_ok": True,
+        "chain_kept_previous": False,
+        "last_refresh_attempt_et": now.strftime("%Y-%m-%d %H:%M"),
     }
 
 
@@ -292,9 +298,53 @@ def write_chain_compact(spot, opts, mnq, path=None):
     return payload
 
 
-def keep_previous(reason):
+def stamp_chain_status(data, ok, attempt_et, note=None, kept_previous=False):
+    """Copy snapshot metadata so the site can show chain age after a failed pull."""
+    out = dict(data or {})
+    out["chain_ok"] = bool(ok)
+    out["chain_kept_previous"] = bool(kept_previous)
+    out["last_refresh_attempt_et"] = attempt_et
+    if note:
+        out["chain_refresh_note"] = str(note)[:240]
+    elif ok:
+        out.pop("chain_refresh_note", None)
+    return out
+
+
+def keep_previous(reason, levels_path=None, compact_path=None, now=None):
+    """Keep the last good chain on disk and mark that this refresh failed."""
     print(reason, "- keeping the previous levels.json. The next run will retry.")
-    return
+    levels_path = levels_path or OUT
+    compact_path = compact_path or COMPACT_OUT
+    now = now or et_now()
+    attempt = now.strftime("%Y-%m-%d %H:%M")
+    try:
+        with open(levels_path) as f:
+            old = json.load(f)
+    except Exception:
+        print("No previous levels.json to keep.")
+        return False
+    if not isinstance(old, dict) or not old.get("levels"):
+        print("Previous levels.json is empty - not rewriting it.")
+        return False
+    stamped = stamp_chain_status(
+        old, ok=False, attempt_et=attempt, note=reason, kept_previous=True,
+    )
+    os.makedirs(os.path.dirname(levels_path) or ".", exist_ok=True)
+    with open(levels_path, "w") as f:
+        json.dump(stamped, f, indent=1)
+    try:
+        with open(compact_path) as f:
+            compact = json.load(f)
+        if isinstance(compact, dict) and compact.get("contracts"):
+            compact = stamp_chain_status(
+                compact, ok=False, attempt_et=attempt, note=reason, kept_previous=True,
+            )
+            with open(compact_path, "w") as f:
+                json.dump(compact, f, separators=(",", ":"))
+    except Exception:
+        pass
+    return True
 
 
 def main():

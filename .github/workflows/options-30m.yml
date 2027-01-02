@@ -1,0 +1,50 @@
+# 1-week trial: refresh the Yahoo QQQ options chain every 30 minutes
+# on weekdays from about 6:30 AM to 6:00 PM ET.
+#
+# TURN OFF (one switch): set OPTIONS_CHAIN_30M_TRIAL to "off" below.
+# Trial end date: 2027-01-09. After that the job skips itself.
+# To revert fully, set the switch off or delete this file.
+# The original 3x daily Update levels job and the 5-minute live job stay.
+name: Refresh options chain (30m trial)
+
+on:
+  schedule:
+    # UTC hours covering 6:30-18:00 ET in both EST and EDT.
+    # The Python job skips ticks that fall outside that ET window.
+    - cron: "0,30 10-23 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Same group as Update live / Update levels so the three jobs never
+# commit docs/data at the same time. cancel-in-progress stays false so
+# a waiting 5-minute live run is not killed.
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+env:
+  OPTIONS_CHAIN_30M_TRIAL: "on"
+  OPTIONS_CHAIN_30M_TRIAL_UNTIL: "2027-01-09"
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python engine/refresh_chain.py
+      - name: Save the chain snapshot
+        run: |
+          git config user.name "levels-bot"
+          git config user.email "levels-bot@users.noreply.github.com"
+          git add docs/data/levels.json docs/data/chain_compact.json
+          git diff --staged --quiet || git commit -m "Refresh options chain"
+          git pull --rebase -X theirs origin main
+          git push

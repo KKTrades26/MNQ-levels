@@ -532,7 +532,8 @@
       contracts: n,
       updated: t,
       listed: listed,
-      text: (n != null ? n + " contracts" : "contracts n/a") + " · updated " + t + " ET",
+      text: (n != null ? n + " contracts" : "contracts n/a") + " · updated " + t + " ET" +
+        (d.chain_kept_previous ? " · last good chain" : ""),
     };
   }
 
