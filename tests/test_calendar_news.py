@@ -272,7 +272,7 @@ class TestTrumpMarketPosts(unittest.TestCase):
     PRESSER = "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT"
 
     def test_cuba_attack_post_passes(self):
-        self.assertEqual(live.trump_tag(self.CUBA), "important")
+        self.assertEqual(live.trump_tag(self.CUBA), "bearish")
         summary = live.plain_summary(self.CUBA)
         self.assertIn("Cuba", summary)
         self.assertNotEqual(summary, "Trump says US attacked Cuba")
@@ -282,7 +282,7 @@ class TestTrumpMarketPosts(unittest.TestCase):
             "Military and the United States Southern Command have launched a precision strike against Cuba. "
             "View image"
         )
-        self.assertEqual(live.trump_tag(statement), "important")
+        self.assertEqual(live.trump_tag(statement), "bearish")
 
     def test_newsmax_legal_and_accomplishments_are_dropped(self):
         self.assertIsNone(live.trump_tag(self.LEGAL))
@@ -332,12 +332,12 @@ class TestTrumpMarketPosts(unittest.TestCase):
         self.assertTrue("Cuba" in posts[1]["summary"] or "strike" in posts[1]["summary"].lower())
         self.assertNotEqual(posts[0]["summary"], "Trump says US attacked Cuba")
         self.assertNotEqual(posts[1]["summary"], "Trump says US attacked Cuba")
-        self.assertEqual(posts[0]["tag"], "important")
-        self.assertEqual(posts[1]["tag"], "important")
+        self.assertEqual(posts[0]["tag"], "bearish")
+        self.assertEqual(posts[1]["tag"], "bearish")
         out = live.dedupe_items(posts, "text", 5)
         self.assertGreaterEqual(len(out), 1)
         self.assertEqual(out[0]["text"], popular)
-        self.assertEqual(out[0]["tag"], "important")
+        self.assertEqual(out[0]["tag"], "bearish")
 
 
 if __name__ == "__main__":

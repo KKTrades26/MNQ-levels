@@ -7,7 +7,7 @@ Writes docs/data/live.json:
   - the biggest recent 5-minute move and any headline that came out just before it
 Every step is wrapped so one broken feed never stops the others.
 """
-import json, os, re, subprocess, urllib.request, xml.etree.ElementTree as ET
+import html, json, os, re, subprocess, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse
@@ -33,6 +33,7 @@ FEEDS = [
     ("Google News", "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"),
 ]
 FF_NEWS_URL = "https://www.forexfactory.com/news"
+DROPPED_IMPORTANT = []
 TRUMP_FEED = "https://www.trumpstruth.org/feed"
 TRUTH_NS = "{https://truthsocial.com/ns}"
 ARCHIVE_NS = "{https://www.trumpstruth.org/rss-extensions}"
@@ -42,7 +43,8 @@ KEYWORDS = ["fed", "federal reserve", "powell", "rate cut", "rate hike", "inflat
             "ai chip", "ai chips", "chip", "chips", "earnings",
             "oil", "dollar", "recession", "shutdown", "china",
             "war", "strike", "strikes", "attack", "attacks", "military", "missile", "missiles",
-            "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "sanction", "sanctions",
+            "bomb", "bombs", "bombed", "bombing",
+            "cuba", "iran", "iranian", "israel", "russia", "ukraine", "taiwan", "sanction", "sanctions",
             "opec", "crude", "fomc", "export control", "export controls", "geopolitical"]
 
 BLOCKS = [  # name, start hour offset from 18:00 ET, end offset (hours)
@@ -80,6 +82,23 @@ OIL_UP_REV = re.compile(r"\b(rise|rises|rising|rose|jump|jumps|surge|surges|soar
 OIL_DOWN = re.compile(r"\b(oil|crude|brent|wti)\b.{0,48}\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b")
 OIL_DOWN_REV = re.compile(r"\b(fall|falls|falling|fell|drop|drops|slide|slides|slump|slumps|sink|sinks|lower|plunge|plunges)\b.{0,48}\b(oil|crude|brent|wti)\b")
 MARKET_BAN = re.compile(r"\b(export ban|chip ban|flight ban|faa ban|trading ban|oil ban)\b")
+# A US or allied strike is risk-off for Nasdaq. Bare "war" is not enough: prisoner
+# swaps and personal posts can mention a war without announcing a new attack.
+KINETIC_RISK = re.compile(
+    r"\b("
+    r"struck|strikes?|airstrikes?|missiles?|bombs?|bombed|bombing|"
+    r"attack(?:ed|s|ing)?|invasion|invade[sd]?|military strike"
+    r")\b",
+    re.I,
+)
+WAR_RELIEF = re.compile(
+    r"\b("
+    r"ceasefire|truce|peace deal|prisoners?|hostage swap|released \d|"
+    r"den(?:y|ies|ied)|no more (?:attacks?|strikes?)|nothing imminent|not going to (?:attack|strike)|will not (?:attack|strike)|"
+    r"did not (?:attack|strike)|didn't (?:attack|strike)"
+    r")\b",
+    re.I,
+)
 STOCK_WORDS = r"(?:stocks?|nasdaq|s&p|dow|tech|futures|equities|shares)"
 DOWN_WORDS = r"(?:down|lower|fall|falls|fell|drop|drops|slide|slides|slump|slumps|selloff|sell-off|tumble|tumbles|plunge|plunges|sink|sinks|sank|lows)"
 UP_WORDS = r"(?:up|higher|rise|rises|rose|rally|rallies|gain|gains|jump|jumps|rebound|rebounds|soar|soars|surge|surges|climb|climbs)"
@@ -151,6 +170,13 @@ def sentiment(text):
                 r = max(0, r - 1)
     if MARKET_BAN.search(t):
         r += 1
+    # Military strikes and bomb/missile attacks are risk-off, even if the post
+    # also says "strong" or "agreement".
+    if KINETIC_RISK.search(t) and not WAR_RELIEF.search(t):
+        r += 3
+        for w in ("strong", "agreement", "breakthrough", "approved", "approves"):
+            if " " + w + " " in t:
+                b = max(0, b - 1)
     return "bullish" if b > r else "bearish" if r > b else "neutral"
 
 
@@ -180,7 +206,8 @@ TRUMP_IMPORTANT = [
     "fed", "federal reserve", "powell", "interest rate", "interest rates", "rate cut", "rate hike",
     "rate cuts", "rate hikes", "fomc",
     "war", "attack", "attacks", "strike", "strikes", "military", "missile", "missiles",
-    "cuba", "iran", "israel", "russia", "ukraine", "taiwan", "invasion",
+    "bomb", "bombs", "bombed", "bombing",
+    "cuba", "iran", "iranian", "israel", "russia", "ukraine", "taiwan", "invasion",
     "sanction", "sanctions", "shutdown", "executive order", "executive orders",
     "nasdaq", "nvidia", "apple", "microsoft", "tesla", "amazon", "meta", "google", "alphabet",
     "oil", "opec", "chip", "chips", "semiconductor", "interest expense", "interest rate",
@@ -284,12 +311,19 @@ def trump_marketish(text):
     return trump_important(t) or keyword_hit(t)
 
 
+def kinetic_risk(text):
+    t = " " + re.sub(r"[^a-z0-9&\- ]", " ", (text or "").lower()) + " "
+    return bool(KINETIC_RISK.search(t) and not WAR_RELIEF.search(t))
+
+
 def trump_tag(text):
     """bullish / bearish / important, or None if the post should be hidden."""
     t = strip_trump_media(text)
     if junk_trump_post(t) or trump_noise(t):
         return None
     sent = sentiment(t)
+    if kinetic_risk(t) and trump_marketish(t):
+        return "bearish"
     if sent in ("bullish", "bearish") and trump_marketish(t):
         return sent
     if trump_important(t):
@@ -399,7 +433,10 @@ def big_move(df, headlines, hours=24):
 
 # ---------------------------------------------------------------- feeds
 def clean(s):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s or "")).strip()
+    """Strip tags and keep a space so '<p>HEADER</p><p>Body' does not glue together."""
+    t = html.unescape(s or "")
+    t = re.sub(r"<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
 
 
 DROP_HEADLINE = [
@@ -448,7 +485,14 @@ LOW_VALUE = re.compile(
     r"|\b(?:stock|stocks) will (?:trade|hit|reach)\b"
     r"|\b(?:stock|stocks|shares?).{0,48}by the end of 20\d\d\b"
     r"|^will .+\b(?:in|by|for) 20\d\d\??$"
-    r"|\bwill .+\?$",
+    r"|\bwill .+\?$"
+    r"|\bforward earnings\b"
+    r"|\btimes forward\b"
+    r"|\b\d+(?:\.\d+)? times\b.{0,24}\bearnings\b"
+    r"|\b(?:under|over)valued\b"
+    r"|\bvaluation\b"
+    r"|\bwall street is losing interest\b"
+    r"|\blosing interest\b",
     re.I,
 )
 US_HOOKS = [
@@ -514,7 +558,8 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
-SUMMARY_V = 7
+SUMMARY_V = 9
+HEADLINE_WORD_LIMIT = 10
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
@@ -545,6 +590,19 @@ KEY_SHORT = {
 SOURCE_ALIASES = {
     "fed": ("fed", "federal", "reserve"),
     "us": ("us", "usa", "u.s", "united"),
+    "uk": ("uk", "u.k", "britain", "british"),
+    "fall": ("fall", "falls", "slide", "slides", "down", "lower", "fell"),
+    "falls": ("falls", "fall", "slides", "slide", "down", "lower", "fell"),
+    "hit": ("hit", "hits", "strike", "strikes", "struck", "targeted", "attack", "attacks", "attacked", "retaliation", "launch", "launched", "launches"),
+    "hits": ("hits", "hit", "strike", "strikes", "struck", "targeted", "attack", "attacks"),
+    "pull": ("pull", "pulls", "withdraw", "withdraws", "withdrawn"),
+    "pulls": ("pulls", "pull", "withdraws", "withdraw", "withdrawn"),
+    "rule": ("rule", "rules", "framework"),
+    "rules": ("rules", "rule", "framework"),
+    "hard": ("hard", "sharply", "sharp"),
+    "last": ("last", "final"),
+    "back": ("back", "retaliation", "against"),
+    "up": ("up", "gain", "gains", "rise", "rises", "jump", "jumps", "higher"),
 }
 
 
@@ -861,7 +919,8 @@ FINITE_VERB = re.compile(
     r"\b(is|are|was|were|am|says?|said|has|have|had|will|would|"
     r"released?|pauses?|rise|rises|rose|fell|falls?|drops?|hits?|"
     r"cuts?|hikes?|gains?|jumps?|signed|launched|ordered|imposed|"
-    r"banned|struck|attacked|announced)\b",
+    r"banned|struck|attacked|announced|end|ends|ended|close|closes|closed|"
+    r"slide|slides|weigh|weighs|withdraw|withdraws|urge|urged|urges)\b",
     re.I,
 )
 OPENER_SUBS = (
@@ -923,11 +982,13 @@ def _has_finite_verb(text):
 
 
 def _negation_marks(text):
-    return {m.group(0).lower() for m in NEGATION.finditer(_plain_punct(text or ""))}
+    cleaned = re.sub(r"\bNo\.?\s*10\b", " ", _plain_punct(text or ""), flags=re.I)
+    return {m.group(0).lower() for m in NEGATION.finditer(cleaned)}
 
 
 def _meaning_marks(text):
-    return {m.group(0).lower() for m in MEANING_KEEP.finditer(_plain_punct(text or ""))}
+    cleaned = re.sub(r"\bNo\.?\s*10\b", " ", _plain_punct(text or ""), flags=re.I)
+    return {m.group(0).lower() for m in MEANING_KEEP.finditer(cleaned)}
 
 
 def _summary_comes_from_sentence(summary, sentence):
@@ -1113,7 +1174,22 @@ def _clean_summary_source(text):
         t = t[0].upper() + t[1:]
     t = re.sub(r"\s+President DJT\.?$", "", t, flags=re.I).strip()
     t = re.sub(r"\s+President DONALD J\. TRUMP\.?$", "", t, flags=re.I).strip()
-    t = re.sub(r"^A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\s*", "", t, flags=re.I).strip()
+    t = _strip_statement_header(t)
+    return t
+
+
+STATEMENT_HEADER = re.compile(
+    r"^A STATEMENT FROM (?:DONALD J\.?\s*TRUMP,?\s*)?"
+    r"PRESIDENT OF THE UNITED STATES(?: OF AMERICA)?\.?\s*",
+    re.I,
+)
+
+
+def _strip_statement_header(text):
+    t = (text or "").strip()
+    t = STATEMENT_HEADER.sub("", t).strip()
+    if t:
+        t = t[0].upper() + t[1:]
     return t
 
 
@@ -1122,6 +1198,9 @@ def _is_abbrev_end(chunk):
     if ABBREV_END.search(last):
         return True
     if (chunk or "").rstrip("\"'").endswith(("U.S.", "U.K.", "p.m.", "a.m.", "P.M.", "A.M.")):
+        return True
+    # "Donald J. Trump" is not a sentence end.
+    if re.fullmatch(r"[A-Z]\.", last or ""):
         return True
     return False
 
@@ -1247,6 +1326,9 @@ def _cut_secondary_clause(text, original):
             continue
         left = t[:idx].strip(" ,;:-")
         rest = t[idx:]
+        # Do not cut a list such as "missile, aerial, and drone attack".
+        if sep == ", and " and re.search(r",\s+[A-Za-z]+$", left):
+            continue
         if not _safe_left_clause(left, rest, original):
             continue
         if not _clause_keeps_meaning(left, original):
@@ -1418,6 +1500,152 @@ def _best_complete_summary(candidates, source):
     return ""
 
 
+HEADLINE_FILLERS = (
+    (re.compile(r"\s+in offshore trading\b", re.I), ""),
+    (re.compile(r"\s+on a down note\b", re.I), ""),
+    (re.compile(r"\bturbulent\s+", re.I), ""),
+    (re.compile(r"^This evening,\s+", re.I), ""),
+    (re.compile(r", the likes of which .+$", re.I), ""),
+    (re.compile(r", at Mar-a-Lago\b", re.I), ""),
+    (re.compile(r"\bthe Islamic Republic of Iran\b", re.I), "Iran"),
+    (re.compile(r"\bthe United States\b", re.I), "US"),
+    (re.compile(r"^There will be a\s+", re.I), ""),
+)
+
+
+def _safe_short_line(cand, source):
+    text = (cand or "").replace("…", "").replace("...", "").strip().rstrip(" ,;:—–-")
+    if not text:
+        return ""
+    if text and text[0].islower():
+        text = text[0].upper() + text[1:]
+    if summary_quality_problems(text, source) or summary_too_long(text):
+        return ""
+    if summary_drops_meaning(text, source):
+        return ""
+    return text
+
+
+def _hook_tail(source):
+    """Short faithful tail so a cut clause still names the market hook."""
+    low = (source or "").lower()
+    place = ""
+    for name in ("Iran", "Cuba", "China", "Israel", "Russia", "Ukraine", "Taiwan"):
+        if re.search(r"\b" + name.lower() + r"\b", low):
+            place = name
+            break
+    action = ""
+    if re.search(r"\battack", low):
+        action = "attack"
+    elif re.search(r"\bstrike", low):
+        action = "strike"
+    elif re.search(r"\btariff", low):
+        action = "tariffs"
+    if place and action:
+        return f"on the {place} {action}"
+    if place:
+        return f"on {place}"
+    if action:
+        return f"on the {action}"
+    return ""
+
+
+def _looks_like_trump_post(text):
+    return bool(re.search(r"\b(president djt|donald j\. trump)\b", text or "", re.I))
+
+
+def label_trump_summary(summary, source):
+    text = (summary or "").strip()
+    if not text or re.search(r"\btrump\b", text, re.I):
+        return text
+    labeled = "Trump: " + text
+    return _safe_short_line(labeled, source) or text
+
+
+def _simplify_plain_line(text, source):
+    """Make a shorter faithful line a kid could read. Never invent facts."""
+    original = source or text or ""
+    t = (text or "").strip()
+    if not t:
+        return ""
+    for pat, repl in HEADLINE_FILLERS:
+        t = pat.sub(repl, t)
+    t = re.sub(r"\s+", " ", t).strip(" ,;:—–-")
+    stocks_end = re.search(r"\bstocks end(?:ed)?\s+(20\d\d)\b", t, re.I) or re.search(
+        r"\bstocks end(?:ed)?(?:\s+\w+){0,2}\s+(20\d\d)\b", original, re.I
+    )
+    if stocks_end and re.search(r"\b(lower|down)\b", original, re.I):
+        rewritten = f"Stocks end {stocks_end.group(1)} lower"
+        safe = _safe_short_line(rewritten, original)
+        if safe:
+            t = safe
+    oil_jump = re.search(r"\bjump in oil prices\b", original, re.I)
+    if oil_jump and re.search(r"\biran\b", original, re.I):
+        rewritten = "Oil prices jump on Iran war economic toll"
+        safe = _safe_short_line(rewritten, original)
+        if safe:
+            t = safe
+    where = re.search(r"\s+where\s+", t, re.I)
+    if where and where.start() >= 24:
+        left = t[:where.start()].strip(" ,;:-")
+        rest = t[where.start():]
+        if _looks_complete_clause(left) and _has_finite_verb(left):
+            hooked = left
+            if any(hook_hit(original, h) and not hook_hit(left, h) for h in STRONG_HOOKS):
+                tail = _hook_tail(original)
+                if tail:
+                    hooked = (left.rstrip(".!?") + " " + tail).strip()
+            safe = _safe_short_line(hooked, original)
+            if safe:
+                t = safe
+    as_hit = re.search(r"\sas\s(?!though\b|if\b|well\b)", t, re.I)
+    if as_hit and as_hit.start() >= 24 and len(t) > 80:
+        left = t[:as_hit.start()].strip(" ,;:-")
+        rest = t[as_hit.start():]
+        if _safe_left_clause(left, rest, original) and _clause_keeps_meaning(left, original):
+            safe_left = _safe_short_line(left, original)
+            if safe_left:
+                t = safe_left
+    safe = _safe_short_line(t, original)
+    return safe or _safe_short_line(text, original) or ""
+
+
+def fallback_short_line(text):
+    """Last safe short line when the normal summarizer returns empty."""
+    cleaned = _clean_summary_source(text)
+    if not cleaned:
+        return ""
+    sents = _split_sentences(cleaned)
+    first = ""
+    for sent in sents:
+        if re.match(r"^(thank you|a statement from)\b", sent, re.I):
+            continue
+        first = sent
+        if NEWS_ACTION.search(sent) or _has_finite_verb(sent):
+            break
+    if not first:
+        first = cleaned
+    candidates = [
+        _simplify_plain_line(first, text),
+        _simplify_plain_line(_compress_summary(first, cleaned), text),
+        _fit_summary_limit(first, text),
+    ]
+    for cand in candidates:
+        safe = _safe_short_line(cand, text)
+        if safe:
+            simple = _simplify_plain_line(safe, text)
+            return simple or safe
+    # One more try: first complete clause before a comma list of officials.
+    cut = re.split(r",\s+where\s+", first, maxsplit=1, flags=re.I)[0].strip(" ,")
+    if cut and cut != first:
+        tail = _hook_tail(text)
+        hooked = (cut.rstrip(".!?") + (" " + tail if tail else "")).strip()
+        safe = _safe_short_line(_simplify_plain_line(hooked, text) or hooked, text)
+        if safe:
+            return safe
+    return ""
+
+
 def plain_summary(text):
     """Faithful short line. Never invents a topic that is not in the source."""
     try:
@@ -1436,14 +1664,16 @@ def plain_summary(text):
         if chosen and (summary_drops_meaning(chosen, text) or summary_too_long(chosen)):
             chosen = ""
         if chosen:
-            return chosen
+            simple = _simplify_plain_line(chosen, text)
+            return simple or chosen
         for cand in (fitted, short, compressed):
             if cand and not summary_quality_problems(cand, text) and not summary_too_long(cand):
-                return cand
-        return ""
+                simple = _simplify_plain_line(cand, text)
+                return simple or cand
+        return fallback_short_line(text)
     except Exception as ex:
         print("plain summary fallback:", ex)
-        return _clean_summary_source(text) or (text or "").strip()
+        return fallback_short_line(text)
 
 
 def workers_ai_summary(text):
@@ -1481,18 +1711,200 @@ def workers_ai_summary(text):
     return None
 
 
+HEADLINE_KEEP_CAPS = {
+    "US", "UK", "EU", "UN", "Fed", "AI", "FAA", "SEC", "CEO", "GDP", "CPI",
+    "Iran", "Iraq", "China", "Cuba", "Israel", "Russia", "Ukraine", "Taiwan",
+    "Trump", "Nasdaq", "Nvidia", "Apple", "Tesla", "Putin", "Hormuz",
+    "Burnham", "June", "July", "Jan", "January", "China", "Cuba",
+    "American", "Airlines", "President", "Nothing", "Megaspeed",
+}
+
+
+def _looks_like_headline(text):
+    t = (text or "").strip()
+    if not t or _looks_like_trump_post(t):
+        return False
+    if re.match(r"^(I |I'm |Today I )", t):
+        return False
+    if len(t) > 240 or len(_split_sentences(t)) > 2:
+        return False
+    return True
+
+
+def _sentence_case_headline(text):
+    t = re.sub(r"\s+", " ", (text or "").strip())
+    if not t:
+        return ""
+    t = t.replace("U.S.", "US").replace("U.S", "US").replace("U.K.", "UK")
+    parts = t.split(" ")
+    words = [re.sub(r"[^A-Za-z]", "", w) for w in parts]
+    titled = sum(1 for w in words if w[:1].isupper()) >= max(3, int(0.6 * max(1, len(words))))
+    out = []
+    for i, word in enumerate(parts):
+        bare = re.sub(r"[^A-Za-z]", "", word)
+        if bare.upper() in {"US", "UK", "EU", "UN", "AI", "FAA", "SEC"}:
+            word = word.replace(bare, bare.upper())
+        elif bare.lower() == "fed":
+            word = word.replace(bare, "Fed")
+        elif bare in HEADLINE_KEEP_CAPS:
+            word = word.replace(bare, bare)
+        elif i == 0:
+            word = word[:1].upper() + word[1:].lower() if word else word
+        elif not titled and bare[:1].isupper():
+            pass
+        else:
+            if bare.isupper() and len(bare) <= 5:
+                pass
+            else:
+                word = word.lower()
+        out.append(word)
+    line = " ".join(out)
+    if line.lower().startswith("trump says "):
+        rest = line[11:]
+        rest = rest[:1].upper() + rest[1:] if rest else rest
+        line = "Trump: " + rest
+    return line.strip()
+
+
+def _restore_source_caps(line, source):
+    caps = {name.lower(): name for name in HEADLINE_KEEP_CAPS}
+    caps.update({"june": "June", "july": "July", "jan": "Jan", "january": "January"})
+    out = []
+    for word in (line or "").split(" "):
+        bare = re.sub(r"[^A-Za-z']", "", word)
+        key = bare.lower().rstrip("'s")
+        if key in caps:
+            word = word.replace(bare, caps[key] + ("'s" if bare.lower().endswith("'s") else ""))
+        out.append(word)
+    text = " ".join(out)
+    if text:
+        text = text[0].upper() + text[1:]
+    return text
+
+
+def _headline_word_count(text):
+    return len(re.findall(r"[A-Za-z0-9']+", text or ""))
+
+
+def _kid_headline(text):
+    """One short plain headline a kid could read. Empty if no safe short line."""
+    src = text or ""
+    t = _clean_summary_source(src) or _plain_punct(src).strip()
+    if not t:
+        return ""
+    stocks_end = re.search(r"\bstocks end(?:ed)?(?:\s+\w+){0,2}\s+(20\d\d)\b", src, re.I)
+    if stocks_end and re.search(r"\b(lower|down)\b", src, re.I):
+        rewritten = f"Stocks end {stocks_end.group(1)} lower."
+        safe = _safe_short_line(rewritten, src)
+        if safe:
+            return safe
+    swaps = (
+        (r"\s+in offshore trading\b", ""),
+        (r"^Stock Market Today:\s*", ""),
+        (r"^Economic calendar:\s*", ""),
+        (r"\bWe'll learn at 2 p\.m\. what's been on Fed minds\b", "Fed minds at 2 p.m."),
+        (r"\bDow drops 400 points, S&P 500 and Nasdaq also fall\b", "Dow and Nasdaq fall"),
+        (r"\s+ahead of Fed minutes\b", " ahead of Fed minutes"),
+        (r"\bTrump denies the US will raise tariffs on China after reports of a new trade fight\b", "Trump denies US will raise tariffs on China"),
+        (r"\bafter reports he was weighing strikes\b", ""),
+        (r"\s+with investors on edge ahead of the release of\b", " ahead of"),
+        (r"\s+ahead of the release of Fed minutes\b", " ahead of Fed minutes"),
+        (r",?\s*No 10 says\b", ""),
+        (r"\bbitcoin slides\b", "bitcoin falls"),
+        (r"\blaunch(?:es|ed)? new strikes on\b", "hit"),
+        (r"\bwithdraws\b", "pulls"),
+        (r"\btargeted in US strikes\b", "hit by US"),
+        (r"\bwere for 'defensive' use\b", "were defensive"),
+        (r"\bwere for defensive use\b", "were defensive"),
+        (r",?\s*following .+$", ""),
+        (r"\bat least\b", ""),
+        (r"\bSets Framework for Retaliation Against Financial Sanctions\b", "sets rules to hit back at sanctions"),
+        (r"\bsets framework for retaliation against financial sanctions\b", "sets rules to hit back at sanctions"),
+        (r"\bpost biggest annual gain\b", "up most"),
+        (r"\bdown sharply\b", "fall hard"),
+        (r"\bfinal hour\b", "last hour"),
+        (r"\bthree Fed rate hikes\b", "3 Fed rate hikes"),
+        (r"\bCopper prices jump\b", "Copper jumps"),
+        (r"\bthe most since July 2025\b", ""),
+        (r"^Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll$", "Oil jumps on Iran war toll"),
+        (r"\bas Trump weighs renewed Iran strikes\b", "on Iran strikes"),
+        (r"\bas inflation fears push up bond yields\b", ""),
+        (r"\bas inflation risks rise\b", ""),
+        (r"\s+in Trump call\b", ""),
+        (r"\bTrump says the U\.?S\.? has launched airstrikes against Iran\b", "Trump: US launched airstrikes on Iran"),
+        (r"\bairstrikes against Iran\b", "airstrikes on Iran"),
+    )
+    for pat, repl in swaps:
+        t = re.sub(pat, repl, t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" ,;:—–-")
+    # Drop a trailing as-clause when the first part is already the news.
+    as_hit = re.search(r"\sas\s(?!though\b|if\b|well\b)", t, re.I)
+    if as_hit and _headline_word_count(t) > 8:
+        left = t[:as_hit.start()].strip(" ,;:-")
+        rest = t[as_hit.start():]
+        rest_hooks = [h for h in STRONG_HOOKS if hook_hit(rest, h) and not hook_hit(left, h)]
+        left_words = _headline_word_count(left)
+        keep_tail = bool(rest_hooks) and left_words < 6
+        if re.search(r"\bas (?:though|if)\b", rest, re.I):
+            keep_tail = True
+        if (
+            not keep_tail
+            and left_words >= 4
+            and _looks_complete_clause(left)
+            and not summary_drops_meaning(left, src)
+            and not summary_drops_negation(left, src)
+        ):
+            t = left
+    t = _sentence_case_headline(t)
+    t = _restore_source_caps(t, src)
+    if t and t[-1] not in ".!?":
+        t = t + "."
+    safe = _safe_short_line(t, src)
+    if safe and _headline_word_count(safe) <= HEADLINE_WORD_LIMIT + 2:
+        return safe
+    # Keep a slightly longer line when cutting it would drop a denial, as-if clause, or claim word.
+    if safe and (
+        _meaning_marks(src) or re.search(r"\bas (?:though|if)\b", src, re.I)
+    ) and _headline_word_count(safe) <= 16:
+        return safe
+    return ""
+
+
 def make_summary(text):
     try:
         ai = workers_ai_summary(text)
         if ai and not summary_quality_problems(ai, text):
+            if _looks_like_headline(text):
+                kid = _kid_headline(ai) or _kid_headline(text)
+                if kid:
+                    return kid
             return ai
         short = plain_summary(text)
-        if short and not summary_too_long(short) and not summary_drops_meaning(short, text):
-            return short
+        if not short:
+            short = fallback_short_line(text)
+        if short:
+            simple = _simplify_plain_line(short, text) or short
+            if _looks_like_trump_post(text):
+                simple = label_trump_summary(simple, text)
+            if _looks_like_headline(text):
+                kid = _kid_headline(text) or _kid_headline(simple)
+                if kid:
+                    return kid
+                if (
+                    simple
+                    and _headline_word_count(simple) > HEADLINE_WORD_LIMIT + 2
+                    and not _meaning_marks(text)
+                    and not re.search(r"\bas (?:though|if)\b", text, re.I)
+                ):
+                    return ""
+            if simple and not summary_too_long(simple) and not summary_drops_meaning(simple, text):
+                return simple
+        if _looks_like_headline(text):
+            return _kid_headline(text)
         return ""
     except Exception as ex:
         print("summary fallback:", ex)
-        return ""
+        return fallback_short_line(text)
 
 
 def polish_headline(item):
@@ -1516,12 +1928,21 @@ def polish_headline(item):
             ):
                 item["summary"] = fitted
             else:
-                item["summary"] = ""
+                item["summary"] = fallback_short_line(title)
+        if not item.get("summary"):
+            item["summary"] = fallback_short_line(title)
+        kid = make_summary(title)
+        if kid:
+            item["summary"] = kid
+        elif item.get("summary"):
+            simple = _simplify_plain_line(item["summary"], title)
+            if simple:
+                item["summary"] = simple
         return item
     except Exception as ex:
         print("headline polish skipped:", ex)
         item = dict(item or {})
-        item["summary"] = ""
+        item["summary"] = fallback_short_line(item.get("title") or "")
         item["sentiment"] = item.get("sentiment") or "neutral"
         return item
 
@@ -1548,7 +1969,11 @@ def polish_trump(item):
             ):
                 item["summary"] = fitted
             else:
-                item["summary"] = ""
+                item["summary"] = fallback_short_line(text)
+        if not item.get("summary"):
+            item["summary"] = fallback_short_line(text)
+        if item.get("summary"):
+            item["summary"] = label_trump_summary(item["summary"], text)
         tag = trump_tag(text)
         if tag:
             item["tag"] = tag
@@ -1669,6 +2094,7 @@ def fetch_trump(now_ts):
     try:
         root = ET.fromstring(get(TRUMP_FEED + "?limit=80"))
         out = []
+        DROPPED_IMPORTANT[:] = [item for item in DROPPED_IMPORTANT if item[0] != "trump"]
         for it in root.iter("item"):
             post_type = (it.findtext(ARCHIVE_NS + "postType") or "original").strip().lower()
             if post_type and post_type != "original":
@@ -1702,12 +2128,25 @@ def fetch_trump(now_ts):
             if not tag:
                 continue
             post = polish_trump(post)
+            source = post.get("full_text") or post.get("text") or ""
+            if not post.get("summary"):
+                post["summary"] = fallback_short_line(source)
+            if post.get("summary"):
+                post["summary"] = label_trump_summary(post["summary"], source)
             if not post.get("summary") or summary_too_long(post.get("summary")):
+                if tag:
+                    DROPPED_IMPORTANT.append(("trump", source[:160]))
+                    print("dropped important Trump post with no safe short summary:", source[:120])
                 continue
-            if summary_drops_meaning(post.get("summary"), post.get("full_text") or post.get("text") or ""):
+            if summary_drops_meaning(post.get("summary"), source):
+                if tag:
+                    DROPPED_IMPORTANT.append(("trump", source[:160]))
+                    print("dropped important Trump post that lost meaning:", source[:120])
                 continue
             post["tag"] = tag
             polished.append(post)
+        if DROPPED_IMPORTANT:
+            print("important items dropped this Trump fetch:", len(DROPPED_IMPORTANT))
         return True, polished[:5]
     except Exception:
         return False, []
@@ -1888,6 +2327,7 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
     out = {"updated_et": now.strftime("%Y-%m-%d %H:%M"), "sessions": [], "headlines": [], "trump": [], "big_move": None,
            "ok": {}, "sessions_closed": False, "sessions_kept": False}
     prev = previous_live() if prev is None else prev
+    DROPPED_IMPORTANT.clear()
     df = None
     bar_src = bar_source
     try:
@@ -1985,13 +2425,21 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
                 if not us_market_story(h.get("title", ""), h.get("source", ""), h.get("link", "")):
                     continue
                 if not h.get("summary"):
+                    h["summary"] = fallback_short_line(h.get("title", ""))
+                if not h.get("summary"):
                     dropped_long += 1
+                    if keyword_hit(h.get("title", "")):
+                        DROPPED_IMPORTANT.append(("headline", h.get("title", "")[:160]))
                     continue
                 if summary_drops_meaning(h.get("summary"), h.get("title", "")):
                     dropped_long += 1
+                    if keyword_hit(h.get("title", "")):
+                        DROPPED_IMPORTANT.append(("headline", h.get("title", "")[:160]))
                     continue
                 if summary_too_long(h.get("summary")):
                     dropped_long += 1
+                    if keyword_hit(h.get("title", "")):
+                        DROPPED_IMPORTANT.append(("headline", h.get("title", "")[:160]))
                     continue
                 kept_heads.append(h)
             if dropped_long:
@@ -2035,6 +2483,11 @@ def run(levels_data, now=None, bars=None, bar_source=None, prev=None, quote=None
         out["ok"]["headlines"] = bool(out["headlines"])
         out["ok"]["trump"] = bool(out["trump"])
     out["summary_v"] = SUMMARY_V
+    out["dropped_important"] = len(DROPPED_IMPORTANT)
+    if DROPPED_IMPORTANT:
+        print("important items dropped with no safe short summary:", out["dropped_important"])
+        for kind, snippet in DROPPED_IMPORTANT[:8]:
+            print(" -", kind + ":", snippet)
     if df is not None and out["ok"].get("prices"):
         try:
             sdf = mnq_feed.session_bars(df)

@@ -96,6 +96,9 @@ def check_news(now=None, live=None, max_age_min=NEWS_STALE_MIN):
         problems.append("every headline feed is dead: " + ", ".join(dead))
     elif dead:
         print("warning: dead headline feeds:", ", ".join(dead))
+    dropped = live.get("dropped_important")
+    if dropped:
+        problems.append(f"important news dropped with no safe short summary ({dropped})")
     return problems
 
 
