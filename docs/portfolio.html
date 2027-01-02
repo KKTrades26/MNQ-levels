@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=12">
-<link rel="stylesheet" href="portfolio.css?v=1">
+<link rel="stylesheet" href="portfolio.css?v=2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -99,7 +99,10 @@
         <button class="pf-btn" id="copyBtn" type="button">Copy my portfolio</button>
         <button class="pf-btn" id="pasteBtn" type="button">Paste my portfolio</button>
       </div>
-      <label style="margin-top:12px">Backup text<textarea id="backupBox" placeholder="Paste a copied portfolio here, then click Paste my portfolio."></textarea></label>
+      <div class="pf-backup-box">
+        <label for="backupBox">Backup text</label>
+        <textarea id="backupBox" rows="4" placeholder="Paste a copied portfolio here, then click Paste my portfolio."></textarea>
+      </div>
       <div class="pf-note" id="backupNote"></div>
     </div>
 
@@ -119,13 +122,17 @@
         <button class="pf-tab" type="button" data-tab="create">Create a login</button>
       </div>
       <form class="pf-sync" id="syncForm" style="margin-top:12px">
-        <label>Username<input id="syncUser" autocomplete="username" placeholder="yourname" maxlength="20"><span class="pf-note">3 to 20 characters. Letters, numbers, and underscore only. Capitals do not matter.</span></label>
-        <label>Passcode<input id="syncPass" type="password" autocomplete="current-password" placeholder="A short sentence is best" maxlength="128"><span class="pf-note">12 to 128 characters. A short sentence is best.</span></label>
-        <label id="confirmWrap" hidden>Passcode again<input id="syncPass2" type="password" autocomplete="new-password" placeholder="Type the same passcode again" maxlength="128"></label>
-        <button class="pf-btn" id="syncGo" type="submit">Log in</button>
-        <button class="pf-btn" id="syncOut" type="button" hidden>Log out of sync</button>
+        <div class="pf-sync-fields">
+          <label>Username<input id="syncUser" autocomplete="username" placeholder="yourname" maxlength="20"><span class="pf-note">3 to 20 characters. Letters, numbers, and underscore only. Capitals do not matter.</span></label>
+          <label>Passcode<input id="syncPass" type="password" autocomplete="current-password" placeholder="A short sentence is best" maxlength="128"><span class="pf-note">12 to 128 characters. A short sentence is best.</span></label>
+          <label id="confirmWrap" hidden>Passcode again<input id="syncPass2" type="password" autocomplete="new-password" placeholder="Type the same passcode again" maxlength="128"><span class="pf-note">Type the same passcode again.</span></label>
+        </div>
+        <div class="pf-sync-actions">
+          <button class="pf-btn" id="syncGo" type="submit">Log in</button>
+          <button class="pf-btn" id="syncOut" type="button" hidden>Log out of sync</button>
+        </div>
+        <div class="pf-sync-msg" id="syncNote">Create a login claims a username. If it is taken, the page says "That username is taken". Log in on the other device with the same username and passcode.</div>
       </form>
-      <div class="pf-note" id="syncNote" style="margin-top:10px">Create a login claims a username. If it is taken, the page says "That username is taken". Log in on the other device with the same username and passcode.</div>
     </div>
   </div>
 </div>

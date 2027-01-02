@@ -45,6 +45,12 @@
     return (n >= 0 ? "+" : "") + n.toFixed(2) + "%";
   }
 
+  function setSyncNote(text, kind) {
+    var el = $("syncNote");
+    el.textContent = text || "";
+    el.classList.toggle("err", kind === "err");
+  }
+
   function persist() {
     var saved = P.savePortfolio(state);
     state = saved.state;
@@ -499,15 +505,15 @@
       });
       state.syncVersion = saved.version;
       persist();
-      $("syncNote").textContent = "Synced. Version " + saved.version + ".";
+      setSyncNote("Synced. Version " + saved.version + ".", "ok");
     } catch (e) {
-      $("syncNote").textContent = e.message || "Sync did not save.";
+      setSyncNote(e.message || "Sync did not save.", "err");
     }
   }
 
   $("syncForm").addEventListener("submit", async function (e) {
     e.preventDefault();
-    $("syncNote").textContent = "Working…";
+    setSyncNote("Working…");
     try {
       var inputErr = C.loginInputError($("syncUser").value, $("syncPass").value, $("syncPass2").value, syncTab === "create");
       if (inputErr) throw new Error(inputErr);
@@ -528,7 +534,7 @@
         state.syncVersion = created.version;
         persist();
         $("syncOut").hidden = false;
-        $("syncNote").textContent = "Login created. Use the same username and passcode on your other device.";
+        setSyncNote("Login created. Use the same username and passcode on your other device.", "ok");
       } else {
         var got = await postSync("/login", { username: keys.username, writeToken: keys.writeToken });
         var plain = await C.decryptJson(keys.aesKey, got);
@@ -542,19 +548,19 @@
         render();
         loadMarket();
         $("syncOut").hidden = false;
-        $("syncNote").textContent = "Logged in. Holdings from the cloud copy are on this device.";
+        setSyncNote("Logged in. Holdings from the cloud copy are on this device.", "ok");
       }
       $("syncPass").value = "";
       $("syncPass2").value = "";
     } catch (err) {
-      $("syncNote").textContent = err.message || "Could not sync.";
+      setSyncNote(err.message || "Could not sync.", "err");
     }
   });
 
   $("syncOut").onclick = function () {
     session = null;
     $("syncOut").hidden = true;
-    $("syncNote").textContent = "Logged out of sync. Holdings stay on this device.";
+    setSyncNote("Logged out of sync. Holdings stay on this device.");
   };
 
   $("syncUrl").value = syncUrl();

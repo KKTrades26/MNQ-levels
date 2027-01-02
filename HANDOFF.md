@@ -66,6 +66,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2027-01-02 — Grok Bot (Portfolio backup, login errors, create-login layout)
+- Changed: The backup box is full width with the label above it. Login errors such as a short passcode or a taken username show in the site bearish color, a bit larger, right under the login button. Create-login fields line up on one row, including Passcode again. Did not edit `docs/data/`. No GEX formula change.
+- Files: `docs/portfolio.html`, `docs/portfolio.css`, `docs/portfolio.js`, `docs/sw.js`, `tests/test_portfolio_utils.js`, `HANDOFF.md`
+- Still open: Owner must deploy `mnq-portfolio-sync` if he wants PC/phone sync. Do not merge until Claude reviews.
+
 ### 2027-01-02 — Grok Bot (Portfolio sync hash compare)
 - Changed: The sync Worker now compares the stored write hash in constant time, so a wrong passcode check does not leak timing. Login and save still reject a bad token. Did not edit `docs/data/`. No GEX formula change.
 - Files: `worker/portfolio-sync.js`, `tests/test_portfolio_sync.mjs`, `HANDOFF.md`
