@@ -1,5 +1,6 @@
 """Runs every 5 minutes: refreshes session notes, headlines, news and the bias page.
-Does NOT download options (those only change once a day). Run:  python engine/refresh_live.py"""
+Does NOT download options. The levels job and the 30-minute chain trial do that.
+Run:  python engine/refresh_live.py"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import live, bias, econ as cal, companies

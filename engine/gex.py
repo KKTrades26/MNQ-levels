@@ -45,6 +45,24 @@ class SnapshotRejected(Exception):
     """Option chain failed sanity checks (flat IV, empty ATM quotes, etc.)."""
 
 
+def yahoo_blocked(err):
+    """True when Yahoo rate-limited, blocked, or refused the options request."""
+    text = str(err or "").lower()
+    needles = (
+        "429",
+        "too many",
+        "rate limit",
+        "ratelimit",
+        "blocked",
+        "forbidden",
+        "unauthorized",
+        "invalid crumb",
+        "401",
+        "403",
+    )
+    return any(n in text for n in needles)
+
+
 def load(path):
     with open(path) as f:
         return json.load(f)
@@ -541,6 +559,11 @@ def load_yahoo(now=None, ticker=None):
         expiries = list(ticker.options or [])
     except Exception as e:
         raise SnapshotRejected(f"could not list QQQ expiries: {e}")
+    if not expiries:
+        raise SnapshotRejected("Yahoo returned no QQQ expiries")
+    wanted = 0
+    fetched = 0
+    blocked = 0
     for exp in expiries:
         try:
             exp_date = datetime.strptime(exp, "%Y-%m-%d").date()
@@ -550,10 +573,15 @@ def load_yahoo(now=None, ticker=None):
         if clock is None:
             continue
         days, T = clock
+        wanted += 1
         try:
             chain = ticker.option_chain(exp)
-        except Exception:
+        except Exception as e:
+            if yahoo_blocked(e):
+                blocked += 1
+                raise SnapshotRejected(f"Yahoo blocked or rate-limited the options chain: {e}")
             continue
+        fetched += 1
         calls = _collect_side(getattr(chain, "calls", None), True)
         puts = _collect_side(getattr(chain, "puts", None), False)
         resolved, _atm = resolve_chain_iv(calls, puts, spot, T)
@@ -567,6 +595,13 @@ def load_yahoo(now=None, ticker=None):
                 "iv": row["iv"],
                 "oi": row["oi"],
             })
+    if wanted and fetched == 0:
+        why = "Yahoo blocked or rate-limited the options chain" if blocked else "Yahoo returned an empty options chain"
+        raise SnapshotRejected(why)
+    if wanted >= 3 and fetched < max(1, wanted // 2):
+        raise SnapshotRejected(
+            f"Yahoo returned only {fetched} of {wanted} needed expiries"
+        )
     # Quality uses bid/ask when present; gex math only needs the slim dicts.
     quality_rows = []
     for slim, raw in zip(out, raw_atm_quotes):
