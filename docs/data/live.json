@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 05:35",
+ "updated_et": "2027-01-02 05:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,11 +54,11 @@
  ],
  "headlines": [
   {
-   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-   "summary": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
-   "ts": 1798885703.0,
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "ts": 1798886520.0,
    "sentiment": "neutral"
   },
   {
@@ -66,7 +66,15 @@
    "summary": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "ts": 1798884617.0,
+   "ts": 1798886150.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "summary": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "ts": 1798885703.0,
    "sentiment": "neutral"
   },
   {
@@ -78,11 +86,11 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "summary": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "ts": 1798880180.0,
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "ts": 1798878716.0,
    "sentiment": "neutral"
   },
   {
@@ -91,14 +99,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
    "ts": 1798876513.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lYTzlyTnRrWUJCZzhvelAzNnhCQWg5MnN6RmU5Q1lUTzR6c3dURFp2VF94X2w5dkFTS21JNTVMS0c2SXljTzdLc0ZsM3N6VGVONC1MQlh0NTByMVRaSUpodmY1czFBbVBWRVM5M3A2dEI5eWJLSVV2V24wUHI1aXl0YXp1QkVPOUo0VTNGMGs?oc=5",
-   "ts": 1798872964.0,
    "sentiment": "neutral"
   },
   {
