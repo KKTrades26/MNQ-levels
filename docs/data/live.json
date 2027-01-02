@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 23:45",
+ "updated_et": "2027-01-02 00:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,8 +54,16 @@
  ],
  "headlines": [
   {
-   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "summary": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "title": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+   "summary": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
+   "ts": 1798866004.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "source": "MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
    "ts": 1798856760.0,
@@ -94,12 +102,12 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
-   "ts": 1798814234.0,
-   "sentiment": "neutral"
+   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
+   "ts": 1798752360.0,
+   "sentiment": "bearish"
   },
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
@@ -140,14 +148,6 @@
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
    "ts": 1798747663.0,
    "sentiment": "bearish"
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-   "summary": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798744891.0,
-   "sentiment": "neutral"
   }
  ],
  "trump": [
@@ -180,7 +180,7 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
+   "Federal Reserve": true,
    "Google News": true
   },
   "trump": true
