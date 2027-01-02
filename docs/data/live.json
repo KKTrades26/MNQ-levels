@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 01:30",
+ "updated_et": "2027-01-02 01:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,11 +54,11 @@
  ],
  "headlines": [
   {
-   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Ships",
-   "summary": "Iran Has Upended How Oil Is Shipped With Attacks on Ships",
+   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+   "summary": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
-   "ts": 1798871194.0,
+   "ts": 1798871755.0,
    "sentiment": "neutral"
   },
   {
@@ -67,14 +67,6 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "ts": 1798854464.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "summary": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "ts": 1798846966.0,
    "sentiment": "neutral"
   },
   {
@@ -94,12 +86,20 @@
    "sentiment": "neutral"
   },
   {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "source": "PBS",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5",
+   "ts": 1798816972.0,
    "sentiment": "bearish"
+  },
+  {
+   "title": "S&P stock index ends year on four-month losing streak for first time since 1941",
+   "summary": "S&P stock index ends year on four-month losing streak for first time since 1941",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+   "ts": 1798752991.0,
+   "sentiment": "neutral"
   },
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
