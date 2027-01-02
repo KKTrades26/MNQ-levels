@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 19:35",
+ "updated_et": "2027-01-01 19:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -58,7 +58,7 @@
    "summary": "Trump says the U.S. has launched airstrikes against Iran",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "ts": 1798849540.0,
+   "ts": 1798850162.0,
    "sentiment": "neutral"
   },
   {
@@ -104,7 +104,7 @@
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
    "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
    "ts": 1798751948.0,
    "sentiment": "bearish"
