@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 03:29",
+ "updated_et": "2027-01-02 03:40",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -94,6 +94,14 @@
    "sentiment": "neutral"
   },
   {
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "ts": 1798856760.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "source": "CNBC",
@@ -139,14 +147,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
    "ts": 1798751170.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note",
-   "summary": "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9835d84e-1938-4831-85b4-ea82574cedfa&mod=mw_rss_bulletins",
-   "ts": 1798751093.0,
    "sentiment": "bearish"
   }
  ],
