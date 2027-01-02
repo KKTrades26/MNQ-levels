@@ -157,3 +157,15 @@ class TestShortHeadlines(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DenialAndRelief(unittest.TestCase):
+    def test_denial_and_no_more_attacks_not_bearish(self):
+        from engine import live
+        for text in ("Iran denies it fired missiles at US base",
+                     "Iran has agreed to talks and there will be no more attacks."):
+            self.assertNotEqual(live.sentiment(text), "bearish", text)
+
+    def test_real_strike_still_bearish(self):
+        from engine import live
+        self.assertEqual(live.sentiment("US strikes Iran nuclear sites, oil jumps"), "bearish")

@@ -94,7 +94,7 @@ KINETIC_RISK = re.compile(
 WAR_RELIEF = re.compile(
     r"\b("
     r"ceasefire|truce|peace deal|prisoners?|hostage swap|released \d|"
-    r"nothing imminent|not going to (?:attack|strike)|will not (?:attack|strike)|"
+    r"den(?:y|ies|ied)|no more (?:attacks?|strikes?)|nothing imminent|not going to (?:attack|strike)|will not (?:attack|strike)|"
     r"did not (?:attack|strike)|didn't (?:attack|strike)"
     r")\b",
     re.I,
