@@ -9,7 +9,7 @@ ctx.global = ctx;
 ctx.window = ctx;
 vm.createContext(ctx);
 vm.runInContext(src, ctx);
-const { bucketStrike, levelsAreStale } = ctx.MNQChart;
+const { bucketStrike, levelsAreStale, chainAgeLabel, chainStatus } = ctx.MNQChart;
 
 function etDate(isoLocal) {
   // isoLocal like 2026-12-23T15:00:00 interpreted as America/New_York wall time.
@@ -55,5 +55,25 @@ assert.strictEqual(levelsAreStale("2026-12-23 06:35", etDate("2026-12-23T15:00:0
 assert.strictEqual(levelsAreStale("2026-12-22 18:02", etDate("2026-12-23T06:45:00")), false);
 // After the evening jobs, a morning-only snapshot is a prior session.
 assert.strictEqual(levelsAreStale("2026-12-23 06:35", etDate("2026-12-23T18:30:00")), true);
+
+assert.strictEqual(chainAgeLabel("2026-12-23 15:00", etDate("2026-12-23T15:12:00")), "Chain age: 12 min");
+const kept = chainStatus({
+  generated_et: "2026-12-23 15:00",
+  chain_ok: false,
+  chain_kept_previous: true,
+  chain_refresh_note: "Yahoo rate-limited the options chain (HTTP 429)",
+}, etDate("2026-12-23T15:40:00"));
+assert.strictEqual(kept.keptPrevious, true);
+assert.strictEqual(kept.warn, true);
+assert.ok(kept.text.indexOf("last good chain") > -1);
+assert.ok(kept.text.indexOf("40 min") > -1);
+const fresh = chainStatus({ generated_et: "2026-12-23 15:00", chain_ok: true }, etDate("2026-12-23T15:05:00"));
+assert.strictEqual(fresh.warn, false);
+assert.ok(fresh.text.indexOf("Chain age: 5 min") > -1);
+
+const indexHtml = fs.readFileSync(path.join(__dirname, "..", "docs", "index.html"), "utf8");
+const surfacesHtml = fs.readFileSync(path.join(__dirname, "..", "docs", "surfaces.html"), "utf8");
+assert.ok(indexHtml.indexOf("MNQChart.chainStatus") > -1);
+assert.ok(surfacesHtml.indexOf("MNQChart.chainStatus") > -1);
 
 console.log("chart-utils tests passed");

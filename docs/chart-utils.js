@@ -59,6 +59,46 @@
     return guess;
   }
 
+  function chainAgeMinutes(generatedEt, now) {
+    var gen = parseGeneratedET(generatedEt);
+    if (!gen) return null;
+    now = now || new Date();
+    var ageMin = (now.getTime() - etWallTimeMs(gen)) / 60000;
+    if (!isFinite(ageMin)) return null;
+    return ageMin < 0 ? 0 : ageMin;
+  }
+
+  function chainAgeLabel(generatedEt, now) {
+    var age = chainAgeMinutes(generatedEt, now);
+    if (age == null) return "Chain age unknown";
+    if (age < 1) return "Chain age: under 1 min";
+    if (age < 90) return "Chain age: " + Math.round(age) + " min";
+    var hours = age / 60;
+    if (hours < 36) return "Chain age: " + hours.toFixed(1) + " h";
+    return "Chain age: " + Math.round(hours / 24) + " d";
+  }
+
+  function chainStatus(data, now) {
+    data = data || {};
+    var stamp = data.generated_et;
+    var ageMin = chainAgeMinutes(stamp, now);
+    var kept = !!data.chain_kept_previous;
+    var failed = data.chain_ok === false || kept;
+    var ageText = chainAgeLabel(stamp, now);
+    var text = ageText;
+    if (failed) {
+      text = "Showing last good chain · " + ageText.replace("Chain age: ", "");
+    }
+    return {
+      ageMin: ageMin,
+      keptPrevious: kept,
+      failed: failed,
+      warn: failed,
+      text: text,
+      note: data.chain_refresh_note || "",
+    };
+  }
+
   function levelsAreStale(generatedEt, now) {
     var gen = parseGeneratedET(generatedEt);
     if (!gen) return false;
@@ -80,6 +120,9 @@
   root.MNQChart = {
     bucketStrike: bucketStrike,
     levelsAreStale: levelsAreStale,
+    chainAgeMinutes: chainAgeMinutes,
+    chainAgeLabel: chainAgeLabel,
+    chainStatus: chainStatus,
     etParts: etParts,
     parseGeneratedET: parseGeneratedET,
   };

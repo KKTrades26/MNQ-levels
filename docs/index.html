@@ -204,6 +204,7 @@
 
     /* chips */
     var gen=parseET(d.generated_et),chips='<span class="chip">QQQ options \u00b7 as of '+(gen?label(gen):esc(d.generated_et))+'</span>';
+    if(window.MNQChart&&MNQChart.chainStatus){var cs=MNQChart.chainStatus(d);chips+='<span class="chip'+(cs.warn?' warn':'')+'">'+esc(cs.text)+'</span>'}
     if(window.MNQChart&&MNQChart.levelsAreStale(d.generated_et))chips+='<span class="chip warn">Levels may be out of date</span>';
     chips+='<span class="chip">'+fmt(d.options_used,0)+' option quotes used</span>';
     $('chips').innerHTML=chips;

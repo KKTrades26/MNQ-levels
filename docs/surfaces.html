@@ -479,7 +479,9 @@ canvas.s3:active{cursor:grabbing}
 
   fetch('data/levels.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
     DATA=d;RATIO=d.ratio;
-    $('chips').innerHTML='<span class="chip">QQQ options · as of '+label(d.generated_et)+'</span>'+(window.MNQChart&&MNQChart.levelsAreStale(d.generated_et)?'<span class="chip warn">Levels may be out of date</span>':'');
+    var chainChip='';
+    if(window.MNQChart&&MNQChart.chainStatus){var cs=MNQChart.chainStatus(d);chainChip='<span class="chip'+(cs.warn?' warn':'')+'">'+cs.text+'</span>'}
+    $('chips').innerHTML='<span class="chip">QQQ options · as of '+label(d.generated_et)+'</span>'+chainChip+(window.MNQChart&&MNQChart.levelsAreStale(d.generated_et)?'<span class="chip warn">Levels may be out of date</span>':'');
     var health=U.dataHealth(d);
     $('health').textContent='Data health · '+health.text;
     $('health').className='badge'+(health.ok?'':' warn');
