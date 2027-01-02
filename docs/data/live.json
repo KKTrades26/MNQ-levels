@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 23:55",
+ "updated_et": "2027-01-02 00:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,6 +54,14 @@
  ],
  "headlines": [
   {
+   "title": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+   "summary": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
+   "ts": 1798866004.0,
+   "sentiment": "neutral"
+  },
+  {
    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "source": "MarketWatch",
@@ -91,14 +99,6 @@
    "source": "BBC",
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "ts": 1798827482.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
-   "ts": 1798814234.0,
    "sentiment": "neutral"
   },
   {

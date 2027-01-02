@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 23:55",
+ "updated_et": "2027-01-02 00:05",
  "weights_source": "Invesco official holdings",
  "weights_date": "2026-12-31",
  "mnq_price": 27493.25,
@@ -43,16 +43,7 @@
    "prev": 135.98,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Fri 8:00 AM ET",
-     "ts": 1798808400.0
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "AMZN",
@@ -112,16 +103,7 @@
    "prev": 386.8,
    "price_source": "quote last",
    "prev_source": "quote previous close",
-   "news": [
-    {
-     "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-     "source": "Yahoo Finance",
-     "tag": "neutral",
-     "published": "Fri 8:00 AM ET",
-     "ts": 1798808400.0
-    }
-   ]
+   "news": []
   }
  ],
  "earnings": []
