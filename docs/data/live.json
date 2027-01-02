@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 19:00",
+ "updated_et": "2027-01-01 19:05",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -58,7 +58,7 @@
    "summary": "Trump says the U.S. has launched airstrikes against Iran",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "ts": 1798847854.0,
+   "ts": 1798848294.0,
    "sentiment": "neutral"
   },
   {
@@ -92,6 +92,14 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
    "ts": 1798814234.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "summary": "US stocks stumble to end 2026, down for fourth straight day",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "ts": 1798764417.0,
+   "sentiment": "bearish"
   },
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
@@ -140,14 +148,6 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "ts": 1798744848.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
