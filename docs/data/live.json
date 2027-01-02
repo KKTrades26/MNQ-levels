@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 01:20",
+ "updated_et": "2027-01-02 01:30",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,11 +54,11 @@
  ],
  "headlines": [
   {
-   "title": "Iran Has Upended Oil Markets for Months With Attacks on Ships",
-   "summary": "Iran Has Upended Oil Markets for Months With Attacks on Ships",
+   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Ships",
+   "summary": "Iran Has Upended How Oil Is Shipped With Attacks on Ships",
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
-   "ts": 1798869369.0,
+   "ts": 1798871194.0,
    "sentiment": "neutral"
   },
   {
@@ -92,6 +92,22 @@
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "ts": 1798827482.0,
    "sentiment": "neutral"
+  },
+  {
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "summary": "US stocks stumble to end 2026, down for fourth straight day",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "ts": 1798764417.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
+   "ts": 1798751948.0,
+   "sentiment": "bearish"
   },
   {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
@@ -132,14 +148,6 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "ts": 1798744891.0,
    "sentiment": "neutral"
-  },
-  {
-   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
-   "ts": 1798742829.0,
-   "sentiment": "bearish"
   }
  ],
  "trump": [
@@ -173,7 +181,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": false
+   "Google News": true
   },
   "trump": true
  },
