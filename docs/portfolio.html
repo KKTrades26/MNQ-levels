@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e14">
+<title>Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="portfolio.css?v=2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MNQ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Pages">
+    <a href="./">GEX levels</a>
+    <a href="bias.html">Daily bias</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="companies.html">Company news</a>
+    <a href="research.html">Research</a>
+    <a class="on" href="portfolio.html">Portfolio</a>
+    <a href="surfaces.html">3D views</a>
+  </nav>
+
+  <div class="top">
+    <div>
+      <div class="eyebrow">YOUR HOLDINGS · SAVED ON THIS DEVICE</div>
+      <h1>Portfolio</h1>
+    </div>
+    <div class="chips" id="chips"><span class="chip">Loading…</span></div>
+  </div>
+
+  <div class="pf-stack">
+    <div class="pf-warn" id="storeNote" hidden></div>
+    <div class="pf-warn" id="undoBar" hidden>
+      <div class="pf-undo"><span id="undoText">Removed a holding.</span><button class="pf-btn" id="undoBtn" type="button">Undo</button></div>
+    </div>
+
+    <div class="tiles" id="tiles"></div>
+
+    <div class="card">
+      <div class="head"><h2>Add a holding</h2><div class="pf-cur" id="curToggle"><button type="button" data-cur="USD">USD</button><button type="button" data-cur="CAD">CAD</button></div></div>
+      <form class="pf-form" id="addForm">
+        <label>Ticker<input id="fTicker" name="ticker" placeholder="AAPL" autocomplete="off" required></label>
+        <label>Shares<input id="fShares" name="shares" type="number" min="0" step="any" placeholder="10" required></label>
+        <label>Buy price<input id="fPrice" name="price" type="number" min="0" step="any" placeholder="150.00" required></label>
+        <label>Buy date (optional)<input id="fDate" name="date" type="date"></label>
+        <button class="pf-btn" id="saveHold" type="submit">Add</button>
+        <button class="pf-btn" id="cancelEdit" type="button" hidden>Cancel edit</button>
+      </form>
+      <div class="pf-note" style="margin-top:10px">Buy price is in the stock's own currency. US stocks are USD. The USD / CAD switch only changes how totals are shown.</div>
+    </div>
+
+    <div class="pf-two">
+      <div class="pf-a pf-stack">
+        <div class="card">
+          <div class="head">
+            <h2>Holdings</h2>
+            <div class="pf-sort" id="sortBar">
+              <button type="button" data-sort="size" class="on">Size</button>
+              <button type="button" data-sort="today">Today</button>
+              <button type="button" data-sort="since">Since buy</button>
+            </div>
+          </div>
+          <div class="pf-table-wrap" id="holds"></div>
+        </div>
+        <div class="card">
+          <div class="head"><h2>Value over time</h2><span class="pf-note">Saved on this device once a day</span></div>
+          <canvas class="pf-chart" id="valueChart" height="220"></canvas>
+          <div class="pf-note" id="chartNote">The line fills in as daily snapshots are saved.</div>
+        </div>
+      </div>
+      <div class="pf-b">
+        <div class="card">
+          <div class="head"><h2>Portfolio rating</h2><span class="pf-note">4 plain rules, not advice</span></div>
+          <div class="pf-rating"><div class="pf-score" id="score">–</div><div class="pf-note" id="scoreNote">Add holdings to get a score out of 100.</div></div>
+          <div id="rules"></div>
+        </div>
+        <div class="card">
+          <div class="head"><h2>Allocation</h2></div>
+          <div class="pf-donut-wrap">
+            <canvas class="pf-donut" id="donut" width="220" height="220"></canvas>
+            <div class="pf-legend" id="legend"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>Copy or paste a backup</h2></div>
+      <div class="pf-note" style="margin-bottom:10px">This backup is readable text. Keep it private. Use it if you forget a sync passcode, because nobody can reset that passcode.</div>
+      <div class="pf-backup">
+        <button class="pf-btn" id="copyBtn" type="button">Copy my portfolio</button>
+        <button class="pf-btn" id="pasteBtn" type="button">Paste my portfolio</button>
+      </div>
+      <div class="pf-backup-box">
+        <label for="backupBox">Backup text</label>
+        <textarea id="backupBox" rows="4" placeholder="Paste a copied portfolio here, then click Paste my portfolio."></textarea>
+      </div>
+      <div class="pf-note" id="backupNote"></div>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>Optional sync for PC and phone</h2></div>
+      <div class="pf-warn">Nobody can reset a forgotten passcode. If you forget it, the cloud copy cannot be opened. Keep a backup with Copy my portfolio.</div>
+      <div class="pf-note" style="margin:12px 0">The page works fully without this. Sync stays off until you paste your own Worker URL. The passcode never leaves this browser. Only scrambled data is stored.</div>
+      <label class="pf-note">Sync Worker URL
+        <input class="pf-sync-url" id="syncUrl" placeholder="https://mnq-portfolio-sync.YOURNAME.workers.dev" autocomplete="off">
+      </label>
+      <div class="pf-toolbar" style="margin-top:10px">
+        <button class="pf-btn" id="saveUrl" type="button">Save Worker URL on this device</button>
+        <span class="pf-note" id="syncStatus">Sync is off.</span>
+      </div>
+      <div class="pf-toolbar" id="syncTabs" style="margin-top:16px">
+        <button class="pf-tab on" type="button" data-tab="login">I have a login</button>
+        <button class="pf-tab" type="button" data-tab="create">Create a login</button>
+      </div>
+      <form class="pf-sync" id="syncForm" style="margin-top:12px">
+        <div class="pf-sync-fields">
+          <label>Username<input id="syncUser" autocomplete="username" placeholder="yourname" maxlength="20"><span class="pf-note">3 to 20 characters. Letters, numbers, and underscore only. Capitals do not matter.</span></label>
+          <label>Passcode<input id="syncPass" type="password" autocomplete="current-password" placeholder="A short sentence is best" maxlength="128"><span class="pf-note">12 to 128 characters. A short sentence is best.</span></label>
+          <label id="confirmWrap" hidden>Passcode again<input id="syncPass2" type="password" autocomplete="new-password" placeholder="Type the same passcode again" maxlength="128"><span class="pf-note">Type the same passcode again.</span></label>
+        </div>
+        <div class="pf-sync-actions">
+          <button class="pf-btn" id="syncGo" type="submit">Log in</button>
+          <button class="pf-btn" id="syncOut" type="button" hidden>Log out of sync</button>
+        </div>
+        <div class="pf-sync-msg" id="syncNote">Create a login claims a username. If it is taken, the page says "That username is taken". Log in on the other device with the same username and passcode.</div>
+      </form>
+    </div>
+  </div>
+</div>
+<script src="research-utils.js"></script>
+<script src="portfolio-utils.js"></script>
+<script src="portfolio-crypto.js"></script>
+<script src="portfolio-config.js"></script>
+<script src="portfolio.js"></script>
+<script src="livebar.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body>
+</html>

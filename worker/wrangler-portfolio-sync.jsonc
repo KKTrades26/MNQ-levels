@@ -1,0 +1,12 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "mnq-portfolio-sync",
+  "main": "portfolio-sync.js",
+  "compatibility_date": "2026-12-29",
+  "kv_namespaces": [
+    {
+      "binding": "PORTFOLIO",
+      "id": "PASTE_KV_NAMESPACE_ID_AFTER_YOU_CREATE_IT"
+    }
+  ]
+}

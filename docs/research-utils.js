@@ -234,6 +234,132 @@
     }
   }
 
+  function sma(bars, n) {
+    if (!bars || bars.length < n) return null;
+    var s = 0;
+    for (var i = bars.length - n; i < bars.length; i++) s += bars[i].c;
+    return s / n;
+  }
+
+  function rsi(bars) {
+    if (!bars || bars.length < 16) return null;
+    var g = 0, l = 0;
+    for (var i = bars.length - 14; i < bars.length; i++) {
+      var d = bars[i].c - bars[i - 1].c;
+      if (d > 0) g += d;
+      else l -= d;
+    }
+    return l === 0 ? 100 : 100 - 100 / (1 + g / l);
+  }
+
+  function lowN(bars, n) {
+    if (!bars || !bars.length) return null;
+    var start = Math.max(0, bars.length - n);
+    var lo = Infinity;
+    for (var i = start; i < bars.length; i++) {
+      var v = bars[i].l != null ? bars[i].l : bars[i].c;
+      if (v != null && v < lo) lo = v;
+    }
+    return isFinite(lo) ? lo : null;
+  }
+
+  function isFund(quoteType) {
+    var t = String(quoteType || "").toUpperCase().replace(/\s+/g, "");
+    return t === "ETF" || t === "MUTUALFUND" || t === "INDEX" || t === "MONEYMARKET";
+  }
+
+  function buyZone(price, sma50, low60) {
+    var lo = low60, hi = sma50;
+    if (lo != null && hi != null && lo > hi) {
+      var tmp = lo;
+      lo = hi;
+      hi = tmp;
+    }
+    var inZone = price != null && lo != null && hi != null && price >= lo && price <= hi;
+    return { inZone: inZone, low: lo, high: hi };
+  }
+
+  function earningsDays(earningsUnix, nowMs) {
+    if (earningsUnix == null || earningsUnix === "") return null;
+    var t = Number(earningsUnix);
+    if (!isFinite(t) || t <= 0) return null;
+    if (t < 1e12) t *= 1000;
+    var now = nowMs == null ? Date.now() : nowMs;
+    return Math.round((t - now) / 864e5);
+  }
+
+  function earningsChip(days) {
+    if (days == null || days < 0 || days > 7) return null;
+    if (days === 0) return "Earnings today";
+    if (days === 1) return "Earnings in 1 day";
+    return "Earnings in " + days + " days";
+  }
+
+  // Same checklist as the Research page "What to do" box.
+  function verdict(input) {
+    input = input || {};
+    var L = [];
+    if (input.fund) {
+      return { v: "NONE", why: "This is a fund, so there is no simple stock read.", L: ["Funds show No read."] };
+    }
+    if (input.summaryBad) {
+      return {
+        v: "NONE",
+        why: input.summaryNote || "Company details did not load. Retry in a moment.",
+        L: ["⚠️ Summary feed unavailable"],
+      };
+    }
+    var mean = input.mean;
+    var n = input.nAnalysts || 0;
+    var px = input.price;
+    var tgt = input.targetMean;
+    var s50 = input.sma50;
+    var s200 = input.sma200;
+    var rs = input.rsi;
+    var up = tgt && px ? (tgt / px - 1) * 100 : null;
+    if (mean == null || n < 3) {
+      return { v: "NONE", why: "Not enough analysts cover this stock, so there is no simple read.", L: ["⚠️ Fewer than 3 analysts"] };
+    }
+    var A = mean <= 2.0 ? "strong" : mean <= 2.6 ? "good" : mean <= 3.4 ? "mixed" : "weak";
+    L.push((A === "strong" || A === "good" ? "✅" : A === "mixed" ? "⚠️" : "❌") + " Analysts: " + String(input.recommendationKey || "").replace("_", " ") + " (mean " + Number(mean).toFixed(1) + " of 5, " + n + " analysts)");
+    if (up != null) L.push((up >= 10 ? "✅" : up >= 0 ? "⚠️" : "❌") + " Price is " + Math.abs(up).toFixed(0) + "% " + (up >= 0 ? "below" : "above") + " the average target");
+    if (rs != null) L.push(rs <= 35 ? "✅ RSI " + rs.toFixed(0) + " = pushed down hard (bounce zone)" : rs >= 70 ? "⚠️ RSI " + rs.toFixed(0) + " = overheated" : "⚠️ RSI " + rs.toFixed(0) + " = normal");
+    if (s50 && s200 && px != null) L.push(px > s50 && px > s200 ? "✅ Above its 50-day and 200-day average = uptrend" : px < s50 && px < s200 ? "⚠️ Below its 50-day and 200-day average = still a downtrend" : "⚠️ Mixed trend (between its averages)");
+    var dd = earningsDays(input.earningsUnix, input.nowMs);
+    if (dd != null && dd >= 0 && dd <= 14) L.push("⚠️ Earnings in " + dd + " days. Big move risk, so size small before it");
+    var hot = rs != null && (rs >= 70 || (s50 && px > s50 * 1.12));
+    var dn = s50 && px < s50;
+    var v, why;
+    if (A === "weak") {
+      v = dn ? "SELL" : "HOLD";
+      why = dn ? "Analysts are negative and the price is falling." : "Analysts are negative but the price is holding up.";
+    } else if (A === "mixed") {
+      v = "HOLD";
+      why = "Analysts are split. No edge either way.";
+    } else if (hot) {
+      v = "WAIT FOR A DIP";
+      why = "Analysts like it, but price ran hot. Let it cool off first.";
+    } else if (rs != null && rs <= 40 && (up == null || up >= 10)) {
+      v = "BUY THE DIP";
+      why = "Analysts like it and it already fell. Buying in 2 or 3 smaller pieces is safer than all at once.";
+    } else if (!dn && (up == null || up >= 5)) {
+      v = "BUY NOW";
+      why = "Analysts like it and the trend is up.";
+    } else if (dn) {
+      v = "WAIT FOR A DIP";
+      why = "Analysts like it but it is still falling. Wait for it to settle.";
+    } else {
+      v = "HOLD";
+      why = "Little upside left to the analysts' target.";
+    }
+    return { v: v, why: why, L: L };
+  }
+
+  function tagLabel(v) {
+    if (!v || v === "NONE") return "No read.";
+    return v;
+  }
+
   root.MNQResearch = {
     todayChange: todayChange,
     dividendYieldPct: dividendYieldPct,
@@ -244,5 +370,14 @@
     filterReliableNews: filterReliableNews,
     mentionsCompany: mentionsCompany,
     filterCompanyNews: filterCompanyNews,
+    sma: sma,
+    rsi: rsi,
+    lowN: lowN,
+    isFund: isFund,
+    buyZone: buyZone,
+    earningsDays: earningsDays,
+    earningsChip: earningsChip,
+    verdict: verdict,
+    tagLabel: tagLabel,
   };
 })(typeof window !== "undefined" ? window : global);
