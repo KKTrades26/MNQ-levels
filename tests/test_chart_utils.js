@@ -9,7 +9,7 @@ ctx.global = ctx;
 ctx.window = ctx;
 vm.createContext(ctx);
 vm.runInContext(src, ctx);
-const { bucketStrike, levelsAreStale } = ctx.MNQChart;
+const { bucketStrike, levelsAreStale, chainStatus, formatChainAge } = ctx.MNQChart;
 
 function etDate(isoLocal) {
   // isoLocal like 2026-12-23T15:00:00 interpreted as America/New_York wall time.
@@ -55,5 +55,21 @@ assert.strictEqual(levelsAreStale("2026-12-23 06:35", etDate("2026-12-23T15:00:0
 assert.strictEqual(levelsAreStale("2026-12-22 18:02", etDate("2026-12-23T06:45:00")), false);
 // After the evening jobs, a morning-only snapshot is a prior session.
 assert.strictEqual(levelsAreStale("2026-12-23 06:35", etDate("2026-12-23T18:30:00")), true);
+
+assert.strictEqual(formatChainAge(0.4), "just updated");
+assert.strictEqual(formatChainAge(12), "12 min old");
+const fresh = chainStatus({ generated_et: "2026-12-23 14:50" }, etDate("2026-12-23T15:00:00"));
+assert.strictEqual(fresh.keptPrevious, false);
+assert.ok(fresh.ageMin >= 9 && fresh.ageMin <= 11);
+assert.ok(fresh.text.indexOf("min old") > -1);
+const kept = chainStatus({
+  generated_et: "2026-12-23 14:00",
+  chain_last_good_et: "2026-12-23 14:00",
+  chain_refresh_ok: false,
+  chain_kept_previous: true,
+}, etDate("2026-12-23T15:00:00"));
+assert.strictEqual(kept.keptPrevious, true);
+assert.ok(kept.text.indexOf("last good chain") > -1);
+assert.ok(kept.stale);
 
 console.log("chart-utils tests passed");

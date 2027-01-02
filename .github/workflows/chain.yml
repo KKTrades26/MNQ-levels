@@ -1,0 +1,49 @@
+# 1-week trial: pull the Yahoo QQQ options chain every 30 minutes
+# on weekdays from about 6:30 AM to 6:00 PM ET.
+#
+# ONE SWITCH to turn this trial off:
+#   set CHAIN_REFRESH_TRIAL to "off" below
+# The scheduled job also stops after CHAIN_TRIAL_UNTIL.
+# update.yml (3x daily full levels) and live.yml (every 5 min) stay as they are.
+name: Refresh options chain
+
+on:
+  schedule:
+    # UTC. The Python job keeps only 6:30 AM-6:00 PM America/New_York,
+    # so this line covers both winter (EST) and summer (EDT).
+    - cron: "*/30 10-23 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Same group as Update levels / Update live so two jobs never commit
+# docs/data at the same time. Do not cancel a run that is already going.
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+env:
+  CHAIN_REFRESH_TRIAL: "on"
+  CHAIN_TRIAL_UNTIL: "2027-01-09"
+
+jobs:
+  chain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python engine/refresh_chain.py
+      - name: Save the options chain
+        run: |
+          git config user.name "levels-bot"
+          git config user.email "levels-bot@users.noreply.github.com"
+          git add docs/data/levels.json docs/data/chain_compact.json
+          git diff --staged --quiet || git commit -m "Refresh options chain"
+          git pull --rebase -X theirs origin main
+          git push

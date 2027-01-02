@@ -77,10 +77,54 @@
     return false;
   }
 
+  function chainAgeMinutes(generatedEt, now) {
+    var gen = parseGeneratedET(generatedEt);
+    if (!gen) return null;
+    now = now || new Date();
+    return Math.max(0, (now.getTime() - etWallTimeMs(gen)) / 60000);
+  }
+
+  function formatChainAge(ageMin) {
+    if (ageMin == null || !isFinite(ageMin)) return "age unknown";
+    if (ageMin < 1.5) return "just updated";
+    if (ageMin < 90) return Math.round(ageMin) + " min old";
+    var hours = ageMin / 60;
+    if (hours < 36) return (Math.round(hours * 10) / 10) + " hours old";
+    return Math.round(hours / 24) + " days old";
+  }
+
+  function chainStatus(data, now) {
+    data = data || {};
+    now = now || new Date();
+    var stamp = data.chain_last_good_et || data.generated_et || data.updated_et;
+    var ageMin = chainAgeMinutes(stamp, now);
+    var kept = data.chain_refresh_ok === false || data.chain_kept_previous === true;
+    var n = etParts(now);
+    var inWindow = n.weekday >= 1 && n.weekday <= 5 && n.minutes >= 6 * 60 + 30 && n.minutes <= 18 * 60;
+    var old = ageMin != null && ((inWindow && ageMin > 45) || levelsAreStale(stamp, now));
+    var ageText = formatChainAge(ageMin);
+    var text;
+    if (kept) {
+      text = "Showing last good chain (" + ageText + "). Latest refresh failed.";
+    } else {
+      text = "Options chain is " + ageText;
+    }
+    return {
+      stamp: stamp,
+      ageMin: ageMin,
+      keptPrevious: kept,
+      stale: !!old,
+      text: text,
+    };
+  }
+
   root.MNQChart = {
     bucketStrike: bucketStrike,
     levelsAreStale: levelsAreStale,
     etParts: etParts,
     parseGeneratedET: parseGeneratedET,
+    chainAgeMinutes: chainAgeMinutes,
+    formatChainAge: formatChainAge,
+    chainStatus: chainStatus,
   };
 })(typeof window !== "undefined" ? window : global);

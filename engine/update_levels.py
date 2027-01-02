@@ -3,6 +3,7 @@ Daily job: pulls QQQ options (free, delayed), works out the gamma levels,
 converts them to MNQ, and writes docs/data/levels.json for the website.
 Run by GitHub Actions on a schedule. Also runnable by hand:  python engine/update_levels.py
 Optional:  --mnq 28126   (use this MNQ price instead of fetching it)
+Optional:  --chain-only  (refresh levels + compact chain only; skip history, bias, live, shadow)
 """
 import json, math, os, sys
 from datetime import datetime, timedelta
@@ -292,13 +293,97 @@ def write_chain_compact(spot, opts, mnq, path=None):
     return payload
 
 
+def _short_reason(reason, limit=180):
+    text = " ".join(str(reason or "options refresh failed").split())
+    return text[:limit]
+
+
+def _read_json(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
+def stamp_refresh_ok(data, now=None):
+    """Mark a successful chain pull so the site can show how old it is."""
+    now = now or et_now()
+    stamp = now.strftime("%Y-%m-%d %H:%M")
+    data["chain_last_good_et"] = data.get("generated_et") or stamp
+    data["chain_refresh_attempt_et"] = stamp
+    data["chain_refresh_ok"] = True
+    data.pop("chain_refresh_error", None)
+    data.pop("chain_kept_previous", None)
+    return data
+
+
+def stamp_kept_previous(reason, now=None, levels_path=None, compact_path=None):
+    """Keep the last good chain on disk and mark that this refresh failed.
+
+    Never blanks levels or contracts. If there is no previous file, do nothing.
+    """
+    now = now or et_now()
+    stamp = now.strftime("%Y-%m-%d %H:%M")
+    why = _short_reason(reason)
+    levels_path = levels_path or OUT
+    compact_path = compact_path or COMPACT_OUT
+    kept = False
+    old = _read_json(levels_path)
+    if isinstance(old, dict) and old.get("levels"):
+        last_good = old.get("chain_last_good_et") or old.get("generated_et") or stamp
+        old["chain_last_good_et"] = last_good
+        old["chain_refresh_attempt_et"] = stamp
+        old["chain_refresh_ok"] = False
+        old["chain_kept_previous"] = True
+        old["chain_refresh_error"] = why
+        with open(levels_path, "w") as f:
+            json.dump(old, f, indent=1)
+        kept = True
+    compact = _read_json(compact_path)
+    if isinstance(compact, dict) and compact.get("contracts"):
+        last_good = compact.get("chain_last_good_et") or compact.get("updated_et") or stamp
+        compact["chain_last_good_et"] = last_good
+        compact["chain_refresh_attempt_et"] = stamp
+        compact["chain_refresh_ok"] = False
+        compact["chain_kept_previous"] = True
+        compact["chain_refresh_error"] = why
+        with open(compact_path, "w") as f:
+            json.dump(compact, f, separators=(",", ":"))
+        kept = True
+    return kept
+
+
 def keep_previous(reason):
     print(reason, "- keeping the previous levels.json. The next run will retry.")
+    try:
+        stamp_kept_previous(reason)
+    except Exception as e:
+        print("Could not mark chain age:", e)
     return
 
 
-def main():
-    args = sys.argv[1:]
+def last_good_age_min(now=None, levels_path=None):
+    """Minutes since the last good levels snapshot, or None if unknown."""
+    now = now or et_now()
+    data = _read_json(levels_path or OUT)
+    if not isinstance(data, dict):
+        return None
+    stamp = data.get("chain_last_good_et") or data.get("generated_et")
+    if not stamp:
+        return None
+    try:
+        generated = datetime.strptime(str(stamp)[:16], "%Y-%m-%d %H:%M")
+    except Exception:
+        return None
+    generated = generated.replace(tzinfo=now.tzinfo)
+    return max(0.0, (now - generated).total_seconds() / 60.0)
+
+
+def main(argv=None, chain_only=False):
+    args = list(sys.argv[1:] if argv is None else argv)
+    if "--chain-only" in args:
+        chain_only = True
     mnq, source = (None, "")
     if "--mnq" in args:
         mnq, source = float(args[args.index("--mnq") + 1]), "typed by hand"
@@ -326,7 +411,7 @@ def main():
     if mnq is None:
         mnq, source = get_mnq()
     if mnq is None and source.startswith("WAIT"):
-        print(source, "- keeping the previous levels. The next run will fix it.")
+        keep_previous(source)
         return
     if mnq is None:
         # fall back to the last known ratio so the site never goes blank
@@ -339,15 +424,25 @@ def main():
     if gex.finite_price(mnq) is None:
         keep_previous("MNQ price is NaN or missing")
         return
-    data = build(spot, opts, mnq, source)
+    data = stamp_refresh_ok(build(spot, opts, mnq, source))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(data, f, indent=1)
     try:
         compact = write_chain_compact(spot, opts, mnq)
+        compact["chain_last_good_et"] = compact.get("updated_et")
+        compact["chain_refresh_attempt_et"] = compact.get("updated_et")
+        compact["chain_refresh_ok"] = True
+        with open(COMPACT_OUT, "w") as f:
+            json.dump(compact, f, separators=(",", ":"))
         print("Wrote", os.path.abspath(COMPACT_OUT), "contracts", len(compact["contracts"]))
     except Exception as e:
         print("Compact chain skipped:", e)
+    if chain_only:
+        print("Wrote", os.path.abspath(OUT), "(chain-only refresh)")
+        print("MNQ price:", data["mnq_price"], "-", data["mnq_source"])
+        print(data["paste_line"])
+        return
     # keep a daily history for the Scorecard
     hist_path = os.path.join(os.path.dirname(OUT), "history.json")
     try:
