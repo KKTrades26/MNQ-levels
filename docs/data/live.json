@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-01 23:24",
+ "updated_et": "2027-01-01 23:35",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -94,22 +94,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
-   "ts": 1798814234.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
-   "ts": 1798752360.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
    "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
    "source": "Bloomberg.com",
@@ -147,6 +131,22 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
    "ts": 1798747663.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+   "summary": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798744891.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+   "ts": 1798744848.0,
    "sentiment": "bearish"
   }
  ],

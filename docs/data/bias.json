@@ -56,7 +56,17 @@
  },
  "news": {
   "ok": true,
-  "items": [],
+  "items": [
+   {
+    "time": "Sat 9:00 AM",
+    "impact": "Medium",
+    "title": "President Trump Speaks",
+    "line": "US economic report. It can move price at the release.",
+    "forecast": "",
+    "previous": "",
+    "released": false
+   }
+  ],
   "error": null
  }
 }
