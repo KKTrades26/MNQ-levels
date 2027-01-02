@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 00:35",
+ "updated_et": "2027-01-02 00:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -54,11 +54,11 @@
  ],
  "headlines": [
   {
-   "title": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
-   "summary": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+   "title": "Iran has upended oil markets for months with attacks on ships.",
+   "summary": "Iran has upended oil markets for months with attacks on ships.",
    "source": "New York Times",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
-   "ts": 1798866004.0,
+   "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "ts": 1798868052.0,
    "sentiment": "neutral"
   },
   {
