@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 05:05",
+ "updated_et": "2027-01-02 05:15",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -58,7 +58,15 @@
    "summary": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "ts": 1798882675.0,
+   "ts": 1798884617.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+   "summary": "Canada Pushes a Pacific Oil Pipeline.",
+   "source": "New York Times",
+   "link": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+   "ts": 1798884018.0,
    "sentiment": "neutral"
   },
   {
@@ -99,6 +107,14 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
    "ts": 1798871755.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "ts": 1798856760.0,
    "sentiment": "neutral"
   },
   {
