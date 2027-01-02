@@ -23,3 +23,6 @@ jobs:
       - run: node tests/test_surfaces_utils.js
       - run: node tests/test_news_status.js
       - run: node tests/test_live_price.js
+      - run: node tests/test_portfolio_utils.js
+      - run: node tests/test_portfolio_crypto.js
+      - run: node tests/test_portfolio_sync.mjs

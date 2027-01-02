@@ -1,0 +1,55 @@
+/* Portfolio page look. Uses site variables so a later theme can restyle it. */
+.pf-stack{display:flex;flex-direction:column;gap:24px}
+.pf-toolbar,.pf-form,.pf-sync,.pf-backup,.pf-sort{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pf-form label,.pf-sync label,.pf-backup label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mute);min-width:120px;flex:1 1 140px}
+.pf-sync label span.pf-note{font-weight:400}
+#confirmWrap[hidden]{display:none!important}
+.pf-form input,.pf-sync input,.pf-backup textarea,.pf-sync-url{
+  width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line2);border-radius:12px;
+  padding:12px 14px;font-size:16px;color:var(--text);font-family:inherit
+}
+.pf-backup textarea{min-height:110px;resize:vertical}
+.pf-btn,.pf-tab,.pf-sort button,.pf-cur button{
+  min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:#151a24;
+  color:var(--text);font:inherit;font-size:14px;font-weight:600;cursor:pointer
+}
+.pf-tab.on,.pf-sort button.on,.pf-cur button.on{background:#1a2030;border-color:#3a4358}
+.pf-note{font-size:13px;color:var(--mute);line-height:1.5}
+.pf-warn{background:#2a2111;border:1px solid #5c4515;color:var(--amber);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.45}
+.pf-ok{color:var(--green)}
+.pf-bad{color:var(--purple)}
+.pf-table-wrap{overflow-x:auto}
+.pf-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.pf-table th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+.pf-table td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.pf-table tr.pf-hold{cursor:pointer}
+.pf-table tr.pf-hold:hover td{background:#161c28}
+.pf-tag,.pf-chip{
+  display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;border:1px solid var(--line2);
+  margin:0 6px 6px 0;color:var(--soft)
+}
+.pf-tag.buy{color:var(--green);border-color:#0b4d27}
+.pf-tag.wait{color:var(--amber);border-color:#5c4515}
+.pf-tag.sell{color:var(--purple);border-color:#4a2a70}
+.pf-chip.zone{color:var(--green);border-color:#0b4d27}
+.pf-chip.earn{color:var(--amber);border-color:#5c4515}
+.pf-rating{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.pf-score{font-size:42px;font-weight:700;letter-spacing:-.03em}
+.pf-rule{padding:10px 0;border-bottom:1px solid var(--line)}
+.pf-rule:last-child{border-bottom:0}
+.pf-rule b{display:block;margin-bottom:4px}
+.pf-donut-wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.pf-legend{display:flex;flex-direction:column;gap:8px;min-width:180px}
+.pf-legend span{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.pf-legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.pf-actions{display:flex;gap:8px;flex-wrap:wrap}
+.pf-actions button{min-height:36px;padding:0 12px;font-size:13px}
+.pf-undo{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+canvas.pf-chart,canvas.pf-donut{display:block;width:100%;max-width:100%}
+.pf-two{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.pf-two > .pf-a{flex:999 1 520px;min-width:0}
+.pf-two > .pf-b{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:24px}
+@media (max-width:640px){
+  .pf-score{font-size:34px}
+  .pf-table td,.pf-table th{padding:10px 4px;font-size:13px}
+}

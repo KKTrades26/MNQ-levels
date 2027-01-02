@@ -195,9 +195,10 @@ const NAV = [
   "Calendar",
   "Company news",
   "Research",
+  "Portfolio",
   "3D views",
 ];
-["index.html", "bias.html", "calendar.html", "companies.html", "research.html", "surfaces.html"].forEach((f) => {
+["index.html", "bias.html", "calendar.html", "companies.html", "research.html", "portfolio.html", "surfaces.html"].forEach((f) => {
   const html = fs.readFileSync(path.join(__dirname, "..", "docs", f), "utf8");
   const nav = html.match(/<nav class="nav"[\s\S]*?<\/nav>/)[0];
   const labels = [...nav.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
@@ -209,6 +210,7 @@ const NAV = [
     "calendar.html": "Calendar",
     "companies.html": "Company news",
     "research.html": "Research",
+    "portfolio.html": "Portfolio",
     "surfaces.html": "3D views",
   }[f];
   assert.ok(nav.includes('class="on"') && nav.includes(">" + active + "</a>"), f + " active tab");

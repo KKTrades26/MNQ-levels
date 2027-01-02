@@ -53,7 +53,7 @@ assert.ok(livebar.includes("quoted "));
 assert.ok(livebar.includes("delayed"));
 assert.ok(livebar.includes(" ET"));
 
-["index.html", "bias.html", "surfaces.html", "calendar.html", "companies.html", "research.html"].forEach((f) => {
+["index.html", "bias.html", "surfaces.html", "calendar.html", "companies.html", "research.html", "portfolio.html"].forEach((f) => {
   const html = fs.readFileSync(path.join(__dirname, "..", "docs", f), "utf8");
   assert.ok(html.includes("livebar.js"), f + " must load livebar.js");
 });
@@ -95,6 +95,11 @@ assert.strictEqual(R.filterReliableNews(null).length, 0);
 const researchHtml = fs.readFileSync(path.join(__dirname, "..", "docs", "research.html"), "utf8");
 assert.ok(researchHtml.includes("filterCompanyNews"));
 assert.ok(researchHtml.includes("research-utils.js"));
+assert.ok(researchHtml.includes("portfolio-utils.js"));
+assert.ok(researchHtml.includes("URLSearchParams"));
+assert.ok(researchHtml.includes("YOUR POSITION"));
+assert.ok(researchHtml.includes("BUY-AGAIN ZONE"));
+assert.ok(researchHtml.includes("MNQResearch.verdict"));
 const companiesHtml = fs.readFileSync(path.join(__dirname, "..", "docs", "companies.html"), "utf8");
 assert.ok(companiesHtml.includes("keepReliableNews"));
 assert.ok(companiesHtml.includes("mentionsCompany"));
