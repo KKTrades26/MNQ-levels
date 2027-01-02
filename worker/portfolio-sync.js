@@ -34,6 +34,17 @@ async function sha256Hex(text) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+function hashesEqual(a, b) {
+  const left = String(a || "");
+  const right = String(b || "");
+  const len = Math.max(left.length, right.length);
+  let diff = left.length === right.length ? 0 : 1;
+  for (let i = 0; i < len; i++) {
+    diff |= (left.charCodeAt(i) || 0) ^ (right.charCodeAt(i) || 0);
+  }
+  return diff === 0;
+}
+
 async function readJson(req) {
   try {
     return await req.json();
@@ -140,7 +151,7 @@ export async function handleRequest(req, env, now = Date.now()) {
       return json(req, { error: "Saved sync data is unreadable." }, 500);
     }
     const hash = await sha256Hex(writeToken);
-    if (hash !== rec.writeHash) {
+    if (!hashesEqual(hash, rec.writeHash)) {
       await bumpLimit(kv, failKey, LOGIN_WINDOW_MS, LOGIN_MAX_FAIL, now);
       return json(req, { error: "Username or passcode is wrong." }, 401);
     }

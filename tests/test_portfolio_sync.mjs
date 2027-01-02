@@ -1,5 +1,11 @@
 import assert from "assert";
+import fs from "fs";
 import { handleRequest } from "../worker/portfolio-sync.js";
+
+const workerSrc = fs.readFileSync(new URL("../worker/portfolio-sync.js", import.meta.url), "utf8");
+assert.ok(workerSrc.includes("function hashesEqual"), "write hash compare must be constant time");
+assert.ok(workerSrc.includes("hashesEqual(hash, rec.writeHash)"), "login/save must use the constant-time compare");
+assert.ok(!/hash !== rec\.writeHash/.test(workerSrc), "do not compare write hashes with !=");
 
 function memoryKv() {
   const m = new Map();

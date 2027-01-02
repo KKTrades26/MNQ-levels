@@ -66,6 +66,11 @@ Newest first. Copy this shape for each new entry:
 - Still open:
 ```
 
+### 2027-01-02 — Grok Bot (Portfolio sync hash compare)
+- Changed: The sync Worker now compares the stored write hash in constant time, so a wrong passcode check does not leak timing. Login and save still reject a bad token. Did not edit `docs/data/`. No GEX formula change.
+- Files: `worker/portfolio-sync.js`, `tests/test_portfolio_sync.mjs`, `HANDOFF.md`
+- Still open: Owner must deploy `mnq-portfolio-sync` if he wants PC/phone sync. Do not merge until Claude reviews.
+
 ### 2027-01-02 — Grok Bot (Portfolio page, Research deep link, optional username sync)
 - Changed: Added a Portfolio page that saves holdings on the device, with add/edit/remove/undo, USD/CAD display, value tiles, a 4-rule rating, allocation donut, Research tags and chips, QQQ comparison when a buy date exists, daily value snapshots, and copy/paste backup. Clicking a holding opens `research.html?s=TICKER`. Research now reads `?s=`, shows a Your position strip from local holdings, and shows the buy-again zone. Optional PC/phone sync uses a username + passcode with **I have a login** and **Create a login**. Username is 3–20 letters/numbers/underscore, stored lowercased. Passcode is 12–128 characters, typed twice on create. The passcode never leaves the browser. The Worker stores username, hashed write token, and AES-GCM ciphertext only. Taken usernames return `That username is taken`. Login and create are rate limited. Nobody can reset a forgotten passcode. Sync stays off until the owner deploys the Worker and pastes its URL. Did not edit `docs/data/`. No GEX formula change. Quote Worker redeploy is not required for this page.
 - Files: `docs/portfolio.html`, `docs/portfolio.js`, `docs/portfolio.css`, `docs/portfolio-utils.js`, `docs/portfolio-crypto.js`, `docs/portfolio-config.js`, `docs/research.html`, `docs/research-utils.js`, `docs/index.html`, `docs/bias.html`, `docs/calendar.html`, `docs/companies.html`, `docs/surfaces.html`, `docs/sw.js`, `worker/portfolio-sync.js`, `worker/wrangler-portfolio-sync.jsonc`, `worker/PORTFOLIO-SYNC-SETUP.md`, `tests/test_portfolio_utils.js`, `tests/test_portfolio_crypto.js`, `tests/test_portfolio_sync.mjs`, `tests/test_trade_utils.js`, `tests/test_gamma_map.js`, `tests/test_research_utils.js`, `.github/workflows/test.yml`, `HANDOFF.md`
