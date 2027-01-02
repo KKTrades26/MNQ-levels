@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 02:35",
+ "updated_et": "2027-01-02 02:45",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -58,7 +58,15 @@
    "summary": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "ts": 1798873900.0,
+   "ts": 1798875915.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "ts": 1798873320.0,
    "sentiment": "neutral"
   },
   {
@@ -75,14 +83,6 @@
    "source": "New York Times",
    "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
    "ts": 1798871755.0,
-   "sentiment": "neutral"
-  },
-  {
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "ts": 1798864796.0,
    "sentiment": "neutral"
   },
   {
