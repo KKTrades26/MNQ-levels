@@ -108,27 +108,34 @@ class TestIranTruthSocialPosts(unittest.TestCase):
 class TestShortHeadlines(unittest.TestCase):
     def test_live_iran_and_close_headlines_become_short_plain_lines(self):
         cases = [
-            (OIL_IRAN, ("oil", "iran")),
-            (STOCK_CLOSE, ("stocks", "2026")),
-            (BURNHAM, ("iran",)),
-            ("Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll", ("oil", "iran")),
+            (OIL_IRAN, "Oil jumps, bitcoin falls as US and Israel hit Iran."),
+            ("Trump says the U.S. has launched airstrikes against Iran", "Trump: US launched airstrikes on Iran."),
+            (BURNHAM, "Burnham urged alternative to Iran strikes."),
+            ("UK withdraws embassy staff from Iran as Trump weighs major military strikes", "UK pulls embassy staff from Iran."),
+            ("Cuba says drones targeted in US strikes were for 'defensive' use", "Cuba says drones hit by US were defensive."),
+            ("China Sets Framework for Retaliation Against Financial Sanctions", "China sets rules to hit back at sanctions."),
+            ("Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll", "Oil jumps on Iran war toll."),
+            (STOCK_CLOSE, "Stocks end 2026 lower."),
+            ("Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes", "Oil prices up most in 5 years on Iran strikes."),
+            ("Stocks down sharply in final hour of 2026 as inflation fears push up bond yields", "Stocks fall hard in last hour of 2026."),
+            ("Copper prices jump the most since July 2025 after Trump's 15% tariff", "Copper jumps after Trump's 15% tariff."),
+            ("Traders expect three Fed rate hikes by June as inflation risks rise", "Traders expect 3 Fed rate hikes by June."),
         ]
-        for title, needles in cases:
+        for title, expected in cases:
             summary = live.make_summary(title)
-            self.assertTrue(summary, title)
-            self.assertLessEqual(len(summary), live.SUMMARY_LIMIT, summary)
+            self.assertEqual(summary, expected, title)
+            self.assertLessEqual(live._headline_word_count(summary), 10, summary)
             self.assertNotIn("…", summary)
             self.assertFalse(summary.endswith("..."))
             self.assertEqual(live.summary_quality_problems(summary, title, "CNBC"), [], summary)
-            for needle in needles:
-                self.assertIn(needle, summary.lower(), summary)
-            self.assertLessEqual(len(summary), len(title))
-
-        oil = live.make_summary(OIL_IRAN)
-        self.assertNotIn("offshore trading", oil.lower())
-        close = live.make_summary(STOCK_CLOSE)
-        self.assertNotEqual(close, STOCK_CLOSE)
-        self.assertIn("lower", close.lower())
+            self.assertNotIn("retaliation", summary.lower())
+            polished = live.polish_headline({
+                "title": title,
+                "summary": title,
+                "source": "CNBC",
+                "link": "https://www.cnbc.com/story",
+            })
+            self.assertEqual(polished["summary"], expected, title)
 
     def test_nvidia_valuation_opinion_is_dropped(self):
         self.assertTrue(live.low_value_headline(NVDA_VALUE))

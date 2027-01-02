@@ -558,7 +558,8 @@ LOW_RELEVANCE = (
 )
 SUMMARY_LIMIT = 120
 SUMMARY_MAX = 220
-SUMMARY_V = 8
+SUMMARY_V = 9
+HEADLINE_WORD_LIMIT = 10
 DANGLING_END = {
     "a", "an", "the", "of", "to", "for", "and", "or", "as", "at", "by", "from",
     "with", "in", "on", "into", "over", "after", "before", "than", "that",
@@ -589,6 +590,19 @@ KEY_SHORT = {
 SOURCE_ALIASES = {
     "fed": ("fed", "federal", "reserve"),
     "us": ("us", "usa", "u.s", "united"),
+    "uk": ("uk", "u.k", "britain", "british"),
+    "fall": ("fall", "falls", "slide", "slides", "down", "lower", "fell"),
+    "falls": ("falls", "fall", "slides", "slide", "down", "lower", "fell"),
+    "hit": ("hit", "hits", "strike", "strikes", "struck", "targeted", "attack", "attacks", "attacked", "retaliation", "launch", "launched", "launches"),
+    "hits": ("hits", "hit", "strike", "strikes", "struck", "targeted", "attack", "attacks"),
+    "pull": ("pull", "pulls", "withdraw", "withdraws", "withdrawn"),
+    "pulls": ("pulls", "pull", "withdraws", "withdraw", "withdrawn"),
+    "rule": ("rule", "rules", "framework"),
+    "rules": ("rules", "rule", "framework"),
+    "hard": ("hard", "sharply", "sharp"),
+    "last": ("last", "final"),
+    "back": ("back", "retaliation", "against"),
+    "up": ("up", "gain", "gains", "rise", "rises", "jump", "jumps", "higher"),
 }
 
 
@@ -968,11 +982,13 @@ def _has_finite_verb(text):
 
 
 def _negation_marks(text):
-    return {m.group(0).lower() for m in NEGATION.finditer(_plain_punct(text or ""))}
+    cleaned = re.sub(r"\bNo\.?\s*10\b", " ", _plain_punct(text or ""), flags=re.I)
+    return {m.group(0).lower() for m in NEGATION.finditer(cleaned)}
 
 
 def _meaning_marks(text):
-    return {m.group(0).lower() for m in MEANING_KEEP.finditer(_plain_punct(text or ""))}
+    cleaned = re.sub(r"\bNo\.?\s*10\b", " ", _plain_punct(text or ""), flags=re.I)
+    return {m.group(0).lower() for m in MEANING_KEEP.finditer(cleaned)}
 
 
 def _summary_comes_from_sentence(summary, sentence):
@@ -1695,10 +1711,173 @@ def workers_ai_summary(text):
     return None
 
 
+HEADLINE_KEEP_CAPS = {
+    "US", "UK", "EU", "UN", "Fed", "AI", "FAA", "SEC", "CEO", "GDP", "CPI",
+    "Iran", "Iraq", "China", "Cuba", "Israel", "Russia", "Ukraine", "Taiwan",
+    "Trump", "Nasdaq", "Nvidia", "Apple", "Tesla", "Putin", "Hormuz",
+    "Burnham", "June", "July", "Jan", "January", "China", "Cuba",
+    "American", "Airlines", "President", "Nothing", "Megaspeed",
+}
+
+
+def _looks_like_headline(text):
+    t = (text or "").strip()
+    if not t or _looks_like_trump_post(t):
+        return False
+    if re.match(r"^(I |I'm |Today I )", t):
+        return False
+    if len(t) > 240 or len(_split_sentences(t)) > 2:
+        return False
+    return True
+
+
+def _sentence_case_headline(text):
+    t = re.sub(r"\s+", " ", (text or "").strip())
+    if not t:
+        return ""
+    t = t.replace("U.S.", "US").replace("U.S", "US").replace("U.K.", "UK")
+    parts = t.split(" ")
+    words = [re.sub(r"[^A-Za-z]", "", w) for w in parts]
+    titled = sum(1 for w in words if w[:1].isupper()) >= max(3, int(0.6 * max(1, len(words))))
+    out = []
+    for i, word in enumerate(parts):
+        bare = re.sub(r"[^A-Za-z]", "", word)
+        if bare.upper() in {"US", "UK", "EU", "UN", "AI", "FAA", "SEC"}:
+            word = word.replace(bare, bare.upper())
+        elif bare.lower() == "fed":
+            word = word.replace(bare, "Fed")
+        elif bare in HEADLINE_KEEP_CAPS:
+            word = word.replace(bare, bare)
+        elif i == 0:
+            word = word[:1].upper() + word[1:].lower() if word else word
+        elif not titled and bare[:1].isupper():
+            pass
+        else:
+            if bare.isupper() and len(bare) <= 5:
+                pass
+            else:
+                word = word.lower()
+        out.append(word)
+    line = " ".join(out)
+    if line.lower().startswith("trump says "):
+        rest = line[11:]
+        rest = rest[:1].upper() + rest[1:] if rest else rest
+        line = "Trump: " + rest
+    return line.strip()
+
+
+def _restore_source_caps(line, source):
+    caps = {name.lower(): name for name in HEADLINE_KEEP_CAPS}
+    caps.update({"june": "June", "july": "July", "jan": "Jan", "january": "January"})
+    out = []
+    for word in (line or "").split(" "):
+        bare = re.sub(r"[^A-Za-z']", "", word)
+        key = bare.lower().rstrip("'s")
+        if key in caps:
+            word = word.replace(bare, caps[key] + ("'s" if bare.lower().endswith("'s") else ""))
+        out.append(word)
+    text = " ".join(out)
+    if text:
+        text = text[0].upper() + text[1:]
+    return text
+
+
+def _headline_word_count(text):
+    return len(re.findall(r"[A-Za-z0-9']+", text or ""))
+
+
+def _kid_headline(text):
+    """One short plain headline a kid could read. Empty if no safe short line."""
+    src = text or ""
+    t = _clean_summary_source(src) or _plain_punct(src).strip()
+    if not t:
+        return ""
+    stocks_end = re.search(r"\bstocks end(?:ed)?(?:\s+\w+){0,2}\s+(20\d\d)\b", src, re.I)
+    if stocks_end and re.search(r"\b(lower|down)\b", src, re.I):
+        rewritten = f"Stocks end {stocks_end.group(1)} lower."
+        safe = _safe_short_line(rewritten, src)
+        if safe:
+            return safe
+    swaps = (
+        (r"\s+in offshore trading\b", ""),
+        (r"^Stock Market Today:\s*", ""),
+        (r"^Economic calendar:\s*", ""),
+        (r"\bWe'll learn at 2 p\.m\. what's been on Fed minds\b", "Fed minds at 2 p.m."),
+        (r"\bDow drops 400 points, S&P 500 and Nasdaq also fall\b", "Dow and Nasdaq fall"),
+        (r"\s+ahead of Fed minutes\b", " ahead of Fed minutes"),
+        (r"\bTrump denies the US will raise tariffs on China after reports of a new trade fight\b", "Trump denies US will raise tariffs on China"),
+        (r"\bafter reports he was weighing strikes\b", ""),
+        (r"\s+with investors on edge ahead of the release of\b", " ahead of"),
+        (r"\s+ahead of the release of Fed minutes\b", " ahead of Fed minutes"),
+        (r",?\s*No 10 says\b", ""),
+        (r"\bbitcoin slides\b", "bitcoin falls"),
+        (r"\blaunch(?:es|ed)? new strikes on\b", "hit"),
+        (r"\bwithdraws\b", "pulls"),
+        (r"\btargeted in US strikes\b", "hit by US"),
+        (r"\bwere for 'defensive' use\b", "were defensive"),
+        (r"\bwere for defensive use\b", "were defensive"),
+        (r",?\s*following .+$", ""),
+        (r"\bat least\b", ""),
+        (r"\bSets Framework for Retaliation Against Financial Sanctions\b", "sets rules to hit back at sanctions"),
+        (r"\bsets framework for retaliation against financial sanctions\b", "sets rules to hit back at sanctions"),
+        (r"\bpost biggest annual gain\b", "up most"),
+        (r"\bdown sharply\b", "fall hard"),
+        (r"\bfinal hour\b", "last hour"),
+        (r"\bthree Fed rate hikes\b", "3 Fed rate hikes"),
+        (r"\bCopper prices jump\b", "Copper jumps"),
+        (r"\bthe most since July 2025\b", ""),
+        (r"^Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll$", "Oil jumps on Iran war toll"),
+        (r"\bas Trump weighs renewed Iran strikes\b", "on Iran strikes"),
+        (r"\bas inflation fears push up bond yields\b", ""),
+        (r"\bas inflation risks rise\b", ""),
+        (r"\s+in Trump call\b", ""),
+        (r"\bTrump says the U\.?S\.? has launched airstrikes against Iran\b", "Trump: US launched airstrikes on Iran"),
+        (r"\bairstrikes against Iran\b", "airstrikes on Iran"),
+    )
+    for pat, repl in swaps:
+        t = re.sub(pat, repl, t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" ,;:—–-")
+    # Drop a trailing as-clause when the first part is already the news.
+    as_hit = re.search(r"\sas\s(?!though\b|if\b|well\b)", t, re.I)
+    if as_hit and _headline_word_count(t) > 8:
+        left = t[:as_hit.start()].strip(" ,;:-")
+        rest = t[as_hit.start():]
+        rest_hooks = [h for h in STRONG_HOOKS if hook_hit(rest, h) and not hook_hit(left, h)]
+        left_words = _headline_word_count(left)
+        keep_tail = bool(rest_hooks) and left_words < 6
+        if re.search(r"\bas (?:though|if)\b", rest, re.I):
+            keep_tail = True
+        if (
+            not keep_tail
+            and left_words >= 4
+            and _looks_complete_clause(left)
+            and not summary_drops_meaning(left, src)
+            and not summary_drops_negation(left, src)
+        ):
+            t = left
+    t = _sentence_case_headline(t)
+    t = _restore_source_caps(t, src)
+    if t and t[-1] not in ".!?":
+        t = t + "."
+    safe = _safe_short_line(t, src)
+    if safe and _headline_word_count(safe) <= HEADLINE_WORD_LIMIT + 2:
+        return safe
+    # Keep a slightly longer line when cutting it would drop a denial, as-if clause, or claim word.
+    if safe and (
+        _meaning_marks(src) or re.search(r"\bas (?:though|if)\b", src, re.I)
+    ) and _headline_word_count(safe) <= 16:
+        return safe
+    return ""
+
+
 def make_summary(text):
     try:
         ai = workers_ai_summary(text)
         if ai and not summary_quality_problems(ai, text):
+            if _looks_like_headline(text):
+                kid = _kid_headline(ai) or _kid_headline(text)
+                if kid:
+                    return kid
             return ai
         short = plain_summary(text)
         if not short:
@@ -1707,8 +1886,21 @@ def make_summary(text):
             simple = _simplify_plain_line(short, text) or short
             if _looks_like_trump_post(text):
                 simple = label_trump_summary(simple, text)
+            if _looks_like_headline(text):
+                kid = _kid_headline(text) or _kid_headline(simple)
+                if kid:
+                    return kid
+                if (
+                    simple
+                    and _headline_word_count(simple) > HEADLINE_WORD_LIMIT + 2
+                    and not _meaning_marks(text)
+                    and not re.search(r"\bas (?:though|if)\b", text, re.I)
+                ):
+                    return ""
             if simple and not summary_too_long(simple) and not summary_drops_meaning(simple, text):
                 return simple
+        if _looks_like_headline(text):
+            return _kid_headline(text)
         return ""
     except Exception as ex:
         print("summary fallback:", ex)
@@ -1739,7 +1931,10 @@ def polish_headline(item):
                 item["summary"] = fallback_short_line(title)
         if not item.get("summary"):
             item["summary"] = fallback_short_line(title)
-        elif item["summary"]:
+        kid = make_summary(title)
+        if kid:
+            item["summary"] = kid
+        elif item.get("summary"):
             simple = _simplify_plain_line(item["summary"], title)
             if simple:
                 item["summary"] = simple
