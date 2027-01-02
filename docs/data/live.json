@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 02:47",
+ "updated_et": "2027-01-02 02:55",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -110,12 +110,12 @@
    "sentiment": "bearish"
   },
   {
-   "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "summary": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
-   "ts": 1798752360.0,
-   "sentiment": "bearish"
+   "title": "S&P stock index ends year on four-month losing streak for first time since 1941",
+   "summary": "S&P stock index ends year on four-month losing streak for first time since 1941",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+   "ts": 1798752991.0,
+   "sentiment": "neutral"
   },
   {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
@@ -180,7 +180,7 @@
    "NPR": true,
    "BBC": true,
    "New York Times": true,
-   "Federal Reserve": false,
+   "Federal Reserve": true,
    "Google News": true
   },
   "trump": true
