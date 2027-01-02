@@ -1,5 +1,5 @@
 {
- "updated_et": "2027-01-02 01:10",
+ "updated_et": "2027-01-02 01:20",
  "sessions": [
   {
    "label": "6:00 PM \u00b7 Asia open",
@@ -62,14 +62,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "source": "MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
-   "ts": 1798856760.0,
-   "sentiment": "neutral"
-  },
-  {
    "title": "Trump says the U.S. has launched airstrikes against Iran",
    "summary": "Trump says the U.S. has launched airstrikes against Iran",
    "source": "CNBC",
@@ -102,22 +94,6 @@
    "sentiment": "neutral"
   },
   {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "summary": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "ts": 1798764417.0,
-   "sentiment": "bearish"
-  },
-  {
-   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "summary": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
-   "ts": 1798751948.0,
-   "sentiment": "bearish"
-  },
-  {
    "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
    "summary": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
    "source": "New York Times",
@@ -147,6 +123,22 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
    "ts": 1798747663.0,
+   "sentiment": "bearish"
+  },
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+   "summary": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "ts": 1798744891.0,
+   "sentiment": "neutral"
+  },
+  {
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "ts": 1798742829.0,
    "sentiment": "bearish"
   }
  ],
@@ -181,7 +173,7 @@
    "BBC": true,
    "New York Times": true,
    "Federal Reserve": true,
-   "Google News": true
+   "Google News": false
   },
   "trump": true
  },
